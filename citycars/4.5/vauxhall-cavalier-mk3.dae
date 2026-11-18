@@ -1,0 +1,861 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-16T00:17:59</created>
+    <modified>2026-11-16T00:17:59</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="VauxhallCavalierMk3Bumper-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.16 0.17 0.17 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Rubber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.025 0.028 0.03 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Plate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.85 0.86 0.77 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Tail-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.025 0.018 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Lamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.76 0.82 0.82 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Hub-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.43 0.45 0.46 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Glass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.09 0.15 0.19 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCavalierMk3Paint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.64 0.66 0.67 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="VauxhallCavalierMk3Bumper-material" name="VauxhallCavalierMk3Bumper">
+      <instance_effect url="#VauxhallCavalierMk3Bumper-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Rubber-material" name="VauxhallCavalierMk3Rubber">
+      <instance_effect url="#VauxhallCavalierMk3Rubber-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Plate-material" name="VauxhallCavalierMk3Plate">
+      <instance_effect url="#VauxhallCavalierMk3Plate-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Tail-material" name="VauxhallCavalierMk3Tail">
+      <instance_effect url="#VauxhallCavalierMk3Tail-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Lamp-material" name="VauxhallCavalierMk3Lamp">
+      <instance_effect url="#VauxhallCavalierMk3Lamp-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Hub-material" name="VauxhallCavalierMk3Hub">
+      <instance_effect url="#VauxhallCavalierMk3Hub-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Glass-material" name="VauxhallCavalierMk3Glass">
+      <instance_effect url="#VauxhallCavalierMk3Glass-effect"/>
+    </material>
+    <material id="VauxhallCavalierMk3Paint-material" name="VauxhallCavalierMk3Paint">
+      <instance_effect url="#VauxhallCavalierMk3Paint-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="VauxhallCavalierMk3SideRubbingStrips-mesh" name="VauxhallCavalierMk3SideRubbingStrips">
+      <mesh>
+        <source id="VauxhallCavalierMk3SideRubbingStrips-mesh-positions">
+          <float_array id="VauxhallCavalierMk3SideRubbingStrips-mesh-positions-array" count="48">-0.85 -1 0.4875 -0.85 -1 0.5525 -0.85 1 0.4875 -0.85 1 0.5525 -0.83 -1 0.4875 -0.83 -1 0.5525 -0.83 1 0.4875 -0.83 1 0.5525 0.83 -1 0.4875 0.83 -1 0.5525 0.83 1 0.4875 0.83 1 0.5525 0.85 -1 0.4875 0.85 -1 0.5525 0.85 1 0.4875 0.85 1 0.5525</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3SideRubbingStrips-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3SideRubbingStrips-mesh-normals">
+          <float_array id="VauxhallCavalierMk3SideRubbingStrips-mesh-normals-array" count="72">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3SideRubbingStrips-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3SideRubbingStrips-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3SideRubbingStrips-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3SideRubbingStrips-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3SideRubbingStrips-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 12 6 10 6 8 6 11 7 13 7 9 7 9 8 12 8 8 8 14 9 11 9 10 9 10 10 9 10 8 10 13 11 14 11 12 11 4 12 6 12 2 12 3 13 7 13 5 13 1 14 5 14 4 14 6 15 7 15 3 15 2 16 3 16 1 16 5 17 7 17 6 17 12 18 14 18 10 18 11 19 15 19 13 19 9 20 13 20 12 20 14 21 15 21 11 21 10 22 11 22 9 22 13 23 15 23 14 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Mirror-mesh" name="VauxhallCavalierMk3Mirror">
+      <mesh>
+        <source id="VauxhallCavalierMk3Mirror-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Mirror-mesh-positions-array" count="48">-0.853 -0.9 0.94 -0.853 -0.9 1.06 -0.853 -0.68 0.94 -0.853 -0.68 1.06 -0.742 -0.9 0.94 -0.742 -0.9 1.06 -0.742 -0.68 0.94 -0.742 -0.68 1.06 0.742 -0.9 0.94 0.742 -0.9 1.06 0.742 -0.68 0.94 0.742 -0.68 1.06 0.853 -0.9 0.94 0.853 -0.9 1.06 0.853 -0.68 0.94 0.853 -0.68 1.06</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Mirror-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Mirror-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Mirror-mesh-normals-array" count="72">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Mirror-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Mirror-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Mirror-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Mirror-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Mirror-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 12 6 10 6 8 6 11 7 13 7 9 7 9 8 12 8 8 8 14 9 11 9 10 9 10 10 9 10 8 10 13 11 14 11 12 11 4 12 6 12 2 12 3 13 7 13 5 13 1 14 5 14 4 14 6 15 7 15 3 15 2 16 3 16 1 16 5 17 7 17 6 17 12 18 14 18 10 18 11 19 15 19 13 19 9 20 13 20 12 20 14 21 15 21 11 21 10 22 11 22 9 22 13 23 15 23 14 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Plate-mesh" name="VauxhallCavalierMk3Plate">
+      <mesh>
+        <source id="VauxhallCavalierMk3Plate-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Plate-mesh-positions-array" count="48">-0.225 -2.23 0.3625 -0.225 -2.23 0.4775 -0.225 -2.214 0.3625 -0.225 -2.214 0.4775 0.225 -2.23 0.3625 0.225 -2.23 0.4775 0.225 -2.214 0.3625 0.225 -2.214 0.4775 -0.225 2.214 0.6625 -0.225 2.214 0.7775 -0.225 2.23 0.6625 -0.225 2.23 0.7775 0.225 2.214 0.6625 0.225 2.214 0.7775 0.225 2.23 0.6625 0.225 2.23 0.7775</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Plate-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Plate-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Plate-mesh-normals-array" count="72">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Plate-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Plate-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Plate-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Plate-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Plate-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Plate-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 12 6 10 6 8 6 11 7 13 7 9 7 9 8 12 8 8 8 14 9 11 9 10 9 10 10 9 10 8 10 13 11 14 11 12 11 4 12 6 12 2 12 3 13 7 13 5 13 1 14 5 14 4 14 6 15 7 15 3 15 2 16 3 16 1 16 5 17 7 17 6 17 12 18 14 18 10 18 11 19 15 19 13 19 9 20 13 20 12 20 14 21 15 21 11 21 10 22 11 22 9 22 13 23 15 23 14 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Grille-mesh" name="VauxhallCavalierMk3Grille">
+      <mesh>
+        <source id="VauxhallCavalierMk3Grille-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Grille-mesh-positions-array" count="24">-0.335 -2.2 0.615 -0.335 -2.2 0.735 -0.335 -2.18 0.615 -0.335 -2.18 0.735 0.335 -2.2 0.615 0.335 -2.2 0.735 0.335 -2.18 0.615 0.335 -2.18 0.735</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Grille-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Grille-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Grille-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Grille-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Grille-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Grille-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Grille-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 4 6 6 6 2 6 3 7 7 7 5 7 1 8 5 8 4 8 6 9 7 9 3 9 2 10 3 10 1 10 5 11 7 11 6 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Taillamp-mesh" name="VauxhallCavalierMk3Taillamp">
+      <mesh>
+        <source id="VauxhallCavalierMk3Taillamp-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Taillamp-mesh-positions-array" count="48">-0.815 2.178 0.62 -0.815 2.178 0.88 -0.815 2.196 0.62 -0.815 2.196 0.88 -0.545 2.178 0.62 -0.545 2.178 0.88 -0.545 2.196 0.62 -0.545 2.196 0.88 0.545 2.178 0.62 0.545 2.178 0.88 0.545 2.196 0.62 0.545 2.196 0.88 0.815 2.178 0.62 0.815 2.178 0.88 0.815 2.196 0.62 0.815 2.196 0.88</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Taillamp-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Taillamp-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Taillamp-mesh-normals-array" count="72">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Taillamp-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Taillamp-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Taillamp-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Tail-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Taillamp-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Taillamp-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 12 6 10 6 8 6 11 7 13 7 9 7 9 8 12 8 8 8 14 9 11 9 10 9 10 10 9 10 8 10 13 11 14 11 12 11 4 12 6 12 2 12 3 13 7 13 5 13 1 14 5 14 4 14 6 15 7 15 3 15 2 16 3 16 1 16 5 17 7 17 6 17 12 18 14 18 10 18 11 19 15 19 13 19 9 20 13 20 12 20 14 21 15 21 11 21 10 22 11 22 9 22 13 23 15 23 14 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Headlamp-mesh" name="VauxhallCavalierMk3Headlamp">
+      <mesh>
+        <source id="VauxhallCavalierMk3Headlamp-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Headlamp-mesh-positions-array" count="48">-0.789 -2.196 0.605 -0.789 -2.196 0.745 -0.789 -2.178 0.605 -0.789 -2.178 0.745 -0.359 -2.196 0.605 -0.359 -2.196 0.745 -0.359 -2.178 0.605 -0.359 -2.178 0.745 0.359 -2.196 0.605 0.359 -2.196 0.745 0.359 -2.178 0.605 0.359 -2.178 0.745 0.789 -2.196 0.605 0.789 -2.196 0.745 0.789 -2.178 0.605 0.789 -2.178 0.745</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Headlamp-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Headlamp-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Headlamp-mesh-normals-array" count="72">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Headlamp-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Headlamp-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Headlamp-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Lamp-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Headlamp-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Headlamp-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 12 6 10 6 8 6 11 7 13 7 9 7 9 8 12 8 8 8 14 9 11 9 10 9 10 10 9 10 8 10 13 11 14 11 12 11 4 12 6 12 2 12 3 13 7 13 5 13 1 14 5 14 4 14 6 15 7 15 3 15 2 16 3 16 1 16 5 17 7 17 6 17 12 18 14 18 10 18 11 19 15 19 13 19 9 20 13 20 12 20 14 21 15 21 11 21 10 22 11 22 9 22 13 23 15 23 14 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3RearBumper-mesh" name="VauxhallCavalierMk3RearBumper">
+      <mesh>
+        <source id="VauxhallCavalierMk3RearBumper-mesh-positions">
+          <float_array id="VauxhallCavalierMk3RearBumper-mesh-positions-array" count="24">-0.853 2.096 0.305 -0.853 2.096 0.535 -0.853 2.216 0.305 -0.853 2.216 0.535 0.853 2.096 0.305 0.853 2.096 0.535 0.853 2.216 0.305 0.853 2.216 0.535</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3RearBumper-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3RearBumper-mesh-normals">
+          <float_array id="VauxhallCavalierMk3RearBumper-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3RearBumper-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3RearBumper-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3RearBumper-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Bumper-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3RearBumper-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3RearBumper-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 4 6 6 6 2 6 3 7 7 7 5 7 1 8 5 8 4 8 6 9 7 9 3 9 2 10 3 10 1 10 5 11 7 11 6 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3FrontBumper-mesh" name="VauxhallCavalierMk3FrontBumper">
+      <mesh>
+        <source id="VauxhallCavalierMk3FrontBumper-mesh-positions">
+          <float_array id="VauxhallCavalierMk3FrontBumper-mesh-positions-array" count="24">-0.853 -2.216 0.29 -0.853 -2.216 0.51 -0.853 -2.096 0.29 -0.853 -2.096 0.51 0.853 -2.216 0.29 0.853 -2.216 0.51 0.853 -2.096 0.29 0.853 -2.096 0.51</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3FrontBumper-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3FrontBumper-mesh-normals">
+          <float_array id="VauxhallCavalierMk3FrontBumper-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3FrontBumper-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3FrontBumper-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3FrontBumper-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Bumper-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3FrontBumper-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3FrontBumper-mesh-normals" offset="1"/>
+          <p>4 0 2 0 0 0 3 1 5 1 1 1 1 2 4 2 0 2 6 3 3 3 2 3 2 4 1 4 0 4 5 5 6 5 4 5 4 6 6 6 2 6 3 7 7 7 5 7 1 8 5 8 4 8 6 9 7 9 3 9 2 10 3 10 1 10 5 11 7 11 6 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_032-mesh" name="Cylinder.032">
+      <mesh>
+        <source id="Cylinder_032-mesh-positions">
+          <float_array id="Cylinder_032-mesh-positions-array" count="192">0 0.3 -0.09499996 0 0.3 0.09499996 0.114805 0.2771639 -0.09499996 0.114805 0.2771639 0.09499996 0.212132 0.212132 -0.09499996 0.212132 0.212132 0.09499996 0.2771639 0.114805 -0.09499996 0.2771639 0.114805 0.09499996 0.3 0 -0.09499996 0.3 0 0.09499996 0.2771639 -0.114805 -0.09499996 0.2771639 -0.114805 0.09499996 0.212132 -0.212132 -0.09499996 0.212132 -0.212132 0.09499996 0.114805 -0.2771639 -0.09499996 0.114805 -0.2771639 0.09499996 0 -0.3 -0.09499996 0 -0.3 0.09499996 -0.114805 -0.2771639 -0.09499996 -0.114805 -0.2771639 0.09499996 -0.212132 -0.212132 -0.09499996 -0.212132 -0.212132 0.09499996 -0.2771639 -0.114805 -0.09499996 -0.2771639 -0.114805 0.09499996 -0.3 0 -0.09499996 -0.3 0 0.09499996 -0.2771639 0.114805 -0.09499996 -0.2771639 0.114805 0.09499996 -0.212132 0.212132 -0.09499996 -0.212132 0.212132 0.09499996 -0.114805 0.2771639 -0.09499996 -0.114805 0.2771639 0.09499996 0 0.1899999 0.09299993 0 0.1899999 0.105 0.07270985 0.1755371 0.09299993 0.07270985 0.1755371 0.105 0.1343502 0.1343502 0.09299993 0.1343502 0.1343502 0.105 0.1755371 0.07270985 0.09299993 0.1755371 0.07270985 0.105 0.1899999 0 0.09299993 0.1899999 0 0.105 0.1755371 -0.07270985 0.09299993 0.1755371 -0.07270985 0.105 0.1343502 -0.1343502 0.09299993 0.1343502 -0.1343502 0.105 0.07270985 -0.1755371 0.09299993 0.07270985 -0.1755371 0.105 0 -0.1899999 0.09299993 0 -0.1899999 0.105 -0.07270985 -0.1755371 0.09299993 -0.07270985 -0.1755371 0.105 -0.1343502 -0.1343502 0.09299993 -0.1343502 -0.1343502 0.105 -0.1755371 -0.07270985 0.09299993 -0.1755371 -0.07270985 0.105 -0.1899999 0 0.09299993 -0.1899999 0 0.105 -0.1755371 0.07270985 0.09299993 -0.1755371 0.07270985 0.105 -0.1343502 0.1343502 0.09299993 -0.1343502 0.1343502 0.105 -0.07270985 0.1755371 0.09299993 -0.07270985 0.1755371 0.105</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_032-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_032-mesh-normals">
+          <float_array id="Cylinder_032-mesh-normals-array" count="360">0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0.1950903 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555704 -0.8314695 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 -0.5555704 0.8314695 0 -0.1950903 0.9807853 0 0 0 -1 0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.1950903 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555704 -0.8314695 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555704 0.8314695 0 -0.1950903 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_032-mesh-normals-array" count="120" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_032-mesh-map-0">
+          <float_array id="Cylinder_032-mesh-map-0-array" count="720">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.08029437 0.08029437 0.4197056 0.08029437 0.4197056 0.4197056 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.841844 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.49 0.25 0.4197056 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.841844 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.4197056 0.4197056 0.1581559 0.4717311 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.08029437 0.08029437 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.4197056 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.4197056 0.08029437 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.08029437 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.4197056 0.08029437 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.658156 0.4717311 0.841844 0.4717311 0.9717311 0.341844 0.9717311 0.341844 0.9717311 0.1581559 0.841844 0.02826887 0.841844 0.02826887 0.658156 0.02826887 0.5282689 0.1581559 0.5282689 0.1581559 0.5282689 0.341844 0.658156 0.4717311 0.658156 0.4717311 0.9717311 0.341844 0.841844 0.02826887 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.00999999 0.25 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.4197056 0.25 0.49 0.08029437 0.4197056 0.08029437 0.4197056 0.00999999 0.25 0.4197056 0.4197056 0.00999999 0.25 0.08029437 0.08029437 0.4197056 0.4197056 0.08029437 0.08029437 0.25 0.00999999 0.4197056 0.08029437 0.4197056 0.08029437 0.49 0.25 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.841844 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.841844 0.02826887 0.5282689 0.1581559 0.51 0.25 0.658156 0.4717311 0.51 0.25 0.5282689 0.341844 0.658156 0.4717311 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.658156 0.4717311 0.841844 0.4717311 0.841844 0.02826887 0.841844 0.4717311 0.9717311 0.341844 0.841844 0.02826887 0.9717311 0.341844 0.9717311 0.1581559 0.841844 0.02826887</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_032-mesh-map-0-array" count="360" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_032-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_032-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_032-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_032-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_032-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 21 14 42 13 14 43 5 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 14 17 51 22 17 52 30 17 53 1 36 108 3 36 109 2 36 110 3 37 111 5 37 112 4 37 113 5 38 114 7 38 115 6 38 116 7 39 117 9 39 118 8 39 119 9 40 120 11 40 121 10 40 122 11 41 123 13 41 124 12 41 125 13 42 126 15 42 127 14 42 128 15 43 129 17 43 130 16 43 131 17 44 132 19 44 133 18 44 134 19 45 135 21 45 136 20 45 137 21 46 138 23 46 139 22 46 140 23 47 141 25 47 142 24 47 143 25 48 144 27 48 145 26 48 146 27 49 147 29 49 148 28 49 149 5 50 150 3 50 151 1 50 152 1 51 153 31 51 154 5 51 155 31 52 156 29 52 157 5 52 158 29 53 159 27 53 160 21 53 161 27 54 162 25 54 163 21 54 164 25 55 165 23 55 166 21 55 167 21 56 168 19 56 169 13 56 170 19 57 171 17 57 172 13 57 173 17 58 174 15 58 175 13 58 176 13 59 177 11 59 178 9 59 179 9 60 180 7 60 181 13 60 182 7 61 183 5 61 184 13 61 185 5 62 186 29 62 187 21 62 188 29 63 189 31 63 190 30 63 191 31 64 192 1 64 193 0 64 194 30 65 195 0 65 196 2 65 197 2 66 198 4 66 199 6 66 200 6 67 201 8 67 202 10 67 203 10 68 204 12 68 205 14 68 206 14 69 207 16 69 208 18 69 209 18 70 210 20 70 211 22 70 212 22 71 213 24 71 214 26 71 215 26 72 216 28 72 217 30 72 218 30 73 219 2 73 220 6 73 221 6 74 222 10 74 223 14 74 224 14 75 225 18 75 226 22 75 227 22 76 228 26 76 229 30 76 230 30 77 231 6 77 232 14 77 233</p>
+        </triangles>
+        <triangles material="VauxhallCavalierMk3Hub-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_032-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_032-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_032-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 53 28 84 54 28 85 52 28 86 55 29 87 56 29 88 54 29 89 57 30 90 58 30 91 56 30 92 59 31 93 60 31 94 58 31 95 41 32 96 37 32 97 53 32 98 61 33 99 62 33 100 60 33 101 63 34 102 32 34 103 62 34 104 46 35 105 54 35 106 62 35 107 33 78 234 35 78 235 34 78 236 35 79 237 37 79 238 36 79 239 37 80 240 39 80 241 38 80 242 39 81 243 41 81 244 40 81 245 41 82 246 43 82 247 42 82 248 43 83 249 45 83 250 44 83 251 45 84 252 47 84 253 46 84 254 47 85 255 49 85 256 48 85 257 49 86 258 51 86 259 50 86 260 51 87 261 53 87 262 52 87 263 53 88 264 55 88 265 54 88 266 55 89 267 57 89 268 56 89 269 57 90 270 59 90 271 58 90 272 59 91 273 61 91 274 60 91 275 37 92 276 35 92 277 33 92 278 33 93 279 63 93 280 61 93 281 61 94 282 59 94 283 57 94 284 57 95 285 55 95 286 53 95 287 53 96 288 51 96 289 49 96 290 49 97 291 47 97 292 45 97 293 45 98 294 43 98 295 41 98 296 41 99 297 39 99 298 37 99 299 37 100 300 33 100 301 61 100 302 61 101 303 57 101 304 37 101 305 57 102 306 53 102 307 37 102 308 53 103 309 49 103 310 45 103 311 45 104 312 41 104 313 53 104 314 61 105 315 63 105 316 62 105 317 63 106 318 33 106 319 32 106 320 62 107 321 32 107 322 34 107 323 34 108 324 36 108 325 38 108 326 38 109 327 40 109 328 42 109 329 42 110 330 44 110 331 46 110 332 46 111 333 48 111 334 50 111 335 50 112 336 52 112 337 46 112 338 52 113 339 54 113 340 46 113 341 54 114 342 56 114 343 62 114 344 56 115 345 58 115 346 62 115 347 58 116 348 60 116 349 62 116 350 62 117 351 34 117 352 46 117 353 34 118 354 38 118 355 46 118 356 38 119 357 42 119 358 46 119 359</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_030-mesh" name="Cylinder.030">
+      <mesh>
+        <source id="Cylinder_030-mesh-positions">
+          <float_array id="Cylinder_030-mesh-positions-array" count="192">0 0.3 -0.09499996 0 0.3 0.09499996 0.114805 0.2771639 -0.09499996 0.114805 0.2771639 0.09499996 0.212132 0.212132 -0.09499996 0.212132 0.212132 0.09499996 0.2771639 0.114805 -0.09499996 0.2771639 0.114805 0.09499996 0.3 0 -0.09499996 0.3 0 0.09499996 0.2771639 -0.114805 -0.09499996 0.2771639 -0.114805 0.09499996 0.212132 -0.212132 -0.09499996 0.212132 -0.212132 0.09499996 0.114805 -0.2771639 -0.09499996 0.114805 -0.2771639 0.09499996 0 -0.3 -0.09499996 0 -0.3 0.09499996 -0.114805 -0.2771639 -0.09499996 -0.114805 -0.2771639 0.09499996 -0.212132 -0.212132 -0.09499996 -0.212132 -0.212132 0.09499996 -0.2771639 -0.114805 -0.09499996 -0.2771639 -0.114805 0.09499996 -0.3 0 -0.09499996 -0.3 0 0.09499996 -0.2771639 0.114805 -0.09499996 -0.2771639 0.114805 0.09499996 -0.212132 0.212132 -0.09499996 -0.212132 0.212132 0.09499996 -0.114805 0.2771639 -0.09499996 -0.114805 0.2771639 0.09499996 0 0.1899999 0.09299993 0 0.1899999 0.105 0.07270985 0.1755371 0.09299993 0.07270985 0.1755371 0.105 0.1343502 0.1343502 0.09299993 0.1343502 0.1343502 0.105 0.1755371 0.07270985 0.09299993 0.1755371 0.07270985 0.105 0.1899999 0 0.09299993 0.1899999 0 0.105 0.1755371 -0.07270985 0.09299993 0.1755371 -0.07270985 0.105 0.1343502 -0.1343502 0.09299993 0.1343502 -0.1343502 0.105 0.07270985 -0.1755371 0.09299993 0.07270985 -0.1755371 0.105 0 -0.1899999 0.09299993 0 -0.1899999 0.105 -0.07270985 -0.1755371 0.09299993 -0.07270985 -0.1755371 0.105 -0.1343502 -0.1343502 0.09299993 -0.1343502 -0.1343502 0.105 -0.1755371 -0.07270985 0.09299993 -0.1755371 -0.07270985 0.105 -0.1899999 0 0.09299993 -0.1899999 0 0.105 -0.1755371 0.07270985 0.09299993 -0.1755371 0.07270985 0.105 -0.1343502 0.1343502 0.09299993 -0.1343502 0.1343502 0.105 -0.07270985 0.1755371 0.09299993 -0.07270985 0.1755371 0.105</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_030-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_030-mesh-normals">
+          <float_array id="Cylinder_030-mesh-normals-array" count="360">0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0.1950903 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555704 -0.8314695 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 -0.5555704 0.8314695 0 -0.1950903 0.9807853 0 0 0 -1 0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.1950903 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555704 -0.8314695 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555704 0.8314695 0 -0.1950903 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_030-mesh-normals-array" count="120" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_030-mesh-map-0">
+          <float_array id="Cylinder_030-mesh-map-0-array" count="720">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.08029437 0.08029437 0.4197056 0.08029437 0.4197056 0.4197056 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.841844 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.49 0.25 0.4197056 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.841844 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.4197056 0.4197056 0.1581559 0.4717311 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.08029437 0.08029437 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.4197056 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.4197056 0.08029437 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.08029437 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.4197056 0.08029437 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.658156 0.4717311 0.841844 0.4717311 0.9717311 0.341844 0.9717311 0.341844 0.9717311 0.1581559 0.841844 0.02826887 0.841844 0.02826887 0.658156 0.02826887 0.5282689 0.1581559 0.5282689 0.1581559 0.5282689 0.341844 0.658156 0.4717311 0.658156 0.4717311 0.9717311 0.341844 0.841844 0.02826887 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.00999999 0.25 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.4197056 0.25 0.49 0.08029437 0.4197056 0.08029437 0.4197056 0.00999999 0.25 0.4197056 0.4197056 0.00999999 0.25 0.08029437 0.08029437 0.4197056 0.4197056 0.08029437 0.08029437 0.25 0.00999999 0.4197056 0.08029437 0.4197056 0.08029437 0.49 0.25 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.841844 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.841844 0.02826887 0.5282689 0.1581559 0.51 0.25 0.658156 0.4717311 0.51 0.25 0.5282689 0.341844 0.658156 0.4717311 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.658156 0.4717311 0.841844 0.4717311 0.841844 0.02826887 0.841844 0.4717311 0.9717311 0.341844 0.841844 0.02826887 0.9717311 0.341844 0.9717311 0.1581559 0.841844 0.02826887</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_030-mesh-map-0-array" count="360" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_030-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_030-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_030-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_030-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_030-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 21 14 42 13 14 43 5 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 14 17 51 22 17 52 30 17 53 1 36 108 3 36 109 2 36 110 3 37 111 5 37 112 4 37 113 5 38 114 7 38 115 6 38 116 7 39 117 9 39 118 8 39 119 9 40 120 11 40 121 10 40 122 11 41 123 13 41 124 12 41 125 13 42 126 15 42 127 14 42 128 15 43 129 17 43 130 16 43 131 17 44 132 19 44 133 18 44 134 19 45 135 21 45 136 20 45 137 21 46 138 23 46 139 22 46 140 23 47 141 25 47 142 24 47 143 25 48 144 27 48 145 26 48 146 27 49 147 29 49 148 28 49 149 5 50 150 3 50 151 1 50 152 1 51 153 31 51 154 5 51 155 31 52 156 29 52 157 5 52 158 29 53 159 27 53 160 21 53 161 27 54 162 25 54 163 21 54 164 25 55 165 23 55 166 21 55 167 21 56 168 19 56 169 13 56 170 19 57 171 17 57 172 13 57 173 17 58 174 15 58 175 13 58 176 13 59 177 11 59 178 9 59 179 9 60 180 7 60 181 13 60 182 7 61 183 5 61 184 13 61 185 5 62 186 29 62 187 21 62 188 29 63 189 31 63 190 30 63 191 31 64 192 1 64 193 0 64 194 30 65 195 0 65 196 2 65 197 2 66 198 4 66 199 6 66 200 6 67 201 8 67 202 10 67 203 10 68 204 12 68 205 14 68 206 14 69 207 16 69 208 18 69 209 18 70 210 20 70 211 22 70 212 22 71 213 24 71 214 26 71 215 26 72 216 28 72 217 30 72 218 30 73 219 2 73 220 6 73 221 6 74 222 10 74 223 14 74 224 14 75 225 18 75 226 22 75 227 22 76 228 26 76 229 30 76 230 30 77 231 6 77 232 14 77 233</p>
+        </triangles>
+        <triangles material="VauxhallCavalierMk3Hub-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_030-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_030-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_030-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 53 28 84 54 28 85 52 28 86 55 29 87 56 29 88 54 29 89 57 30 90 58 30 91 56 30 92 59 31 93 60 31 94 58 31 95 41 32 96 37 32 97 53 32 98 61 33 99 62 33 100 60 33 101 63 34 102 32 34 103 62 34 104 46 35 105 54 35 106 62 35 107 33 78 234 35 78 235 34 78 236 35 79 237 37 79 238 36 79 239 37 80 240 39 80 241 38 80 242 39 81 243 41 81 244 40 81 245 41 82 246 43 82 247 42 82 248 43 83 249 45 83 250 44 83 251 45 84 252 47 84 253 46 84 254 47 85 255 49 85 256 48 85 257 49 86 258 51 86 259 50 86 260 51 87 261 53 87 262 52 87 263 53 88 264 55 88 265 54 88 266 55 89 267 57 89 268 56 89 269 57 90 270 59 90 271 58 90 272 59 91 273 61 91 274 60 91 275 37 92 276 35 92 277 33 92 278 33 93 279 63 93 280 61 93 281 61 94 282 59 94 283 57 94 284 57 95 285 55 95 286 53 95 287 53 96 288 51 96 289 49 96 290 49 97 291 47 97 292 45 97 293 45 98 294 43 98 295 41 98 296 41 99 297 39 99 298 37 99 299 37 100 300 33 100 301 61 100 302 61 101 303 57 101 304 37 101 305 57 102 306 53 102 307 37 102 308 53 103 309 49 103 310 45 103 311 45 104 312 41 104 313 53 104 314 61 105 315 63 105 316 62 105 317 63 106 318 33 106 319 32 106 320 62 107 321 32 107 322 34 107 323 34 108 324 36 108 325 38 108 326 38 109 327 40 109 328 42 109 329 42 110 330 44 110 331 46 110 332 46 111 333 48 111 334 50 111 335 50 112 336 52 112 337 46 112 338 52 113 339 54 113 340 46 113 341 54 114 342 56 114 343 62 114 344 56 115 345 58 115 346 62 115 347 58 116 348 60 116 349 62 116 350 62 117 351 34 117 352 46 117 353 34 118 354 38 118 355 46 118 356 38 119 357 42 119 358 46 119 359</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_028-mesh" name="Cylinder.028">
+      <mesh>
+        <source id="Cylinder_028-mesh-positions">
+          <float_array id="Cylinder_028-mesh-positions-array" count="192">0 0.3 -0.09499996 0 0.3 0.09499996 0.114805 0.2771639 -0.09499996 0.114805 0.2771639 0.09499996 0.212132 0.212132 -0.09499996 0.212132 0.212132 0.09499996 0.2771639 0.114805 -0.09499996 0.2771639 0.114805 0.09499996 0.3 0 -0.09499996 0.3 0 0.09499996 0.2771639 -0.114805 -0.09499996 0.2771639 -0.114805 0.09499996 0.212132 -0.212132 -0.09499996 0.212132 -0.212132 0.09499996 0.114805 -0.2771639 -0.09499996 0.114805 -0.2771639 0.09499996 0 -0.3 -0.09499996 0 -0.3 0.09499996 -0.114805 -0.2771639 -0.09499996 -0.114805 -0.2771639 0.09499996 -0.212132 -0.212132 -0.09499996 -0.212132 -0.212132 0.09499996 -0.2771639 -0.114805 -0.09499996 -0.2771639 -0.114805 0.09499996 -0.3 0 -0.09499996 -0.3 0 0.09499996 -0.2771639 0.114805 -0.09499996 -0.2771639 0.114805 0.09499996 -0.212132 0.212132 -0.09499996 -0.212132 0.212132 0.09499996 -0.114805 0.2771639 -0.09499996 -0.114805 0.2771639 0.09499996 0 0.1899999 -0.105 0 0.1899999 -0.09299993 0.07270985 0.1755371 -0.105 0.07270985 0.1755371 -0.09299993 0.1343502 0.1343502 -0.105 0.1343502 0.1343502 -0.09299993 0.1755371 0.07270985 -0.105 0.1755371 0.07270985 -0.09299993 0.1899999 0 -0.105 0.1899999 0 -0.09299993 0.1755371 -0.07270985 -0.105 0.1755371 -0.07270985 -0.09299993 0.1343502 -0.1343502 -0.105 0.1343502 -0.1343502 -0.09299993 0.07270985 -0.1755371 -0.105 0.07270985 -0.1755371 -0.09299993 0 -0.1899999 -0.105 0 -0.1899999 -0.09299993 -0.07270985 -0.1755371 -0.105 -0.07270985 -0.1755371 -0.09299993 -0.1343502 -0.1343502 -0.105 -0.1343502 -0.1343502 -0.09299993 -0.1755371 -0.07270985 -0.105 -0.1755371 -0.07270985 -0.09299993 -0.1899999 0 -0.105 -0.1899999 0 -0.09299993 -0.1755371 0.07270985 -0.105 -0.1755371 0.07270985 -0.09299993 -0.1343502 0.1343502 -0.105 -0.1343502 0.1343502 -0.09299993 -0.07270985 0.1755371 -0.105 -0.07270985 0.1755371 -0.09299993</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_028-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_028-mesh-normals">
+          <float_array id="Cylinder_028-mesh-normals-array" count="360">0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0.1950903 0.9807853 0 0.5555704 0.8314695 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555704 -0.8314695 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 -0.5555703 0.8314696 0 -0.1950903 0.9807853 0 0 0 -1 0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.1950903 0.9807853 0 0.5555704 0.8314695 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555704 -0.8314695 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555703 0.8314696 0 -0.1950903 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_028-mesh-normals-array" count="120" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_028-mesh-map-0">
+          <float_array id="Cylinder_028-mesh-map-0-array" count="720">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.08029437 0.08029437 0.4197056 0.08029437 0.4197056 0.4197056 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.841844 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.49 0.25 0.4197056 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.658156 0.4717311 0.9717311 0.341844 0.841844 0.02826887 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.4197056 0.4197056 0.1581559 0.4717311 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.08029437 0.08029437 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.4197056 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.4197056 0.08029437 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.08029437 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.4197056 0.08029437 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.658156 0.4717311 0.841844 0.4717311 0.9717311 0.341844 0.9717311 0.341844 0.9717311 0.1581559 0.841844 0.02826887 0.841844 0.02826887 0.658156 0.02826887 0.5282689 0.1581559 0.5282689 0.1581559 0.5282689 0.341844 0.658156 0.4717311 0.658156 0.4717311 0.9717311 0.341844 0.841844 0.02826887 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.00999999 0.25 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.4197056 0.25 0.49 0.08029437 0.4197056 0.08029437 0.4197056 0.00999999 0.25 0.4197056 0.4197056 0.00999999 0.25 0.08029437 0.08029437 0.4197056 0.4197056 0.08029437 0.08029437 0.25 0.00999999 0.4197056 0.08029437 0.4197056 0.08029437 0.49 0.25 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.658156 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.658156 0.4717311 0.9717311 0.341844 0.99 0.25 0.841844 0.02826887 0.99 0.25 0.9717311 0.1581559 0.841844 0.02826887 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.841844 0.02826887 0.658156 0.02826887 0.658156 0.4717311 0.658156 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 0.5282689 0.1581559 0.5282689 0.341844 0.658156 0.4717311</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_028-mesh-map-0-array" count="360" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_028-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_028-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_028-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_028-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_028-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 21 14 42 13 14 43 5 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 14 17 51 22 17 52 30 17 53 1 36 108 3 36 109 2 36 110 3 37 111 5 37 112 4 37 113 5 38 114 7 38 115 6 38 116 7 39 117 9 39 118 8 39 119 9 40 120 11 40 121 10 40 122 11 41 123 13 41 124 12 41 125 13 42 126 15 42 127 14 42 128 15 43 129 17 43 130 16 43 131 17 44 132 19 44 133 18 44 134 19 45 135 21 45 136 20 45 137 21 46 138 23 46 139 22 46 140 23 47 141 25 47 142 24 47 143 25 48 144 27 48 145 26 48 146 27 49 147 29 49 148 28 49 149 5 50 150 3 50 151 1 50 152 1 51 153 31 51 154 5 51 155 31 52 156 29 52 157 5 52 158 29 53 159 27 53 160 21 53 161 27 54 162 25 54 163 21 54 164 25 55 165 23 55 166 21 55 167 21 56 168 19 56 169 13 56 170 19 57 171 17 57 172 13 57 173 17 58 174 15 58 175 13 58 176 13 59 177 11 59 178 9 59 179 9 60 180 7 60 181 13 60 182 7 61 183 5 61 184 13 61 185 5 62 186 29 62 187 21 62 188 29 63 189 31 63 190 30 63 191 31 64 192 1 64 193 0 64 194 30 65 195 0 65 196 2 65 197 2 66 198 4 66 199 6 66 200 6 67 201 8 67 202 10 67 203 10 68 204 12 68 205 14 68 206 14 69 207 16 69 208 18 69 209 18 70 210 20 70 211 22 70 212 22 71 213 24 71 214 26 71 215 26 72 216 28 72 217 30 72 218 30 73 219 2 73 220 6 73 221 6 74 222 10 74 223 14 74 224 14 75 225 18 75 226 22 75 227 22 76 228 26 76 229 30 76 230 30 77 231 6 77 232 14 77 233</p>
+        </triangles>
+        <triangles material="VauxhallCavalierMk3Hub-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_028-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_028-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_028-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 53 28 84 54 28 85 52 28 86 55 29 87 56 29 88 54 29 89 57 30 90 58 30 91 56 30 92 59 31 93 60 31 94 58 31 95 41 32 96 37 32 97 53 32 98 61 33 99 62 33 100 60 33 101 63 34 102 32 34 103 62 34 104 62 35 105 38 35 106 46 35 107 33 78 234 35 78 235 34 78 236 35 79 237 37 79 238 36 79 239 37 80 240 39 80 241 38 80 242 39 81 243 41 81 244 40 81 245 41 82 246 43 82 247 42 82 248 43 83 249 45 83 250 44 83 251 45 84 252 47 84 253 46 84 254 47 85 255 49 85 256 48 85 257 49 86 258 51 86 259 50 86 260 51 87 261 53 87 262 52 87 263 53 88 264 55 88 265 54 88 266 55 89 267 57 89 268 56 89 269 57 90 270 59 90 271 58 90 272 59 91 273 61 91 274 60 91 275 37 92 276 35 92 277 33 92 278 33 93 279 63 93 280 61 93 281 61 94 282 59 94 283 57 94 284 57 95 285 55 95 286 53 95 287 53 96 288 51 96 289 49 96 290 49 97 291 47 97 292 45 97 293 45 98 294 43 98 295 41 98 296 41 99 297 39 99 298 37 99 299 37 100 300 33 100 301 61 100 302 61 101 303 57 101 304 37 101 305 57 102 306 53 102 307 37 102 308 53 103 309 49 103 310 45 103 311 45 104 312 41 104 313 53 104 314 61 105 315 63 105 316 62 105 317 63 106 318 33 106 319 32 106 320 62 107 321 32 107 322 34 107 323 34 108 324 36 108 325 62 108 326 36 109 327 38 109 328 62 109 329 38 110 330 40 110 331 46 110 332 40 111 333 42 111 334 46 111 335 42 112 336 44 112 337 46 112 338 46 113 339 48 113 340 50 113 341 50 114 342 52 114 343 54 114 344 54 115 345 56 115 346 58 115 347 58 116 348 60 116 349 62 116 350 46 117 351 50 117 352 62 117 353 50 118 354 54 118 355 62 118 356 54 119 357 58 119 358 62 119 359</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_026-mesh" name="Cylinder.026">
+      <mesh>
+        <source id="Cylinder_026-mesh-positions">
+          <float_array id="Cylinder_026-mesh-positions-array" count="192">0 0.3 -0.09499996 0 0.3 0.09499996 0.114805 0.2771639 -0.09499996 0.114805 0.2771639 0.09499996 0.212132 0.212132 -0.09499996 0.212132 0.212132 0.09499996 0.2771639 0.114805 -0.09499996 0.2771639 0.114805 0.09499996 0.3 0 -0.09499996 0.3 0 0.09499996 0.2771639 -0.114805 -0.09499996 0.2771639 -0.114805 0.09499996 0.212132 -0.212132 -0.09499996 0.212132 -0.212132 0.09499996 0.114805 -0.2771639 -0.09499996 0.114805 -0.2771639 0.09499996 0 -0.3 -0.09499996 0 -0.3 0.09499996 -0.114805 -0.2771639 -0.09499996 -0.114805 -0.2771639 0.09499996 -0.212132 -0.212132 -0.09499996 -0.212132 -0.212132 0.09499996 -0.2771639 -0.114805 -0.09499996 -0.2771639 -0.114805 0.09499996 -0.3 0 -0.09499996 -0.3 0 0.09499996 -0.2771639 0.114805 -0.09499996 -0.2771639 0.114805 0.09499996 -0.212132 0.212132 -0.09499996 -0.212132 0.212132 0.09499996 -0.114805 0.2771639 -0.09499996 -0.114805 0.2771639 0.09499996 0 0.1899999 -0.105 0 0.1899999 -0.09299993 0.07270985 0.1755371 -0.105 0.07270985 0.1755371 -0.09299993 0.1343502 0.1343502 -0.105 0.1343502 0.1343502 -0.09299993 0.1755371 0.07270985 -0.105 0.1755371 0.07270985 -0.09299993 0.1899999 0 -0.105 0.1899999 0 -0.09299993 0.1755371 -0.07270985 -0.105 0.1755371 -0.07270985 -0.09299993 0.1343502 -0.1343502 -0.105 0.1343502 -0.1343502 -0.09299993 0.07270985 -0.1755371 -0.105 0.07270985 -0.1755371 -0.09299993 0 -0.1899999 -0.105 0 -0.1899999 -0.09299993 -0.07270985 -0.1755371 -0.105 -0.07270985 -0.1755371 -0.09299993 -0.1343502 -0.1343502 -0.105 -0.1343502 -0.1343502 -0.09299993 -0.1755371 -0.07270985 -0.105 -0.1755371 -0.07270985 -0.09299993 -0.1899999 0 -0.105 -0.1899999 0 -0.09299993 -0.1755371 0.07270985 -0.105 -0.1755371 0.07270985 -0.09299993 -0.1343502 0.1343502 -0.105 -0.1343502 0.1343502 -0.09299993 -0.07270985 0.1755371 -0.105 -0.07270985 0.1755371 -0.09299993</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_026-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_026-mesh-normals">
+          <float_array id="Cylinder_026-mesh-normals-array" count="360">0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0.1950903 0.9807853 0 0.5555704 0.8314695 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555704 -0.8314695 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 -0.5555703 0.8314696 0 -0.1950903 0.9807853 0 0 0 -1 0.1950904 0.9807853 0 0.5555703 0.8314696 0 0.8314696 0.5555703 0 0.9807853 0.1950904 0 0.9807853 -0.1950904 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950904 -0.9807853 0 -0.1950904 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950904 0 -0.9807853 0.1950904 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555703 0.8314696 0 -0.1950904 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.1950903 0.9807853 0 0.5555704 0.8314695 0 0.8314696 0.5555703 0 0.9807853 0.1950903 0 0.9807853 -0.1950903 0 0.8314696 -0.5555703 0 0.5555704 -0.8314695 0 0.1950903 -0.9807853 0 -0.1950903 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950903 0 -0.9807853 0.1950903 0 -0.8314696 0.5555703 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.5555703 0.8314696 0 -0.1950903 0.9807853 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_026-mesh-normals-array" count="120" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_026-mesh-map-0">
+          <float_array id="Cylinder_026-mesh-map-0-array" count="720">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.08029437 0.08029437 0.4197056 0.08029437 0.4197056 0.4197056 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.841844 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.49 0.25 0.4197056 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.658156 0.4717311 0.9717311 0.341844 0.841844 0.02826887 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.4197056 0.4197056 0.1581559 0.4717311 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.08029437 0.08029437 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.4197056 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.4197056 0.08029437 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.08029437 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.08029437 0.4197056 0.4197056 0.08029437 0.4197056 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.658156 0.4717311 0.841844 0.4717311 0.9717311 0.341844 0.9717311 0.341844 0.9717311 0.1581559 0.841844 0.02826887 0.841844 0.02826887 0.658156 0.02826887 0.5282689 0.1581559 0.5282689 0.1581559 0.5282689 0.341844 0.658156 0.4717311 0.658156 0.4717311 0.9717311 0.341844 0.841844 0.02826887 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.25 0.49 0.25 0.49 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.4197056 0.02826887 0.341844 0.00999999 0.25 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.08029437 0.08029437 0.1581559 0.02826887 0.25 0.00999999 0.25 0.00999999 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.08029437 0.4717311 0.1581559 0.49 0.25 0.49 0.25 0.4717311 0.341844 0.4197056 0.4197056 0.4197056 0.4197056 0.25 0.49 0.08029437 0.4197056 0.08029437 0.4197056 0.00999999 0.25 0.4197056 0.4197056 0.00999999 0.25 0.08029437 0.08029437 0.4197056 0.4197056 0.08029437 0.08029437 0.25 0.00999999 0.4197056 0.08029437 0.4197056 0.08029437 0.49 0.25 0.08029437 0.08029437 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.841844 0.4717311 0.841844 0.4717311 0.9197056 0.4197056 0.658156 0.4717311 0.9197056 0.4197056 0.9717311 0.341844 0.658156 0.4717311 0.9717311 0.341844 0.99 0.25 0.841844 0.02826887 0.99 0.25 0.9717311 0.1581559 0.841844 0.02826887 0.9717311 0.1581559 0.9197056 0.08029437 0.841844 0.02826887 0.841844 0.02826887 0.75 0.00999999 0.658156 0.02826887 0.658156 0.02826887 0.5802944 0.08029437 0.5282689 0.1581559 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 0.5282689 0.341844 0.5802944 0.4197056 0.658156 0.4717311 0.841844 0.02826887 0.658156 0.02826887 0.658156 0.4717311 0.658156 0.02826887 0.5282689 0.1581559 0.658156 0.4717311 0.5282689 0.1581559 0.5282689 0.341844 0.658156 0.4717311</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_026-mesh-map-0-array" count="360" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_026-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_026-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Rubber-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_026-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_026-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_026-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 21 14 42 13 14 43 5 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 14 17 51 22 17 52 30 17 53 1 36 108 3 36 109 2 36 110 3 37 111 5 37 112 4 37 113 5 38 114 7 38 115 6 38 116 7 39 117 9 39 118 8 39 119 9 40 120 11 40 121 10 40 122 11 41 123 13 41 124 12 41 125 13 42 126 15 42 127 14 42 128 15 43 129 17 43 130 16 43 131 17 44 132 19 44 133 18 44 134 19 45 135 21 45 136 20 45 137 21 46 138 23 46 139 22 46 140 23 47 141 25 47 142 24 47 143 25 48 144 27 48 145 26 48 146 27 49 147 29 49 148 28 49 149 5 50 150 3 50 151 1 50 152 1 51 153 31 51 154 5 51 155 31 52 156 29 52 157 5 52 158 29 53 159 27 53 160 21 53 161 27 54 162 25 54 163 21 54 164 25 55 165 23 55 166 21 55 167 21 56 168 19 56 169 13 56 170 19 57 171 17 57 172 13 57 173 17 58 174 15 58 175 13 58 176 13 59 177 11 59 178 9 59 179 9 60 180 7 60 181 13 60 182 7 61 183 5 61 184 13 61 185 5 62 186 29 62 187 21 62 188 29 63 189 31 63 190 30 63 191 31 64 192 1 64 193 0 64 194 30 65 195 0 65 196 2 65 197 2 66 198 4 66 199 6 66 200 6 67 201 8 67 202 10 67 203 10 68 204 12 68 205 14 68 206 14 69 207 16 69 208 18 69 209 18 70 210 20 70 211 22 70 212 22 71 213 24 71 214 26 71 215 26 72 216 28 72 217 30 72 218 30 73 219 2 73 220 6 73 221 6 74 222 10 74 223 14 74 224 14 75 225 18 75 226 22 75 227 22 76 228 26 76 229 30 76 230 30 77 231 6 77 232 14 77 233</p>
+        </triangles>
+        <triangles material="VauxhallCavalierMk3Hub-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_026-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_026-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_026-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 53 28 84 54 28 85 52 28 86 55 29 87 56 29 88 54 29 89 57 30 90 58 30 91 56 30 92 59 31 93 60 31 94 58 31 95 41 32 96 37 32 97 53 32 98 61 33 99 62 33 100 60 33 101 63 34 102 32 34 103 62 34 104 62 35 105 38 35 106 46 35 107 33 78 234 35 78 235 34 78 236 35 79 237 37 79 238 36 79 239 37 80 240 39 80 241 38 80 242 39 81 243 41 81 244 40 81 245 41 82 246 43 82 247 42 82 248 43 83 249 45 83 250 44 83 251 45 84 252 47 84 253 46 84 254 47 85 255 49 85 256 48 85 257 49 86 258 51 86 259 50 86 260 51 87 261 53 87 262 52 87 263 53 88 264 55 88 265 54 88 266 55 89 267 57 89 268 56 89 269 57 90 270 59 90 271 58 90 272 59 91 273 61 91 274 60 91 275 37 92 276 35 92 277 33 92 278 33 93 279 63 93 280 61 93 281 61 94 282 59 94 283 57 94 284 57 95 285 55 95 286 53 95 287 53 96 288 51 96 289 49 96 290 49 97 291 47 97 292 45 97 293 45 98 294 43 98 295 41 98 296 41 99 297 39 99 298 37 99 299 37 100 300 33 100 301 61 100 302 61 101 303 57 101 304 37 101 305 57 102 306 53 102 307 37 102 308 53 103 309 49 103 310 45 103 311 45 104 312 41 104 313 53 104 314 61 105 315 63 105 316 62 105 317 63 106 318 33 106 319 32 106 320 62 107 321 32 107 322 34 107 323 34 108 324 36 108 325 62 108 326 36 109 327 38 109 328 62 109 329 38 110 330 40 110 331 46 110 332 40 111 333 42 111 334 46 111 335 42 112 336 44 112 337 46 112 338 46 113 339 48 113 340 50 113 341 50 114 342 52 114 343 54 114 344 54 115 345 56 115 346 58 115 347 58 116 348 60 116 349 62 116 350 46 117 351 50 117 352 62 117 353 50 118 354 54 118 355 62 118 356 54 119 357 58 119 358 62 119 359</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Glazing-mesh" name="VauxhallCavalierMk3Glazing">
+      <mesh>
+        <source id="VauxhallCavalierMk3Glazing-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Glazing-mesh-positions-array" count="90">-0.74 -1.015 0.937 0.74 -1.015 0.937 0.62 -0.395 1.357 -0.62 -0.395 1.357 -0.62 0.84 1.357 0.62 0.84 1.357 0.735 1.53 1.007 -0.735 1.53 1.007 -0.795 -0.88 0.92 -0.675 -0.32 1.325 -0.675 0.17 1.345 -0.795 0.17 0.92 -0.795 0.25 0.92 -0.675 0.25 1.345 -0.675 0.74 1.325 -0.795 1.1 0.92 -0.795 1.17 0.94 -0.7 0.88 1.27 -0.795 1.43 0.98 0.795 -0.88 0.92 0.675 -0.32 1.325 0.675 0.17 1.345 0.795 0.17 0.92 0.795 0.25 0.92 0.675 0.25 1.345 0.675 0.74 1.325 0.795 1.1 0.92 0.795 1.17 0.94 0.7 0.88 1.27 0.795 1.43 0.98</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Glazing-mesh-positions-array" count="30" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Glazing-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Glazing-mesh-normals-array" count="42">0 -0.5608481 0.8279187 0 0.4523762 0.8918272 -0.9587981 0 0.2840883 -0.9587982 0 0.2840883 -0.9686249 -0.03779029 0.245637 -0.9587981 0 -0.2840883 -0.9587982 0 -0.2840883 -0.9686249 0.03779029 -0.245637 0 -0.5608481 0.8279187 0 0.4523762 0.8918272 -0.9623146 -0.01109027 0.2717124 -0.9623146 0.01109027 0.2717124 -0.9623146 0.01109027 -0.2717124 -0.9623146 -0.01109027 -0.2717124</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Glazing-mesh-normals-array" count="14" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Glazing-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Glazing-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Glass-material" count="14">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Glazing-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Glazing-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 9 2 11 2 8 2 12 3 14 3 15 3 16 4 17 4 18 4 20 5 22 5 19 5 23 6 25 6 26 6 27 7 28 7 29 7 1 8 2 8 3 8 5 9 6 9 7 9 9 10 10 10 11 10 12 11 13 11 14 11 20 12 21 12 22 12 23 13 24 13 25 13</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCavalierMk3Body-mesh" name="VauxhallCavalierMk3Body">
+      <mesh>
+        <source id="VauxhallCavalierMk3Body-mesh-positions">
+          <float_array id="VauxhallCavalierMk3Body-mesh-positions-array" count="234">-0.835 -2.18 0.38 -0.835 -2.18 0.68 -0.835 -1.92 0.77 -0.835 -0.97 0.89 -0.835 0.95 0.92 -0.835 1.58 0.99 -0.835 2.16 0.96 -0.835 2.18 0.39 -0.835 1.69 0.28 -0.835 1.635 0.3 -0.835 1.6095 0.4281989 -0.835 1.536881 0.5368808 -0.835 1.428199 0.6094996 -0.835 1.3 0.635 -0.835 1.171801 0.6094996 -0.835 1.063119 0.5368808 -0.835 0.9905003 0.4281989 -0.835 0.965 0.3 -0.835 -0.965 0.28 -0.835 -0.965 0.3 -0.835 -0.9905003 0.4281989 -0.835 -1.063119 0.5368808 -0.835 -1.171801 0.6094996 -0.835 -1.3 0.635 -0.835 -1.428199 0.6094996 -0.835 -1.536881 0.5368808 -0.835 -1.6095 0.4281989 -0.835 -1.635 0.3 -0.835 -2.05 0.28 0.835 -2.18 0.38 0.835 -2.18 0.68 0.835 -1.92 0.77 0.835 -0.97 0.89 0.835 0.95 0.92 0.835 1.58 0.99 0.835 2.16 0.96 0.835 2.18 0.39 0.835 1.69 0.28 0.835 1.635 0.3 0.835 1.6095 0.4281989 0.835 1.536881 0.5368808 0.835 1.428199 0.6094996 0.835 1.3 0.635 0.835 1.171801 0.6094996 0.835 1.063119 0.5368808 0.835 0.9905003 0.4281989 0.835 0.965 0.3 0.835 -0.965 0.28 0.835 -0.965 0.3 0.835 -0.9905003 0.4281989 0.835 -1.063119 0.5368808 0.835 -1.171801 0.6094996 0.835 -1.3 0.635 0.835 -1.428199 0.6094996 0.835 -1.536881 0.5368808 0.835 -1.6095 0.4281989 0.835 -1.635 0.3 0.835 -2.05 0.28 -0.79 -1.02 0.87 0.79 -1.02 0.87 0.79 -1.02 0.88 -0.79 -1.02 0.88 -0.665 -0.36 0.87 0.665 -0.36 0.87 0.665 -0.36 1.36 -0.665 -0.36 1.36 -0.665 0.01999998 0.87 0.665 0.01999998 0.87 0.665 0.01999998 1.4 -0.665 0.01999998 1.4 -0.66 0.78 0.87 0.66 0.78 0.87 0.66 0.78 1.37 -0.66 0.78 1.37 -0.79 1.57 0.87 0.79 1.57 0.87 0.79 1.57 0.96 -0.79 1.57 0.96</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Body-mesh-positions-array" count="78" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCavalierMk3Body-mesh-normals">
+          <float_array id="VauxhallCavalierMk3Body-mesh-normals-array" count="444">1 0 0 -1 0 0 0 1 0 0 0.3271104 -0.9449862 0 0.12532 -0.9921164 0 0.01562309 -0.9998779 0 0.1104315 -0.9938838 0 -0.05165511 -0.998665 0 -0.999385 -0.03506606 0 -0.2190383 0.9757162 0 0.3417429 0.9397935 0 0.9807854 0.1950899 0 0.8314693 0.5555707 0 0.5555702 0.8314697 0 0.1950902 0.9807853 0 -0.1950904 0.9807853 0 -0.5555698 0.83147 0 -0.8314698 0.5555701 0 -0.9807853 0.1950903 0 -0.01036214 0.9999463 0 1 0 0 0.9807853 0.1950903 0 0.8314698 0.5555701 0 0.5555698 0.83147 0 0.1950904 0.9807853 0 -0.1950902 0.9807853 0 -0.5555702 0.8314697 0 -0.8314693 0.5555707 0 -0.9807854 0.1950899 0 -0.04813688 0.9988408 0 0.6097104 0.7926242 0 1 0 0 -1 0 0 0 1 -0.9825335 -0.1860858 0 0 0.5881717 -0.808736 0.9825335 -0.1860859 0 0 0 1 -1 0 0 0 0.1046847 -0.9945054 1 0 0 0 0 1 -0.9999784 -0.006578743 0 0 -0.03944289 -0.9992219 0.9999784 -0.006578743 0 0 0 1 -0.9867294 0.1623731 0 0 -0.460645 -0.8875845 0.9867294 0.1623731 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 0.3271104 -0.9449862 0 0.12532 -0.9921164 0 0.01562309 -0.9998779 0 0.1104315 -0.9938838 0 -0.05165511 -0.998665 0 -0.999385 -0.03506606 0 -0.2190383 0.9757162 0 0.3417429 0.9397935 0 0.9807854 0.1950899 0 0.8314693 0.5555707 0 0.5555702 0.8314697 0 0.1950902 0.9807853 0 -0.1950904 0.9807853 0 -0.5555698 0.83147 0 -0.8314698 0.5555701 0 -0.9807853 0.1950903 0 -0.01036214 0.9999463 0 1 0 0 0.9807853 0.1950903 0 0.8314698 0.5555701 0 0.5555698 0.83147 0 0.1950904 0.9807853 0 -0.1950902 0.9807853 0 -0.5555702 0.8314697 0 -0.8314693 0.5555707 0 -0.9807854 0.1950899 0 -0.04813688 0.9988408 0 0.6097104 0.7926242 0 1 0 0 -1 0 0 0 1 -0.9825335 -0.1860859 0 0 0.5881717 -0.8087361 0.9825335 -0.1860858 0 0 0 1 -1 0 0 0 0.1046847 -0.9945054 1 0 0 0 0 1 -0.9999784 -0.006578743 0 0 -0.03944289 -0.9992218 0.9999784 -0.006578743 0 0 0 1 -0.9867294 0.1623731 0 0 -0.4606451 -0.8875844 0.9867294 0.1623731 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCavalierMk3Body-mesh-normals-array" count="148" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCavalierMk3Body-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCavalierMk3Body-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCavalierMk3Paint-material" count="148">
+          <input semantic="VERTEX" source="#VauxhallCavalierMk3Body-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCavalierMk3Body-mesh-normals" offset="1"/>
+          <p>20 0 19 0 16 0 45 1 46 1 48 1 1 2 29 2 0 2 2 3 30 3 1 3 3 4 31 4 2 4 4 5 32 5 3 5 5 6 33 6 4 6 6 7 34 7 5 7 7 8 35 8 6 8 8 9 36 9 7 9 9 10 37 10 8 10 10 11 38 11 9 11 11 12 39 12 10 12 12 13 40 13 11 13 13 14 41 14 12 14 14 15 42 15 13 15 15 16 43 16 14 16 16 17 44 17 15 17 17 18 45 18 16 18 18 19 46 19 17 19 19 20 47 20 18 20 20 21 48 21 19 21 21 22 49 22 20 22 22 23 50 23 21 23 23 24 51 24 22 24 24 25 52 25 23 25 25 26 53 26 24 26 26 27 54 27 25 27 27 28 55 28 26 28 28 29 56 29 27 29 0 30 57 30 28 30 61 31 59 31 58 31 75 32 77 32 74 32 59 33 62 33 58 33 60 34 63 34 59 34 61 35 64 35 60 35 61 36 62 36 65 36 63 37 66 37 62 37 64 38 67 38 63 38 65 39 68 39 64 39 65 40 66 40 69 40 67 41 70 41 66 41 67 42 72 42 71 42 69 43 72 43 68 43 66 44 73 44 69 44 71 45 74 45 70 45 71 46 76 46 75 46 73 47 76 47 72 47 70 48 77 48 73 48 0 49 28 49 2 49 28 50 27 50 26 50 28 51 26 51 2 51 2 52 1 52 0 52 4 53 3 53 20 53 3 54 2 54 24 54 23 55 3 55 24 55 6 56 5 56 11 56 5 57 4 57 13 57 13 58 4 58 14 58 8 59 7 59 10 59 7 60 6 60 10 60 10 61 9 61 8 61 3 62 23 62 22 62 2 63 26 63 25 63 11 64 10 64 6 64 12 65 11 65 5 65 2 66 25 66 24 66 13 67 12 67 5 67 3 68 22 68 21 68 3 69 21 69 20 69 14 70 4 70 15 70 15 71 4 71 16 71 4 72 20 72 16 72 18 73 17 73 19 73 17 74 16 74 19 74 57 75 29 75 31 75 29 76 30 76 31 76 31 77 32 77 53 77 53 78 32 78 52 78 33 79 34 79 42 79 34 80 35 80 40 80 33 81 42 81 43 81 32 82 33 82 49 82 52 83 32 83 51 83 56 84 57 84 55 84 55 85 57 85 31 85 35 86 36 86 39 86 36 87 37 87 39 87 37 88 38 88 39 88 54 89 55 89 31 89 53 90 54 90 31 90 35 91 39 91 40 91 40 92 41 92 34 92 51 93 32 93 50 93 41 94 42 94 34 94 50 95 32 95 49 95 33 96 43 96 44 96 49 97 33 97 45 97 33 98 44 98 45 98 46 99 47 99 48 99 48 100 49 100 45 100 1 101 30 101 29 101 2 102 31 102 30 102 3 103 32 103 31 103 4 104 33 104 32 104 5 105 34 105 33 105 6 106 35 106 34 106 7 107 36 107 35 107 8 108 37 108 36 108 9 109 38 109 37 109 10 110 39 110 38 110 11 111 40 111 39 111 12 112 41 112 40 112 13 113 42 113 41 113 14 114 43 114 42 114 15 115 44 115 43 115 16 116 45 116 44 116 17 117 46 117 45 117 18 118 47 118 46 118 19 119 48 119 47 119 20 120 49 120 48 120 21 121 50 121 49 121 22 122 51 122 50 122 23 123 52 123 51 123 24 124 53 124 52 124 25 125 54 125 53 125 26 126 55 126 54 126 27 127 56 127 55 127 28 128 57 128 56 128 0 129 29 129 57 129 61 130 60 130 59 130 75 131 76 131 77 131 59 132 63 132 62 132 60 133 64 133 63 133 61 134 65 134 64 134 61 135 58 135 62 135 63 136 67 136 66 136 64 137 68 137 67 137 65 138 69 138 68 138 65 139 62 139 66 139 67 140 71 140 70 140 67 141 68 141 72 141 69 142 73 142 72 142 66 143 70 143 73 143 71 144 75 144 74 144 71 145 72 145 76 145 73 146 77 146 76 146 70 147 74 147 77 147</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="VauxhallCavalierMk3SideRubbingStrips" name="VauxhallCavalierMk3SideRubbingStrips" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3SideRubbingStrips-mesh" name="VauxhallCavalierMk3SideRubbingStrips">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Bumper-material" target="#VauxhallCavalierMk3Bumper-material"/>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3Mirrors" name="VauxhallCavalierMk3Mirrors" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Mirror-mesh" name="VauxhallCavalierMk3Mirrors">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3Plates" name="VauxhallCavalierMk3Plates" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Plate-mesh" name="VauxhallCavalierMk3Plates">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Plate-material" target="#VauxhallCavalierMk3Plate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3Grille" name="VauxhallCavalierMk3Grille" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Grille-mesh" name="VauxhallCavalierMk3Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3TailLamps" name="VauxhallCavalierMk3TailLamps" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Taillamp-mesh" name="VauxhallCavalierMk3TailLamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Tail-material" target="#VauxhallCavalierMk3Tail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3Headlamps" name="VauxhallCavalierMk3Headlamps" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Headlamp-mesh" name="VauxhallCavalierMk3Headlamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Lamp-material" target="#VauxhallCavalierMk3Lamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3RearBumper" name="VauxhallCavalierMk3RearBumper" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3RearBumper-mesh" name="VauxhallCavalierMk3RearBumper">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Bumper-material" target="#VauxhallCavalierMk3Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3FrontBumper" name="VauxhallCavalierMk3FrontBumper" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3FrontBumper-mesh" name="VauxhallCavalierMk3FrontBumper">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Bumper-material" target="#VauxhallCavalierMk3Bumper-material"/>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3RearRightWheel" name="VauxhallCavalierMk3RearRightWheel" type="NODE">
+        <matrix sid="transform">5.35597e-8 0 0.70942 0.5285179 0 0.56754 0 0.737802 -0.70942 0 5.35597e-8 0.212826 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_032-mesh" name="VauxhallCavalierMk3RearRightWheel">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="VauxhallCavalierMk3Hub-material" target="#VauxhallCavalierMk3Hub-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3FrontRightWheel" name="VauxhallCavalierMk3FrontRightWheel" type="NODE">
+        <matrix sid="transform">5.35597e-8 0 0.70942 0.5285179 0 0.56754 0 -0.737802 -0.70942 0 5.35597e-8 0.212826 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_030-mesh" name="VauxhallCavalierMk3FrontRightWheel">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="VauxhallCavalierMk3Hub-material" target="#VauxhallCavalierMk3Hub-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3RearLeftWheel" name="VauxhallCavalierMk3RearLeftWheel" type="NODE">
+        <matrix sid="transform">5.35597e-8 0 0.70942 -0.5285179 0 0.56754 0 0.737802 -0.70942 0 5.35597e-8 0.212826 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_028-mesh" name="VauxhallCavalierMk3RearLeftWheel">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="VauxhallCavalierMk3Hub-material" target="#VauxhallCavalierMk3Hub-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3FrontLeftWheel" name="VauxhallCavalierMk3FrontLeftWheel" type="NODE">
+        <matrix sid="transform">5.35597e-8 0 0.70942 -0.5285179 0 0.56754 0 -0.737802 -0.70942 0 5.35597e-8 0.212826 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_026-mesh" name="VauxhallCavalierMk3FrontLeftWheel">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Rubber-material" target="#VauxhallCavalierMk3Rubber-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="VauxhallCavalierMk3Hub-material" target="#VauxhallCavalierMk3Hub-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3Glazing" name="VauxhallCavalierMk3Glazing" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Glazing-mesh" name="VauxhallCavalierMk3Glazing">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Glass-material" target="#VauxhallCavalierMk3Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCavalierMk3Body" name="VauxhallCavalierMk3Body" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCavalierMk3Body-mesh" name="VauxhallCavalierMk3Body">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCavalierMk3Paint-material" target="#VauxhallCavalierMk3Paint-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

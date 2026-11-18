@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-15T14:03:42</created>
+    <modified>2026-11-15T14:03:42</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="BMC1100Plate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.88 0.88 0.84 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Paint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.75 0.03 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Bumper-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.62 0.62 0.65 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.85</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Grille-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.035 0.035 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Tail-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.7 0.02 0.02 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Lamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 0.97 0.86 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Tyre-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.012 0.012 0.012 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Hub-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.55 0.57 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.4</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="BMC1100Glass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.008 0.01 0.014 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="BMC1100Plate-material" name="BMC1100Plate">
+      <instance_effect url="#BMC1100Plate-effect"/>
+    </material>
+    <material id="BMC1100Paint-material" name="BMC1100Paint">
+      <instance_effect url="#BMC1100Paint-effect"/>
+    </material>
+    <material id="BMC1100Bumper-material" name="BMC1100Bumper">
+      <instance_effect url="#BMC1100Bumper-effect"/>
+    </material>
+    <material id="BMC1100Grille-material" name="BMC1100Grille">
+      <instance_effect url="#BMC1100Grille-effect"/>
+    </material>
+    <material id="BMC1100Tail-material" name="BMC1100Tail">
+      <instance_effect url="#BMC1100Tail-effect"/>
+    </material>
+    <material id="BMC1100Lamp-material" name="BMC1100Lamp">
+      <instance_effect url="#BMC1100Lamp-effect"/>
+    </material>
+    <material id="BMC1100Tyre-material" name="BMC1100Tyre">
+      <instance_effect url="#BMC1100Tyre-effect"/>
+    </material>
+    <material id="BMC1100Hub-material" name="BMC1100Hub">
+      <instance_effect url="#BMC1100Hub-effect"/>
+    </material>
+    <material id="BMC1100Glass-material" name="BMC1100Glass">
+      <instance_effect url="#BMC1100Glass-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="BMC1100_Plate_R-mesh" name="BMC1100_Plate_R">
+      <mesh>
+        <source id="BMC1100_Plate_R-mesh-positions">
+          <float_array id="BMC1100_Plate_R-mesh-positions-array" count="24">-0.106413 1.060449 0.2589383 0.106413 1.060449 0.2589383 0.106413 1.069529 0.2589383 -0.106413 1.069529 0.2589383 -0.106413 1.060449 0.3085977 0.106413 1.060449 0.3085977 0.106413 1.069529 0.3085977 -0.106413 1.069529 0.3085977</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Plate_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Plate_R-mesh-normals">
+          <float_array id="BMC1100_Plate_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Plate_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Plate_R-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Plate_R-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Plate-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Plate_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Plate_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Plate_F-mesh" name="BMC1100_Plate_F">
+      <mesh>
+        <source id="BMC1100_Plate_F-mesh-positions">
+          <float_array id="BMC1100_Plate_F-mesh-positions-array" count="24">-0.106413 -1.069529 0.2589383 0.106413 -1.069529 0.2589383 0.106413 -1.060449 0.2589383 -0.106413 -1.060449 0.2589383 -0.106413 -1.069529 0.3085977 0.106413 -1.069529 0.3085977 0.106413 -1.060449 0.3085977 -0.106413 -1.060449 0.3085977</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Plate_F-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Plate_F-mesh-normals">
+          <float_array id="BMC1100_Plate_F-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Plate_F-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Plate_F-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Plate_F-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Plate-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Plate_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Plate_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Bumper_R-mesh" name="BMC1100_Bumper_R">
+      <mesh>
+        <source id="BMC1100_Bumper_R-mesh-positions">
+          <float_array id="BMC1100_Bumper_R-mesh-positions-array" count="48">-0.5159745 1.0071 0.2970696 0.5159745 1.0071 0.2970696 0.5159745 1.063854 0.2970696 -0.5159745 1.063854 0.2970696 -0.5159745 1.0071 0.3768793 0.5159745 1.0071 0.3768793 0.5159745 1.063854 0.3768793 -0.5159745 1.063854 0.3768793 -0.5082349 1.0071 0.2587609 0.5082349 1.0071 0.2587609 0.5082349 1.063854 0.2587609 -0.5082349 1.063854 0.2587609 -0.5082349 1.0071 0.3034544 0.5082349 1.0071 0.3034544 0.5082349 1.063854 0.3034544 -0.5082349 1.063854 0.3034544</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Bumper_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Bumper_R-mesh-normals">
+          <float_array id="BMC1100_Bumper_R-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Bumper_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Bumper_R-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Bumper_R-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Bumper-material" count="24">
+          <input semantic="VERTEX" source="#BMC1100_Bumper_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Bumper_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Bumper_F-mesh" name="BMC1100_Bumper_F">
+      <mesh>
+        <source id="BMC1100_Bumper_F-mesh-positions">
+          <float_array id="BMC1100_Bumper_F-mesh-positions-array" count="48">-0.5159745 -1.063854 0.2970696 0.5159745 -1.063854 0.2970696 0.5159745 -1.0071 0.2970696 -0.5159745 -1.0071 0.2970696 -0.5159745 -1.063854 0.3768793 0.5159745 -1.063854 0.3768793 0.5159745 -1.0071 0.3768793 -0.5159745 -1.0071 0.3768793 -0.5082349 -1.063854 0.2587609 0.5082349 -1.063854 0.2587609 0.5082349 -1.0071 0.2587609 -0.5082349 -1.0071 0.2587609 -0.5082349 -1.063854 0.3034544 0.5082349 -1.063854 0.3034544 0.5082349 -1.0071 0.3034544 -0.5082349 -1.0071 0.3034544</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Bumper_F-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Bumper_F-mesh-normals">
+          <float_array id="BMC1100_Bumper_F-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Bumper_F-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Bumper_F-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Bumper_F-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Bumper-material" count="24">
+          <input semantic="VERTEX" source="#BMC1100_Bumper_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Bumper_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Grille-mesh" name="BMC1100_Grille">
+      <mesh>
+        <source id="BMC1100_Grille-mesh-positions">
+          <float_array id="BMC1100_Grille-mesh-positions-array" count="24">-0.2279418 -1.061583 0.4753114 0.2279418 -1.061583 0.4753114 0.2279418 -1.033207 0.4753114 -0.2279418 -1.033207 0.4753114 -0.2279418 -1.061583 0.5462534 0.2279418 -1.061583 0.5462534 0.2279418 -1.033207 0.5462534 -0.2279418 -1.033207 0.5462534</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Grille-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Grille-mesh-normals">
+          <float_array id="BMC1100_Grille-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Grille-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Grille-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Grille-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Grille-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Grille-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Taillamp_R-mesh" name="BMC1100_Taillamp_R">
+      <mesh>
+        <source id="BMC1100_Taillamp_R-mesh-positions">
+          <float_array id="BMC1100_Taillamp_R-mesh-positions-array" count="24">-0.4761451 1.026396 0.5036882 -0.3555437 1.026396 0.5036882 -0.3555437 1.060449 0.5036882 -0.4761451 1.060449 0.5036882 -0.4761451 1.026396 0.6597606 -0.3555437 1.026396 0.6597606 -0.3555437 1.060449 0.6597606 -0.4761451 1.060449 0.6597606</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Taillamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Taillamp_R-mesh-normals">
+          <float_array id="BMC1100_Taillamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Taillamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Taillamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Taillamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Tail-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Taillamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Taillamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Taillamp_L-mesh" name="BMC1100_Taillamp_L">
+      <mesh>
+        <source id="BMC1100_Taillamp_L-mesh-positions">
+          <float_array id="BMC1100_Taillamp_L-mesh-positions-array" count="24">0.3555437 1.026396 0.5036882 0.4761451 1.026396 0.5036882 0.4761451 1.060449 0.5036882 0.3555437 1.060449 0.5036882 0.3555437 1.026396 0.6597606 0.4761451 1.026396 0.6597606 0.4761451 1.060449 0.6597606 0.3555437 1.060449 0.6597606</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Taillamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Taillamp_L-mesh-normals">
+          <float_array id="BMC1100_Taillamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Taillamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Taillamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Taillamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Tail-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Taillamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Taillamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Headlamp_R-mesh" name="BMC1100_Headlamp_R">
+      <mesh>
+        <source id="BMC1100_Headlamp_R-mesh-positions">
+          <float_array id="BMC1100_Headlamp_R-mesh-positions-array" count="24">-0.4864434 -1.060449 0.4540288 -0.3303709 -1.060449 0.4540288 -0.3303709 -1.020721 0.4540288 -0.4864434 -1.020721 0.4540288 -0.4864434 -1.060449 0.5604418 -0.3303709 -1.060449 0.5604418 -0.3303709 -1.020721 0.5604418 -0.4864434 -1.020721 0.5604418</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Headlamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Headlamp_R-mesh-normals">
+          <float_array id="BMC1100_Headlamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Headlamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Headlamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Headlamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Lamp-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Headlamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Headlamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Headlamp_L-mesh" name="BMC1100_Headlamp_L">
+      <mesh>
+        <source id="BMC1100_Headlamp_L-mesh-positions">
+          <float_array id="BMC1100_Headlamp_L-mesh-positions-array" count="24">0.3303709 -1.060449 0.4540288 0.4864434 -1.060449 0.4540288 0.4864434 -1.020721 0.4540288 0.3303709 -1.020721 0.4540288 0.3303709 -1.060449 0.5604418 0.4864434 -1.060449 0.5604418 0.4864434 -1.020721 0.5604418 0.3303709 -1.020721 0.5604418</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Headlamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Headlamp_L-mesh-normals">
+          <float_array id="BMC1100_Headlamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Headlamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Headlamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Headlamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Lamp-material" count="12">
+          <input semantic="VERTEX" source="#BMC1100_Headlamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Headlamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Wheel_RR-mesh" name="BMC1100_Wheel_RR">
+      <mesh>
+        <source id="BMC1100_Wheel_RR-mesh-positions">
+          <float_array id="BMC1100_Wheel_RR-mesh-positions-array" count="192">-0.5122013 0.804488 0.1950905 -0.5122013 0.7926076 0.2697484 -0.5122013 0.7587751 0.3330403 -0.5122013 0.7081412 0.3753306 -0.5122013 0.6484145 0.390181 -0.5122013 0.5886877 0.3753306 -0.5122013 0.5380538 0.3330403 -0.5122013 0.5042213 0.2697484 -0.5122013 0.4923409 0.1950905 -0.5122013 0.5042213 0.1204326 -0.5122013 0.5380538 0.05714064 -0.5122013 0.5886877 0.01485037 -0.5122013 0.6484145 0 -0.5122013 0.7081412 0.01485037 -0.5122013 0.7587751 0.05714064 -0.5122013 0.7926076 0.1204326 -0.4022411 0.804488 0.1950905 -0.4022411 0.7926076 0.2697484 -0.4022411 0.7587751 0.3330403 -0.4022411 0.7081412 0.3753306 -0.4022411 0.6484145 0.390181 -0.4022411 0.5886877 0.3753306 -0.4022411 0.5380538 0.3330403 -0.4022411 0.5042213 0.2697484 -0.4022411 0.4923409 0.1950905 -0.4022411 0.5042213 0.1204326 -0.4022411 0.5380538 0.05714064 -0.4022411 0.5886877 0.01485037 -0.4022411 0.6484145 0 -0.4022411 0.7081412 0.01485037 -0.4022411 0.7587751 0.05714064 -0.4022411 0.7926076 0.1204326 -0.5122013 0.7342549 0.1950905 -0.5122013 0.7277207 0.2361523 -0.5122013 0.7091128 0.2709629 -0.5122013 0.6812642 0.2942225 -0.5122013 0.6484145 0.3023903 -0.5122013 0.6155648 0.2942225 -0.5122013 0.5877161 0.2709629 -0.5122013 0.5691083 0.2361523 -0.5122013 0.562574 0.1950905 -0.5122013 0.5691083 0.1540286 -0.5122013 0.5877161 0.1192181 -0.5122013 0.6155648 0.09595841 -0.5122013 0.6484145 0.08779072 -0.5122013 0.6812642 0.09595841 -0.5122013 0.7091128 0.1192181 -0.5122013 0.7277207 0.1540286 -0.5178766 0.7342549 0.1950905 -0.5178766 0.7277207 0.2361523 -0.5178766 0.7091128 0.2709629 -0.5178766 0.6812642 0.2942225 -0.5178766 0.6484145 0.3023903 -0.5178766 0.6155648 0.2942225 -0.5178766 0.5877161 0.2709629 -0.5178766 0.5691083 0.2361523 -0.5178766 0.562574 0.1950905 -0.5178766 0.5691083 0.1540286 -0.5178766 0.5877161 0.1192181 -0.5178766 0.6155648 0.09595841 -0.5178766 0.6484145 0.08779072 -0.5178766 0.6812642 0.09595841 -0.5178766 0.7091128 0.1192181 -0.5178766 0.7277207 0.1540286</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_RR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Wheel_RR-mesh-normals">
+          <float_array id="BMC1100_Wheel_RR-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.9875741 0.1571538 -1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 -1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 -1 0 0 0 0.2412924 0.9704525 0 0.2412924 0.9704524 -1 0 0 0 -0.2412919 0.9704526 0 -0.241292 0.9704525 -1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 -1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 -1 0 0 0 -0.9875742 0.1571534 0 -0.9875741 0.1571538 -1 0 0 0 -0.9875742 -0.1571534 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 -1 0 0 0 -0.2412919 -0.9704526 0 -0.2412918 -0.9704526 -1 0 0 0 0.2412924 -0.9704525 0 0.2412922 -0.9704526 -1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 -1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 -1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 -1 0 0 1 0 0 -1 0 0 0 0.9875742 0.1571538 0 0.9875741 0.1571538 -1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 -1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 -1 0 0 0 0.2412924 0.9704525 0 0.2412924 0.9704524 -1 0 0 0 -0.2412919 0.9704526 0 -0.241292 0.9704525 -1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 -1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 -1 0 0 0 -0.9875742 0.1571534 0 -0.9875741 0.1571538 -1 0 0 0 -0.9875742 -0.1571534 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 -1 0 0 0 -0.2412919 -0.9704526 0 -0.2412918 -0.9704526 -1 0 0 0 0.2412924 -0.9704525 0 0.2412922 -0.9704526 -1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 -1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 -1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_RR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Wheel_RR-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Wheel_RR-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Tyre-material" count="78">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_RR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="BMC1100Hub-material" count="46">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_RR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Wheel_RL-mesh" name="BMC1100_Wheel_RL">
+      <mesh>
+        <source id="BMC1100_Wheel_RL-mesh-positions">
+          <float_array id="BMC1100_Wheel_RL-mesh-positions-array" count="192">0.5122013 0.804488 0.1950905 0.5122013 0.7926076 0.2697484 0.5122013 0.7587751 0.3330403 0.5122013 0.7081412 0.3753306 0.5122013 0.6484145 0.390181 0.5122013 0.5886877 0.3753306 0.5122013 0.5380538 0.3330403 0.5122013 0.5042213 0.2697484 0.5122013 0.4923409 0.1950905 0.5122013 0.5042213 0.1204326 0.5122013 0.5380538 0.05714064 0.5122013 0.5886877 0.01485037 0.5122013 0.6484145 0 0.5122013 0.7081412 0.01485037 0.5122013 0.7587751 0.05714064 0.5122013 0.7926076 0.1204326 0.4022411 0.804488 0.1950905 0.4022411 0.7926076 0.2697484 0.4022411 0.7587751 0.3330403 0.4022411 0.7081412 0.3753306 0.4022411 0.6484145 0.390181 0.4022411 0.5886877 0.3753306 0.4022411 0.5380538 0.3330403 0.4022411 0.5042213 0.2697484 0.4022411 0.4923409 0.1950905 0.4022411 0.5042213 0.1204326 0.4022411 0.5380538 0.05714064 0.4022411 0.5886877 0.01485037 0.4022411 0.6484145 0 0.4022411 0.7081412 0.01485037 0.4022411 0.7587751 0.05714064 0.4022411 0.7926076 0.1204326 0.5122013 0.7342549 0.1950905 0.5122013 0.7277207 0.2361523 0.5122013 0.7091128 0.2709629 0.5122013 0.6812642 0.2942225 0.5122013 0.6484145 0.3023903 0.5122013 0.6155648 0.2942225 0.5122013 0.5877161 0.2709629 0.5122013 0.5691083 0.2361523 0.5122013 0.562574 0.1950905 0.5122013 0.5691083 0.1540286 0.5122013 0.5877161 0.1192181 0.5122013 0.6155648 0.09595841 0.5122013 0.6484145 0.08779072 0.5122013 0.6812642 0.09595841 0.5122013 0.7091128 0.1192181 0.5122013 0.7277207 0.1540286 0.5178766 0.7342549 0.1950905 0.5178766 0.7277207 0.2361523 0.5178766 0.7091128 0.2709629 0.5178766 0.6812642 0.2942225 0.5178766 0.6484145 0.3023903 0.5178766 0.6155648 0.2942225 0.5178766 0.5877161 0.2709629 0.5178766 0.5691083 0.2361523 0.5178766 0.562574 0.1950905 0.5178766 0.5691083 0.1540286 0.5178766 0.5877161 0.1192181 0.5178766 0.6155648 0.09595841 0.5178766 0.6484145 0.08779072 0.5178766 0.6812642 0.09595841 0.5178766 0.7091128 0.1192181 0.5178766 0.7277207 0.1540286</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_RL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Wheel_RL-mesh-normals">
+          <float_array id="BMC1100_Wheel_RL-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.9875741 0.1571538 1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 1 0 0 0 0.2412924 0.9704525 0 0.2412924 0.9704524 1 0 0 0 -0.2412919 0.9704526 0 -0.241292 0.9704525 1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 1 0 0 0 -0.9875742 0.1571534 0 -0.9875741 0.1571538 1 0 0 0 -0.9875742 -0.1571534 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 1 0 0 0 -0.2412919 -0.9704526 0 -0.2412918 -0.9704526 1 0 0 0 0.2412924 -0.9704525 0 0.2412922 -0.9704526 1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 1 0 0 -1 0 0 1 0 0 0 0.9875742 0.1571538 0 0.9875741 0.1571538 1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 1 0 0 0 0.2412924 0.9704525 0 0.2412924 0.9704524 1 0 0 0 -0.2412919 0.9704526 0 -0.241292 0.9704525 1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 1 0 0 0 -0.9875742 0.1571534 0 -0.9875741 0.1571538 1 0 0 0 -0.9875742 -0.1571534 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 1 0 0 0 -0.2412919 -0.9704526 0 -0.2412918 -0.9704526 1 0 0 0 0.2412924 -0.9704525 0 0.2412922 -0.9704526 1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_RL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Wheel_RL-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Wheel_RL-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Tyre-material" count="78">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_RL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="BMC1100Hub-material" count="46">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_RL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Wheel_FR-mesh" name="BMC1100_Wheel_FR">
+      <mesh>
+        <source id="BMC1100_Wheel_FR-mesh-positions">
+          <float_array id="BMC1100_Wheel_FR-mesh-positions-array" count="192">-0.5122013 -0.5434195 0.1950905 -0.5122013 -0.5552999 0.2697484 -0.5122013 -0.5891324 0.3330403 -0.5122013 -0.6397663 0.3753306 -0.5122013 -0.6994931 0.390181 -0.5122013 -0.7592198 0.3753306 -0.5122013 -0.8098537 0.3330403 -0.5122013 -0.8436862 0.2697484 -0.5122013 -0.8555666 0.1950905 -0.5122013 -0.8436862 0.1204326 -0.5122013 -0.8098537 0.05714064 -0.5122013 -0.7592198 0.01485037 -0.5122013 -0.6994931 0 -0.5122013 -0.6397663 0.01485037 -0.5122013 -0.5891324 0.05714064 -0.5122013 -0.5552999 0.1204326 -0.4022411 -0.5434195 0.1950905 -0.4022411 -0.5552999 0.2697484 -0.4022411 -0.5891324 0.3330403 -0.4022411 -0.6397663 0.3753306 -0.4022411 -0.6994931 0.390181 -0.4022411 -0.7592198 0.3753306 -0.4022411 -0.8098537 0.3330403 -0.4022411 -0.8436862 0.2697484 -0.4022411 -0.8555666 0.1950905 -0.4022411 -0.8436862 0.1204326 -0.4022411 -0.8098537 0.05714064 -0.4022411 -0.7592198 0.01485037 -0.4022411 -0.6994931 0 -0.4022411 -0.6397663 0.01485037 -0.4022411 -0.5891324 0.05714064 -0.4022411 -0.5552999 0.1204326 -0.5122013 -0.6136526 0.1950905 -0.5122013 -0.6201868 0.2361523 -0.5122013 -0.6387947 0.2709629 -0.5122013 -0.6666433 0.2942225 -0.5122013 -0.6994931 0.3023903 -0.5122013 -0.7323427 0.2942225 -0.5122013 -0.7601914 0.2709629 -0.5122013 -0.7787992 0.2361523 -0.5122013 -0.7853335 0.1950905 -0.5122013 -0.7787992 0.1540286 -0.5122013 -0.7601914 0.1192181 -0.5122013 -0.7323427 0.09595841 -0.5122013 -0.6994931 0.08779072 -0.5122013 -0.6666433 0.09595841 -0.5122013 -0.6387947 0.1192181 -0.5122013 -0.6201868 0.1540286 -0.5178766 -0.6136526 0.1950905 -0.5178766 -0.6201868 0.2361523 -0.5178766 -0.6387947 0.2709629 -0.5178766 -0.6666433 0.2942225 -0.5178766 -0.6994931 0.3023903 -0.5178766 -0.7323427 0.2942225 -0.5178766 -0.7601914 0.2709629 -0.5178766 -0.7787992 0.2361523 -0.5178766 -0.7853335 0.1950905 -0.5178766 -0.7787992 0.1540286 -0.5178766 -0.7601914 0.1192181 -0.5178766 -0.7323427 0.09595841 -0.5178766 -0.6994931 0.08779072 -0.5178766 -0.6666433 0.09595841 -0.5178766 -0.6387947 0.1192181 -0.5178766 -0.6201868 0.1540286</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_FR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Wheel_FR-mesh-normals">
+          <float_array id="BMC1100_Wheel_FR-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.9875741 0.1571538 -1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 -1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 -1 0 0 0 0.2412921 0.9704525 0 0.241292 0.9704525 -1 0 0 0 -0.2412921 0.9704525 0 -0.2412924 0.9704524 -1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 -1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 -1 0 0 0 -0.9875742 0.1571538 0 -0.9875741 0.1571538 -1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 -1 0 0 0 -0.2412921 -0.9704525 0 -0.2412922 -0.9704526 -1 0 0 0 0.2412921 -0.9704525 0 0.2412918 -0.9704526 -1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 -1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 -1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 -1 0 0 1 0 0 -1 0 0 0 0.9875742 0.1571538 0 0.9875741 0.1571538 -1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 -1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 -1 0 0 0 0.2412921 0.9704525 0 0.241292 0.9704525 -1 0 0 0 -0.2412921 0.9704525 0 -0.2412924 0.9704524 -1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 -1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 -1 0 0 0 -0.9875742 0.1571538 0 -0.9875741 0.1571538 -1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 -1 0 0 0 -0.2412921 -0.9704525 0 -0.2412922 -0.9704526 -1 0 0 0 0.2412921 -0.9704525 0 0.2412918 -0.9704526 -1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 -1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 -1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_FR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Wheel_FR-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Wheel_FR-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Tyre-material" count="78">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_FR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="BMC1100Hub-material" count="46">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_FR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Wheel_FL-mesh" name="BMC1100_Wheel_FL">
+      <mesh>
+        <source id="BMC1100_Wheel_FL-mesh-positions">
+          <float_array id="BMC1100_Wheel_FL-mesh-positions-array" count="192">0.5122013 -0.5434195 0.1950905 0.5122013 -0.5552999 0.2697484 0.5122013 -0.5891324 0.3330403 0.5122013 -0.6397663 0.3753306 0.5122013 -0.6994931 0.390181 0.5122013 -0.7592198 0.3753306 0.5122013 -0.8098537 0.3330403 0.5122013 -0.8436862 0.2697484 0.5122013 -0.8555666 0.1950905 0.5122013 -0.8436862 0.1204326 0.5122013 -0.8098537 0.05714064 0.5122013 -0.7592198 0.01485037 0.5122013 -0.6994931 0 0.5122013 -0.6397663 0.01485037 0.5122013 -0.5891324 0.05714064 0.5122013 -0.5552999 0.1204326 0.4022411 -0.5434195 0.1950905 0.4022411 -0.5552999 0.2697484 0.4022411 -0.5891324 0.3330403 0.4022411 -0.6397663 0.3753306 0.4022411 -0.6994931 0.390181 0.4022411 -0.7592198 0.3753306 0.4022411 -0.8098537 0.3330403 0.4022411 -0.8436862 0.2697484 0.4022411 -0.8555666 0.1950905 0.4022411 -0.8436862 0.1204326 0.4022411 -0.8098537 0.05714064 0.4022411 -0.7592198 0.01485037 0.4022411 -0.6994931 0 0.4022411 -0.6397663 0.01485037 0.4022411 -0.5891324 0.05714064 0.4022411 -0.5552999 0.1204326 0.5122013 -0.6136526 0.1950905 0.5122013 -0.6201868 0.2361523 0.5122013 -0.6387947 0.2709629 0.5122013 -0.6666433 0.2942225 0.5122013 -0.6994931 0.3023903 0.5122013 -0.7323427 0.2942225 0.5122013 -0.7601914 0.2709629 0.5122013 -0.7787992 0.2361523 0.5122013 -0.7853335 0.1950905 0.5122013 -0.7787992 0.1540286 0.5122013 -0.7601914 0.1192181 0.5122013 -0.7323427 0.09595841 0.5122013 -0.6994931 0.08779072 0.5122013 -0.6666433 0.09595841 0.5122013 -0.6387947 0.1192181 0.5122013 -0.6201868 0.1540286 0.5178766 -0.6136526 0.1950905 0.5178766 -0.6201868 0.2361523 0.5178766 -0.6387947 0.2709629 0.5178766 -0.6666433 0.2942225 0.5178766 -0.6994931 0.3023903 0.5178766 -0.7323427 0.2942225 0.5178766 -0.7601914 0.2709629 0.5178766 -0.7787992 0.2361523 0.5178766 -0.7853335 0.1950905 0.5178766 -0.7787992 0.1540286 0.5178766 -0.7601914 0.1192181 0.5178766 -0.7323427 0.09595841 0.5178766 -0.6994931 0.08779072 0.5178766 -0.6666433 0.09595841 0.5178766 -0.6387947 0.1192181 0.5178766 -0.6201868 0.1540286</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_FL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Wheel_FL-mesh-normals">
+          <float_array id="BMC1100_Wheel_FL-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.9875741 0.1571538 1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 1 0 0 0 0.2412921 0.9704525 0 0.241292 0.9704525 1 0 0 0 -0.2412921 0.9704525 0 -0.2412924 0.9704524 1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 1 0 0 0 -0.9875742 0.1571538 0 -0.9875741 0.1571538 1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 1 0 0 0 -0.2412921 -0.9704525 0 -0.2412922 -0.9704526 1 0 0 0 0.2412921 -0.9704525 0 0.2412918 -0.9704526 1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 1 0 0 -1 0 0 1 0 0 0 0.9875742 0.1571538 0 0.9875741 0.1571538 1 0 0 0 0.8819083 0.4714211 0 0.8819078 0.471422 1 0 0 0 0.6410372 0.7675098 0 0.641038 0.7675092 1 0 0 0 0.2412921 0.9704525 0 0.241292 0.9704525 1 0 0 0 -0.2412921 0.9704525 0 -0.2412924 0.9704524 1 0 0 0 -0.6410372 0.7675098 0 -0.6410372 0.7675099 1 0 0 0 -0.8819083 0.4714211 0 -0.8819084 0.4714208 1 0 0 0 -0.9875742 0.1571538 0 -0.9875741 0.1571538 1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819082 -0.4714211 0 -0.8819084 -0.4714208 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.76751 1 0 0 0 -0.2412921 -0.9704525 0 -0.2412922 -0.9704526 1 0 0 0 0.2412921 -0.9704525 0 0.2412918 -0.9704526 1 0 0 0 0.6410372 -0.7675098 0 0.6410378 -0.7675093 1 0 0 0 0.8819082 -0.4714211 0 0.8819078 -0.471422 1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571537 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Wheel_FL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Wheel_FL-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Wheel_FL-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Tyre-material" count="78">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_FL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="BMC1100Hub-material" count="46">
+          <input semantic="VERTEX" source="#BMC1100_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Wheel_FL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Cabin-mesh" name="BMC1100_Cabin">
+      <mesh>
+        <source id="BMC1100_Cabin-mesh-positions">
+          <float_array id="BMC1100_Cabin-mesh-positions-array" count="120">0 -0.4994352 0.6441534 0.5028886 -0.4994352 0.6441534 0.5003742 -0.4994352 0.6455723 0.5028886 -0.4994352 0.646991 0 -0.4994352 0.646991 -0.5028886 -0.4994352 0.646991 -0.5003742 -0.4994352 0.6455723 -0.5028886 -0.4994352 0.6441534 0 -0.2383668 0.6465507 0.5037982 -0.2383668 0.6465507 0.4724556 -0.2383668 0.7953943 0.4458613 -0.2383668 0.944238 0 -0.2383668 0.9506228 -0.4458613 -0.2383668 0.944238 -0.4724556 -0.2383668 0.7953943 -0.5037982 -0.2383668 0.6465507 0 0.2639061 0.6511629 0.5037982 0.2639061 0.6511629 0.4724556 0.2639061 0.7998287 0.4458613 0.2639061 0.9484946 0 0.2639061 0.9548793 -0.4458613 0.2639061 0.9484946 -0.4724556 0.2639061 0.7998287 -0.5037982 0.2639061 0.6511629 0 0.766179 0.6557751 0.4945416 0.766179 0.6557751 0.4637749 0.766179 0.8000066 0.4376693 0.766179 0.944238 0 0.766179 0.9506228 -0.4376693 0.766179 0.944238 -0.4637749 0.766179 0.8000066 -0.4945416 0.766179 0.6557751 0 1.045692 0.6583418 0.4672614 1.045692 0.6583418 0.4649251 1.045692 0.6597606 0.4672614 1.045692 0.6611794 0 1.045692 0.6611794 -0.4672614 1.045692 0.6611794 -0.4649251 1.045692 0.6597606 -0.4672614 1.045692 0.6583418</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Cabin-mesh-positions-array" count="40" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Cabin-mesh-normals">
+          <float_array id="BMC1100_Cabin-mesh-normals-array" count="228">0 0.009182214 -0.9999578 0.4914285 -0.00970894 0.8708638 0.4301614 0.4835025 -0.7623559 0 -0.7513511 0.6599026 0 -0.7513511 0.6599026 -0.4301602 0.483503 -0.7623563 -0.4914285 -0.00970894 0.8708638 0 0.009182214 -0.9999578 0 0.009182274 -0.9999579 0.9785386 -0.001892089 0.2060545 0.9844092 -0.00155282 0.1758866 0.0143181 -0.008473396 0.9998616 -0.0143181 -0.008473396 0.9998616 -0.9844092 -0.00155282 0.1758866 -0.9785386 -0.001892089 0.2060545 0 0.009182274 -0.9999579 0 0.009182393 -0.9999579 0.9783633 0.01613652 0.206264 0.9842224 0.01754462 0.1760637 0.01431792 0.008706867 0.9998596 -0.01431792 0.008706867 0.9998596 -0.9842224 0.01754462 0.1760637 -0.9783633 0.01613652 0.206264 0 0.009182393 -0.9999579 0 0.009182095 -0.9999579 0.97308 0.1001452 0.2075721 0.9811683 0.07596576 0.1775895 0.01013326 0.7193014 0.6946243 -0.01013326 0.7193014 0.6946243 -0.9811683 0.07596576 0.1775895 -0.97308 0.1001452 0.2075721 0 0.009182095 -0.9999579 0 -1 0 0 1 0 0 0.009182214 -0.9999579 0.9784498 -0.01360481 0.2060358 0.984303 0.01476985 0.1758677 0.009335696 -0.75822 0.651932 -0.009335696 -0.75822 0.651932 -0.984303 0.01476985 0.1758677 -0.9784498 -0.01360481 0.2060358 0 0.009182214 -0.9999579 0 0.009182274 -0.9999579 0.9784891 -0.001821219 0.2062905 0.9843729 -0.001492261 0.1760905 0.01431798 -0.008473277 0.9998616 -0.01431798 -0.008473277 0.9998616 -0.9843729 -0.001492261 0.1760905 -0.9784891 -0.001821219 0.2062905 0 0.009182274 -0.9999579 0 0.009182393 -0.9999578 0.9778581 0.01682621 0.2085914 0.9838705 0.01694095 0.1780787 0.01458603 0.008473217 0.9998577 -0.01458603 0.008473217 0.9998577 -0.9838705 0.01694095 0.1780787 -0.9778581 0.01682621 0.2085914 0 0.009182393 -0.9999578 0 0.009182095 -0.9999579 0.5186055 0.04277396 0.853943 0.4766911 -0.3957986 -0.7849262 0 0.7115486 0.7026369 0 0.7115486 0.7026369 -0.4766911 -0.3957986 -0.7849262 -0.5186055 0.04277396 0.853943 0 0.009182095 -0.9999579 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Cabin-mesh-normals-array" count="76" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Cabin-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Cabin-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Paint-material" count="52">
+          <input semantic="VERTEX" source="#BMC1100_Cabin-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Cabin-mesh-normals" offset="1"/>
+          <p>8 0 1 0 0 0 9 1 2 1 1 1 10 2 3 2 2 2 5 5 14 5 6 5 6 6 15 6 7 6 7 7 8 7 0 7 16 8 9 8 8 8 19 11 12 11 11 11 12 12 21 12 13 12 23 15 8 15 15 15 16 16 25 16 17 16 27 19 20 19 19 19 20 20 29 20 21 20 31 23 16 23 23 23 24 24 33 24 25 24 25 25 34 25 26 25 26 26 35 26 27 26 37 29 30 29 29 29 38 30 31 30 30 30 39 31 24 31 31 31 0 32 2 32 4 32 32 33 36 33 34 33 8 34 9 34 1 34 9 35 10 35 2 35 10 36 11 36 3 36 5 39 13 39 14 39 6 40 14 40 15 40 7 41 15 41 8 41 16 42 17 42 9 42 19 45 20 45 12 45 12 46 20 46 21 46 23 49 16 49 8 49 16 50 24 50 25 50 27 53 28 53 20 53 20 54 28 54 29 54 31 57 24 57 16 57 24 58 32 58 33 58 25 59 33 59 34 59 26 60 34 60 35 60 37 63 38 63 30 63 38 64 39 64 31 64 39 65 32 65 24 65 6 66 7 66 0 66 0 67 1 67 2 67 2 68 3 68 4 68 4 69 5 69 6 69 6 70 0 70 4 70 32 71 39 71 38 71 38 72 37 72 36 72 36 73 35 73 34 73 34 74 33 74 32 74 32 75 38 75 36 75</p>
+        </triangles>
+        <triangles material="BMC1100Glass-material" count="24">
+          <input semantic="VERTEX" source="#BMC1100_Cabin-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Cabin-mesh-normals" offset="1"/>
+          <p>11 3 4 3 3 3 4 4 13 4 5 4 17 9 10 9 9 9 18 10 11 10 10 10 13 13 22 13 14 13 14 14 23 14 15 14 25 17 18 17 17 17 18 18 27 18 19 18 29 21 22 21 21 21 22 22 31 22 23 22 27 27 36 27 28 27 36 28 29 28 28 28 11 37 12 37 4 37 4 38 12 38 13 38 17 43 18 43 10 43 18 44 19 44 11 44 13 47 21 47 22 47 14 48 22 48 23 48 25 51 26 51 18 51 18 52 26 52 27 52 29 55 30 55 22 55 22 56 30 56 31 56 27 61 35 61 36 61 36 62 37 62 29 62</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="BMC1100_Hull-mesh" name="BMC1100_Hull">
+      <mesh>
+        <source id="BMC1100_Hull-mesh-positions">
+          <float_array id="BMC1100_Hull-mesh-positions-array" count="570">0 -1.057043 0.1738079 0.2699704 -1.057043 0.1738079 0.4908553 -1.057043 0.1879963 0.5060364 -1.057043 0.2604281 0.4883251 -1.057043 0.567536 0 -1.057043 0.567536 -0.4883251 -1.057043 0.567536 -0.5060364 -1.057043 0.2604281 -0.4908553 -1.057043 0.1879963 -0.2699704 -1.057043 0.1738079 0 -1.034342 0.1738079 0.2704365 -1.034342 0.1738079 0.4917028 -1.034342 0.1879963 0.5069102 -1.034342 0.2605187 0.4891683 -1.034342 0.5679478 0 -1.034342 0.5679478 -0.4891683 -1.034342 0.5679478 -0.5069102 -1.034342 0.2605187 -0.4917028 -1.034342 0.1879963 -0.2704365 -1.034342 0.1738079 0 -0.9775876 0.1738079 0.27458 -0.9775876 0.1738079 0.4992364 -0.9775876 0.1879963 0.5146767 -0.9775876 0.2614605 0.496663 -0.9775876 0.572229 0 -0.9775876 0.572229 -0.496663 -0.9775876 0.572229 -0.5146767 -0.9775876 0.2614605 -0.4992364 -0.9775876 0.1879963 -0.27458 -0.9775876 0.1738079 0 -0.9378599 0.1738079 0.2786083 -0.9378599 0.1738079 0.5065606 -0.9378599 0.1879963 0.5222274 -0.9378599 0.2626292 0.5039494 -0.9378599 0.577541 0 -0.9378599 0.577541 -0.5039494 -0.9378599 0.577541 -0.5222274 -0.9378599 0.2626292 -0.5065606 -0.9378599 0.1879963 -0.2786083 -0.9378599 0.1738079 0 -0.6994931 0.2447499 0.2860863 -0.6994931 0.2447499 0.5201569 -0.6994931 0.2589383 0.5362442 -0.6994931 0.328989 0.5174756 -0.6994931 0.627655 0 -0.6994931 0.627655 -0.5174756 -0.6994931 0.627655 -0.5362442 -0.6994931 0.328989 -0.5201569 -0.6994931 0.2589383 -0.2860863 -0.6994931 0.2447499 0 -0.5845662 0.2282586 0.2883919 -0.5845662 0.2282586 0.5243489 -0.5845662 0.242447 0.5405659 -0.5845662 0.320452 0.521646 -0.5845662 0.6473194 0 -0.5845662 0.6473194 -0.521646 -0.5845662 0.6473194 -0.5405659 -0.5845662 0.320452 -0.5243489 -0.5845662 0.242447 -0.2883919 -0.5845662 0.2282586 0 -0.4994352 0.1947783 0.2897879 -0.4994352 0.1947783 0.5268872 -0.4994352 0.2089667 0.5431826 -0.4994352 0.2955137 0.5241712 -0.4994352 0.6526664 0 -0.4994352 0.6526664 -0.5241712 -0.4994352 0.6526664 -0.5431826 -0.4994352 0.2955137 -0.5268872 -0.4994352 0.2089667 -0.2897879 -0.4994352 0.1947783 0 -0.4611262 0.1738079 0.2901564 -0.4611262 0.1738079 0.5275571 -0.4611262 0.1879963 0.5438733 -0.4611262 0.2792341 0.5248377 -0.4611262 0.6530182 0 -0.4611262 0.6530182 -0.5248377 -0.4611262 0.6530182 -0.5438733 -0.4611262 0.2792341 -0.5275571 -0.4611262 0.1879963 -0.2901564 -0.4611262 0.1738079 0 -0.368901 0.1738079 0.2902908 -0.368901 0.1738079 0.5278014 -0.368901 0.1879963 0.5441251 -0.368901 0.2794204 0.5250808 -0.368901 0.653865 0 -0.368901 0.653865 -0.5250808 -0.368901 0.653865 -0.5441251 -0.368901 0.2794204 -0.5278014 -0.368901 0.1879963 -0.2902908 -0.368901 0.1738079 0 -0.2383668 0.1738079 0.2902908 -0.2383668 0.1738079 0.5278014 -0.2383668 0.1879963 0.5441251 -0.2383668 0.2796842 0.5250808 -0.2383668 0.6550637 0 -0.2383668 0.6550637 -0.5250808 -0.2383668 0.6550637 -0.5441251 -0.2383668 0.2796842 -0.5278014 -0.2383668 0.1879963 -0.2902908 -0.2383668 0.1738079 0 0.2639061 0.1738079 0.2902908 0.2639061 0.1738079 0.5278014 0.2639061 0.1879963 0.5441251 0.2639061 0.2806988 0.5250808 0.2639061 0.6596759 0 0.2639061 0.6596759 -0.5250808 0.2639061 0.6596759 -0.5441251 0.2639061 0.2806988 -0.5278014 0.2639061 0.1879963 -0.2902908 0.2639061 0.1738079 0 0.4100477 0.1738079 0.2902908 0.4100477 0.1738079 0.5278014 0.4100477 0.1879963 0.5441251 0.4100477 0.2809941 0.5250808 0.4100477 0.6610179 0 0.4100477 0.6610179 -0.5250808 0.4100477 0.6610179 -0.5441251 0.4100477 0.2809941 -0.5278014 0.4100477 0.1879963 -0.2902908 0.4100477 0.1738079 0 0.6484145 0.2447499 0.2876755 0.6484145 0.2447499 0.5230463 0.6484145 0.2589383 0.539223 0.6484145 0.3368104 0.5203502 0.6484145 0.6632067 0 0.6484145 0.6632067 -0.5203502 0.6484145 0.6632067 -0.539223 0.6484145 0.3368104 -0.5230463 0.6484145 0.2589383 -0.2876755 0.6484145 0.2447499 0 0.766179 0.2274341 0.2851733 0.766179 0.2274341 0.5184969 0.766179 0.2416225 0.5345329 0.766179 0.323542 0.5158243 0.766179 0.6642881 0 0.766179 0.6642881 -0.5158243 0.766179 0.6642881 -0.5345329 0.766179 0.323542 -0.5184969 0.766179 0.2416225 -0.2851733 0.766179 0.2274341 0 0.8867813 0.1738079 0.2830495 0.8867813 0.1738079 0.5146355 0.8867813 0.1879963 0.530552 0.8867813 0.2819572 0.5119827 0.8867813 0.6653956 0 0.8867813 0.6653956 -0.5119827 0.8867813 0.6653956 -0.530552 0.8867813 0.2819572 -0.5146355 0.8867813 0.1879963 -0.2830495 0.8867813 0.1738079 0 0.9605615 0.1738079 0.2762803 0.9605615 0.1738079 0.5023279 0.9605615 0.1879963 0.5178638 0.9605615 0.2821062 0.4997385 0.9605615 0.6660731 0 0.9605615 0.6660731 -0.4997385 0.9605615 0.6660731 -0.5178638 0.9605615 0.2821062 -0.5023279 0.9605615 0.1879963 -0.2762803 0.9605615 0.1738079 0 1.000289 0.1738079 0.2725469 1.000289 0.1738079 0.4955399 1.000289 0.1879963 0.5108658 1.000289 0.2821865 0.4929855 1.000289 0.6664379 0 1.000289 0.6664379 -0.4929855 1.000289 0.6664379 -0.5108658 1.000289 0.2821865 -0.4955399 1.000289 0.1879963 -0.2725469 1.000289 0.1738079 0 1.045692 0.1738079 0.2700914 1.045692 0.1738079 0.4910753 1.045692 0.1879963 0.5062633 1.045692 0.2822782 0.4885441 1.045692 0.6668548 0 1.045692 0.6668548 -0.4885441 1.045692 0.6668548 -0.5062633 1.045692 0.2822782 -0.4910753 1.045692 0.1879963 -0.2700914 1.045692 0.1738079 0 1.057043 0.1738079 0.2699704 1.057043 0.1738079 0.4908553 1.057043 0.1879963 0.5060364 1.057043 0.2791568 0.4883251 1.057043 0.6526664 0 1.057043 0.6526664 -0.4883251 1.057043 0.6526664 -0.5060364 1.057043 0.2791568 -0.4908553 1.057043 0.1879963 -0.2699704 1.057043 0.1738079</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Hull-mesh-positions-array" count="190" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="BMC1100_Hull-mesh-normals">
+          <float_array id="BMC1100_Hull-mesh-normals-array" count="1128">0 0 -1 0.06410211 -0.001316189 -0.9979425 0.9780811 -0.03651607 -0.204998 0.9975962 -0.03862541 0.05753266 0 -0.01813715 0.9998356 0 -0.01813715 0.9998356 -0.9975962 -0.03862547 0.0575326 -0.9780811 -0.03651612 -0.204998 -0.06410211 -0.001316189 -0.9979425 0 0 -1 0 0 -1 0.06399142 -0.004671812 -0.9979395 0.9705579 -0.1288326 -0.2035176 0.9890233 -0.1362907 0.05707693 0 -0.07521986 0.9971669 0 -0.07521986 0.9971669 -0.9890233 -0.1362907 0.05707693 -0.9705579 -0.1288326 -0.2035176 -0.06399142 -0.004671812 -0.9979395 0 0 -1 0 0 -1 0.06302905 -0.006390869 -0.9979913 0.9630706 -0.1775505 -0.2024126 0.9805176 -0.1880291 0.05683559 0 -0.1325312 0.9911788 0 -0.1325312 0.9911788 -0.9805176 -0.1880291 0.05683559 -0.9630706 -0.1775505 -0.2024126 -0.06302905 -0.006390929 -0.9979913 0 0 -1 0 0.2852517 -0.9584527 0.05958241 0.2830274 -0.9572594 0.9786558 0.005319714 -0.2054374 0.995536 -0.07462728 0.05778235 0 -0.2057414 0.9786064 0 -0.2057414 0.9786064 -0.995536 -0.07462728 0.05778235 -0.9786558 0.005319714 -0.2054374 -0.05958241 0.2830274 -0.9572594 0 0.2852517 -0.9584527 0 -0.142039 -0.989861 0.05988335 -0.1429612 -0.987915 0.973249 -0.0532006 -0.2235087 0.9974926 -0.03285324 0.0626837 0 -0.1686527 0.9856756 0 -0.1686527 0.9856756 -0.9974926 -0.03285324 0.0626837 -0.973249 -0.0532006 -0.2235087 -0.05988335 -0.1429612 -0.9879151 0 -0.142039 -0.989861 0 -0.3659929 -0.9306177 0.05583781 -0.3668634 -0.9285975 0.9751486 -0.08936208 -0.2027303 0.9977778 -0.0332241 0.05775362 0 -0.06268501 0.9980334 0 -0.06268501 0.9980334 -0.9977778 -0.0332241 0.05775362 -0.9751486 -0.08936208 -0.2027303 -0.05583781 -0.3668634 -0.9285975 0 -0.3659929 -0.9306177 0 -0.4801685 -0.8771762 0.05239635 -0.4802142 -0.875585 0.9782024 -0.09590476 -0.1841801 0.998427 -0.01785862 0.05314666 0 -0.009182453 0.9999579 0 -0.009182453 0.9999579 -0.998427 -0.01785862 0.05314666 -0.9782024 -0.09590482 -0.1841801 -0.05239635 -0.4802142 -0.875585 0 -0.4801685 -0.8771762 0 0 -1 0.05965906 -8.69078e-5 -0.9982188 0.9843799 -0.002607107 -0.1760378 0.9987018 -0.00282979 0.05086052 0 -0.009182155 0.9999578 0 -0.009182155 0.9999578 -0.9987018 -0.00282979 0.05086052 -0.9843799 -0.002607107 -0.1760378 -0.05965906 -8.69082e-5 -0.9982188 0 0 -1 0 0 -1 0.05963152 0 -0.9982205 0.9844313 0 -0.1757697 0.9987092 -1.02617e-4 0.05079472 0 -0.009182214 0.9999578 0 -0.009182214 0.9999578 -0.9987092 -1.02622e-4 0.05079472 -0.9844313 0 -0.1757697 -0.05963152 0 -0.9982205 0 0 -1 0 0 -1 0.05963152 0 -0.9982205 0.9845187 0 -0.1752797 0.9987155 -1.0236e-4 0.05066853 0 -0.009182274 0.9999579 0 -0.009182274 0.9999579 -0.9987155 -1.02359e-4 0.05066853 -0.9845187 0 -0.1752797 -0.05963152 0 -0.9982205 0 0 -1 0 0 -1 0.05963152 0 -0.9982204 0.9848481 0 -0.1734192 0.9987397 -1.01397e-4 0.05018877 0 -0.009182453 0.9999579 0 -0.009182453 0.9999579 -0.9987397 -1.01397e-4 0.05018877 -0.9848481 0 -0.1734192 -0.05963152 0 -0.9982204 0 0 -1 0 0.2852517 -0.9584527 0.05715203 0.2853614 -0.9567145 0.9824618 0.07092267 -0.1724497 0.9987079 0.008819341 0.05004894 0 -0.009182095 0.9999579 0 -0.009182095 0.9999579 -0.9987079 0.008819341 0.05004894 -0.9824618 0.07092267 -0.1724497 -0.05715203 0.2853614 -0.9567145 0 0.2852517 -0.9584527 0 -0.1454728 -0.9893623 0.05955374 -0.1429623 -0.9879347 0.9789708 0.01607614 -0.2033657 0.9976186 0.03781104 0.057684 0 -0.009182393 0.9999579 0 -0.009182393 0.9999579 -0.9976186 0.03781104 0.057684 -0.9789708 0.01607614 -0.2033657 -0.05955374 -0.1429623 -0.9879347 0 -0.1454728 -0.9893623 0 -0.4062982 -0.9137405 0.05551886 -0.404187 -0.9129899 0.9808123 -0.03382796 -0.1919969 0.9980073 0.03128665 0.05479532 0 -0.009182274 0.9999579 0 -0.009182274 0.9999579 -0.9980073 0.03128665 0.05479532 -0.9808123 -0.03382796 -0.1919969 -0.05551892 -0.404187 -0.9129899 0 -0.4062982 -0.9137405 0 0 -1 0.06114828 0.01020038 -0.9980766 0.9720253 0.1674957 -0.164657 0.9844281 0.1691998 0.04767435 0 -0.009182631 0.9999578 0 -0.009182631 0.9999578 -0.9844281 0.1691998 0.04767435 -0.9720253 0.1674958 -0.164657 -0.06114828 0.01020038 -0.9980766 0 0 -1 0 0 -1 0.06264036 0.0107029 -0.9979788 0.9720209 0.1715427 -0.1604635 0.9837915 0.1731981 0.04644 0 -0.009181559 0.9999578 0 -0.009181559 0.9999578 -0.9837915 0.1731981 0.04644 -0.9720209 0.1715427 -0.1604635 -0.06264036 0.01070284 -0.9979788 0 0 -1 0 0 -1 0.06349736 0.006243705 -0.9979625 0.9820841 0.09987747 -0.1597978 0.9938461 0.1006535 0.04624646 0 -0.009182512 0.9999578 0 -0.009182512 0.9999578 -0.9938462 0.1006535 0.04624646 -0.9820841 0.09987753 -0.1597978 -0.06349736 0.006243705 -0.9979625 0 0 -1 0 0 -1 0.0640735 0.00124216 -0.9979444 0.9869878 -0.02399724 -0.1589943 0.9960072 0.07657629 0.04589062 0 0.7808682 0.6246958 0 0.7808682 0.6246958 -0.996007 0.07657635 0.04589056 -0.9869878 -0.02399724 -0.1589943 -0.0640735 0.00124216 -0.9979444 0 0 -1 0 -1 0 0 1 0 0 0 -1 0.0639919 -0.002389073 -0.9979476 0.9780503 -0.03682506 -0.2050887 0.997614 -0.03809851 0.05757266 0 -0.01813715 0.9998355 0 -0.01813715 0.9998355 -0.997614 -0.03809851 0.05757266 -0.9780503 -0.03682506 -0.2050887 -0.0639919 -0.002389073 -0.9979476 0 0 -1 0 0 -1 0.06302809 -0.008366405 -0.9979767 0.9703903 -0.1294091 -0.203951 0.9891914 -0.1349545 0.05733835 0 -0.07521986 0.997167 0 -0.07521986 0.997167 -0.9891914 -0.1349545 0.05733835 -0.9703903 -0.1294091 -0.203951 -0.06302809 -0.008366405 -0.9979767 0 0 -1 0 0 -1 0.06211847 -0.01145207 -0.9980031 0.9631966 -0.1771173 -0.2021922 0.9806211 -0.1874637 0.05691665 0 -0.1325312 0.9911788 0 -0.1325312 0.9911788 -0.9806211 -0.1874637 0.05691665 -0.9631966 -0.1771173 -0.2021922 -0.06211847 -0.01145207 -0.9980031 0 0 -1 0 0.2852517 -0.9584527 0.05805408 0.2817273 -0.9577366 0.9746171 0.004999935 -0.2238228 0.9956076 -0.06964969 0.0625652 0 -0.2057413 0.9786064 0 -0.2057413 0.9786064 -0.9956076 -0.06964969 0.0625652 -0.9746171 0.004999935 -0.2238228 -0.05805408 0.2817273 -0.9577366 0 0.2852517 -0.9584527 0 -0.142039 -0.9898611 0.05939811 -0.1439108 -0.9878064 0.977009 -0.06478273 -0.2031171 0.9972692 -0.04606527 0.05772417 0 -0.1686527 0.9856755 0 -0.1686527 0.9856755 -0.9972692 -0.04606527 0.05772417 -0.977009 -0.06478273 -0.2031171 -0.05939811 -0.1439108 -0.9878064 0 -0.142039 -0.9898611 0 -0.3659929 -0.9306176 0.0555849 -0.3662163 -0.9288681 0.9776526 -0.1015439 -0.1840766 0.9984721 -0.01512157 0.05314904 0 -0.06268501 0.9980334 0 -0.06268501 0.9980334 -0.9984721 -0.01512157 0.05314904 -0.9776526 -0.1015439 -0.1840766 -0.0555849 -0.3662163 -0.9288681 0 -0.3659929 -0.9306176 0 -0.4801686 -0.8771762 0.05234032 -0.4798977 -0.8757618 0.9780948 -0.1128535 -0.1749138 0.9986993 0.003607094 0.0508604 0 -0.009182453 0.9999579 0 -0.009182453 0.9999579 -0.9986993 0.003607094 0.0508604 -0.9780948 -0.1128535 -0.1749138 -0.05234032 -0.4798977 -0.8757618 0 -0.4801686 -0.8771762 0 0 -1 0.05963152 -1.57935e-4 -0.9982205 0.9844286 -0.002332925 -0.1757692 0.9987043 -0.003097891 0.05079448 0 -0.009182155 0.9999579 0 -0.009182155 0.9999579 -0.9987043 -0.003097891 0.05079448 -0.9844286 -0.002332925 -0.1757692 -0.05963152 -1.57935e-4 -0.9982205 0 0 -1 0 0 -1 0.05963152 0 -0.9982205 0.9845187 3.54121e-4 -0.1752797 0.9987155 -4.65271e-4 0.05066853 0 -0.009182214 0.9999578 0 -0.009182214 0.9999578 -0.9987155 -4.65271e-4 0.05066853 -0.9845187 3.54121e-4 -0.1752797 -0.05963152 0 -0.9982205 0 0 -1 0 0 -1 0.05963152 0 -0.9982205 0.9848481 3.50337e-4 -0.1734192 0.9987397 -4.60867e-4 0.05018877 0 -0.009182274 0.9999579 0 -0.009182274 0.9999579 -0.9987397 -4.60867e-4 0.05018877 -0.9848481 3.50337e-4 -0.1734192 -0.05963152 0 -0.9982205 0 0 -1 0 0 -1 0.05963152 0 -0.9982204 0.9849419 3.49282e-4 -0.1728851 0.9987466 -4.59611e-4 0.05005085 0 -0.009182453 0.9999579 0 -0.009182453 0.9999579 -0.9987466 -4.59611e-4 0.05005085 -0.9849419 3.49282e-4 -0.1728851 -0.05963152 0 -0.9982204 0 0 -1 0 0.2852517 -0.9584527 0.05766141 0.2858337 -0.9565429 0.9768572 0.06760704 -0.2029266 0.998147 0.01927882 0.05771458 0 -0.009182095 0.9999579 0 -0.009182095 0.9999579 -0.998147 0.01927882 0.05771458 -0.9768572 0.06760704 -0.2029266 -0.05766141 0.2858337 -0.9565429 0 0.2852517 -0.9584527 0 -0.1454728 -0.9893622 0.06006556 -0.1439608 -0.9877588 0.9813282 0.009664833 -0.1920979 0.997444 0.04589509 0.05476438 0 -0.009182393 0.9999578 0 -0.009182393 0.9999578 -0.997444 0.04589509 0.05476438 -0.9813282 0.009664833 -0.1920979 -0.06006556 -0.1439608 -0.9877588 0 -0.1454728 -0.9893622 0 -0.4062982 -0.9137405 0.05591613 -0.4048402 -0.9126761 0.9850566 -0.04265755 -0.1668645 0.9976006 0.04958713 0.0483123 0 -0.009182274 0.9999578 0 -0.009182274 0.9999578 -0.9976006 0.04958713 0.0483123 -0.9850566 -0.04265755 -0.1668645 -0.05591613 -0.4048402 -0.9126761 0 -0.4062982 -0.9137405 0 0 -1 0.06264287 0.005747318 -0.9980194 0.9735482 0.1624017 -0.1607156 0.9855085 0.1631221 0.046521 0 -0.009182631 0.9999579 0 -0.009182631 0.9999579 -0.9855085 0.1631221 0.046521 -0.9735482 0.1624017 -0.1607156 -0.06264287 0.005747318 -0.9980194 0 0 -1 0 0 -1 0.06349748 0.00596708 -0.9979642 0.973276 0.1662967 -0.1583645 0.9848922 0.166994 0.04582983 0 -0.009181559 0.9999579 0 -0.009181559 0.9999579 -0.9848922 0.166994 0.04582983 -0.973276 0.1662967 -0.1583645 -0.06349748 0.00596708 -0.9979642 0 0 -1 0 0 -1 0.06407314 0.003465175 -0.9979391 0.9826526 0.09662461 -0.1582959 0.9942454 0.09683871 0.04580944 0 -0.009182512 0.9999579 0 -0.009182512 0.9999579 -0.9942454 0.09683871 0.04580944 -0.9826526 0.09662461 -0.1582959 -0.06407314 0.003465175 -0.9979391 0 0 -1 0 0 -1 0.06410211 6.83488e-4 -0.9979431 0.9862352 0.01912039 -0.1642395 0.9983346 0.03297096 0.04733961 0 0.7808682 0.6246959 0 0.7808682 0.6246959 -0.9983346 0.03297096 0.04733961 -0.9862352 0.01912039 -0.1642395 -0.06410211 6.83488e-4 -0.9979431 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#BMC1100_Hull-mesh-normals-array" count="376" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="BMC1100_Hull-mesh-vertices">
+          <input semantic="POSITION" source="#BMC1100_Hull-mesh-positions"/>
+        </vertices>
+        <triangles material="BMC1100Paint-material" count="268">
+          <input semantic="VERTEX" source="#BMC1100_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Hull-mesh-normals" offset="1"/>
+          <p>11 1 2 1 1 1 12 2 3 2 2 2 13 3 4 3 3 3 4 4 15 4 5 4 15 5 6 5 5 5 6 6 17 6 7 6 7 7 18 7 8 7 21 11 12 11 11 11 22 12 13 12 12 12 23 13 14 13 13 13 14 14 25 14 15 14 25 15 16 15 15 15 16 16 27 16 17 16 17 17 28 17 18 17 31 21 22 21 21 21 32 22 23 22 22 22 33 23 24 23 23 23 24 24 35 24 25 24 35 25 26 25 25 25 26 26 37 26 27 26 27 27 38 27 28 27 41 31 32 31 31 31 42 32 33 32 32 32 43 33 34 33 33 33 34 34 45 34 35 34 45 35 36 35 35 35 36 36 47 36 37 36 37 37 48 37 38 37 51 41 42 41 41 41 42 42 53 42 43 42 53 43 44 43 43 43 44 44 55 44 45 44 55 45 46 45 45 45 46 46 57 46 47 46 57 47 48 47 47 47 51 51 62 51 52 51 52 52 63 52 53 52 53 53 64 53 54 53 54 54 65 54 55 54 65 55 56 55 55 55 66 56 57 56 56 56 67 57 58 57 57 57 61 61 72 61 62 61 62 62 73 62 63 62 63 63 74 63 64 63 64 64 75 64 65 64 75 65 66 65 65 65 76 66 67 66 66 66 77 67 68 67 67 67 81 71 72 71 71 71 82 72 73 72 72 72 83 73 74 73 73 73 74 74 85 74 75 74 85 75 76 75 75 75 76 76 87 76 77 76 77 77 88 77 78 77 91 81 82 81 81 81 92 82 83 82 82 82 93 83 84 83 83 83 94 84 85 84 84 84 95 85 86 85 85 85 86 86 97 86 87 86 87 87 98 87 88 87 101 91 92 91 91 91 102 92 93 92 92 92 103 93 94 93 93 93 104 94 95 94 94 94 105 95 96 95 95 95 96 96 107 96 97 96 97 97 108 97 98 97 111 101 102 101 101 101 112 102 103 102 102 102 113 103 104 103 103 103 114 104 105 104 104 104 115 105 106 105 105 105 106 106 117 106 107 106 107 107 118 107 108 107 121 111 112 111 111 111 122 112 113 112 112 112 123 113 114 113 113 113 124 114 115 114 114 114 115 115 126 115 116 115 116 116 127 116 117 116 117 117 128 117 118 117 121 121 132 121 122 121 122 122 133 122 123 122 123 123 134 123 124 123 134 124 125 124 124 124 125 125 136 125 126 125 136 126 127 126 126 126 137 127 128 127 127 127 131 131 142 131 132 131 132 132 143 132 133 132 133 133 144 133 134 133 144 134 135 134 134 134 135 135 146 135 136 135 146 136 137 136 136 136 147 137 138 137 137 137 141 141 152 141 142 141 142 142 153 142 143 142 153 143 144 143 143 143 154 144 145 144 144 144 145 145 156 145 146 145 146 146 157 146 147 146 157 147 148 147 147 147 151 151 162 151 152 151 152 152 163 152 153 152 163 153 154 153 153 153 164 154 155 154 154 154 155 155 166 155 156 155 156 156 167 156 157 156 167 157 158 157 157 157 161 161 172 161 162 161 162 162 173 162 163 162 173 163 164 163 163 163 174 164 165 164 164 164 165 165 176 165 166 165 166 166 177 166 167 166 177 167 168 167 167 167 171 171 182 171 172 171 172 172 183 172 173 172 173 173 184 173 174 173 184 174 175 174 174 174 175 175 186 175 176 175 186 176 177 176 176 176 187 177 178 177 177 177 6 180 7 180 9 180 183 181 182 181 181 181 11 183 12 183 2 183 12 184 13 184 3 184 13 185 14 185 4 185 4 186 14 186 15 186 15 187 16 187 6 187 6 188 16 188 17 188 7 189 17 189 18 189 21 193 22 193 12 193 22 194 23 194 13 194 23 195 24 195 14 195 14 196 24 196 25 196 25 197 26 197 16 197 16 198 26 198 27 198 17 199 27 199 28 199 31 203 32 203 22 203 32 204 33 204 23 204 33 205 34 205 24 205 24 206 34 206 35 206 35 207 36 207 26 207 26 208 36 208 37 208 27 209 37 209 38 209 41 213 42 213 32 213 42 214 43 214 33 214 43 215 44 215 34 215 34 216 44 216 45 216 45 217 46 217 36 217 36 218 46 218 47 218 37 219 47 219 48 219 51 223 52 223 42 223 42 224 52 224 53 224 53 225 54 225 44 225 44 226 54 226 55 226 55 227 56 227 46 227 46 228 56 228 57 228 57 229 58 229 48 229 51 233 61 233 62 233 52 234 62 234 63 234 53 235 63 235 64 235 54 236 64 236 65 236 65 237 66 237 56 237 66 238 67 238 57 238 67 239 68 239 58 239 61 243 71 243 72 243 62 244 72 244 73 244 63 245 73 245 74 245 64 246 74 246 75 246 75 247 76 247 66 247 76 248 77 248 67 248 77 249 78 249 68 249 81 253 82 253 72 253 82 254 83 254 73 254 83 255 84 255 74 255 74 256 84 256 85 256 85 257 86 257 76 257 76 258 86 258 87 258 77 259 87 259 88 259 91 263 92 263 82 263 92 264 93 264 83 264 93 265 94 265 84 265 94 266 95 266 85 266 95 267 96 267 86 267 86 268 96 268 97 268 87 269 97 269 98 269 101 273 102 273 92 273 102 274 103 274 93 274 103 275 104 275 94 275 104 276 105 276 95 276 105 277 106 277 96 277 96 278 106 278 107 278 97 279 107 279 108 279 111 283 112 283 102 283 112 284 113 284 103 284 113 285 114 285 104 285 114 286 115 286 105 286 115 287 116 287 106 287 106 288 116 288 117 288 107 289 117 289 118 289 121 293 122 293 112 293 122 294 123 294 113 294 123 295 124 295 114 295 124 296 125 296 115 296 115 297 125 297 126 297 116 298 126 298 127 298 117 299 127 299 128 299 121 303 131 303 132 303 122 304 132 304 133 304 123 305 133 305 134 305 134 306 135 306 125 306 125 307 135 307 136 307 136 308 137 308 127 308 137 309 138 309 128 309 131 313 141 313 142 313 132 314 142 314 143 314 133 315 143 315 144 315 144 316 145 316 135 316 135 317 145 317 146 317 146 318 147 318 137 318 147 319 148 319 138 319 141 323 151 323 152 323 142 324 152 324 153 324 153 325 154 325 144 325 154 326 155 326 145 326 145 327 155 327 156 327 146 328 156 328 157 328 157 329 158 329 148 329 151 333 161 333 162 333 152 334 162 334 163 334 163 335 164 335 154 335 164 336 165 336 155 336 155 337 165 337 166 337 156 338 166 338 167 338 167 339 168 339 158 339 161 343 171 343 172 343 162 344 172 344 173 344 173 345 174 345 164 345 174 346 175 346 165 346 165 347 175 347 176 347 166 348 176 348 177 348 177 349 178 349 168 349 171 353 181 353 182 353 172 354 182 354 183 354 173 355 183 355 184 355 184 356 185 356 175 356 175 357 185 357 186 357 186 358 187 358 177 358 187 359 188 359 178 359 8 362 9 362 7 362 9 363 0 363 5 363 0 364 1 364 5 364 1 365 2 365 3 365 5 366 1 366 4 366 3 367 4 367 1 367 5 368 6 368 9 368 180 369 189 369 185 369 189 370 188 370 187 370 185 371 189 371 186 371 187 372 186 372 189 372 185 373 184 373 181 373 184 374 183 374 181 374 181 375 180 375 185 375</p>
+        </triangles>
+        <triangles material="BMC1100Bumper-material" count="108">
+          <input semantic="VERTEX" source="#BMC1100_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#BMC1100_Hull-mesh-normals" offset="1"/>
+          <p>10 0 1 0 0 0 8 8 19 8 9 8 9 9 10 9 0 9 20 10 11 10 10 10 18 18 29 18 19 18 19 19 20 19 10 19 30 20 21 20 20 20 28 28 39 28 29 28 29 29 30 29 20 29 40 30 31 30 30 30 38 38 49 38 39 38 39 39 40 39 30 39 50 40 41 40 40 40 48 48 59 48 49 48 49 49 50 49 40 49 60 50 51 50 50 50 68 58 59 58 58 58 59 59 60 59 50 59 70 60 61 60 60 60 78 68 69 68 68 68 69 69 70 69 60 69 80 70 71 70 70 70 78 78 89 78 79 78 79 79 80 79 70 79 90 80 81 80 80 80 98 88 89 88 88 88 99 89 80 89 89 89 100 90 91 90 90 90 108 98 99 98 98 98 109 99 90 99 99 99 110 100 101 100 100 100 118 108 109 108 108 108 119 109 100 109 109 109 110 110 121 110 111 110 118 118 129 118 119 118 129 119 110 119 119 119 120 120 131 120 121 120 138 128 129 128 128 128 139 129 120 129 129 129 130 130 141 130 131 130 148 138 139 138 138 138 149 139 130 139 139 139 140 140 151 140 141 140 158 148 149 148 148 148 159 149 140 149 149 149 150 150 161 150 151 150 168 158 159 158 158 158 169 159 150 159 159 159 160 160 171 160 161 160 178 168 169 168 168 168 179 169 160 169 169 169 170 170 181 170 171 170 188 178 179 178 178 178 189 179 170 179 179 179 10 182 11 182 1 182 8 190 18 190 19 190 9 191 19 191 10 191 20 192 21 192 11 192 18 200 28 200 29 200 19 201 29 201 20 201 30 202 31 202 21 202 28 210 38 210 39 210 29 211 39 211 30 211 40 212 41 212 31 212 38 220 48 220 49 220 39 221 49 221 40 221 50 222 51 222 41 222 48 230 58 230 59 230 49 231 59 231 50 231 60 232 61 232 51 232 68 240 69 240 59 240 59 241 69 241 60 241 70 242 71 242 61 242 78 250 79 250 69 250 69 251 79 251 70 251 80 252 81 252 71 252 78 260 88 260 89 260 79 261 89 261 80 261 90 262 91 262 81 262 98 270 99 270 89 270 99 271 90 271 80 271 100 272 101 272 91 272 108 280 109 280 99 280 109 281 100 281 90 281 110 282 111 282 101 282 118 290 119 290 109 290 119 291 110 291 100 291 110 292 120 292 121 292 118 300 128 300 129 300 129 301 120 301 110 301 120 302 130 302 131 302 138 310 139 310 129 310 139 311 130 311 120 311 130 312 140 312 141 312 148 320 149 320 139 320 149 321 140 321 130 321 140 322 150 322 151 322 158 330 159 330 149 330 159 331 150 331 140 331 150 332 160 332 161 332 168 340 169 340 159 340 169 341 160 341 150 341 160 342 170 342 171 342 178 350 179 350 169 350 179 351 170 351 160 351 170 352 180 352 181 352 188 360 189 360 179 360 189 361 180 361 170 361</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="BMC1100_Plate_R" name="BMC1100_Plate_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Plate_R-mesh" name="BMC1100_Plate_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Plate-material" target="#BMC1100Plate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Plate_F" name="BMC1100_Plate_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Plate_F-mesh" name="BMC1100_Plate_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Plate-material" target="#BMC1100Plate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Bumper_R" name="BMC1100_Bumper_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Bumper_R-mesh" name="BMC1100_Bumper_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Paint-material" target="#BMC1100Paint-material"/>
+              <instance_material symbol="BMC1100Bumper-material" target="#BMC1100Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Bumper_F" name="BMC1100_Bumper_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Bumper_F-mesh" name="BMC1100_Bumper_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Paint-material" target="#BMC1100Paint-material"/>
+              <instance_material symbol="BMC1100Bumper-material" target="#BMC1100Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Grille" name="BMC1100_Grille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Grille-mesh" name="BMC1100_Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Grille-material" target="#BMC1100Grille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Taillamp_R" name="BMC1100_Taillamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Taillamp_R-mesh" name="BMC1100_Taillamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Tail-material" target="#BMC1100Tail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Taillamp_L" name="BMC1100_Taillamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Taillamp_L-mesh" name="BMC1100_Taillamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Tail-material" target="#BMC1100Tail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Headlamp_R" name="BMC1100_Headlamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Headlamp_R-mesh" name="BMC1100_Headlamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Lamp-material" target="#BMC1100Lamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Headlamp_L" name="BMC1100_Headlamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Headlamp_L-mesh" name="BMC1100_Headlamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Lamp-material" target="#BMC1100Lamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Wheel_RR" name="BMC1100_Wheel_RR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Wheel_RR-mesh" name="BMC1100_Wheel_RR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Tyre-material" target="#BMC1100Tyre-material"/>
+              <instance_material symbol="BMC1100Hub-material" target="#BMC1100Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Wheel_RL" name="BMC1100_Wheel_RL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Wheel_RL-mesh" name="BMC1100_Wheel_RL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Tyre-material" target="#BMC1100Tyre-material"/>
+              <instance_material symbol="BMC1100Hub-material" target="#BMC1100Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Wheel_FR" name="BMC1100_Wheel_FR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Wheel_FR-mesh" name="BMC1100_Wheel_FR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Tyre-material" target="#BMC1100Tyre-material"/>
+              <instance_material symbol="BMC1100Hub-material" target="#BMC1100Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Wheel_FL" name="BMC1100_Wheel_FL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Wheel_FL-mesh" name="BMC1100_Wheel_FL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Tyre-material" target="#BMC1100Tyre-material"/>
+              <instance_material symbol="BMC1100Hub-material" target="#BMC1100Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Cabin" name="BMC1100_Cabin" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Cabin-mesh" name="BMC1100_Cabin">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Paint-material" target="#BMC1100Paint-material"/>
+              <instance_material symbol="BMC1100Glass-material" target="#BMC1100Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="BMC1100_Hull" name="BMC1100_Hull" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#BMC1100_Hull-mesh" name="BMC1100_Hull">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="BMC1100Paint-material" target="#BMC1100Paint-material"/>
+              <instance_material symbol="BMC1100Bumper-material" target="#BMC1100Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

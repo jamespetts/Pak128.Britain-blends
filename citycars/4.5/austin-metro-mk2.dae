@@ -1,0 +1,1666 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-17T13:28:27</created>
+    <modified>2026-11-17T13:28:27</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="AustinMetroMk2Amber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.9 0.24 0.015 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Grille-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.035 0.035 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Bumper-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.045 0.045 0.048 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Glass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0 0 0 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Paint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.52 0.09 0.09 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2RearPlate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.95 0.65 0.02 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Plate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.88 0.88 0.84 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Chrome-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.62 0.62 0.65 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.9</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Tail-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.7 0.02 0.02 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Lamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 0.97 0.86 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Tyre-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.012 0.012 0.012 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="AustinMetroMk2Hub-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.55 0.57 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.4</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="AustinMetroMk2Amber-material" name="AustinMetroMk2Amber">
+      <instance_effect url="#AustinMetroMk2Amber-effect"/>
+    </material>
+    <material id="AustinMetroMk2Grille-material" name="AustinMetroMk2Grille">
+      <instance_effect url="#AustinMetroMk2Grille-effect"/>
+    </material>
+    <material id="AustinMetroMk2Bumper-material" name="AustinMetroMk2Bumper">
+      <instance_effect url="#AustinMetroMk2Bumper-effect"/>
+    </material>
+    <material id="AustinMetroMk2Glass-material" name="AustinMetroMk2Glass">
+      <instance_effect url="#AustinMetroMk2Glass-effect"/>
+    </material>
+    <material id="AustinMetroMk2Paint-material" name="AustinMetroMk2Paint">
+      <instance_effect url="#AustinMetroMk2Paint-effect"/>
+    </material>
+    <material id="AustinMetroMk2RearPlate-material" name="AustinMetroMk2RearPlate">
+      <instance_effect url="#AustinMetroMk2RearPlate-effect"/>
+    </material>
+    <material id="AustinMetroMk2Plate-material" name="AustinMetroMk2Plate">
+      <instance_effect url="#AustinMetroMk2Plate-effect"/>
+    </material>
+    <material id="AustinMetroMk2Chrome-material" name="AustinMetroMk2Chrome">
+      <instance_effect url="#AustinMetroMk2Chrome-effect"/>
+    </material>
+    <material id="AustinMetroMk2Tail-material" name="AustinMetroMk2Tail">
+      <instance_effect url="#AustinMetroMk2Tail-effect"/>
+    </material>
+    <material id="AustinMetroMk2Lamp-material" name="AustinMetroMk2Lamp">
+      <instance_effect url="#AustinMetroMk2Lamp-effect"/>
+    </material>
+    <material id="AustinMetroMk2Tyre-material" name="AustinMetroMk2Tyre">
+      <instance_effect url="#AustinMetroMk2Tyre-effect"/>
+    </material>
+    <material id="AustinMetroMk2Hub-material" name="AustinMetroMk2Hub">
+      <instance_effect url="#AustinMetroMk2Hub-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="AustinMetroMk2_RearIndicator_R-mesh" name="AustinMetroMk2_RearIndicator_R">
+      <mesh>
+        <source id="AustinMetroMk2_RearIndicator_R-mesh-positions">
+          <float_array id="AustinMetroMk2_RearIndicator_R-mesh-positions-array" count="24">-0.4829308 0.9557534 0.4213955 -0.3240208 0.9557534 0.4213955 -0.3240208 0.9609723 0.4213955 -0.4829308 0.9609723 0.4213955 -0.4829308 0.9557534 0.4653795 -0.3240208 0.9557534 0.4653795 -0.3240208 0.9609723 0.4653795 -0.4829308 0.9609723 0.4653795</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_RearIndicator_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_RearIndicator_R-mesh-normals">
+          <float_array id="AustinMetroMk2_RearIndicator_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_RearIndicator_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_RearIndicator_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_RearIndicator_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Amber-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_RearIndicator_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_RearIndicator_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Indicator_R-mesh" name="AustinMetroMk2_Indicator_R">
+      <mesh>
+        <source id="AustinMetroMk2_Indicator_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Indicator_R-mesh-positions-array" count="24">-0.4834697 -0.9622771 0.4678625 -0.450127 -0.9622771 0.4678625 -0.450127 -0.9335732 0.4678625 -0.4834697 -0.9335732 0.4678625 -0.4834697 -0.9622771 0.5863356 -0.450127 -0.9622771 0.5863356 -0.450127 -0.9335732 0.5863356 -0.4834697 -0.9335732 0.5863356</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Indicator_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Indicator_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Indicator_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Indicator_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Indicator_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Indicator_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Amber-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Indicator_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Indicator_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_RearIndicator_L-mesh" name="AustinMetroMk2_RearIndicator_L">
+      <mesh>
+        <source id="AustinMetroMk2_RearIndicator_L-mesh-positions">
+          <float_array id="AustinMetroMk2_RearIndicator_L-mesh-positions-array" count="24">0.3240208 0.9557534 0.4213955 0.4829308 0.9557534 0.4213955 0.4829308 0.9609723 0.4213955 0.3240208 0.9609723 0.4213955 0.3240208 0.9557534 0.4653795 0.4829308 0.9557534 0.4653795 0.4829308 0.9609723 0.4653795 0.3240208 0.9609723 0.4653795</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_RearIndicator_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_RearIndicator_L-mesh-normals">
+          <float_array id="AustinMetroMk2_RearIndicator_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_RearIndicator_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_RearIndicator_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_RearIndicator_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Amber-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_RearIndicator_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_RearIndicator_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Indicator_L-mesh" name="AustinMetroMk2_Indicator_L">
+      <mesh>
+        <source id="AustinMetroMk2_Indicator_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Indicator_L-mesh-positions-array" count="24">0.450127 -0.9622771 0.4678625 0.4834697 -0.9622771 0.4678625 0.4834697 -0.9335732 0.4678625 0.450127 -0.9335732 0.4678625 0.450127 -0.9622771 0.5863356 0.4834697 -0.9622771 0.5863356 0.4834697 -0.9335732 0.5863356 0.450127 -0.9335732 0.5863356</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Indicator_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Indicator_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Indicator_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Indicator_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Indicator_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Indicator_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Amber-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Indicator_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Indicator_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Slat_786-mesh" name="AustinMetroMk2_Slat_786">
+      <mesh>
+        <source id="AustinMetroMk2_Slat_786-mesh-positions">
+          <float_array id="AustinMetroMk2_Slat_786-mesh-positions-array" count="24">-0.3121448 -0.9646255 0.5540571 0.3121448 -0.9646255 0.5540571 0.3121448 -0.9552316 0.5540571 -0.3121448 -0.9552316 0.5540571 -0.3121448 -0.9646255 0.5611512 0.3121448 -0.9646255 0.5611512 0.3121448 -0.9552316 0.5611512 -0.3121448 -0.9552316 0.5611512</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Slat_786-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Slat_786-mesh-normals">
+          <float_array id="AustinMetroMk2_Slat_786-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Slat_786-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Slat_786-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Slat_786-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Grille-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Slat_786-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Slat_786-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Slat_745-mesh" name="AustinMetroMk2_Slat_745">
+      <mesh>
+        <source id="AustinMetroMk2_Slat_745-mesh-positions">
+          <float_array id="AustinMetroMk2_Slat_745-mesh-positions-array" count="24">-0.3121448 -0.9646255 0.5249708 0.3121448 -0.9646255 0.5249708 0.3121448 -0.9552316 0.5249708 -0.3121448 -0.9552316 0.5249708 -0.3121448 -0.9646255 0.532065 0.3121448 -0.9646255 0.532065 0.3121448 -0.9552316 0.532065 -0.3121448 -0.9552316 0.532065</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Slat_745-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Slat_745-mesh-normals">
+          <float_array id="AustinMetroMk2_Slat_745-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Slat_745-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Slat_745-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Slat_745-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Grille-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Slat_745-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Slat_745-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Slat_704-mesh" name="AustinMetroMk2_Slat_704">
+      <mesh>
+        <source id="AustinMetroMk2_Slat_704-mesh-positions">
+          <float_array id="AustinMetroMk2_Slat_704-mesh-positions-array" count="24">-0.3121448 -0.9646255 0.4958845 0.3121448 -0.9646255 0.4958845 0.3121448 -0.9552316 0.4958845 -0.3121448 -0.9552316 0.4958845 -0.3121448 -0.9646255 0.5029788 0.3121448 -0.9646255 0.5029788 0.3121448 -0.9552316 0.5029788 -0.3121448 -0.9552316 0.5029788</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Slat_704-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Slat_704-mesh-normals">
+          <float_array id="AustinMetroMk2_Slat_704-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Slat_704-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Slat_704-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Slat_704-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Grille-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Slat_704-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Slat_704-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Rubbing_R-mesh" name="AustinMetroMk2_Rubbing_R">
+      <mesh>
+        <source id="AustinMetroMk2_Rubbing_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Rubbing_R-mesh-positions-array" count="24">-0.5505099 -0.4426812 0.4196219 -0.5292273 -0.4426812 0.4196219 -0.5292273 0.6469956 0.4196219 -0.5505099 0.6469956 0.4196219 -0.5505099 -0.4426812 0.4529647 -0.5292273 -0.4426812 0.4529647 -0.5292273 0.6469956 0.4529647 -0.5505099 0.6469956 0.4529647</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Rubbing_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Rubbing_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Rubbing_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Rubbing_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Rubbing_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Rubbing_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Bumper-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Rubbing_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Rubbing_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Mirror_R-mesh" name="AustinMetroMk2_Mirror_R">
+      <mesh>
+        <source id="AustinMetroMk2_Mirror_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Mirror_R-mesh-positions-array" count="48">-0.5845621 -0.3717387 0.6721755 -0.4923375 -0.3717387 0.6721755 -0.4923375 -0.2752569 0.6721755 -0.5845621 -0.2752569 0.6721755 -0.5845621 -0.3717387 0.7466646 -0.4923375 -0.3717387 0.7466646 -0.4923375 -0.2752569 0.7466646 -0.5845621 -0.2752569 0.7466646 -0.5398686 -0.3376863 0.6693378 -0.4689266 -0.3376863 0.6693378 -0.4689266 -0.2922831 0.6693378 -0.5398686 -0.2922831 0.6693378 -0.5398686 -0.3376863 0.7083559 -0.4689266 -0.3376863 0.7083559 -0.4689266 -0.2922831 0.7083559 -0.5398686 -0.2922831 0.7083559</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Mirror_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Mirror_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Mirror_R-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Mirror_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Mirror_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Mirror_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Bumper-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Mirror_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Mirror_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Glazing_Quarter_R-mesh" name="AustinMetroMk2_Glazing_Quarter_R">
+      <mesh>
+        <source id="AustinMetroMk2_Glazing_Quarter_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Glazing_Quarter_R-mesh-positions-array" count="48">-0.5189895 0.2412045 0.6684333 -0.4851128 0.2412045 0.9146021 -0.4825513 0.6555087 0.9096361 -0.4862729 0.681048 0.8810727 -0.5154662 0.681048 0.6684333 -0.5168848 0.2412045 0.6681177 -0.4830081 0.2412045 0.9142864 -0.4804466 0.6555087 0.9093205 -0.4841682 0.681048 0.880757 -0.5133614 0.681048 0.6681177 -0.4862729 0.681048 0.8810727 -0.4980362 0.8672935 0.6684333 -0.5154662 0.681048 0.6684333 -0.4841682 0.681048 0.880757 -0.4959315 0.8672935 0.6681177 -0.5133614 0.681048 0.6681177</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Quarter_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Glazing_Quarter_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Glazing_Quarter_R-mesh-normals-array" count="72">-0.9906771 0.007757306 0.1360102 0.9906336 -0.007758617 -0.1363269 0 -1 0 0.1483411 0.01093578 0.9888758 0.09840869 0.7481862 0.6561503 0 1 0 -0.1483225 0.001188099 -0.9889383 -0.9864759 0.0923202 0.1354334 0.986476 -0.09232008 -0.1354331 0.09788632 0.7513156 0.6526431 -0.1483042 0.01387917 -0.9888444 0 -1 0 -0.9906731 0.007935702 0.1360285 -0.9906336 0.007758557 0.1363268 0.9906731 -0.007935881 -0.1360284 0.9906771 -0.007755815 -0.1360099 0 -1 0 0.1483117 0.01093584 0.9888802 0.09841042 0.7481861 0.6561501 0 1 0 -0.1483184 0.001188099 -0.9889389 0.0978831 0.7513157 0.6526436 -0.1483063 0.01387935 -0.9888441 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Quarter_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Glazing_Quarter_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Glazing_Quarter_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Glass-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Glazing_Quarter_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Glazing_Quarter_R-mesh-normals" offset="1"/>
+          <p>2 0 3 0 4 0 7 1 6 1 5 1 0 2 6 2 1 2 6 3 2 3 1 3 7 4 3 4 2 4 8 5 4 5 3 5 4 6 5 6 0 6 10 7 11 7 12 7 15 8 14 8 13 8 13 9 11 9 10 9 11 10 15 10 12 10 12 11 13 11 10 11 4 12 0 12 2 12 0 13 1 13 2 13 5 14 9 14 7 14 9 15 8 15 7 15 0 16 5 16 6 16 6 17 7 17 2 17 7 18 8 18 3 18 8 19 9 19 4 19 4 20 9 20 5 20 13 21 14 21 11 21 11 22 14 22 15 22 12 23 15 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Glazing_Door_R-mesh" name="AustinMetroMk2_Glazing_Door_R">
+      <mesh>
+        <source id="AustinMetroMk2_Glazing_Door_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Glazing_Door_R-mesh-positions-array" count="48">-0.5227372 -0.3717387 0.6684333 -0.4915589 -0.2071521 0.8933328 -0.5225827 -0.2071521 0.6684333 -0.5206324 -0.3717387 0.6681177 -0.4894541 -0.2071521 0.8930171 -0.520478 -0.2071521 0.6681177 -0.4915589 -0.2071521 0.8933328 -0.4879932 -0.1889908 0.9181492 -0.4853262 0.2014766 0.9153115 -0.5193079 0.2014766 0.6684333 -0.5225827 -0.2071521 0.6684333 -0.4894541 -0.2071521 0.8930171 -0.4858885 -0.1889908 0.9178336 -0.4832215 0.2014766 0.9149959 -0.5172031 0.2014766 0.6681177 -0.520478 -0.2071521 0.6681177</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Door_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Glazing_Door_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Glazing_Door_R-mesh-normals-array" count="72">-0.9906188 9.29516e-4 0.1366513 0.9906188 -9.29168e-4 -0.1366515 0.08707034 -0.8096354 0.5804389 0 1 0 -0.1483185 1.39171e-4 -0.9889397 -0.9905897 0.007938802 0.1366344 0.9906296 -0.007757127 -0.1363552 0.08701205 -0.8098416 0.5801599 0.1483178 0.006173908 0.9889205 0 1 0 -0.1483225 0.001188695 -0.9889384 0 -1 0 0.08705306 -0.8096354 0.5804415 0 1 0 -0.1483227 1.39121e-4 -0.988939 -0.9905893 0.00776118 0.1366472 -0.9906296 0.007757127 0.1363554 0.9905893 -0.007760524 -0.1366474 0.9905897 -0.007938981 -0.1366345 0.08702796 -0.8098422 0.5801566 0.1483178 0.006173908 0.9889205 0 1 0 -0.1483184 0.001188635 -0.9889389 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Door_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Glazing_Door_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Glazing_Door_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Glass-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Glazing_Door_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Glazing_Door_R-mesh-normals" offset="1"/>
+          <p>0 0 1 0 2 0 5 1 4 1 3 1 0 2 4 2 1 2 4 3 2 3 1 3 2 4 3 4 0 4 7 5 9 5 10 5 14 6 13 6 12 6 6 7 12 7 7 7 12 8 8 8 7 8 13 9 9 9 8 9 9 10 15 10 10 10 10 11 11 11 6 11 0 12 3 12 4 12 4 13 5 13 2 13 2 14 5 14 3 14 10 15 6 15 7 15 7 16 8 16 9 16 11 17 15 17 12 17 15 18 14 18 12 18 6 19 11 19 12 19 12 20 13 20 8 20 13 21 14 21 9 21 9 22 14 22 15 22 10 23 15 23 11 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Rubbing_L-mesh" name="AustinMetroMk2_Rubbing_L">
+      <mesh>
+        <source id="AustinMetroMk2_Rubbing_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Rubbing_L-mesh-positions-array" count="24">0.5292273 -0.4426812 0.4196219 0.5505099 -0.4426812 0.4196219 0.5505099 0.6469956 0.4196219 0.5292273 0.6469956 0.4196219 0.5292273 -0.4426812 0.4529647 0.5505099 -0.4426812 0.4529647 0.5505099 0.6469956 0.4529647 0.5292273 0.6469956 0.4529647</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Rubbing_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Rubbing_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Rubbing_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Rubbing_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Rubbing_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Rubbing_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Bumper-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Rubbing_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Rubbing_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Mirror_L-mesh" name="AustinMetroMk2_Mirror_L">
+      <mesh>
+        <source id="AustinMetroMk2_Mirror_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Mirror_L-mesh-positions-array" count="48">0.4923375 -0.3717387 0.6721755 0.5845621 -0.3717387 0.6721755 0.5845621 -0.2752569 0.6721755 0.4923375 -0.2752569 0.6721755 0.4923375 -0.3717387 0.7466646 0.5845621 -0.3717387 0.7466646 0.5845621 -0.2752569 0.7466646 0.4923375 -0.2752569 0.7466646 0.4689266 -0.3376863 0.6693378 0.5398686 -0.3376863 0.6693378 0.5398686 -0.2922831 0.6693378 0.4689266 -0.2922831 0.6693378 0.4689266 -0.3376863 0.7083559 0.5398686 -0.3376863 0.7083559 0.5398686 -0.2922831 0.7083559 0.4689266 -0.2922831 0.7083559</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Mirror_L-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Mirror_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Mirror_L-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Mirror_L-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Mirror_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Mirror_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Bumper-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Mirror_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Mirror_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Glazing_Quarter_L-mesh" name="AustinMetroMk2_Glazing_Quarter_L">
+      <mesh>
+        <source id="AustinMetroMk2_Glazing_Quarter_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Glazing_Quarter_L-mesh-positions-array" count="48">0.5189895 0.2412045 0.6684333 0.4851128 0.2412045 0.9146021 0.4825513 0.6555087 0.9096361 0.4862729 0.681048 0.8810727 0.5154662 0.681048 0.6684333 0.5168848 0.2412045 0.6681177 0.4830081 0.2412045 0.9142864 0.4804466 0.6555087 0.9093205 0.4841682 0.681048 0.880757 0.5133614 0.681048 0.6681177 0.4862729 0.681048 0.8810727 0.4980362 0.8672935 0.6684333 0.5154662 0.681048 0.6684333 0.4841682 0.681048 0.880757 0.4959315 0.8672935 0.6681177 0.5133614 0.681048 0.6681177</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Quarter_L-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Glazing_Quarter_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Glazing_Quarter_L-mesh-normals-array" count="72">0.9906771 0.007757306 0.1360102 -0.9906336 -0.007758617 -0.1363269 0 -1 0 -0.1483411 0.01093578 0.9888758 -0.09840905 0.7481861 0.6561503 0 1 0 0.1483184 0.001188099 -0.9889389 0.9864759 0.0923202 0.1354334 -0.986476 -0.09232008 -0.1354331 -0.09788447 0.7513157 0.6526435 0.1483062 0.01387929 -0.9888441 0 -1 0 0.9906336 0.007758557 0.1363268 0.9906731 0.007935702 0.1360285 -0.9906771 -0.007755815 -0.1360099 -0.9906731 -0.007935881 -0.1360284 0 -1 0 -0.1483117 0.01093584 0.9888802 -0.09841042 0.7481861 0.6561501 0 1 0 0.1483225 0.001188099 -0.9889383 -0.0978831 0.7513157 0.6526436 0.1483042 0.01387917 -0.9888444 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Quarter_L-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Glazing_Quarter_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Glazing_Quarter_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Glass-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Glazing_Quarter_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Glazing_Quarter_L-mesh-normals" offset="1"/>
+          <p>4 0 3 0 2 0 5 1 6 1 7 1 0 2 6 2 5 2 2 3 6 3 1 3 3 4 7 4 2 4 4 5 8 5 3 5 4 6 5 6 9 6 10 7 12 7 11 7 15 8 13 8 14 8 11 9 13 9 10 9 11 10 15 10 14 10 12 11 13 11 15 11 1 12 0 12 2 12 0 13 4 13 2 13 8 14 9 14 7 14 9 15 5 15 7 15 0 16 1 16 6 16 2 17 7 17 6 17 3 18 8 18 7 18 4 19 9 19 8 19 4 20 0 20 5 20 11 21 14 21 13 21 11 22 12 22 15 22 12 23 10 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Glazing_Door_L-mesh" name="AustinMetroMk2_Glazing_Door_L">
+      <mesh>
+        <source id="AustinMetroMk2_Glazing_Door_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Glazing_Door_L-mesh-positions-array" count="48">0.5227372 -0.3717387 0.6684333 0.4915589 -0.2071521 0.8933328 0.5225827 -0.2071521 0.6684333 0.5206324 -0.3717387 0.6681177 0.4894541 -0.2071521 0.8930171 0.520478 -0.2071521 0.6681177 0.4915589 -0.2071521 0.8933328 0.4879932 -0.1889908 0.9181492 0.4853262 0.2014766 0.9153115 0.5193079 0.2014766 0.6684333 0.5225827 -0.2071521 0.6684333 0.4894541 -0.2071521 0.8930171 0.4858885 -0.1889908 0.9178336 0.4832215 0.2014766 0.9149959 0.5172031 0.2014766 0.6681177 0.520478 -0.2071521 0.6681177</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Door_L-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Glazing_Door_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Glazing_Door_L-mesh-normals-array" count="72">0.9906188 9.29522e-4 0.1366513 -0.9906188 -9.29163e-4 -0.1366515 -0.08705049 -0.8096356 0.5804415 0 1 0 0.1483226 1.39121e-4 -0.988939 0.9906296 0.007757127 0.1363554 -0.9906296 -0.007757127 -0.1363552 -0.0870279 -0.8098422 0.5801566 -0.1483178 0.006173908 0.9889205 0 1 0 0.1483184 0.001188635 -0.9889389 0 -1 0 -0.08707034 -0.8096354 0.5804389 0 1 0 0.1483185 1.39171e-4 -0.9889397 0.9905893 0.00776118 0.1366472 0.9905897 0.007938802 0.1366344 -0.9905897 -0.007938981 -0.1366345 -0.9905893 -0.007760524 -0.1366474 -0.08701205 -0.8098416 0.5801599 -0.1483178 0.006173908 0.9889205 0 1 0 0.1483225 0.001188695 -0.9889384 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Door_L-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Glazing_Door_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Glazing_Door_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Glass-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Glazing_Door_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Glazing_Door_L-mesh-normals" offset="1"/>
+          <p>0 0 2 0 1 0 5 1 3 1 4 1 0 2 4 2 3 2 2 3 4 3 1 3 2 4 3 4 5 4 9 5 8 5 7 5 12 6 13 6 14 6 6 7 12 7 11 7 8 8 12 8 7 8 9 9 13 9 8 9 9 10 15 10 14 10 10 11 11 11 15 11 0 12 1 12 4 12 2 13 5 13 4 13 2 14 0 14 3 14 7 15 6 15 10 15 10 16 9 16 7 16 14 17 15 17 12 17 15 18 11 18 12 18 6 19 7 19 12 19 8 20 13 20 12 20 9 21 14 21 13 21 9 22 10 22 15 22 10 23 6 23 11 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Glazing_Hatch-mesh" name="AustinMetroMk2_Glazing_Hatch">
+      <mesh>
+        <source id="AustinMetroMk2_Glazing_Hatch-mesh-positions">
+          <float_array id="AustinMetroMk2_Glazing_Hatch-mesh-positions-array" count="48">-0.4490997 0.8862282 0.7186655 0 0.8862282 0.7211529 0 0.7141392 0.9323473 -0.4379559 0.7141392 0.9233927 -0.4490997 0.8851681 0.7170993 0 0.8851681 0.7195867 0 0.7129863 0.9307811 -0.4379559 0.7129863 0.9218264 0 0.8863231 0.7210322 0.4490997 0.8863231 0.7185447 0.4379559 0.7142424 0.9232719 0 0.7142424 0.9322265 0 0.8852441 0.7194901 0.4490997 0.8852441 0.7170026 0.4379559 0.713069 0.9217298 0 0.713069 0.9306844</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Hatch-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Glazing_Hatch-mesh-normals">
+          <float_array id="AustinMetroMk2_Glazing_Hatch-mesh-normals-array" count="72">-0.003564476 0.7653868 0.6435607 0.01291877 -0.7749951 -0.6318351 0.003104448 0.8281422 -0.5605095 1 0 0 -0.01211977 -0.8052893 0.5927581 -0.9990825 -0.03449225 0.02538907 0.003564357 0.7654021 0.6435425 -0.01291847 -0.775007 -0.6318207 -0.003175199 0.8193528 -0.5732809 0.9990717 -0.03529804 0.02469611 0.01238018 -0.7957527 0.6054953 -1 0 0 -0.01291459 0.775162 0.6316305 0.003565549 -0.7652159 -0.643764 0.003104448 0.8281422 -0.5605095 1 0 0 -0.01211977 -0.8052893 0.5927581 -0.9990637 -0.03582775 0.02424919 0.01291418 0.7751769 0.6316123 -0.003565609 -0.765228 -0.6437495 -0.003175199 0.8193632 -0.573266 0.9990892 -0.03395861 0.02583938 0.01238018 -0.7957526 0.6054953 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Hatch-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Glazing_Hatch-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Glazing_Hatch-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Glass-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Glazing_Hatch-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Glazing_Hatch-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 7 1 5 1 6 1 0 2 5 2 4 2 1 3 6 3 5 3 3 4 6 4 2 4 0 5 7 5 3 5 8 6 10 6 9 6 12 7 14 7 15 7 9 8 12 8 8 8 9 9 14 9 13 9 10 10 15 10 14 10 8 11 15 11 11 11 3 12 2 12 1 12 7 13 4 13 5 13 0 14 1 14 5 14 1 15 2 15 6 15 3 16 7 16 6 16 0 17 4 17 7 17 8 18 11 18 10 18 12 19 13 19 14 19 9 20 13 20 12 20 9 21 10 21 14 21 10 22 11 22 15 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Glazing_Windscreen-mesh" name="AustinMetroMk2_Glazing_Windscreen">
+      <mesh>
+        <source id="AustinMetroMk2_Glazing_Windscreen-mesh-positions">
+          <float_array id="AustinMetroMk2_Glazing_Windscreen-mesh-positions-array" count="48">-0.4786514 -0.4051945 0.6775592 0 -0.4051945 0.6785542 0 -0.2349325 0.9384857 -0.4459027 -0.2349325 0.929531 -0.4786514 -0.403895 0.6761841 0 -0.403895 0.6771791 0 -0.233633 0.9371106 -0.4459027 -0.233633 0.928156 0 -0.4052837 0.6784203 0.4786514 -0.4052837 0.6774253 0.4459027 -0.2350217 0.9293971 0 -0.2350217 0.9383517 0 -0.4039664 0.677072 0.4786514 -0.4039664 0.676077 0.4459027 -0.2337043 0.9280489 0 -0.2337043 0.9370035</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Windscreen-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Glazing_Windscreen-mesh-normals">
+          <float_array id="AustinMetroMk2_Glazing_Windscreen-mesh-normals-array" count="72">-0.001164019 -0.8285018 0.5599852 0.001164019 0.8285018 -0.5599853 0.001427769 -0.7267896 -0.6868587 1 0 0 -0.01379197 0.7267321 0.6867825 -0.9939683 0.07970583 0.0753268 0.01100307 -0.8364664 0.5479077 -0.01100307 0.8364664 -0.5479077 -0.001452624 -0.7152562 -0.698861 0.9940108 0.07816219 0.07637566 0.01403367 0.7151632 0.6988167 -1 0 0 -0.01100307 -0.8364664 0.5479077 0.01100301 0.8364664 -0.5479077 0.001427769 -0.7267896 -0.6868587 1 0 0 -0.01379221 0.7267172 0.6867982 -0.9939682 0.07970601 0.07532685 0.001163959 -0.8285017 0.5599854 -0.001164019 0.8285018 -0.5599853 -0.001452684 -0.7152716 -0.6988452 0.9940106 0.07816725 0.07637214 0.01403367 0.7151632 0.6988167 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Glazing_Windscreen-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Glazing_Windscreen-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Glazing_Windscreen-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Glass-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Glazing_Windscreen-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Glazing_Windscreen-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 7 1 5 1 4 1 0 2 5 2 1 2 1 3 6 3 2 3 6 4 3 4 2 4 7 5 0 5 3 5 8 6 10 6 11 6 14 7 12 7 15 7 12 8 9 8 8 8 9 9 14 9 10 9 10 10 15 10 11 10 15 11 8 11 11 11 1 12 2 12 3 12 7 13 6 13 5 13 0 14 4 14 5 14 1 15 5 15 6 15 6 16 7 16 3 16 7 17 4 17 0 17 8 18 9 18 10 18 14 19 13 19 12 19 12 20 13 20 9 20 9 21 13 21 14 21 10 22 14 22 15 22 15 23 12 23 8 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Cabin_001-mesh" name="AustinMetroMk2_Cabin.001">
+      <mesh>
+        <source id="AustinMetroMk2_Cabin_001-mesh-positions">
+          <float_array id="AustinMetroMk2_Cabin_001-mesh-positions-array" count="60">-0.5163049 -0.4199796 0.6363497 0.5163049 -0.4199796 0.6363497 0.5163049 -0.4199796 0.6391875 0 -0.4199796 0.6391875 -0.5163049 -0.4199796 0.6391875 -0.5164188 -0.2071521 0.6352511 0.5164188 -0.2071521 0.6352511 0.4725232 -0.2071521 0.9534605 0 -0.2071521 0.9641017 -0.4725232 -0.2071521 0.9534605 -0.5099109 0.681048 0.6306662 0.5099109 0.681048 0.6306662 0.4665684 0.681048 0.9463663 0 0.681048 0.9570076 -0.4665684 0.681048 0.9463663 -0.4849045 0.94375 0.6292555 0.4849045 0.94375 0.6292555 0.4849045 0.94375 0.6320932 0 0.94375 0.6320932 -0.4849045 0.94375 0.6320932</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Cabin_001-mesh-positions-array" count="20" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Cabin_001-mesh-normals">
+          <float_array id="AustinMetroMk2_Cabin_001-mesh-normals-array" count="108">0 -0.005162 -0.9999867 0.9999998 -5.35196e-4 0 0 -0.8280009 0.560727 0 -0.8280008 0.560727 -0.9999999 -5.35196e-4 0 0 -0.005161941 -0.9999867 0.9905896 0.00773257 0.1366475 0.02251362 0.008135795 0.9997134 -0.02251362 0.008135795 0.9997134 -0.9905896 0.00773257 0.1366475 0 -0.005369722 -0.9999855 0.9863986 0.0931586 0.1354225 0.01433831 0.777544 0.6286652 -0.01433837 0.777544 0.6286652 -0.9863986 0.0931586 0.1354226 0 -1 0 0 1 0 0 -0.005162 -0.9999867 0.9906172 0.001997232 0.1366513 0.01233875 -0.8364533 0.5478992 -0.01233875 -0.8364533 0.5478992 -0.9906172 0.001997232 0.1366513 0 -0.005161941 -0.9999867 0.9906755 0.007960796 0.1360098 0.02280098 0.007984757 0.9997082 -0.02280098 0.007984757 0.9997082 -0.9906755 0.007960796 0.1360098 0 -0.005369722 -0.9999856 0.9955001 0.09476059 0 0 0.7672505 0.6413475 0 0.7672505 0.6413475 -0.9955001 0.09476059 0 0 -1 0 0 -1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Cabin_001-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Cabin_001-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Cabin_001-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Paint-material" count="36">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Cabin_001-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Cabin_001-mesh-normals" offset="1"/>
+          <p>5 0 1 0 0 0 6 1 2 1 1 1 7 2 3 2 2 2 3 3 9 3 4 3 4 4 5 4 0 4 10 5 6 5 5 5 6 6 12 6 7 6 12 7 8 7 7 7 8 8 14 8 9 8 14 9 5 9 9 9 15 10 11 10 10 10 11 11 17 11 12 11 12 12 18 12 13 12 18 13 14 13 13 13 19 14 10 14 14 14 1 15 2 15 3 15 18 16 17 16 16 16 5 17 6 17 1 17 6 18 7 18 2 18 7 19 8 19 3 19 3 20 8 20 9 20 4 21 9 21 5 21 10 22 11 22 6 22 6 23 11 23 12 23 12 24 13 24 8 24 8 25 13 25 14 25 14 26 10 26 5 26 15 27 16 27 11 27 11 28 16 28 17 28 12 29 17 29 18 29 18 30 19 30 14 30 19 31 15 31 10 31 3 32 4 32 0 32 0 33 1 33 3 33 16 34 15 34 18 34 15 35 19 35 18 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Plate_R-mesh" name="AustinMetroMk2_Plate_R">
+      <mesh>
+        <source id="AustinMetroMk2_Plate_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Plate_R-mesh-positions-array" count="24">-0.1596195 0.9565887 0.2234673 0.1596195 0.9565887 0.2234673 0.1596195 0.9656693 0.2234673 -0.1596195 0.9656693 0.2234673 -0.1596195 0.9565887 0.2944093 0.1596195 0.9565887 0.2944093 0.1596195 0.9656693 0.2944093 -0.1596195 0.9656693 0.2944093</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Plate_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Plate_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Plate_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Plate_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Plate_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Plate_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2RearPlate-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Plate_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Plate_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Plate_F-mesh" name="AustinMetroMk2_Plate_F">
+      <mesh>
+        <source id="AustinMetroMk2_Plate_F-mesh-positions">
+          <float_array id="AustinMetroMk2_Plate_F-mesh-positions-array" count="24">-0.1596195 -0.9656693 0.248297 0.1596195 -0.9656693 0.248297 0.1596195 -0.9573191 0.248297 -0.1596195 -0.9573191 0.248297 -0.1596195 -0.9656693 0.319239 0.1596195 -0.9656693 0.319239 0.1596195 -0.9573191 0.319239 -0.1596195 -0.9573191 0.319239</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Plate_F-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Plate_F-mesh-normals">
+          <float_array id="AustinMetroMk2_Plate_F-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Plate_F-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Plate_F-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Plate_F-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Plate-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Plate_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Plate_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Bumper_R-mesh" name="AustinMetroMk2_Bumper_R">
+      <mesh>
+        <source id="AustinMetroMk2_Bumper_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Bumper_R-mesh-positions-array" count="48">-0.5258254 0.9082617 0.3511629 0.5258254 0.9082617 0.3511629 0.5258254 0.9604504 0.3511629 -0.5258254 0.9604504 0.3511629 -0.5258254 0.9082617 0.4433875 0.5258254 0.9082617 0.4433875 0.5258254 0.9604504 0.4433875 -0.5258254 0.9604504 0.4433875 -0.517938 0.9082617 0.3068951 0.517938 0.9082617 0.3068951 0.517938 0.9604504 0.3068951 -0.517938 0.9604504 0.3068951 -0.517938 0.9082617 0.3585408 0.517938 0.9082617 0.3585408 0.517938 0.9604504 0.3585408 -0.517938 0.9604504 0.3585408</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Bumper_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Bumper_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Bumper_R-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Bumper_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Bumper_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Bumper_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Bumper-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Bumper_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Bumper_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Bumper_F-mesh" name="AustinMetroMk2_Bumper_F">
+      <mesh>
+        <source id="AustinMetroMk2_Bumper_F-mesh-positions">
+          <float_array id="AustinMetroMk2_Bumper_F-mesh-positions-array" count="48">-0.5285947 -0.9604504 0.3511629 0.5285947 -0.9604504 0.3511629 0.5285947 -0.9082617 0.3511629 -0.5285947 -0.9082617 0.3511629 -0.5285947 -0.9604504 0.4433875 0.5285947 -0.9604504 0.4433875 0.5285947 -0.9082617 0.4433875 -0.5285947 -0.9082617 0.4433875 -0.5206658 -0.9604504 0.3068951 0.5206658 -0.9604504 0.3068951 0.5206658 -0.9082617 0.3068951 -0.5206658 -0.9082617 0.3068951 -0.5206658 -0.9604504 0.3585408 0.5206658 -0.9604504 0.3585408 0.5206658 -0.9082617 0.3585408 -0.5206658 -0.9082617 0.3585408</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Bumper_F-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Bumper_F-mesh-normals">
+          <float_array id="AustinMetroMk2_Bumper_F-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Bumper_F-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Bumper_F-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Bumper_F-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Bumper-material" count="24">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Bumper_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Bumper_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Grille-mesh" name="AustinMetroMk2_Grille">
+      <mesh>
+        <source id="AustinMetroMk2_Grille-mesh-positions">
+          <float_array id="AustinMetroMk2_Grille-mesh-positions-array" count="24">-0.3138511 -0.9583628 0.4788585 0.3138511 -0.9583628 0.4788585 0.3138511 -0.9322685 0.4788585 -0.3138511 -0.9322685 0.4788585 -0.3138511 -0.9583628 0.5852715 0.3138511 -0.9583628 0.5852715 0.3138511 -0.9322685 0.5852715 -0.3138511 -0.9322685 0.5852715</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Grille-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Grille-mesh-normals">
+          <float_array id="AustinMetroMk2_Grille-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Grille-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Grille-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Grille-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Grille-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Grille-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Taillamp_R-mesh" name="AustinMetroMk2_Taillamp_R">
+      <mesh>
+        <source id="AustinMetroMk2_Taillamp_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Taillamp_R-mesh-positions-array" count="24">-0.4850591 0.9260058 0.4185578 -0.3218925 0.9260058 0.4185578 -0.3218925 0.9573191 0.4185578 -0.4850591 0.9573191 0.4185578 -0.4850591 0.9260058 0.5639889 -0.3218925 0.9260058 0.5639889 -0.3218925 0.9573191 0.5639889 -0.4850591 0.9573191 0.5639889</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Taillamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Taillamp_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Taillamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Taillamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Taillamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Taillamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Tail-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Taillamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Taillamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Taillamp_L-mesh" name="AustinMetroMk2_Taillamp_L">
+      <mesh>
+        <source id="AustinMetroMk2_Taillamp_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Taillamp_L-mesh-positions-array" count="24">0.3218925 0.9260058 0.4185578 0.4850591 0.9260058 0.4185578 0.4850591 0.9573191 0.4185578 0.3218925 0.9573191 0.4185578 0.3218925 0.9260058 0.5639889 0.4850591 0.9260058 0.5639889 0.4850591 0.9573191 0.5639889 0.3218925 0.9573191 0.5639889</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Taillamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Taillamp_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Taillamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Taillamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Taillamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Taillamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Tail-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Taillamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Taillamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Headlamp_R-mesh" name="AustinMetroMk2_Headlamp_R">
+      <mesh>
+        <source id="AustinMetroMk2_Headlamp_R-mesh-positions">
+          <float_array id="AustinMetroMk2_Headlamp_R-mesh-positions-array" count="24">-0.4980117 -0.9573191 0.4717643 -0.3171096 -0.9573191 0.4717643 -0.3171096 -0.9260058 0.4717643 -0.4980117 -0.9260058 0.4717643 -0.4980117 -0.9573191 0.59946 -0.3171096 -0.9573191 0.59946 -0.3171096 -0.9260058 0.59946 -0.4980117 -0.9260058 0.59946</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Headlamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Headlamp_R-mesh-normals">
+          <float_array id="AustinMetroMk2_Headlamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Headlamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Headlamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Headlamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Lamp-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Headlamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Headlamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Headlamp_L-mesh" name="AustinMetroMk2_Headlamp_L">
+      <mesh>
+        <source id="AustinMetroMk2_Headlamp_L-mesh-positions">
+          <float_array id="AustinMetroMk2_Headlamp_L-mesh-positions-array" count="24">0.3171096 -0.9573191 0.4717643 0.4980117 -0.9573191 0.4717643 0.4980117 -0.9260058 0.4717643 0.3171096 -0.9260058 0.4717643 0.3171096 -0.9573191 0.59946 0.4980117 -0.9573191 0.59946 0.4980117 -0.9260058 0.59946 0.3171096 -0.9260058 0.59946</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Headlamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Headlamp_L-mesh-normals">
+          <float_array id="AustinMetroMk2_Headlamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Headlamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Headlamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Headlamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Lamp-material" count="12">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Headlamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Headlamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Wheel_RR-mesh" name="AustinMetroMk2_Wheel_RR">
+      <mesh>
+        <source id="AustinMetroMk2_Wheel_RR-mesh-positions">
+          <float_array id="AustinMetroMk2_Wheel_RR-mesh-positions-array" count="192">-0.5164577 0.7942723 0.1809021 -0.5164577 0.7832559 0.2501303 -0.5164577 0.7518839 0.3088192 -0.5164577 0.7049325 0.3480339 -0.5164577 0.6495496 0.3618042 -0.5164577 0.5941666 0.3480339 -0.5164577 0.5472151 0.3088192 -0.5164577 0.5158432 0.2501303 -0.5164577 0.5048269 0.1809021 -0.5164577 0.5158432 0.1116738 -0.5164577 0.5472151 0.05298495 -0.5164577 0.5941666 0.01377034 -0.5164577 0.6495496 0 -0.5164577 0.7049325 0.01377034 -0.5164577 0.7518839 0.05298495 -0.5164577 0.7832559 0.1116738 -0.4064977 0.7942723 0.1809021 -0.4064977 0.7832559 0.2501303 -0.4064977 0.7518839 0.3088192 -0.4064977 0.7049325 0.3480339 -0.4064977 0.6495496 0.3618042 -0.4064977 0.5941666 0.3480339 -0.4064977 0.5472151 0.3088192 -0.4064977 0.5158432 0.2501303 -0.4064977 0.5048269 0.1809021 -0.4064977 0.5158432 0.1116738 -0.4064977 0.5472151 0.05298495 -0.4064977 0.5941666 0.01377034 -0.4064977 0.6495496 0 -0.4064977 0.7049325 0.01377034 -0.4064977 0.7518839 0.05298495 -0.4064977 0.7832559 0.1116738 -0.5164577 0.729147 0.1809021 -0.5164577 0.723088 0.2189776 -0.5164577 0.7058335 0.2512565 -0.5164577 0.6800102 0.2728245 -0.5164577 0.6495496 0.2803983 -0.5164577 0.6190889 0.2728245 -0.5164577 0.5932656 0.2512565 -0.5164577 0.576011 0.2189776 -0.5164577 0.5699521 0.1809021 -0.5164577 0.576011 0.1428266 -0.5164577 0.5932656 0.1105477 -0.5164577 0.6190889 0.0889796 -0.5164577 0.6495496 0.08140593 -0.5164577 0.6800102 0.0889796 -0.5164577 0.7058335 0.1105477 -0.5164577 0.723088 0.1428266 -0.5221331 0.729147 0.1809021 -0.5221331 0.723088 0.2189776 -0.5221331 0.7058335 0.2512565 -0.5221331 0.6800102 0.2728245 -0.5221331 0.6495496 0.2803983 -0.5221331 0.6190889 0.2728245 -0.5221331 0.5932656 0.2512565 -0.5221331 0.576011 0.2189776 -0.5221331 0.5699521 0.1809021 -0.5221331 0.576011 0.1428266 -0.5221331 0.5932656 0.1105477 -0.5221331 0.6190889 0.0889796 -0.5221331 0.6495496 0.08140593 -0.5221331 0.6800102 0.0889796 -0.5221331 0.7058335 0.1105477 -0.5221331 0.723088 0.1428266</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_RR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Wheel_RR-mesh-normals">
+          <float_array id="AustinMetroMk2_Wheel_RR-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.9875742 0.1571534 -1 0 0 0 0.8819082 0.4714211 0 0.8819086 0.4714205 -1 0 0 0 0.6410374 0.7675096 0 0.6410374 0.7675097 -1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 -1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 -1 0 0 0 -0.6410369 0.76751 0 -0.6410374 0.7675097 -1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 -1 0 0 0 -0.9875743 0.157153 0 -0.9875744 0.1571519 -1 0 0 0 -0.9875743 -0.157153 0 -0.9875744 -0.157152 -1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 -1 0 0 0 -0.641037 -0.76751 0 -0.6410374 -0.7675097 -1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 -1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 -1 0 0 0 0.6410375 -0.7675096 0 0.6410374 -0.7675097 -1 0 0 0 0.8819082 -0.4714213 0 0.8819086 -0.4714203 -1 0 0 0 0.9875742 -0.1571538 0 0.9875742 -0.1571535 -1 0 0 1 0 0 -1 0 0 0 0.9875742 0.1571538 0 0.9875742 0.1571534 -1 0 0 0 0.8819082 0.4714211 0 0.8819086 0.4714205 -1 0 0 0 0.6410374 0.7675096 0 0.6410374 0.7675097 -1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 -1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 -1 0 0 0 -0.6410369 0.76751 0 -0.6410374 0.7675097 -1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 -1 0 0 0 -0.9875743 0.157153 0 -0.9875744 0.1571519 -1 0 0 0 -0.9875743 -0.157153 0 -0.9875744 -0.157152 -1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 -1 0 0 0 -0.641037 -0.76751 0 -0.6410374 -0.7675097 -1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 -1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 -1 0 0 0 0.6410375 -0.7675096 0 0.6410374 -0.7675097 -1 0 0 0 0.8819082 -0.4714213 0 0.8819086 -0.4714203 -1 0 0 0 0.9875742 -0.1571538 0 0.9875742 -0.1571535 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_RR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Wheel_RR-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Wheel_RR-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Tyre-material" count="78">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_RR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="AustinMetroMk2Hub-material" count="46">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_RR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Wheel_RL-mesh" name="AustinMetroMk2_Wheel_RL">
+      <mesh>
+        <source id="AustinMetroMk2_Wheel_RL-mesh-positions">
+          <float_array id="AustinMetroMk2_Wheel_RL-mesh-positions-array" count="192">0.5164577 0.7942723 0.1809021 0.5164577 0.7832559 0.2501303 0.5164577 0.7518839 0.3088192 0.5164577 0.7049325 0.3480339 0.5164577 0.6495496 0.3618042 0.5164577 0.5941666 0.3480339 0.5164577 0.5472151 0.3088192 0.5164577 0.5158432 0.2501303 0.5164577 0.5048269 0.1809021 0.5164577 0.5158432 0.1116738 0.5164577 0.5472151 0.05298495 0.5164577 0.5941666 0.01377034 0.5164577 0.6495496 0 0.5164577 0.7049325 0.01377034 0.5164577 0.7518839 0.05298495 0.5164577 0.7832559 0.1116738 0.4064977 0.7942723 0.1809021 0.4064977 0.7832559 0.2501303 0.4064977 0.7518839 0.3088192 0.4064977 0.7049325 0.3480339 0.4064977 0.6495496 0.3618042 0.4064977 0.5941666 0.3480339 0.4064977 0.5472151 0.3088192 0.4064977 0.5158432 0.2501303 0.4064977 0.5048269 0.1809021 0.4064977 0.5158432 0.1116738 0.4064977 0.5472151 0.05298495 0.4064977 0.5941666 0.01377034 0.4064977 0.6495496 0 0.4064977 0.7049325 0.01377034 0.4064977 0.7518839 0.05298495 0.4064977 0.7832559 0.1116738 0.5164577 0.729147 0.1809021 0.5164577 0.723088 0.2189776 0.5164577 0.7058335 0.2512565 0.5164577 0.6800102 0.2728245 0.5164577 0.6495496 0.2803983 0.5164577 0.6190889 0.2728245 0.5164577 0.5932656 0.2512565 0.5164577 0.576011 0.2189776 0.5164577 0.5699521 0.1809021 0.5164577 0.576011 0.1428266 0.5164577 0.5932656 0.1105477 0.5164577 0.6190889 0.0889796 0.5164577 0.6495496 0.08140593 0.5164577 0.6800102 0.0889796 0.5164577 0.7058335 0.1105477 0.5164577 0.723088 0.1428266 0.5221331 0.729147 0.1809021 0.5221331 0.723088 0.2189776 0.5221331 0.7058335 0.2512565 0.5221331 0.6800102 0.2728245 0.5221331 0.6495496 0.2803983 0.5221331 0.6190889 0.2728245 0.5221331 0.5932656 0.2512565 0.5221331 0.576011 0.2189776 0.5221331 0.5699521 0.1809021 0.5221331 0.576011 0.1428266 0.5221331 0.5932656 0.1105477 0.5221331 0.6190889 0.0889796 0.5221331 0.6495496 0.08140593 0.5221331 0.6800102 0.0889796 0.5221331 0.7058335 0.1105477 0.5221331 0.723088 0.1428266</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_RL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Wheel_RL-mesh-normals">
+          <float_array id="AustinMetroMk2_Wheel_RL-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.9875742 0.1571534 1 0 0 0 0.8819082 0.4714211 0 0.8819086 0.4714205 1 0 0 0 0.6410374 0.7675096 0 0.6410374 0.7675097 1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 1 0 0 0 -0.6410369 0.76751 0 -0.6410374 0.7675097 1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 1 0 0 0 -0.9875743 0.157153 0 -0.9875744 0.1571519 1 0 0 0 -0.9875743 -0.157153 0 -0.9875744 -0.157152 1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 1 0 0 0 -0.641037 -0.76751 0 -0.6410374 -0.7675097 1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 1 0 0 0 0.6410375 -0.7675096 0 0.6410374 -0.7675097 1 0 0 0 0.8819082 -0.4714213 0 0.8819086 -0.4714203 1 0 0 0 0.9875742 -0.1571538 0 0.9875742 -0.1571535 1 0 0 -1 0 0 1 0 0 0 0.9875742 0.1571538 0 0.9875742 0.1571534 1 0 0 0 0.8819082 0.4714211 0 0.8819086 0.4714205 1 0 0 0 0.6410374 0.7675096 0 0.6410374 0.7675097 1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 1 0 0 0 -0.6410369 0.76751 0 -0.6410374 0.7675097 1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 1 0 0 0 -0.9875743 0.157153 0 -0.9875744 0.1571519 1 0 0 0 -0.9875743 -0.157153 0 -0.9875744 -0.157152 1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 1 0 0 0 -0.641037 -0.76751 0 -0.6410374 -0.7675097 1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 1 0 0 0 0.6410375 -0.7675096 0 0.6410374 -0.7675097 1 0 0 0 0.8819082 -0.4714213 0 0.8819086 -0.4714203 1 0 0 0 0.9875742 -0.1571538 0 0.9875742 -0.1571535 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_RL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Wheel_RL-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Wheel_RL-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Tyre-material" count="78">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_RL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="AustinMetroMk2Hub-material" count="46">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_RL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Wheel_FR-mesh" name="AustinMetroMk2_Wheel_FR">
+      <mesh>
+        <source id="AustinMetroMk2_Wheel_FR-mesh-positions">
+          <float_array id="AustinMetroMk2_Wheel_FR-mesh-positions-array" count="192">-0.5164577 -0.4832603 0.1809021 -0.5164577 -0.4942767 0.2501303 -0.5164577 -0.5256486 0.3088192 -0.5164577 -0.5726001 0.3480339 -0.5164577 -0.627983 0.3618042 -0.5164577 -0.683366 0.3480339 -0.5164577 -0.7303174 0.3088192 -0.5164577 -0.7616894 0.2501303 -0.5164577 -0.7727057 0.1809021 -0.5164577 -0.7616894 0.1116738 -0.5164577 -0.7303174 0.05298495 -0.5164577 -0.683366 0.01377034 -0.5164577 -0.627983 0 -0.5164577 -0.5726001 0.01377034 -0.5164577 -0.5256486 0.05298495 -0.5164577 -0.4942767 0.1116738 -0.4064977 -0.4832603 0.1809021 -0.4064977 -0.4942767 0.2501303 -0.4064977 -0.5256486 0.3088192 -0.4064977 -0.5726001 0.3480339 -0.4064977 -0.627983 0.3618042 -0.4064977 -0.683366 0.3480339 -0.4064977 -0.7303174 0.3088192 -0.4064977 -0.7616894 0.2501303 -0.4064977 -0.7727057 0.1809021 -0.4064977 -0.7616894 0.1116738 -0.4064977 -0.7303174 0.05298495 -0.4064977 -0.683366 0.01377034 -0.4064977 -0.627983 0 -0.4064977 -0.5726001 0.01377034 -0.4064977 -0.5256486 0.05298495 -0.4064977 -0.4942767 0.1116738 -0.5164577 -0.5483855 0.1809021 -0.5164577 -0.5544446 0.2189776 -0.5164577 -0.5716991 0.2512565 -0.5164577 -0.5975224 0.2728245 -0.5164577 -0.627983 0.2803983 -0.5164577 -0.6584437 0.2728245 -0.5164577 -0.6842669 0.2512565 -0.5164577 -0.7015215 0.2189776 -0.5164577 -0.7075805 0.1809021 -0.5164577 -0.7015215 0.1428266 -0.5164577 -0.6842669 0.1105477 -0.5164577 -0.6584437 0.0889796 -0.5164577 -0.627983 0.08140593 -0.5164577 -0.5975224 0.0889796 -0.5164577 -0.5716991 0.1105477 -0.5164577 -0.5544446 0.1428266 -0.5221331 -0.5483855 0.1809021 -0.5221331 -0.5544446 0.2189776 -0.5221331 -0.5716991 0.2512565 -0.5221331 -0.5975224 0.2728245 -0.5221331 -0.627983 0.2803983 -0.5221331 -0.6584437 0.2728245 -0.5221331 -0.6842669 0.2512565 -0.5221331 -0.7015215 0.2189776 -0.5221331 -0.7075805 0.1809021 -0.5221331 -0.7015215 0.1428266 -0.5221331 -0.6842669 0.1105477 -0.5221331 -0.6584437 0.0889796 -0.5221331 -0.627983 0.08140593 -0.5221331 -0.5975224 0.0889796 -0.5221331 -0.5716991 0.1105477 -0.5221331 -0.5544446 0.1428266</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_FR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Wheel_FR-mesh-normals">
+          <float_array id="AustinMetroMk2_Wheel_FR-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.987574 0.157155 -1 0 0 0 0.8819084 0.4714208 0 0.8819086 0.4714205 -1 0 0 0 0.6410369 0.76751 0 0.6410374 0.7675097 -1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 -1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 -1 0 0 0 -0.6410374 0.7675096 0 -0.6410381 0.7675089 -1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 -1 0 0 0 -0.9875742 0.1571538 0 -0.9875742 0.1571534 -1 0 0 0 -0.9875742 -0.1571538 0 -0.9875742 -0.1571535 -1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 -1 0 0 0 -0.6410375 -0.7675096 0 -0.6410381 -0.7675089 -1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 -1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 -1 0 0 0 0.641037 -0.76751 0 0.6410374 -0.7675097 -1 0 0 0 0.8819084 -0.471421 0 0.8819086 -0.4714203 -1 0 0 0 0.9875742 -0.1571538 0 0.9875739 -0.157155 -1 0 0 1 0 0 -1 0 0 0 0.9875742 0.1571538 0 0.987574 0.157155 -1 0 0 0 0.8819084 0.4714208 0 0.8819086 0.4714205 -1 0 0 0 0.6410369 0.76751 0 0.6410374 0.7675097 -1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 -1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 -1 0 0 0 -0.6410374 0.7675096 0 -0.6410381 0.7675089 -1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 -1 0 0 0 -0.9875742 0.1571538 0 -0.9875742 0.1571534 -1 0 0 0 -0.9875742 -0.1571538 0 -0.9875742 -0.1571535 -1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 -1 0 0 0 -0.6410375 -0.7675096 0 -0.6410381 -0.7675089 -1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 -1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 -1 0 0 0 0.641037 -0.76751 0 0.6410374 -0.7675097 -1 0 0 0 0.8819084 -0.471421 0 0.8819086 -0.4714203 -1 0 0 0 0.9875742 -0.1571538 0 0.9875739 -0.157155 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_FR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Wheel_FR-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Wheel_FR-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Tyre-material" count="78">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_FR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="AustinMetroMk2Hub-material" count="46">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_FR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Wheel_FL-mesh" name="AustinMetroMk2_Wheel_FL">
+      <mesh>
+        <source id="AustinMetroMk2_Wheel_FL-mesh-positions">
+          <float_array id="AustinMetroMk2_Wheel_FL-mesh-positions-array" count="192">0.5164577 -0.4832603 0.1809021 0.5164577 -0.4942767 0.2501303 0.5164577 -0.5256486 0.3088192 0.5164577 -0.5726001 0.3480339 0.5164577 -0.627983 0.3618042 0.5164577 -0.683366 0.3480339 0.5164577 -0.7303174 0.3088192 0.5164577 -0.7616894 0.2501303 0.5164577 -0.7727057 0.1809021 0.5164577 -0.7616894 0.1116738 0.5164577 -0.7303174 0.05298495 0.5164577 -0.683366 0.01377034 0.5164577 -0.627983 0 0.5164577 -0.5726001 0.01377034 0.5164577 -0.5256486 0.05298495 0.5164577 -0.4942767 0.1116738 0.4064977 -0.4832603 0.1809021 0.4064977 -0.4942767 0.2501303 0.4064977 -0.5256486 0.3088192 0.4064977 -0.5726001 0.3480339 0.4064977 -0.627983 0.3618042 0.4064977 -0.683366 0.3480339 0.4064977 -0.7303174 0.3088192 0.4064977 -0.7616894 0.2501303 0.4064977 -0.7727057 0.1809021 0.4064977 -0.7616894 0.1116738 0.4064977 -0.7303174 0.05298495 0.4064977 -0.683366 0.01377034 0.4064977 -0.627983 0 0.4064977 -0.5726001 0.01377034 0.4064977 -0.5256486 0.05298495 0.4064977 -0.4942767 0.1116738 0.5164577 -0.5483855 0.1809021 0.5164577 -0.5544446 0.2189776 0.5164577 -0.5716991 0.2512565 0.5164577 -0.5975224 0.2728245 0.5164577 -0.627983 0.2803983 0.5164577 -0.6584437 0.2728245 0.5164577 -0.6842669 0.2512565 0.5164577 -0.7015215 0.2189776 0.5164577 -0.7075805 0.1809021 0.5164577 -0.7015215 0.1428266 0.5164577 -0.6842669 0.1105477 0.5164577 -0.6584437 0.0889796 0.5164577 -0.627983 0.08140593 0.5164577 -0.5975224 0.0889796 0.5164577 -0.5716991 0.1105477 0.5164577 -0.5544446 0.1428266 0.5221331 -0.5483855 0.1809021 0.5221331 -0.5544446 0.2189776 0.5221331 -0.5716991 0.2512565 0.5221331 -0.5975224 0.2728245 0.5221331 -0.627983 0.2803983 0.5221331 -0.6584437 0.2728245 0.5221331 -0.6842669 0.2512565 0.5221331 -0.7015215 0.2189776 0.5221331 -0.7075805 0.1809021 0.5221331 -0.7015215 0.1428266 0.5221331 -0.6842669 0.1105477 0.5221331 -0.6584437 0.0889796 0.5221331 -0.627983 0.08140593 0.5221331 -0.5975224 0.0889796 0.5221331 -0.5716991 0.1105477 0.5221331 -0.5544446 0.1428266</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_FL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Wheel_FL-mesh-normals">
+          <float_array id="AustinMetroMk2_Wheel_FL-mesh-normals-array" count="372">0 0.9875742 0.1571538 0 0.987574 0.157155 1 0 0 0 0.8819084 0.4714208 0 0.8819086 0.4714205 1 0 0 0 0.6410369 0.76751 0 0.6410374 0.7675097 1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 1 0 0 0 -0.6410374 0.7675096 0 -0.6410381 0.7675089 1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 1 0 0 0 -0.9875742 0.1571538 0 -0.9875742 0.1571534 1 0 0 0 -0.9875742 -0.1571538 0 -0.9875742 -0.1571535 1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 1 0 0 0 -0.6410375 -0.7675096 0 -0.6410381 -0.7675089 1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 1 0 0 0 0.641037 -0.76751 0 0.6410374 -0.7675097 1 0 0 0 0.8819084 -0.471421 0 0.8819086 -0.4714203 1 0 0 0 0.9875742 -0.1571538 0 0.9875739 -0.157155 1 0 0 -1 0 0 1 0 0 0 0.9875742 0.1571538 0 0.987574 0.157155 1 0 0 0 0.8819084 0.4714208 0 0.8819086 0.4714205 1 0 0 0 0.6410369 0.76751 0 0.6410374 0.7675097 1 0 0 0 0.2412919 0.9704526 0 0.2412919 0.9704526 1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 1 0 0 0 -0.6410374 0.7675096 0 -0.6410381 0.7675089 1 0 0 0 -0.8819082 0.4714211 0 -0.8819079 0.4714218 1 0 0 0 -0.9875742 0.1571538 0 -0.9875742 0.1571534 1 0 0 0 -0.9875742 -0.1571538 0 -0.9875742 -0.1571535 1 0 0 0 -0.8819082 -0.4714213 0 -0.881908 -0.4714216 1 0 0 0 -0.6410375 -0.7675096 0 -0.6410381 -0.7675089 1 0 0 0 -0.2412921 -0.9704526 0 -0.2412917 -0.9704526 1 0 0 0 0.2412921 -0.9704526 0 0.2412917 -0.9704526 1 0 0 0 0.641037 -0.76751 0 0.6410374 -0.7675097 1 0 0 0 0.8819084 -0.471421 0 0.8819086 -0.4714203 1 0 0 0 0.9875742 -0.1571538 0 0.9875739 -0.157155 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Wheel_FL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Wheel_FL-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Wheel_FL-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Tyre-material" count="78">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_FL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="AustinMetroMk2Hub-material" count="46">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Wheel_FL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="AustinMetroMk2_Hull-mesh" name="AustinMetroMk2_Hull">
+      <mesh>
+        <source id="AustinMetroMk2_Hull-mesh-positions">
+          <float_array id="AustinMetroMk2_Hull-mesh-positions-array" count="747">0 -0.9541879 0.1667137 0.2764707 -0.9541879 0.1667137 0.5026741 -0.9541879 0.1809021 0.5182207 -0.9541879 0.2634786 0.500083 -0.9541879 0.6065541 0 -0.9541879 0.6065541 -0.500083 -0.9541879 0.6065541 -0.5182207 -0.9541879 0.2634786 -0.5026741 -0.9541879 0.1809021 -0.2764707 -0.9541879 0.1667137 0 -0.9333122 0.1667137 0.2769737 -0.9333122 0.1667137 0.5035885 -0.9333122 0.1809021 0.5191634 -0.9333122 0.263518 0.5009927 -0.9333122 0.6067332 0 -0.9333122 0.6067332 -0.5009927 -0.9333122 0.6067332 -0.5191634 -0.9333122 0.263518 -0.5035885 -0.9333122 0.1809021 -0.2769737 -0.9333122 0.1667137 0 -0.8811234 0.1667137 0.281322 -0.8811234 0.1667137 0.5114946 -0.8811234 0.1809021 0.5273141 -0.8811234 0.2639268 0.508858 -0.8811234 0.6085912 0 -0.8811234 0.6085912 -0.508858 -0.8811234 0.6085912 -0.5273141 -0.8811234 0.2639268 -0.5114946 -0.8811234 0.1809021 -0.281322 -0.8811234 0.1667137 0 -0.8628574 0.1667137 0.2833347 -0.8628574 0.1667137 0.5151541 -0.8628574 0.1809021 0.5310867 -0.8628574 0.26416 0.5124986 -0.8628574 0.6096515 0 -0.8628574 0.6096515 -0.5124986 -0.8628574 0.6096515 -0.5310867 -0.8628574 0.26416 -0.5151541 -0.8628574 0.1809021 -0.2833347 -0.8628574 0.1667137 0.5255651 -0.627983 0.6304928 0 -0.627983 0.6304928 -0.5255651 -0.627983 0.6304928 0.5471438 -0.5051106 0.3114032 0.5279937 -0.5051106 0.6397046 0 -0.5051106 0.6397046 -0.5279937 -0.5051106 0.6397046 -0.5471438 -0.5051106 0.3114032 0 -0.4199796 0.1836359 0.2924987 -0.4199796 0.1836359 0.5318157 -0.4199796 0.1978243 0.5482637 -0.4199796 0.2844815 0.5290744 -0.4199796 0.6420251 0 -0.4199796 0.6420251 -0.5290744 -0.4199796 0.6420251 -0.5482637 -0.4199796 0.2844815 -0.5318157 -0.4199796 0.1978243 -0.2924987 -0.4199796 0.1836359 0 -0.3896162 0.1667137 0.2925609 -0.3896162 0.1667137 0.531929 -0.3896162 0.1809021 0.5483804 -0.3896162 0.2712477 0.5291871 -0.3896162 0.6418684 0 -0.3896162 0.6418684 -0.5291871 -0.3896162 0.6418684 -0.5483804 -0.3896162 0.2712477 -0.531929 -0.3896162 0.1809021 -0.2925609 -0.3896162 0.1667137 0 -0.3135659 0.1667137 0.2925616 -0.3135659 0.1667137 0.5319302 -0.3135659 0.1809021 0.5483817 -0.3135659 0.2711614 0.5291883 -0.3135659 0.6414758 0 -0.3135659 0.6414758 -0.5291883 -0.3135659 0.6414758 -0.5483817 -0.3135659 0.2711614 -0.5319302 -0.3135659 0.1809021 -0.2925616 -0.3135659 0.1667137 0 -0.2071521 0.1667137 0.2925616 -0.2071521 0.1667137 0.5319302 -0.2071521 0.1809021 0.5483817 -0.2071521 0.2710405 0.5291883 -0.2071521 0.6409265 0 -0.2071521 0.6409265 -0.5291883 -0.2071521 0.6409265 -0.5483817 -0.2071521 0.2710405 -0.5319302 -0.2071521 0.1809021 -0.2925616 -0.2071521 0.1667137 0 0.2369479 0.1667137 0.2925616 0.2369479 0.1667137 0.5319302 0.2369479 0.1809021 0.5483817 0.2369479 0.2705361 0.5291883 0.2369479 0.638634 0 0.2369479 0.638634 -0.5291883 0.2369479 0.638634 -0.5483817 0.2369479 0.2705361 -0.5319302 0.2369479 0.1809021 -0.2925616 0.2369479 0.1667137 0 0.4111827 0.1667137 0.2925616 0.4111827 0.1667137 0.5319302 0.4111827 0.1809021 0.5483817 0.4111827 0.2703383 0.5291883 0.4111827 0.6377346 0 0.4111827 0.6377346 -0.5291883 0.4111827 0.6377346 -0.5483817 0.4111827 0.2703383 -0.5319302 0.4111827 0.1809021 -0.2925616 0.4111827 0.1667137 0.5236387 0.6495496 0.6365041 0 0.6495496 0.6365041 -0.5236387 0.6495496 0.6365041 0.5226805 0.681048 0.6363416 0 0.681048 0.6363416 -0.5226805 0.681048 0.6363416 0 0.8654668 0.1774237 0.2815818 0.8654668 0.1774237 0.511967 0.8654668 0.1916121 0.527801 0.8654668 0.278172 0.509328 0.8654668 0.6353704 0 0.8654668 0.6353704 -0.509328 0.8654668 0.6353704 -0.527801 0.8654668 0.278172 -0.511967 0.8654668 0.1916121 -0.2815818 0.8654668 0.1774237 0 0.8826891 0.1667137 0.2796912 0.8826891 0.1667137 0.5085294 0.8826891 0.1809021 0.5242571 0.8826891 0.2697969 0.5059081 0.8826891 0.6352737 0 0.8826891 0.6352737 -0.5059081 0.8826891 0.6352737 -0.5242571 0.8826891 0.2697969 -0.5085294 0.8826891 0.1809021 -0.2796912 0.8826891 0.1667137 0 0.901999 0.1667137 0.2777503 0.901999 0.1667137 0.5050006 0.901999 0.1809021 0.5206192 0.901999 0.269773 0.5023975 0.901999 0.6351653 0 0.901999 0.6351653 -0.5023975 0.901999 0.6351653 -0.5206192 0.901999 0.269773 -0.5050006 0.901999 0.1809021 -0.2777503 0.901999 0.1667137 0 0.94375 0.1667137 0.275139 0.94375 0.1667137 0.5002527 0.94375 0.1809021 0.5157244 0.94375 0.2697215 0.4976741 0.94375 0.6349309 0 0.94375 0.6349309 -0.4976741 0.94375 0.6349309 -0.5157244 0.94375 0.2697215 -0.5002527 0.94375 0.1809021 -0.275139 0.94375 0.1667137 0 0.9541879 0.1667137 0.2750079 0.9541879 0.1667137 0.5000144 0.9541879 0.1809021 0.5154788 0.9541879 0.2666 0.497437 0.9541879 0.6207425 0 0.9541879 0.6207425 -0.497437 0.9541879 0.6207425 -0.5154788 0.9541879 0.2666 -0.5000144 0.9541879 0.1809021 -0.2750079 0.9541879 0.1667137 0 -0.7870375 0.1903184 0.2857383 -0.7870375 0.1903184 0.5196092 -0.7854948 0.2049659 0.5254921 -0.7827399 0.2311233 0.5257915 -0.7825759 0.2326804 0.5370962 -0.7605568 0.2907539 0.5351638 -0.7665872 0.2809303 0.5365355 -0.7411528 0.3223634 0.5385119 -0.6694061 0.3741418 0.5410886 -0.627983 0.3809585 0.5369589 -0.7080062 0.3541561 -0.5410886 -0.627983 0.3809585 -0.5390167 -0.6694061 0.3741418 -0.5370962 -0.7605568 0.2907539 -0.5367602 -0.7411528 0.3223634 -0.5373809 -0.7080062 0.3541561 -0.5299993 -0.7737302 0.2593745 -0.5348746 -0.7665872 0.2809303 -0.5196092 -0.7854948 0.2049659 -0.5249074 -0.7825759 0.2326804 -0.2857383 -0.7870375 0.1903184 0.546792 -0.507403 0.310292 0.5461294 -0.5051106 0.3065576 0.5470787 -0.5082862 0.3117308 0.5423061 -0.58656 0.3741418 0.5463641 -0.5148132 0.3223634 0.5440302 -0.5479599 0.3541561 -0.5420953 -0.58656 0.3741418 -0.5470787 -0.5082862 0.3117308 -0.5463255 -0.5148132 0.3223634 -0.5438815 -0.5479599 0.3541561 -0.5461294 -0.5051106 0.3065576 0 -0.4704194 0.2044736 0.2921447 -0.4704194 0.2044736 0.5311522 -0.4719817 0.2193074 0.5361542 -0.4787726 0.2489231 0.5335621 -0.4733902 0.2326804 0.542013 -0.4893789 0.2809303 -0.5423258 -0.4893789 0.2809303 -0.5311522 -0.4719817 0.2193074 -0.5338119 -0.4733902 0.2326804 -0.2921447 -0.4704194 0.2044736 0 0.490495 0.1903184 0.2915408 0.490495 0.1903184 0.530038 0.4920377 0.2049659 0.5356859 0.4948449 0.2316189 0.5358737 0.4949567 0.2326804 0.5457599 0.5198535 0.2954418 0.543684 0.5109454 0.2809303 0.5439507 0.5363798 0.3223634 0.5400705 0.6081265 0.3741418 0.5392392 0.6495496 0.3809585 0.5416775 0.5695264 0.3541561 -0.5392392 0.6495496 0.3809585 -0.5441542 0.5363798 0.3223634 -0.5457599 0.5198535 0.2954418 -0.540584 0.6081265 0.3741418 -0.5420935 0.5695264 0.3541561 -0.539709 0.5050228 0.2630575 -0.5432187 0.5109454 0.2809303 -0.530038 0.4920377 0.2049659 -0.5349079 0.4949567 0.2326804 -0.2915408 0.490495 0.1903184 0.5385156 0.681048 0.375775 -0.5385156 0.681048 0.375775 0 0.8079395 0.1966288 0.283985 0.8079395 0.1966288 0.5164466 0.8063941 0.2113017 0.5268213 0.7927777 0.2669762 0.5203888 0.8041424 0.2326804 0.5346726 0.7757539 0.3011299 0.5299838 0.7881537 0.2809303 0.5359135 0.7295727 0.3541561 0.5372958 0.706331 0.3661897 0.5346987 0.7627193 0.3223634 0.5379074 0.6909726 0.3741418 -0.5377368 0.6909726 0.3741418 -0.5346726 0.7757539 0.3011299 -0.5345355 0.7627193 0.3223634 -0.5355361 0.7295727 0.3541561 -0.5225552 0.8020488 0.2389984 -0.530623 0.7881537 0.2809303 -0.5164466 0.8063941 0.2113017 -0.5211592 0.8041424 0.2326804 -0.283985 0.8079395 0.1966288</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Hull-mesh-positions-array" count="249" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Hull-mesh-normals">
+          <float_array id="AustinMetroMk2_Hull-mesh-normals-array" count="1482">0 0 -1 0.06260097 -0.001508176 -0.9980375 0.9818257 -0.04300874 -0.1848477 0.9975871 -0.04514878 0.05274033 0 -0.00857675 0.9999632 0 -0.00857675 0.9999632 -0.9975871 -0.04514878 0.05274033 -0.9818257 -0.04300874 -0.1848477 -0.06260097 -0.001508176 -0.9980375 0 0 -1 0 0 -1 0.06248694 -0.005206406 -0.9980322 0.9719784 -0.147246 -0.1832388 0.9866118 -0.1544952 0.05223381 0 -0.03557997 0.9993669 0 -0.03557997 0.9993669 -0.9866118 -0.1544952 0.05223381 -0.9719784 -0.147246 -0.1832388 -0.06248694 -0.005206406 -0.9980322 0 0 -1 0 0 -1 0.06152421 -0.006779253 -0.9980826 0.9638397 -0.1930963 -0.183649 0.977854 -0.2026321 0.05236196 0 -0.05794721 0.9983197 0 -0.05794721 0.9983197 -0.977854 -0.2026321 0.05236196 -0.9638397 -0.1930962 -0.183649 -0.06152421 -0.006779193 -0.9980826 0 0 -1 0 0.2972533 -0.9547987 0.05782735 0.2934806 -0.9542145 0.9821473 -0.008898973 -0.1879034 0.9962108 -0.06809335 0.05410361 0 -0.08838677 0.9960862 0 -0.08838677 0.9960862 -0.9960293 -0.07063174 0.05419313 -0.9821714 0.001889586 -0.1879782 -0.05837041 0.295059 -0.9536945 0 0.2972533 -0.9547987 0.9775202 -0.0507943 -0.2046318 0.9981989 -0.01443868 0.05822563 0 -0.07476043 0.9972015 0 -0.07476043 0.9972015 -0.9981465 -0.01777154 0.05820298 -0.9779548 -0.04114657 -0.2047227 0 -0.3818208 -0.9242364 0.05476456 -0.3818448 -0.9226025 0.9758448 -0.07743525 -0.204281 0.9982016 -0.01425868 0.05822569 0 -0.02724748 0.9996288 0 -0.02724748 0.9996288 -0.9982016 -0.01425868 0.05822569 -0.9741979 -0.09668165 -0.203939 -0.05476456 -0.3818449 -0.9226025 0 -0.3818208 -0.9242364 0 -0.4868228 -0.8735008 0.05171304 -0.4863184 -0.8722501 0.9789252 -0.08474713 -0.1858047 0.998557 -0.003428161 0.0535922 0 0.005160748 0.9999867 0 0.005160748 0.9999867 -0.998557 -0.003428161 0.0535922 -0.9789252 -0.08474713 -0.1858047 -0.05171304 -0.4863183 -0.8722501 0 -0.4868228 -0.8735008 0 0 -1 0.05917048 -5.10706e-7 -0.9982479 0.983822 -2.19573e-4 -0.1791483 0.9986618 2.51302e-4 0.05171769 0 0.005161702 0.9999867 0 0.005161702 0.9999867 -0.9986618 2.51296e-4 0.05171769 -0.983822 -2.19568e-4 -0.1791483 -0.05917048 -5.10125e-7 -0.9982479 0 0 -1 0 0 -1 0.05917036 0 -0.9982479 0.9837917 -2.03688e-4 -0.1793148 0.9986595 2.67192e-4 0.05176055 0 0.005162 0.9999867 0 0.005162 0.9999867 -0.9986595 2.67198e-4 0.05176055 -0.9837917 -2.03687e-4 -0.1793148 -0.05917036 0 -0.9982479 0 0 -1 0 0 -1 0.05917036 0 -0.9982479 0.9837493 -2.03904e-4 -0.1795475 0.9986563 2.67498e-4 0.05182033 0 0.005161941 0.9999867 0 0.005161941 0.9999867 -0.9986563 2.675e-4 0.05182033 -0.9837493 -2.03906e-4 -0.1795475 -0.05917036 0 -0.9982479 0 0 -1 0 0 -1 0.05917036 0 -0.9982479 0.9835703 -2.05001e-4 -0.180525 0.9986433 2.68803e-4 0.05207139 0 0.005162119 0.9999867 0 0.005162119 0.9999867 -0.9986433 2.68799e-4 0.05207139 -0.9835703 -2.04996e-4 -0.180525 -0.05917036 0 -0.9982479 0 0 -1 0 0.2852517 -0.9584527 0.05689644 0.2860127 -0.9565351 0.981397 0.0653854 -0.1805121 0.9985343 0.01458472 0.05212086 0 0.005162 0.9999867 0 0.005162 0.9999867 -0.9985658 0.0120421 0.05216729 -0.9806075 0.07663249 -0.180379 -0.05670827 0.2854632 -0.9567105 0 0.2852517 -0.9584527 0.9976183 0.03289294 0.06062728 0 0.005160212 0.9999867 0 0.005160212 0.9999867 -0.9976723 0.03066599 0.06090545 0 -0.3166614 -0.9485387 0.05836158 -0.3139272 -0.9476516 0.9836145 0.01442068 -0.1797069 0.9948771 0.08655524 0.05222696 0 0.005266189 0.9999861 0 0.005266189 0.9999861 -0.9951128 0.08378696 0.05225145 -0.978469 0.04366624 -0.2017214 -0.05779111 -0.3117325 -0.9484108 0 -0.3166614 -0.9485387 0 -0.5280882 -0.8491896 0.052513 -0.51978 -0.8526847 0.9772465 0.1141609 -0.1787636 0.9795352 0.1947933 0.05065804 0 0.005613446 0.9999843 0 0.005613446 0.9999843 -0.9795352 0.1947934 0.05065804 -0.9772465 0.1141609 -0.1787636 -0.052513 -0.51978 -0.8526847 0 -0.5280882 -0.8491896 0 0 -1 0.06187903 0.01130825 -0.9980196 0.9682247 0.1821982 -0.1713029 0.9815074 0.1849732 0.04927718 0 0.005614697 0.9999842 0 0.005614697 0.9999842 -0.9815074 0.1849732 0.04927718 -0.9682247 0.1821982 -0.171303 -0.06187903 0.01130825 -0.9980196 0 0 -1 0 0 -1 0.06231218 0.007086038 -0.9980316 0.9784286 0.1144963 -0.1719539 0.9919747 0.1163579 0.04946857 0 0.005613267 0.9999843 0 0.005613267 0.9999843 -0.9919747 0.1163579 0.04946857 -0.9784286 0.1144963 -0.1719539 -0.06231218 0.007086038 -0.9980316 0 0 -1 0 0 -1 0.06290274 0.001436054 -0.9980187 0.9847755 -0.0281248 -0.1715407 0.9947791 0.08942782 0.0491665 0 0.8055103 0.5925818 0 0.8055103 0.5925818 -0.9947791 0.08942782 0.0491665 -0.9847755 -0.0281248 -0.1715407 -0.06290274 0.001436114 -0.9980187 0 0 -1 0 -1 0 0 1 0 0 0.9944994 -0.1047428 0 0.94924 -0.3145527 3.20475e-6 0.8522354 -0.5231586 0 0.6922139 -0.7216925 0 0.4597879 -0.8880288 0 0.1623801 -0.9867283 0 -0.16238 -0.9867283 0 -0.4597879 -0.8880288 0 -0.6922132 -0.721693 6.13832e-5 -0.8522363 -0.5231571 0 -0.9492397 -0.3145537 0 -0.9944993 -0.104743 0 0.9944992 -0.1047436 0 0.9492402 -0.3145524 0 0.8522353 -0.5231588 0 0.6922139 -0.7216925 0 0.4597879 -0.8880288 0 0.1623801 -0.9867283 0 -0.1623834 -0.9867277 0 -0.4597879 -0.8880288 0 -0.6922138 -0.7216925 0 -0.8522353 -0.5231588 0 -0.9492405 -0.3145514 0 -0.994499 -0.1047462 0 0 -1 0.06248754 -0.002737224 -0.998042 0.9817388 -0.04398429 -0.1850789 0.9976376 -0.04392653 0.05281752 0 -0.00857675 0.9999632 0 -0.00857675 0.9999632 -0.9976376 -0.04392653 0.05281752 -0.9817388 -0.04398429 -0.1850789 -0.06248754 -0.002737224 -0.998042 0 0 -1 0 0 -1 0.06152296 -0.009320139 -0.9980622 0.9711794 -0.1502265 -0.1850475 0.9871716 -0.1506585 0.05286091 0 -0.03557997 0.9993668 0 -0.03557997 0.9993668 -0.9871716 -0.1506585 0.05286091 -0.9711794 -0.1502265 -0.1850475 -0.06152296 -0.009320139 -0.9980622 0 0 -1 0 0 -1 0.06108564 -0.0122379 -0.9980576 0.96302 -0.1965462 -0.184288 0.9787597 -0.1981326 0.05265903 0 -0.05794721 0.9983196 0 -0.05794721 0.9983196 -0.9787597 -0.1981326 0.05265903 -0.96302 -0.1965462 -0.184288 -0.06108564 -0.0122379 -0.9980576 0 0 -1 0 0.2972533 -0.9547987 0.05837041 0.295059 -0.9536945 0.9821776 -0.008890926 -0.1877446 0.982176 0.001901984 -0.1879537 0.9758871 -0.02142578 -0.2172222 0.9821595 -0.008873462 -0.1878405 0.995472 -0.07211422 0.06192815 0.9963389 -0.06076431 0.06013792 0.9960906 -0.07022464 0.05359143 0.9962849 -0.06590163 0.05543905 0.9951451 -0.07501941 0.06370604 0 -0.08838677 0.9960862 0 -0.08838677 0.9960862 -0.9958053 -0.07287889 0.05532276 -0.9959603 -0.0720548 0.05358445 -0.9962069 -0.06093287 0.06212019 -0.9960396 -0.07035499 0.05436187 -0.9962705 -0.06003123 0.0619778 -0.9821749 0.001896977 -0.18796 -0.982176 0.001901984 -0.1879537 -0.9753609 5.44023e-5 -0.2206151 -0.9753612 5.42153e-5 -0.2206141 -0.05782741 0.2934806 -0.9542145 0 0.2972533 -0.9547987 0.9744783 -0.04269123 -0.2203853 0.9981991 -0.0144335 0.05822712 0.9981991 -0.01443541 0.05822551 0.9978273 -0.02431339 0.06123423 0.9981991 -0.01443839 0.05822563 0.9978883 -0.01911348 0.06207847 0 -0.07476043 0.9972016 0 -0.07476043 0.9972016 -0.9979723 -0.01403737 0.06208372 -0.997878 -0.0242539 0.06042677 -0.998134 -0.0184077 0.05822169 -0.9979723 -0.01403093 0.06208419 -0.9981875 -0.01617717 0.05796605 0 -0.3818208 -0.9242364 0.05470502 -0.381577 -0.9227169 0.9758436 -0.07743918 -0.2042852 0.9785422 -0.08921784 -0.1857292 0.9785416 -0.08921599 -0.1857334 0.978542 -0.08921498 -0.185732 0.9758441 -0.07743936 -0.2042831 0.9985557 0.003811657 0.05359208 0 -0.02724748 0.9996287 0 -0.02724748 0.9996287 -0.9985557 0.003811657 0.05359208 -0.9741991 -0.09667527 -0.2039365 -0.9784501 -0.07385021 -0.1928251 -0.9789315 -0.08467096 -0.1858059 -0.9776605 -0.07357448 -0.1968926 -0.05470502 -0.381577 -0.9227169 0 -0.3818208 -0.9242364 0 -0.4868228 -0.8735008 0.05170428 -0.4862526 -0.8722872 0.9785931 -0.1029647 -0.1781961 0.9984871 0.01869732 0.05170869 0 0.005160748 0.9999867 0 0.005160748 0.9999867 -0.9984871 0.01869732 0.05170869 -0.9785931 -0.1029647 -0.1781961 -0.05170428 -0.4862526 -0.8722872 0 -0.4868228 -0.8735008 0 0 -1 0.05917036 -9.27499e-7 -0.998248 0.9837918 -1.5421e-5 -0.1793148 0.9986595 4.23252e-5 0.05176055 0 0.005161702 0.9999867 0 0.005161702 0.9999867 -0.9986595 4.23252e-5 0.05176055 -0.9837918 -1.5421e-5 -0.1793148 -0.05917036 -9.27499e-7 -0.998248 0 0 -1 0 0 -1 0.05917036 0 -0.9982479 0.9837493 0 -0.1795476 0.9986565 5.88641e-5 0.05182033 0 0.005162 0.9999867 0 0.005162 0.9999867 -0.9986565 5.88641e-5 0.05182033 -0.9837493 0 -0.1795476 -0.05917036 0 -0.9982479 0 0 -1 0 0 -1 0.05917036 0 -0.9982479 0.9835705 0 -0.180525 0.9986434 5.91352e-5 0.05207139 0 0.005161941 0.9999867 0 0.005161941 0.9999867 -0.9986434 5.91352e-5 0.05207139 -0.9835705 0 -0.180525 -0.05917036 0 -0.9982479 0 0 -1 0 0 -1 0.05917036 0 -0.9982479 0.9834994 0 -0.1809113 0.9986382 5.92439e-5 0.05217051 0 0.005162119 0.9999867 0 0.005162119 0.9999867 -0.9986382 5.92439e-5 0.05217051 -0.9834994 0 -0.1809113 -0.05917036 0 -0.9982479 0 0 -1 0 0.2852517 -0.9584527 0.05670827 0.2854632 -0.9567105 0.981395 0.06537985 -0.1805256 0.9813952 0.06537955 -0.1805242 0.9726884 0.08682912 -0.2152625 0.9813952 0.06537967 -0.1805242 0.9980918 0.01000475 0.06093108 0.9979929 0.02353829 0.05878812 0.9985451 0.01366353 0.05216568 0.9984192 0.01712334 0.05353325 0.9980918 0.01000463 0.06093215 0 0.005162 0.9999867 0 0.005162 0.9999867 -0.9985658 0.01204103 0.0521661 -0.9985658 0.01204079 0.05216675 -0.9978764 0.02354562 0.06073272 -0.9985658 0.01203995 0.0521661 -0.997892 0.02237296 0.06091886 -0.9806073 0.07663273 -0.1803793 -0.973751 0.07327449 -0.2154991 -0.9737513 0.07327437 -0.2154979 -0.9806073 0.07663279 -0.1803792 -0.05689644 0.2860127 -0.9565352 0 0.2852517 -0.9584527 0.9976723 0.03066599 0.06090545 0 0.005160212 0.9999867 0 0.005160212 0.9999867 -0.9976183 0.03289294 0.06062728 0 -0.3166614 -0.9485387 0.05779111 -0.3117325 -0.9484108 0.9835889 0.01464849 -0.1798285 0.983573 0.01458442 -0.1799209 0.9765315 0.01991868 -0.2144516 0.9764753 0.01990789 -0.2147085 0.9944757 0.08999687 0.05402356 0.994711 0.08890277 0.05144286 0.995531 0.0723986 0.06063437 0.9948939 0.08628123 0.05236095 0.9956413 0.07097345 0.06050717 0.995641 0.07097703 0.06050729 0 0.005266189 0.9999861 0 0.005266189 0.9999861 -0.9942884 0.08797341 0.06042492 -0.9955749 0.072398 0.05990928 -0.9948495 0.08733439 0.05145007 -0.9952535 0.08131879 0.05345726 -0.9937378 0.09224975 0.06304794 -0.9833996 0.02950721 -0.179038 -0.9833207 0.02693462 -0.1798747 -0.9766052 0.002386808 -0.2150271 -0.9833298 0.02949088 -0.1794238 -0.05836158 -0.3139272 -0.9476516 0 -0.3166614 -0.9485387 0 -0.5280882 -0.8491896 0.05273836 -0.5231717 -0.8505939 0.9808985 0.08786475 -0.1735453 0.9733505 0.2240551 0.04886764 0 0.005613446 0.9999843 0 0.005613446 0.9999843 -0.9733505 0.2240551 0.04886764 -0.9808985 0.08786475 -0.1735453 -0.05273836 -0.5231717 -0.8505939 0 -0.5280882 -0.8491896 0 0 -1 0.06231254 0.006262958 -0.9980371 0.9693295 0.1771426 -0.1703548 0.9826421 0.1789224 0.04900318 0 0.005614697 0.9999843 0 0.005614697 0.9999843 -0.9826421 0.1789224 0.04900318 -0.9693295 0.1771426 -0.1703548 -0.06231254 0.006262958 -0.9980371 0 0 -1 0 0 -1 0.06290233 0.003934204 -0.998012 0.9790403 0.111335 -0.1705417 0.9924344 0.1125527 0.04905062 0 0.005613267 0.9999843 0 0.005613267 0.9999843 -0.9924344 0.1125527 0.04905062 -0.9790403 0.111335 -0.1705417 -0.06290233 0.003934204 -0.998012 0 0 -1 0 0 -1 0.06293267 7.90261e-4 -0.9980174 0.9838575 0.02246177 -0.177539 0.9979571 0.03868854 0.05084079 0 0.8055103 0.5925818 0 0.8055103 0.5925818 -0.9979571 0.03868854 0.05084079 -0.9838575 0.02246177 -0.177539 -0.06293267 7.90261e-4 -0.9980174 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0.9944994 -0.1047422 3.84228e-6 0.9944971 -0.1047638 0 0.9944995 -0.1047422 0 0.9944995 -0.1047416 0 0.9944995 -0.1047422 0 0.9492406 -0.3145508 0 0.9492402 -0.3145518 0 0.8522353 -0.5231588 -3.53853e-6 0.8522353 -0.5231587 0 0.8522353 -0.5231587 0 0.6922139 -0.7216924 0 0.4597879 -0.8880288 0 0.16238 -0.9867283 0 -0.1623801 -0.9867283 0 -0.4597879 -0.8880288 0 -0.6922132 -0.721693 2.34107e-5 -0.8522368 -0.5231562 0 -0.8522358 -0.5231578 -2.18429e-5 -0.8522368 -0.5231562 0 -0.8522358 -0.5231578 1.30751e-5 -0.8522368 -0.5231564 -1.32336e-4 -0.8522332 -0.523162 0 -0.9492403 -0.3145518 0 -0.9492402 -0.3145524 0 -0.9944992 -0.1047435 0 -0.9944993 -0.104743 0 -0.9944993 -0.104743 0 -0.9944992 -0.1047435 -3.54711e-6 0.9945015 -0.1047234 0 0.9944992 -0.1047446 0 0.9944993 -0.1047436 0 0.9944993 -0.1047436 0 0.9944992 -0.1047438 0 0.9492401 -0.3145525 0 0.9492401 -0.3145524 4.59753e-6 0.8522353 -0.5231587 0 0.8522353 -0.5231588 -5.13334e-6 0.8522353 -0.5231587 0 0.6922139 -0.7216924 0 0.4597879 -0.8880288 0 0.16238 -0.9867283 0 -0.1623834 -0.9867278 0 -0.162379 -0.9867284 0 -0.162379 -0.9867285 0 -0.4597867 -0.8880293 0 -0.4597896 -0.8880279 0 -0.6922139 -0.7216924 -1.84437e-5 -0.8522345 -0.52316 0 -0.8522353 -0.5231588 1.67804e-5 -0.8522344 -0.5231601 1.31526e-7 -0.9492393 -0.3145548 0 -0.9492405 -0.3145512 0 -0.9492397 -0.3145535 0 -0.994499 -0.1047462 -3.56501e-7 -0.9944993 -0.104744 0 -0.994499 -0.1047462 3.57323e-7 -0.9944992 -0.1047439</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Hull-mesh-normals-array" count="494" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="AustinMetroMk2_Hull-mesh-map-0">
+          <float_array id="AustinMetroMk2_Hull-mesh-map-0-array" count="2964">0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4924224 0.6541007 0.4806354 0.575609 0.4583331 0.5738308 0.4583331 0.9264659 0.4583331 0.5738308 0.4352812 0.5721219 0.4166665 0.5704856 0.4067875 0.56974 0.3749998 0.5698527 0.3749998 0.5698527 0.3333331 0.9302139 0.3749998 0.9300718 0.3333331 0.5696445 0.2916665 0.9307351 0.3333331 0.9302139 0.2916665 0.9307351 0.2499998 0.5684 0.2499998 0.9315999 0.2499998 0.9315999 0.2083331 0.5680622 0.2083331 0.9320086 0.2083331 0.5680622 0.1666665 0.9325872 0.2083331 0.9320086 0.1666665 0.5674627 0.1249998 0.9333705 0.1666665 0.9325872 0.1128603 0.9335142 0.1249998 0.9333705 0.1091049 0.9332917 0.04166644 0.5708423 0.04166644 0.9290739 0.05569297 0.9299438 0.04166644 0.9290739 0.04166644 0.5708423 0.01896804 0.75 0.4583331 0.5704745 0.4583331 0.9298497 0.4924224 0.75 0.4583331 0.9298497 0.4583331 0.5704745 0.4321007 0.5688631 0.4166665 0.5676851 0.3749998 0.9325605 0.4166665 0.932471 0.3333331 0.9317976 0.3749998 0.5673713 0.3333331 0.5680629 0.2916665 0.9312583 0.3333331 0.5680629 0.2916665 0.5685694 0.2499998 0.5690209 0.2916665 0.9312583 0.2916665 0.5685694 0.2183161 0.5692642 0.2083331 0.569525 0.2083331 0.9305323 0.1917546 0.9303269 0.2083331 0.569525 0.1666665 0.5702636 0.1249998 0.9294554 0.1666665 0.5702636 0.1249998 0.5705994 0.1249998 0.9294554 0.1249998 0.5705994 0.08333313 0.9278729 0.07128292 0.9268115 0.08333313 0.5719125 0.04712235 0.5746203 0.01265519 0.6546891 0.01265519 0.7500001 0.04166644 0.5750887 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4583331 0.5738308 0.4583331 0.9264659 0.4924224 0.75 0.4583331 0.9264659 0.4595862 0.9263654 0.4924224 0.8458994 0.4924224 0.75 0.4583331 0.9264659 0.4924224 0.8458994 0.4595862 0.9263654 0.4806354 0.924391 0.4924224 0.8458994 0.4924224 0.75 0.4924224 0.6541007 0.4583331 0.5738308 0.4352812 0.5721219 0.4166665 0.5704856 0.4166665 0.9296115 0.4166665 0.9296115 0.4583331 0.9264659 0.4352812 0.5721219 0.3749998 0.5698527 0.3749998 0.9300718 0.4166665 0.5704856 0.3749998 0.9300718 0.4067875 0.9302601 0.4166665 0.9296115 0.4166665 0.5704856 0.3749998 0.9300718 0.4166665 0.9296115 0.3749998 0.5698527 0.3333331 0.5696445 0.3333331 0.9302139 0.3333331 0.5696445 0.2916665 0.5690955 0.2916665 0.9307351 0.2916665 0.9307351 0.2916665 0.5690955 0.2499998 0.5684 0.2499998 0.9315999 0.2499998 0.5684 0.2083331 0.5680622 0.2083331 0.5680622 0.1666665 0.5674627 0.1666665 0.9325872 0.1666665 0.5674627 0.1249998 0.5666425 0.1249998 0.9333705 0.1091049 0.5667083 0.08333313 0.5679848 0.1249998 0.5666425 0.08333313 0.5679848 0.08333313 0.9319102 0.1249998 0.5666425 0.08333313 0.9319102 0.1091049 0.9332917 0.1249998 0.9333705 0.1249998 0.5666425 0.08333313 0.9319102 0.1249998 0.9333705 0.1249998 0.5666425 0.1143072 0.5663897 0.1091049 0.5667083 0.1143072 0.9336103 0.1249998 0.9333705 0.1128603 0.9335142 0.08333313 0.9319102 0.08333313 0.5679848 0.05569297 0.9299438 0.08333313 0.5679848 0.04166644 0.5708423 0.05569297 0.9299438 0.030905 0.5717349 0.01896804 0.6519505 0.04166644 0.5708423 0.01896804 0.6519505 0.01896804 0.75 0.04166644 0.5708423 0.01896804 0.75 0.01896804 0.8480495 0.04166644 0.9290739 0.01896804 0.8480495 0.030905 0.9282651 0.04166644 0.9290739 0.4583331 0.9298497 0.4591874 0.9297868 0.4924224 0.8478468 0.4591874 0.9297868 0.4806354 0.9278912 0.4924224 0.8478468 0.4924224 0.8478468 0.4924224 0.75 0.4583331 0.9298497 0.4924224 0.75 0.4924224 0.6521533 0.4583331 0.5704745 0.4924224 0.6521533 0.4806354 0.5721089 0.4583331 0.5704745 0.4321007 0.5688631 0.4166665 0.5676851 0.4166665 0.932471 0.4166665 0.932471 0.4583331 0.9298497 0.4321007 0.5688631 0.4166665 0.5676851 0.4020732 0.5668324 0.3749998 0.5673713 0.3749998 0.5673713 0.3749998 0.9325605 0.4166665 0.5676851 0.3749998 0.9325605 0.4020732 0.9331678 0.4166665 0.932471 0.3333331 0.9317976 0.3749998 0.9325605 0.3749998 0.5673713 0.2916665 0.9312583 0.3333331 0.9317976 0.3333331 0.5680629 0.2499998 0.5690209 0.2499998 0.9309792 0.2916665 0.9312583 0.2083331 0.9305323 0.2183162 0.9307367 0.2183161 0.5692642 0.2183162 0.9307367 0.2499998 0.9309792 0.2183161 0.5692642 0.2499998 0.9309792 0.2499998 0.5690209 0.2183161 0.5692642 0.1666665 0.5702636 0.1666665 0.9298631 0.1917546 0.9303269 0.1917546 0.9303269 0.2083331 0.9305323 0.2083331 0.569525 0.1249998 0.9294554 0.1666665 0.9298631 0.1666665 0.5702636 0.1036466 0.5705534 0.08333313 0.5719125 0.1249998 0.5705994 0.08333313 0.5719125 0.08333313 0.9278729 0.1249998 0.5705994 0.08333313 0.9278729 0.1036466 0.9294466 0.1249998 0.9294554 0.04712235 0.5746203 0.04166644 0.5750887 0.07128292 0.9268115 0.04166644 0.5750887 0.04166644 0.9246527 0.07128292 0.9268115 0.07128292 0.9268115 0.08333313 0.9278729 0.08333313 0.5719125 0.01265519 0.7500001 0.01265519 0.8453109 0.04166644 0.9246527 0.01265519 0.8453109 0.02446269 0.9233295 0.04166644 0.9246527 0.04166644 0.9246527 0.04166644 0.5750887 0.01265519 0.7500001 0.04166644 0.5750887 0.02446269 0.5766704 0.01265519 0.6546891</float_array>
+          <technique_common>
+            <accessor source="#AustinMetroMk2_Hull-mesh-map-0-array" count="1482" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="AustinMetroMk2_Hull-mesh-vertices">
+          <input semantic="POSITION" source="#AustinMetroMk2_Hull-mesh-positions"/>
+        </vertices>
+        <triangles material="AustinMetroMk2Paint-material" count="398">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Hull-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#AustinMetroMk2_Hull-mesh-map-0" offset="2" set="0"/>
+          <p>11 1 3 2 1 4 1 1 5 12 2 6 3 2 7 2 2 8 13 3 9 4 3 10 3 3 11 4 4 12 15 4 13 5 4 14 15 5 15 6 5 16 5 5 17 6 6 18 17 6 19 7 6 20 7 7 21 18 7 22 8 7 23 21 11 33 12 11 34 11 11 35 22 12 36 13 12 37 12 12 38 23 13 39 14 13 40 13 13 41 14 14 42 25 14 43 15 14 44 25 15 45 16 15 46 15 15 47 16 16 48 27 16 49 17 16 50 17 17 51 28 17 52 18 17 53 31 21 63 22 21 64 21 21 65 32 22 66 23 22 67 22 22 68 33 23 69 24 23 70 23 23 71 24 24 72 35 24 73 25 24 74 35 25 75 26 25 76 25 25 77 26 26 78 37 26 79 27 26 80 27 27 81 38 27 82 28 27 83 32 31 93 165 31 94 166 31 95 33 32 96 167 32 97 168 32 98 174 33 99 172 33 100 34 33 101 34 34 102 41 34 103 35 34 104 41 35 105 36 35 106 35 35 107 179 36 108 178 36 109 36 36 110 180 37 111 183 37 112 37 37 113 43 40 120 185 40 121 186 40 122 188 41 123 190 41 124 44 41 125 40 42 126 45 42 127 41 42 128 45 43 129 42 43 130 41 43 131 46 44 132 193 44 133 194 44 134 195 45 135 192 45 136 47 45 137 197 47 141 50 47 142 198 47 143 43 48 144 186 48 145 201 48 146 43 49 147 52 49 148 44 49 149 44 50 150 53 50 151 45 50 152 53 51 153 46 51 154 45 51 155 54 52 156 47 52 157 46 52 158 56 53 159 203 53 160 204 53 161 49 57 171 60 57 172 50 57 173 50 58 174 61 58 175 51 58 176 51 59 177 62 59 178 52 59 179 52 60 180 63 60 181 53 60 182 63 61 183 54 61 184 53 61 185 64 62 186 55 62 187 54 62 188 65 63 189 56 63 190 55 63 191 69 67 201 60 67 202 59 67 203 60 68 204 71 68 205 61 68 206 61 69 207 72 69 208 62 69 209 62 70 210 73 70 211 63 70 212 73 71 213 64 71 214 63 71 215 74 72 216 65 72 217 64 72 218 75 73 219 66 73 220 65 73 221 79 77 231 70 77 232 69 77 233 70 78 234 81 78 235 71 78 236 71 79 237 82 79 238 72 79 239 82 80 240 73 80 241 72 80 242 83 81 243 74 81 244 73 81 245 84 82 246 75 82 247 74 82 248 85 83 249 76 83 250 75 83 251 89 87 261 80 87 262 79 87 263 80 88 264 91 88 265 81 88 266 81 89 267 92 89 268 82 89 269 92 90 270 83 90 271 82 90 272 93 91 273 84 91 274 83 91 275 94 92 276 85 92 277 84 92 278 95 93 279 86 93 280 85 93 281 99 97 291 90 97 292 89 97 293 90 98 294 101 98 295 91 98 296 91 99 297 102 99 298 92 99 299 102 100 300 93 100 301 92 100 302 103 101 303 94 101 304 93 101 305 104 102 306 95 102 307 94 102 308 105 103 309 96 103 310 95 103 311 100 107 321 207 107 322 208 107 323 101 108 324 209 108 325 210 108 326 216 109 327 214 109 328 102 109 329 108 110 330 103 110 331 102 110 332 103 111 333 110 111 334 104 111 335 221 112 336 218 112 337 104 112 338 225 113 339 224 113 340 106 113 341 111 116 348 215 116 349 227 116 350 111 117 351 109 117 352 108 117 353 109 118 354 113 118 355 110 118 356 113 119 357 217 119 358 110 119 359 116 121 363 230 121 364 115 121 365 232 122 366 233 122 367 117 122 368 236 123 369 238 123 370 118 123 371 118 124 372 112 124 373 111 124 374 112 125 375 120 125 376 113 125 377 243 126 378 240 126 379 120 126 380 121 127 381 247 127 382 244 127 383 115 131 393 126 131 394 116 131 395 116 132 396 127 132 397 117 132 398 117 133 399 128 133 400 118 133 401 128 134 402 119 134 403 118 134 404 119 135 405 130 135 406 120 135 407 130 136 408 121 136 409 120 136 410 131 137 411 122 137 412 121 137 413 125 141 423 136 141 424 126 141 425 126 142 426 137 142 427 127 142 428 137 143 429 128 143 430 127 143 431 138 144 432 129 144 433 128 144 434 129 145 435 140 145 436 130 145 437 130 146 438 141 146 439 131 146 440 141 147 441 132 147 442 131 147 443 135 151 453 146 151 454 136 151 455 136 152 456 147 152 457 137 152 458 147 153 459 138 153 460 137 153 461 148 154 462 139 154 463 138 154 464 139 155 465 150 155 466 140 155 467 140 156 468 151 156 469 141 156 470 151 157 471 142 157 472 141 157 473 145 161 483 156 161 484 146 161 485 146 162 486 157 162 487 147 162 488 147 163 489 158 163 490 148 163 491 158 164 492 149 164 493 148 164 494 149 165 495 160 165 496 150 165 497 160 166 498 151 166 499 150 166 500 161 167 501 152 167 502 151 167 503 5 170 510 6 170 511 9 170 512 155 171 513 154 171 514 159 171 515 184 172 516 182 172 517 183 172 518 168 173 519 183 173 520 180 173 521 181 174 522 177 174 523 178 174 524 178 175 525 174 175 526 171 175 527 179 176 528 172 176 529 174 176 530 172 177 531 175 177 532 173 177 533 173 178 534 191 178 535 188 178 536 191 179 537 190 179 538 188 179 539 194 180 540 189 180 541 190 180 542 185 181 543 189 181 544 186 181 545 204 182 546 200 182 547 199 182 548 200 183 549 204 183 550 196 183 551 225 184 552 210 184 553 206 184 554 210 185 555 225 185 556 222 185 557 223 186 558 213 186 559 212 186 560 216 187 561 218 187 562 221 187 563 214 188 564 221 188 565 220 188 566 217 189 567 214 189 568 220 189 569 228 190 570 240 190 571 239 190 572 237 191 573 240 191 574 243 191 575 238 192 576 243 192 577 242 192 578 238 193 579 242 193 580 235 193 581 232 194 582 245 194 583 244 194 584 248 195 585 229 195 586 247 195 587 11 197 591 12 197 592 2 197 593 12 198 594 13 198 595 3 198 596 13 199 597 14 199 598 4 199 599 4 200 600 14 200 601 15 200 602 15 201 603 16 201 604 6 201 605 6 202 606 16 202 607 17 202 608 7 203 609 17 203 610 18 203 611 21 207 621 22 207 622 12 207 623 22 208 624 23 208 625 13 208 626 23 209 627 24 209 628 14 209 629 14 210 630 24 210 631 25 210 632 25 211 633 26 211 634 16 211 635 16 212 636 26 212 637 27 212 638 17 213 639 27 213 640 28 213 641 31 217 651 32 217 652 22 217 653 32 218 654 33 218 655 23 218 656 33 219 657 34 219 658 24 219 659 24 220 660 34 220 661 35 220 662 35 221 663 36 221 664 26 221 665 26 222 666 36 222 667 37 222 668 27 223 669 37 223 670 38 223 671 32 227 681 31 227 682 165 227 683 170 228 684 169 228 685 33 228 686 33 229 687 32 229 688 166 229 689 33 230 690 166 230 691 167 230 692 168 231 693 170 231 694 33 231 695 172 232 696 173 232 697 40 232 698 40 233 699 34 233 700 172 233 701 34 234 702 33 234 703 171 234 704 174 235 705 34 235 706 171 235 707 33 236 708 169 236 709 171 236 710 34 237 711 40 237 712 41 237 713 41 238 714 42 238 715 36 238 716 178 239 717 177 239 718 37 239 719 37 240 720 36 240 721 178 240 722 36 241 723 42 241 724 176 241 725 179 242 726 36 242 727 176 242 728 42 243 729 175 243 730 176 243 731 183 244 732 182 244 733 37 244 734 182 245 735 38 245 736 37 245 737 37 246 738 177 246 739 181 246 740 181 247 741 180 247 742 37 247 743 43 250 750 187 250 751 185 250 752 189 251 753 187 251 754 43 251 755 43 252 756 44 252 757 189 252 758 44 253 759 40 253 760 188 253 761 189 254 762 44 254 763 190 254 764 40 255 765 173 255 766 188 255 767 40 256 768 44 256 769 45 256 770 45 257 771 46 257 772 42 257 773 191 258 774 175 258 775 42 258 776 42 259 777 46 259 778 191 259 779 46 260 780 47 260 781 193 260 782 47 261 783 192 261 784 193 261 785 194 262 786 191 262 787 46 262 788 197 264 792 49 264 793 50 264 794 201 265 795 199 265 796 51 265 797 199 266 798 200 266 799 51 266 800 200 267 801 198 267 802 50 267 803 50 268 804 51 268 805 200 268 806 51 269 807 43 269 808 201 269 809 43 270 810 51 270 811 52 270 812 44 271 813 52 271 814 53 271 815 53 272 816 54 272 817 46 272 818 54 273 819 55 273 820 47 273 821 202 274 822 195 274 823 47 274 824 47 275 825 55 275 826 202 275 827 55 276 828 56 276 829 204 276 830 202 277 831 55 277 832 204 277 833 49 281 843 59 281 844 60 281 845 50 282 846 60 282 847 61 282 848 51 283 849 61 283 850 62 283 851 52 284 852 62 284 853 63 284 854 63 285 855 64 285 856 54 285 857 64 286 858 65 286 859 55 286 860 65 287 861 66 287 862 56 287 863 69 291 873 70 291 874 60 291 875 60 292 876 70 292 877 71 292 878 61 293 879 71 293 880 72 293 881 62 294 882 72 294 883 73 294 884 73 295 885 74 295 886 64 295 887 74 296 888 75 296 889 65 296 890 75 297 891 76 297 892 66 297 893 79 301 903 80 301 904 70 301 905 70 302 906 80 302 907 81 302 908 71 303 909 81 303 910 82 303 911 82 304 912 83 304 913 73 304 914 83 305 915 84 305 916 74 305 917 84 306 918 85 306 919 75 306 920 85 307 921 86 307 922 76 307 923 89 311 933 90 311 934 80 311 935 80 312 936 90 312 937 91 312 938 81 313 939 91 313 940 92 313 941 92 314 942 93 314 943 83 314 944 93 315 945 94 315 946 84 315 947 94 316 948 95 316 949 85 316 950 95 317 951 96 317 952 86 317 953 99 321 963 100 321 964 90 321 965 90 322 966 100 322 967 101 322 968 91 323 969 101 323 970 102 323 971 102 324 972 103 324 973 93 324 974 103 325 975 104 325 976 94 325 977 104 326 978 105 326 979 95 326 980 105 327 981 106 327 982 96 327 983 100 331 993 99 331 994 207 331 995 212 332 996 211 332 997 101 332 998 101 333 999 100 333 1000 209 333 1001 100 334 1002 208 334 1003 209 334 1004 210 335 1005 212 335 1006 101 335 1007 214 336 1008 215 336 1009 108 336 1010 108 337 1011 102 337 1012 214 337 1013 102 338 1014 101 338 1015 213 338 1016 216 339 1017 102 339 1018 213 339 1019 101 340 1020 211 340 1021 213 340 1022 108 341 1023 109 341 1024 103 341 1025 103 342 1026 109 342 1027 110 342 1028 218 343 1029 219 343 1030 105 343 1031 105 344 1032 104 344 1033 218 344 1034 104 345 1035 110 345 1036 220 345 1037 221 346 1038 104 346 1039 220 346 1040 110 347 1041 217 347 1042 220 347 1043 106 348 1044 105 348 1045 225 348 1046 105 349 1047 219 349 1048 223 349 1049 223 350 1050 222 350 1051 105 350 1052 222 351 1053 225 351 1054 105 351 1055 111 354 1062 108 354 1063 215 354 1064 111 355 1065 112 355 1066 109 355 1067 109 356 1068 112 356 1069 113 356 1070 113 357 1071 228 357 1072 217 357 1073 116 359 1077 231 359 1078 230 359 1079 233 360 1080 231 360 1081 116 360 1082 116 361 1083 117 361 1084 233 361 1085 117 362 1086 234 362 1087 235 362 1088 235 363 1089 232 363 1090 117 363 1091 238 364 1092 234 364 1093 117 364 1094 117 365 1095 118 365 1096 238 365 1097 118 366 1098 111 366 1099 237 366 1100 236 367 1101 118 367 1102 237 367 1103 111 368 1104 227 368 1105 239 368 1106 239 369 1107 237 369 1108 111 369 1109 118 370 1110 119 370 1111 112 370 1112 112 371 1113 119 371 1114 120 371 1115 240 372 1116 228 372 1117 113 372 1118 113 373 1119 120 373 1120 240 373 1121 120 374 1122 121 374 1123 242 374 1124 243 375 1125 120 375 1126 242 375 1127 121 376 1128 241 376 1129 242 376 1130 245 377 1131 241 377 1132 121 377 1133 121 378 1134 122 378 1135 247 378 1136 122 379 1137 246 379 1138 247 379 1139 244 380 1140 245 380 1141 121 380 1142 115 384 1152 125 384 1153 126 384 1154 116 385 1155 126 385 1156 127 385 1157 117 386 1158 127 386 1159 128 386 1160 128 387 1161 129 387 1162 119 387 1163 119 388 1164 129 388 1165 130 388 1166 130 389 1167 131 389 1168 121 389 1169 131 390 1170 132 390 1171 122 390 1172 125 394 1182 135 394 1183 136 394 1184 126 395 1185 136 395 1186 137 395 1187 137 396 1188 138 396 1189 128 396 1190 138 397 1191 139 397 1192 129 397 1193 129 398 1194 139 398 1195 140 398 1196 130 399 1197 140 399 1198 141 399 1199 141 400 1200 142 400 1201 132 400 1202 135 404 1212 145 404 1213 146 404 1214 136 405 1215 146 405 1216 147 405 1217 147 406 1218 148 406 1219 138 406 1220 148 407 1221 149 407 1222 139 407 1223 139 408 1224 149 408 1225 150 408 1226 140 409 1227 150 409 1228 151 409 1229 151 410 1230 152 410 1231 142 410 1232 145 414 1242 155 414 1243 156 414 1244 146 415 1245 156 415 1246 157 415 1247 147 416 1248 157 416 1249 158 416 1250 158 417 1251 159 417 1252 149 417 1253 149 418 1254 159 418 1255 160 418 1256 160 419 1257 161 419 1258 151 419 1259 161 420 1260 162 420 1261 152 420 1262 6 423 1269 7 423 1270 9 423 1271 7 424 1272 8 424 1273 9 424 1274 9 425 1275 0 425 1276 5 425 1277 0 426 1278 1 426 1279 5 426 1280 1 427 1281 2 427 1282 3 427 1283 5 428 1284 1 428 1285 4 428 1286 3 429 1287 4 429 1288 1 429 1289 163 430 1290 162 430 1291 161 430 1292 161 431 1293 160 431 1294 163 431 1295 160 432 1296 159 432 1297 163 432 1298 159 433 1299 158 433 1300 155 433 1301 158 434 1302 157 434 1303 155 434 1304 157 435 1305 156 435 1306 155 435 1307 154 436 1308 163 436 1309 159 436 1310 183 437 1311 168 437 1312 164 437 1313 168 438 1314 167 438 1315 165 438 1316 164 439 1317 168 439 1318 165 439 1319 167 440 1320 166 440 1321 165 440 1322 164 441 1323 184 441 1324 183 441 1325 180 442 1326 181 442 1327 170 442 1328 170 443 1329 168 443 1330 180 443 1331 178 444 1332 171 444 1333 181 444 1334 171 445 1335 169 445 1336 170 445 1337 181 446 1338 171 446 1339 170 446 1340 178 447 1341 179 447 1342 174 447 1343 179 448 1344 176 448 1345 172 448 1346 172 449 1347 176 449 1348 175 449 1349 173 450 1350 175 450 1351 191 450 1352 191 451 1353 194 451 1354 190 451 1355 194 452 1356 193 452 1357 189 452 1358 195 453 1359 202 453 1360 193 453 1361 202 454 1362 201 454 1363 193 454 1364 201 455 1365 186 455 1366 189 455 1367 193 456 1368 201 456 1369 189 456 1370 193 457 1371 192 457 1372 195 457 1373 187 458 1374 189 458 1375 185 458 1376 201 459 1377 202 459 1378 199 459 1379 202 460 1380 204 460 1381 199 460 1382 203 461 1383 205 461 1384 204 461 1385 205 462 1386 196 462 1387 204 462 1388 196 463 1389 197 463 1390 200 463 1391 197 464 1392 198 464 1393 200 464 1394 210 465 1395 209 465 1396 207 465 1397 209 466 1398 208 466 1399 207 466 1400 207 467 1401 206 467 1402 210 467 1403 206 468 1404 226 468 1405 225 468 1406 226 469 1407 224 469 1408 225 469 1409 222 470 1410 223 470 1411 212 470 1412 212 471 1413 210 471 1414 222 471 1415 223 472 1416 219 472 1417 218 472 1418 218 473 1419 213 473 1420 223 473 1421 213 474 1422 211 474 1423 212 474 1424 216 475 1425 213 475 1426 218 475 1427 214 476 1428 216 476 1429 221 476 1430 217 477 1431 215 477 1432 214 477 1433 239 478 1434 227 478 1435 228 478 1436 227 479 1437 215 479 1438 228 479 1439 215 480 1440 217 480 1441 228 480 1442 243 481 1443 236 481 1444 237 481 1445 237 482 1446 239 482 1447 240 482 1448 238 483 1449 236 483 1450 243 483 1451 241 484 1452 245 484 1453 242 484 1454 245 485 1455 235 485 1456 242 485 1457 235 486 1458 234 486 1459 238 486 1460 244 487 1461 247 487 1462 232 487 1463 247 488 1464 233 488 1465 232 488 1466 232 489 1467 235 489 1468 245 489 1469 229 490 1470 230 490 1471 233 490 1472 230 491 1473 231 491 1474 233 491 1475 233 492 1476 247 492 1477 229 492 1478 247 493 1479 246 493 1480 248 493 1481</p>
+        </triangles>
+        <triangles material="AustinMetroMk2Bumper-material" count="96">
+          <input semantic="VERTEX" source="#AustinMetroMk2_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#AustinMetroMk2_Hull-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#AustinMetroMk2_Hull-mesh-map-0" offset="2" set="0"/>
+          <p>10 0 0 1 0 1 0 0 2 8 8 24 19 8 25 9 8 26 9 9 27 10 9 28 0 9 29 20 10 30 11 10 31 10 10 32 18 18 54 29 18 55 19 18 56 19 19 57 20 19 58 10 19 59 30 20 60 21 20 61 20 20 62 28 28 84 39 28 85 29 28 86 29 29 87 30 29 88 20 29 89 31 30 90 164 30 91 165 30 92 38 38 114 184 38 115 39 38 116 39 39 117 164 39 118 30 39 119 48 46 138 197 46 139 196 46 140 56 54 162 205 54 163 203 54 164 48 55 165 205 55 166 57 55 167 58 56 168 49 56 169 48 56 170 66 64 192 57 64 193 56 64 194 57 65 195 58 65 196 48 65 197 68 66 198 59 66 199 58 66 200 66 74 222 77 74 223 67 74 224 67 75 225 68 75 226 58 75 227 78 76 228 69 76 229 68 76 230 86 84 252 77 84 253 76 84 254 87 85 255 68 85 256 77 85 257 88 86 258 79 86 259 78 86 260 96 94 282 87 94 283 86 94 284 97 95 285 78 95 286 87 95 287 98 96 288 89 96 289 88 96 290 106 104 312 97 104 313 96 104 314 107 105 315 88 105 316 97 105 317 98 106 318 207 106 319 99 106 320 106 114 342 226 114 343 107 114 344 98 115 345 226 115 346 206 115 347 229 120 360 115 120 361 230 120 362 122 128 384 248 128 385 246 128 386 123 129 387 229 129 388 248 129 389 114 130 390 125 130 391 115 130 392 132 138 414 123 138 415 122 138 416 133 139 417 114 139 418 123 139 419 124 140 420 135 140 421 125 140 422 142 148 444 133 148 445 132 148 446 143 149 447 124 149 448 133 149 449 134 150 450 145 150 451 135 150 452 152 158 474 143 158 475 142 158 476 153 159 477 134 159 478 143 159 479 144 160 480 155 160 481 145 160 482 162 168 504 153 168 505 152 168 506 163 169 507 144 169 508 153 169 509 10 196 588 11 196 589 1 196 590 8 204 612 18 204 613 19 204 614 9 205 615 19 205 616 10 205 617 20 206 618 21 206 619 11 206 620 18 214 642 28 214 643 29 214 644 19 215 645 29 215 646 20 215 647 30 216 648 31 216 649 21 216 650 28 224 672 38 224 673 39 224 674 29 225 675 39 225 676 30 225 677 31 226 678 30 226 679 164 226 680 38 248 744 182 248 745 184 248 746 39 249 747 184 249 748 164 249 749 48 263 789 49 263 790 197 263 791 56 278 834 57 278 835 205 278 836 48 279 837 196 279 838 205 279 839 58 280 840 59 280 841 49 280 842 66 288 864 67 288 865 57 288 866 57 289 867 67 289 868 58 289 869 68 290 870 69 290 871 59 290 872 66 298 894 76 298 895 77 298 896 67 299 897 77 299 898 68 299 899 78 300 900 79 300 901 69 300 902 86 308 924 87 308 925 77 308 926 87 309 927 78 309 928 68 309 929 88 310 930 89 310 931 79 310 932 96 318 954 97 318 955 87 318 956 97 319 957 88 319 958 78 319 959 98 320 960 99 320 961 89 320 962 106 328 984 107 328 985 97 328 986 107 329 987 98 329 988 88 329 989 98 330 990 206 330 991 207 330 992 106 352 1056 224 352 1057 226 352 1058 98 353 1059 107 353 1060 226 353 1061 229 358 1074 114 358 1075 115 358 1076 122 381 1143 123 381 1144 248 381 1145 123 382 1146 114 382 1147 229 382 1148 114 383 1149 124 383 1150 125 383 1151 132 391 1173 133 391 1174 123 391 1175 133 392 1176 124 392 1177 114 392 1178 124 393 1179 134 393 1180 135 393 1181 142 401 1203 143 401 1204 133 401 1205 143 402 1206 134 402 1207 124 402 1208 134 403 1209 144 403 1210 145 403 1211 152 411 1233 153 411 1234 143 411 1235 153 412 1236 144 412 1237 134 412 1238 144 413 1239 154 413 1240 155 413 1241 162 421 1263 163 421 1264 153 421 1265 163 422 1266 154 422 1267 144 422 1268</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Austin_Metro_Mk2_Stage_A" name="Austin Metro Mk2 Stage A">
+      <node id="AustinMetroMk2_RearIndicator_R" name="AustinMetroMk2_RearIndicator_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_RearIndicator_R-mesh" name="AustinMetroMk2_RearIndicator_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Amber-material" target="#AustinMetroMk2Amber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Indicator_R" name="AustinMetroMk2_Indicator_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Indicator_R-mesh" name="AustinMetroMk2_Indicator_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Amber-material" target="#AustinMetroMk2Amber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_RearIndicator_L" name="AustinMetroMk2_RearIndicator_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_RearIndicator_L-mesh" name="AustinMetroMk2_RearIndicator_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Amber-material" target="#AustinMetroMk2Amber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Indicator_L" name="AustinMetroMk2_Indicator_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Indicator_L-mesh" name="AustinMetroMk2_Indicator_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Amber-material" target="#AustinMetroMk2Amber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Slat_786" name="AustinMetroMk2_Slat_786" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Slat_786-mesh" name="AustinMetroMk2_Slat_786">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Grille-material" target="#AustinMetroMk2Grille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Slat_745" name="AustinMetroMk2_Slat_745" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Slat_745-mesh" name="AustinMetroMk2_Slat_745">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Grille-material" target="#AustinMetroMk2Grille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Slat_704" name="AustinMetroMk2_Slat_704" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Slat_704-mesh" name="AustinMetroMk2_Slat_704">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Grille-material" target="#AustinMetroMk2Grille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Rubbing_R" name="AustinMetroMk2_Rubbing_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Rubbing_R-mesh" name="AustinMetroMk2_Rubbing_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Mirror_R" name="AustinMetroMk2_Mirror_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Mirror_R-mesh" name="AustinMetroMk2_Mirror_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Glazing_Quarter_R" name="AustinMetroMk2_Glazing_Quarter_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Glazing_Quarter_R-mesh" name="AustinMetroMk2_Glazing_Quarter_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Glass-material" target="#AustinMetroMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Glazing_Door_R" name="AustinMetroMk2_Glazing_Door_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Glazing_Door_R-mesh" name="AustinMetroMk2_Glazing_Door_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Glass-material" target="#AustinMetroMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Rubbing_L" name="AustinMetroMk2_Rubbing_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Rubbing_L-mesh" name="AustinMetroMk2_Rubbing_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Mirror_L" name="AustinMetroMk2_Mirror_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Mirror_L-mesh" name="AustinMetroMk2_Mirror_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Glazing_Quarter_L" name="AustinMetroMk2_Glazing_Quarter_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Glazing_Quarter_L-mesh" name="AustinMetroMk2_Glazing_Quarter_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Glass-material" target="#AustinMetroMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Glazing_Door_L" name="AustinMetroMk2_Glazing_Door_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Glazing_Door_L-mesh" name="AustinMetroMk2_Glazing_Door_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Glass-material" target="#AustinMetroMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Glazing_Hatch" name="AustinMetroMk2_Glazing_Hatch" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Glazing_Hatch-mesh" name="AustinMetroMk2_Glazing_Hatch">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Glass-material" target="#AustinMetroMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Glazing_Windscreen" name="AustinMetroMk2_Glazing_Windscreen" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Glazing_Windscreen-mesh" name="AustinMetroMk2_Glazing_Windscreen">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Glass-material" target="#AustinMetroMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Cabin" name="AustinMetroMk2_Cabin" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Cabin_001-mesh" name="AustinMetroMk2_Cabin">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Paint-material" target="#AustinMetroMk2Paint-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Plate_R" name="AustinMetroMk2_Plate_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Plate_R-mesh" name="AustinMetroMk2_Plate_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2RearPlate-material" target="#AustinMetroMk2RearPlate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Plate_F" name="AustinMetroMk2_Plate_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Plate_F-mesh" name="AustinMetroMk2_Plate_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Plate-material" target="#AustinMetroMk2Plate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Bumper_R" name="AustinMetroMk2_Bumper_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Bumper_R-mesh" name="AustinMetroMk2_Bumper_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Paint-material" target="#AustinMetroMk2Paint-material"/>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material"/>
+              <instance_material symbol="AustinMetroMk2Chrome-material" target="#AustinMetroMk2Chrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Bumper_F" name="AustinMetroMk2_Bumper_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Bumper_F-mesh" name="AustinMetroMk2_Bumper_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Paint-material" target="#AustinMetroMk2Paint-material"/>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material"/>
+              <instance_material symbol="AustinMetroMk2Chrome-material" target="#AustinMetroMk2Chrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Grille" name="AustinMetroMk2_Grille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Grille-mesh" name="AustinMetroMk2_Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Grille-material" target="#AustinMetroMk2Grille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Taillamp_R" name="AustinMetroMk2_Taillamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Taillamp_R-mesh" name="AustinMetroMk2_Taillamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Tail-material" target="#AustinMetroMk2Tail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Taillamp_L" name="AustinMetroMk2_Taillamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Taillamp_L-mesh" name="AustinMetroMk2_Taillamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Tail-material" target="#AustinMetroMk2Tail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Headlamp_R" name="AustinMetroMk2_Headlamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Headlamp_R-mesh" name="AustinMetroMk2_Headlamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Lamp-material" target="#AustinMetroMk2Lamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Headlamp_L" name="AustinMetroMk2_Headlamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Headlamp_L-mesh" name="AustinMetroMk2_Headlamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Lamp-material" target="#AustinMetroMk2Lamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Wheel_RR" name="AustinMetroMk2_Wheel_RR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Wheel_RR-mesh" name="AustinMetroMk2_Wheel_RR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Tyre-material" target="#AustinMetroMk2Tyre-material"/>
+              <instance_material symbol="AustinMetroMk2Hub-material" target="#AustinMetroMk2Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Wheel_RL" name="AustinMetroMk2_Wheel_RL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Wheel_RL-mesh" name="AustinMetroMk2_Wheel_RL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Tyre-material" target="#AustinMetroMk2Tyre-material"/>
+              <instance_material symbol="AustinMetroMk2Hub-material" target="#AustinMetroMk2Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Wheel_FR" name="AustinMetroMk2_Wheel_FR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Wheel_FR-mesh" name="AustinMetroMk2_Wheel_FR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Tyre-material" target="#AustinMetroMk2Tyre-material"/>
+              <instance_material symbol="AustinMetroMk2Hub-material" target="#AustinMetroMk2Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Wheel_FL" name="AustinMetroMk2_Wheel_FL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Wheel_FL-mesh" name="AustinMetroMk2_Wheel_FL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Tyre-material" target="#AustinMetroMk2Tyre-material"/>
+              <instance_material symbol="AustinMetroMk2Hub-material" target="#AustinMetroMk2Hub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="AustinMetroMk2_Hull" name="AustinMetroMk2_Hull" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#AustinMetroMk2_Hull-mesh" name="AustinMetroMk2_Hull">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="AustinMetroMk2Paint-material" target="#AustinMetroMk2Paint-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="AustinMetroMk2Bumper-material" target="#AustinMetroMk2Bumper-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Austin_Metro_Mk2_Stage_A"/>
+  </scene>
+</COLLADA>

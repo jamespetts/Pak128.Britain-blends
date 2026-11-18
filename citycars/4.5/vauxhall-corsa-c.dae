@@ -1,0 +1,878 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-15T11:55:39</created>
+    <modified>2026-11-15T11:55:39</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="VauxhallCorsaCPlate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.88 0.88 0.84 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCPaint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.75 0.03 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCBumper-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.045 0.045 0.048 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCGrille-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.035 0.035 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCTail-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.7 0.02 0.02 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCLamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 0.97 0.86 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCTyre-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.012 0.012 0.012 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCHub-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.55 0.57 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.4</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VauxhallCorsaCGlass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.008 0.01 0.014 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="VauxhallCorsaCPlate-material" name="VauxhallCorsaCPlate">
+      <instance_effect url="#VauxhallCorsaCPlate-effect"/>
+    </material>
+    <material id="VauxhallCorsaCPaint-material" name="VauxhallCorsaCPaint">
+      <instance_effect url="#VauxhallCorsaCPaint-effect"/>
+    </material>
+    <material id="VauxhallCorsaCBumper-material" name="VauxhallCorsaCBumper">
+      <instance_effect url="#VauxhallCorsaCBumper-effect"/>
+    </material>
+    <material id="VauxhallCorsaCGrille-material" name="VauxhallCorsaCGrille">
+      <instance_effect url="#VauxhallCorsaCGrille-effect"/>
+    </material>
+    <material id="VauxhallCorsaCTail-material" name="VauxhallCorsaCTail">
+      <instance_effect url="#VauxhallCorsaCTail-effect"/>
+    </material>
+    <material id="VauxhallCorsaCLamp-material" name="VauxhallCorsaCLamp">
+      <instance_effect url="#VauxhallCorsaCLamp-effect"/>
+    </material>
+    <material id="VauxhallCorsaCTyre-material" name="VauxhallCorsaCTyre">
+      <instance_effect url="#VauxhallCorsaCTyre-effect"/>
+    </material>
+    <material id="VauxhallCorsaCHub-material" name="VauxhallCorsaCHub">
+      <instance_effect url="#VauxhallCorsaCHub-effect"/>
+    </material>
+    <material id="VauxhallCorsaCGlass-material" name="VauxhallCorsaCGlass">
+      <instance_effect url="#VauxhallCorsaCGlass-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="VauxhallCorsaC_Plate_R-mesh" name="VauxhallCorsaC_Plate_R">
+      <mesh>
+        <source id="VauxhallCorsaC_Plate_R-mesh-positions">
+          <float_array id="VauxhallCorsaC_Plate_R-mesh-positions-array" count="24">-0.106413 1.086555 0.2589383 0.106413 1.086555 0.2589383 0.106413 1.095636 0.2589383 -0.106413 1.095636 0.2589383 -0.106413 1.086555 0.3085977 0.106413 1.086555 0.3085977 0.106413 1.095636 0.3085977 -0.106413 1.095636 0.3085977</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Plate_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Plate_R-mesh-normals">
+          <float_array id="VauxhallCorsaC_Plate_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Plate_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Plate_R-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Plate_R-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCPlate-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Plate_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Plate_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Plate_F-mesh" name="VauxhallCorsaC_Plate_F">
+      <mesh>
+        <source id="VauxhallCorsaC_Plate_F-mesh-positions">
+          <float_array id="VauxhallCorsaC_Plate_F-mesh-positions-array" count="24">-0.106413 -1.095636 0.2589383 0.106413 -1.095636 0.2589383 0.106413 -1.086555 0.2589383 -0.106413 -1.086555 0.2589383 -0.106413 -1.095636 0.3085977 0.106413 -1.095636 0.3085977 0.106413 -1.086555 0.3085977 -0.106413 -1.086555 0.3085977</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Plate_F-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Plate_F-mesh-normals">
+          <float_array id="VauxhallCorsaC_Plate_F-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Plate_F-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Plate_F-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Plate_F-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCPlate-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Plate_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Plate_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Bumper_R-mesh" name="VauxhallCorsaC_Bumper_R">
+      <mesh>
+        <source id="VauxhallCorsaC_Bumper_R-mesh-positions">
+          <float_array id="VauxhallCorsaC_Bumper_R-mesh-positions-array" count="48">-0.5305156 1.033207 0.248297 0.5305156 1.033207 0.248297 0.5305156 1.089961 0.248297 -0.5305156 1.089961 0.248297 -0.5305156 1.033207 0.425652 0.5305156 1.033207 0.425652 0.5305156 1.089961 0.425652 -0.5305156 1.089961 0.425652 -0.5225579 1.033207 0.1631666 0.5225579 1.033207 0.1631666 0.5225579 1.089961 0.1631666 -0.5225579 1.089961 0.1631666 -0.5225579 1.033207 0.2624854 0.5225579 1.033207 0.2624854 0.5225579 1.089961 0.2624854 -0.5225579 1.089961 0.2624854</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Bumper_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Bumper_R-mesh-normals">
+          <float_array id="VauxhallCorsaC_Bumper_R-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Bumper_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Bumper_R-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Bumper_R-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCBumper-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Bumper_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Bumper_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Bumper_F-mesh" name="VauxhallCorsaC_Bumper_F">
+      <mesh>
+        <source id="VauxhallCorsaC_Bumper_F-mesh-positions">
+          <float_array id="VauxhallCorsaC_Bumper_F-mesh-positions-array" count="48">-0.5305156 -1.089961 0.248297 0.5305156 -1.089961 0.248297 0.5305156 -1.033207 0.248297 -0.5305156 -1.033207 0.248297 -0.5305156 -1.089961 0.425652 0.5305156 -1.089961 0.425652 0.5305156 -1.033207 0.425652 -0.5305156 -1.033207 0.425652 -0.5225579 -1.089961 0.1631666 0.5225579 -1.089961 0.1631666 0.5225579 -1.033207 0.1631666 -0.5225579 -1.033207 0.1631666 -0.5225579 -1.089961 0.2624854 0.5225579 -1.089961 0.2624854 0.5225579 -1.033207 0.2624854 -0.5225579 -1.033207 0.2624854</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Bumper_F-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Bumper_F-mesh-normals">
+          <float_array id="VauxhallCorsaC_Bumper_F-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Bumper_F-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Bumper_F-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Bumper_F-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCBumper-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Bumper_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Bumper_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Grille-mesh" name="VauxhallCorsaC_Grille">
+      <mesh>
+        <source id="VauxhallCorsaC_Grille-mesh-positions">
+          <float_array id="VauxhallCorsaC_Grille-mesh-positions-array" count="24">-0.2495654 -1.08769 0.5746302 0.2495654 -1.08769 0.5746302 0.2495654 -1.059313 0.5746302 -0.2495654 -1.059313 0.5746302 -0.2495654 -1.08769 0.638478 0.2495654 -1.08769 0.638478 0.2495654 -1.059313 0.638478 -0.2495654 -1.059313 0.638478</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Grille-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Grille-mesh-normals">
+          <float_array id="VauxhallCorsaC_Grille-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Grille-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Grille-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Grille-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCGrille-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Grille-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Taillamp_R-mesh" name="VauxhallCorsaC_Taillamp_R">
+      <mesh>
+        <source id="VauxhallCorsaC_Taillamp_R-mesh-positions">
+          <float_array id="VauxhallCorsaC_Taillamp_R-mesh-positions-array" count="24">-0.4887323 1.052503 0.5462534 -0.3468483 1.052503 0.5462534 -0.3468483 1.086555 0.5462534 -0.4887323 1.086555 0.5462534 -0.4887323 1.052503 0.7023258 -0.3468483 1.052503 0.7023258 -0.3468483 1.086555 0.7023258 -0.4887323 1.086555 0.7023258</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Taillamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Taillamp_R-mesh-normals">
+          <float_array id="VauxhallCorsaC_Taillamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Taillamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Taillamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Taillamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCTail-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Taillamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Taillamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Taillamp_L-mesh" name="VauxhallCorsaC_Taillamp_L">
+      <mesh>
+        <source id="VauxhallCorsaC_Taillamp_L-mesh-positions">
+          <float_array id="VauxhallCorsaC_Taillamp_L-mesh-positions-array" count="24">0.3468483 1.052503 0.5462534 0.4887323 1.052503 0.5462534 0.4887323 1.086555 0.5462534 0.3468483 1.086555 0.5462534 0.3468483 1.052503 0.7023258 0.4887323 1.052503 0.7023258 0.4887323 1.086555 0.7023258 0.3468483 1.086555 0.7023258</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Taillamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Taillamp_L-mesh-normals">
+          <float_array id="VauxhallCorsaC_Taillamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Taillamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Taillamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Taillamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCTail-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Taillamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Taillamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Headlamp_R-mesh" name="VauxhallCorsaC_Headlamp_R">
+      <mesh>
+        <source id="VauxhallCorsaC_Headlamp_R-mesh-positions">
+          <float_array id="VauxhallCorsaC_Headlamp_R-mesh-positions-array" count="24">-0.4995706 -1.086555 0.5462534 -0.265462 -1.086555 0.5462534 -0.265462 -1.041152 0.5462534 -0.4995706 -1.041152 0.5462534 -0.4995706 -1.086555 0.6455723 -0.265462 -1.086555 0.6455723 -0.265462 -1.041152 0.6455723 -0.4995706 -1.041152 0.6455723</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Headlamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Headlamp_R-mesh-normals">
+          <float_array id="VauxhallCorsaC_Headlamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Headlamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Headlamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Headlamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCLamp-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Headlamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Headlamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Headlamp_L-mesh" name="VauxhallCorsaC_Headlamp_L">
+      <mesh>
+        <source id="VauxhallCorsaC_Headlamp_L-mesh-positions">
+          <float_array id="VauxhallCorsaC_Headlamp_L-mesh-positions-array" count="24">0.265462 -1.086555 0.5462534 0.4995706 -1.086555 0.5462534 0.4995706 -1.041152 0.5462534 0.265462 -1.041152 0.5462534 0.265462 -1.086555 0.6455723 0.4995706 -1.086555 0.6455723 0.4995706 -1.041152 0.6455723 0.265462 -1.041152 0.6455723</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Headlamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Headlamp_L-mesh-normals">
+          <float_array id="VauxhallCorsaC_Headlamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Headlamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Headlamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Headlamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCLamp-material" count="12">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Headlamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Headlamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Wheel_RR-mesh" name="VauxhallCorsaC_Wheel_RR">
+      <mesh>
+        <source id="VauxhallCorsaC_Wheel_RR-mesh-positions">
+          <float_array id="VauxhallCorsaC_Wheel_RR-mesh-positions-array" count="192">-0.5515741 0.9321845 0.212826 -0.5515741 0.919224 0.294271 -0.5515741 0.8823159 0.3633167 -0.5515741 0.8270789 0.4094516 -0.5515741 0.7619224 0.425652 -0.5515741 0.696766 0.4094516 -0.5515741 0.641529 0.3633167 -0.5515741 0.6046209 0.294271 -0.5515741 0.5916604 0.212826 -0.5515741 0.6046209 0.131381 -0.5515741 0.641529 0.06233525 -0.5515741 0.696766 0.01620036 -0.5515741 0.7619224 0 -0.5515741 0.8270789 0.01620036 -0.5515741 0.8823159 0.06233525 -0.5515741 0.919224 0.131381 -0.4203313 0.9321845 0.212826 -0.4203313 0.919224 0.294271 -0.4203313 0.8823159 0.3633167 -0.4203313 0.8270789 0.4094516 -0.4203313 0.7619224 0.425652 -0.4203313 0.696766 0.4094516 -0.4203313 0.641529 0.3633167 -0.4203313 0.6046209 0.294271 -0.4203313 0.5916604 0.212826 -0.4203313 0.6046209 0.131381 -0.4203313 0.641529 0.06233525 -0.4203313 0.696766 0.01620036 -0.4203313 0.7619224 0 -0.4203313 0.8270789 0.01620036 -0.4203313 0.8823159 0.06233525 -0.4203313 0.919224 0.131381 -0.5515741 0.8555666 0.212826 -0.5515741 0.8484383 0.2576207 -0.5515741 0.8281388 0.2955959 -0.5515741 0.7977585 0.3209701 -0.5515741 0.7619224 0.3298803 -0.5515741 0.7260864 0.3209701 -0.5515741 0.6957061 0.2955959 -0.5515741 0.6754066 0.2576207 -0.5515741 0.6682783 0.212826 -0.5515741 0.6754066 0.1680312 -0.5515741 0.6957061 0.1300561 -0.5515741 0.7260864 0.1046819 -0.5515741 0.7619224 0.09577167 -0.5515741 0.7977585 0.1046819 -0.5515741 0.8281388 0.1300561 -0.5515741 0.8484383 0.1680312 -0.5572494 0.8555666 0.212826 -0.5572494 0.8484383 0.2576207 -0.5572494 0.8281388 0.2955959 -0.5572494 0.7977585 0.3209701 -0.5572494 0.7619224 0.3298803 -0.5572494 0.7260864 0.3209701 -0.5572494 0.6957061 0.2955959 -0.5572494 0.6754066 0.2576207 -0.5572494 0.6682783 0.212826 -0.5572494 0.6754066 0.1680312 -0.5572494 0.6957061 0.1300561 -0.5572494 0.7260864 0.1046819 -0.5572494 0.7619224 0.09577167 -0.5572494 0.7977585 0.1046819 -0.5572494 0.8281388 0.1300561 -0.5572494 0.8484383 0.1680312</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_RR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Wheel_RR-mesh-normals">
+          <float_array id="VauxhallCorsaC_Wheel_RR-mesh-normals-array" count="372">0 0.9875741 0.1571538 0 0.9875741 0.1571539 -1 0 0 0 0.8819083 0.471421 0 0.8819082 0.4714211 -1 0 0 0 0.6410377 0.7675094 0 0.6410368 0.7675101 -1 0 0 0 0.2412919 0.9704526 0 0.2412924 0.9704525 -1 0 0 0 -0.2412923 0.9704524 0 -0.2412924 0.9704525 -1 0 0 0 -0.6410374 0.7675098 0 -0.6410376 0.7675095 -1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 -1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 -1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410377 -0.7675094 -1 0 0 0 -0.2412922 -0.9704526 0 -0.2412922 -0.9704526 -1 0 0 0 0.2412918 -0.9704526 0 0.2412922 -0.9704526 -1 0 0 0 0.6410377 -0.7675094 0 0.641037 -0.7675101 -1 0 0 0 0.8819083 -0.471421 0 0.8819082 -0.4714212 -1 0 0 0 0.9875741 -0.1571537 0 0.9875741 -0.1571537 -1 0 0 1 0 0 -1 0 0 0 0.9875741 0.1571538 0 0.9875741 0.1571539 -1 0 0 0 0.8819083 0.471421 0 0.8819082 0.4714211 -1 0 0 0 0.6410377 0.7675094 0 0.6410368 0.7675101 -1 0 0 0 0.2412919 0.9704526 0 0.2412924 0.9704525 -1 0 0 0 -0.2412923 0.9704524 0 -0.2412924 0.9704525 -1 0 0 0 -0.6410374 0.7675098 0 -0.6410376 0.7675095 -1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 -1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 -1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410377 -0.7675094 -1 0 0 0 -0.2412922 -0.9704526 0 -0.2412922 -0.9704526 -1 0 0 0 0.2412918 -0.9704526 0 0.2412922 -0.9704526 -1 0 0 0 0.6410377 -0.7675094 0 0.641037 -0.7675101 -1 0 0 0 0.8819083 -0.471421 0 0.8819082 -0.4714212 -1 0 0 0 0.9875741 -0.1571537 0 0.9875741 -0.1571537 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_RR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Wheel_RR-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Wheel_RR-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCTyre-material" count="78">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_RR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="VauxhallCorsaCHub-material" count="46">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_RR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Wheel_RL-mesh" name="VauxhallCorsaC_Wheel_RL">
+      <mesh>
+        <source id="VauxhallCorsaC_Wheel_RL-mesh-positions">
+          <float_array id="VauxhallCorsaC_Wheel_RL-mesh-positions-array" count="192">0.5515741 0.9321845 0.212826 0.5515741 0.919224 0.294271 0.5515741 0.8823159 0.3633167 0.5515741 0.8270789 0.4094516 0.5515741 0.7619224 0.425652 0.5515741 0.696766 0.4094516 0.5515741 0.641529 0.3633167 0.5515741 0.6046209 0.294271 0.5515741 0.5916604 0.212826 0.5515741 0.6046209 0.131381 0.5515741 0.641529 0.06233525 0.5515741 0.696766 0.01620036 0.5515741 0.7619224 0 0.5515741 0.8270789 0.01620036 0.5515741 0.8823159 0.06233525 0.5515741 0.919224 0.131381 0.4203313 0.9321845 0.212826 0.4203313 0.919224 0.294271 0.4203313 0.8823159 0.3633167 0.4203313 0.8270789 0.4094516 0.4203313 0.7619224 0.425652 0.4203313 0.696766 0.4094516 0.4203313 0.641529 0.3633167 0.4203313 0.6046209 0.294271 0.4203313 0.5916604 0.212826 0.4203313 0.6046209 0.131381 0.4203313 0.641529 0.06233525 0.4203313 0.696766 0.01620036 0.4203313 0.7619224 0 0.4203313 0.8270789 0.01620036 0.4203313 0.8823159 0.06233525 0.4203313 0.919224 0.131381 0.5515741 0.8555666 0.212826 0.5515741 0.8484383 0.2576207 0.5515741 0.8281388 0.2955959 0.5515741 0.7977585 0.3209701 0.5515741 0.7619224 0.3298803 0.5515741 0.7260864 0.3209701 0.5515741 0.6957061 0.2955959 0.5515741 0.6754066 0.2576207 0.5515741 0.6682783 0.212826 0.5515741 0.6754066 0.1680312 0.5515741 0.6957061 0.1300561 0.5515741 0.7260864 0.1046819 0.5515741 0.7619224 0.09577167 0.5515741 0.7977585 0.1046819 0.5515741 0.8281388 0.1300561 0.5515741 0.8484383 0.1680312 0.5572494 0.8555666 0.212826 0.5572494 0.8484383 0.2576207 0.5572494 0.8281388 0.2955959 0.5572494 0.7977585 0.3209701 0.5572494 0.7619224 0.3298803 0.5572494 0.7260864 0.3209701 0.5572494 0.6957061 0.2955959 0.5572494 0.6754066 0.2576207 0.5572494 0.6682783 0.212826 0.5572494 0.6754066 0.1680312 0.5572494 0.6957061 0.1300561 0.5572494 0.7260864 0.1046819 0.5572494 0.7619224 0.09577167 0.5572494 0.7977585 0.1046819 0.5572494 0.8281388 0.1300561 0.5572494 0.8484383 0.1680312</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_RL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Wheel_RL-mesh-normals">
+          <float_array id="VauxhallCorsaC_Wheel_RL-mesh-normals-array" count="372">0 0.9875741 0.1571538 0 0.9875741 0.1571539 1 0 0 0 0.8819083 0.471421 0 0.8819082 0.4714211 1 0 0 0 0.6410377 0.7675094 0 0.6410368 0.7675101 1 0 0 0 0.2412919 0.9704526 0 0.2412924 0.9704525 1 0 0 0 -0.2412923 0.9704524 0 -0.2412924 0.9704525 1 0 0 0 -0.6410374 0.7675098 0 -0.6410376 0.7675095 1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410377 -0.7675094 1 0 0 0 -0.2412922 -0.9704526 0 -0.2412922 -0.9704526 1 0 0 0 0.2412918 -0.9704526 0 0.2412922 -0.9704526 1 0 0 0 0.6410377 -0.7675094 0 0.641037 -0.7675101 1 0 0 0 0.8819083 -0.471421 0 0.8819082 -0.4714212 1 0 0 0 0.9875741 -0.1571537 0 0.9875741 -0.1571537 1 0 0 -1 0 0 1 0 0 0 0.9875741 0.1571538 0 0.9875741 0.1571539 1 0 0 0 0.8819083 0.471421 0 0.8819082 0.4714211 1 0 0 0 0.6410377 0.7675094 0 0.6410368 0.7675101 1 0 0 0 0.2412919 0.9704526 0 0.2412924 0.9704525 1 0 0 0 -0.2412923 0.9704524 0 -0.2412924 0.9704525 1 0 0 0 -0.6410374 0.7675098 0 -0.6410376 0.7675095 1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410377 -0.7675094 1 0 0 0 -0.2412922 -0.9704526 0 -0.2412922 -0.9704526 1 0 0 0 0.2412918 -0.9704526 0 0.2412922 -0.9704526 1 0 0 0 0.6410377 -0.7675094 0 0.641037 -0.7675101 1 0 0 0 0.8819083 -0.471421 0 0.8819082 -0.4714212 1 0 0 0 0.9875741 -0.1571537 0 0.9875741 -0.1571537 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_RL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Wheel_RL-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Wheel_RL-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCTyre-material" count="78">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_RL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="VauxhallCorsaCHub-material" count="46">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_RL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Wheel_FR-mesh" name="VauxhallCorsaC_Wheel_FR">
+      <mesh>
+        <source id="VauxhallCorsaC_Wheel_FR-mesh-positions">
+          <float_array id="VauxhallCorsaC_Wheel_FR-mesh-positions-array" count="192">-0.5515741 -0.4815577 0.212826 -0.5515741 -0.4945181 0.294271 -0.5515741 -0.5314263 0.3633167 -0.5515741 -0.5866633 0.4094516 -0.5515741 -0.6518197 0.425652 -0.5515741 -0.7169762 0.4094516 -0.5515741 -0.7722131 0.3633167 -0.5515741 -0.8091213 0.294271 -0.5515741 -0.8220817 0.212826 -0.5515741 -0.8091213 0.131381 -0.5515741 -0.7722131 0.06233525 -0.5515741 -0.7169762 0.01620036 -0.5515741 -0.6518197 0 -0.5515741 -0.5866633 0.01620036 -0.5515741 -0.5314263 0.06233525 -0.5515741 -0.4945181 0.131381 -0.4203313 -0.4815577 0.212826 -0.4203313 -0.4945181 0.294271 -0.4203313 -0.5314263 0.3633167 -0.4203313 -0.5866633 0.4094516 -0.4203313 -0.6518197 0.425652 -0.4203313 -0.7169762 0.4094516 -0.4203313 -0.7722131 0.3633167 -0.4203313 -0.8091213 0.294271 -0.4203313 -0.8220817 0.212826 -0.4203313 -0.8091213 0.131381 -0.4203313 -0.7722131 0.06233525 -0.4203313 -0.7169762 0.01620036 -0.4203313 -0.6518197 0 -0.4203313 -0.5866633 0.01620036 -0.4203313 -0.5314263 0.06233525 -0.4203313 -0.4945181 0.131381 -0.5515741 -0.5581756 0.212826 -0.5515741 -0.5653039 0.2576207 -0.5515741 -0.5856033 0.2955959 -0.5515741 -0.6159836 0.3209701 -0.5515741 -0.6518197 0.3298803 -0.5515741 -0.6876558 0.3209701 -0.5515741 -0.7180361 0.2955959 -0.5515741 -0.7383356 0.2576207 -0.5515741 -0.7454638 0.212826 -0.5515741 -0.7383356 0.1680312 -0.5515741 -0.7180361 0.1300561 -0.5515741 -0.6876558 0.1046819 -0.5515741 -0.6518197 0.09577167 -0.5515741 -0.6159836 0.1046819 -0.5515741 -0.5856033 0.1300561 -0.5515741 -0.5653039 0.1680312 -0.5572494 -0.5581756 0.212826 -0.5572494 -0.5653039 0.2576207 -0.5572494 -0.5856033 0.2955959 -0.5572494 -0.6159836 0.3209701 -0.5572494 -0.6518197 0.3298803 -0.5572494 -0.6876558 0.3209701 -0.5572494 -0.7180361 0.2955959 -0.5572494 -0.7383356 0.2576207 -0.5572494 -0.7454638 0.212826 -0.5572494 -0.7383356 0.1680312 -0.5572494 -0.7180361 0.1300561 -0.5572494 -0.6876558 0.1046819 -0.5572494 -0.6518197 0.09577167 -0.5572494 -0.6159836 0.1046819 -0.5572494 -0.5856033 0.1300561 -0.5572494 -0.5653039 0.1680312</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_FR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Wheel_FR-mesh-normals">
+          <float_array id="VauxhallCorsaC_Wheel_FR-mesh-normals-array" count="372">0 0.9875741 0.1571538 0 0.9875739 0.1571552 -1 0 0 0 0.8819082 0.4714213 0 0.8819089 0.47142 -1 0 0 0 0.6410377 0.7675094 0 0.6410376 0.7675095 -1 0 0 0 0.2412923 0.9704524 0 0.2412924 0.9704525 -1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 -1 0 0 0 -0.6410377 0.7675094 0 -0.6410376 0.7675095 -1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 -1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 -1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 -1 0 0 0 -0.6410377 -0.7675094 0 -0.6410377 -0.7675094 -1 0 0 0 -0.2412918 -0.9704526 0 -0.2412918 -0.9704526 -1 0 0 0 0.2412922 -0.9704526 0 0.2412922 -0.9704526 -1 0 0 0 0.6410377 -0.7675094 0 0.6410377 -0.7675094 -1 0 0 0 0.8819082 -0.4714213 0 0.8819087 -0.4714201 -1 0 0 0 0.9875741 -0.1571537 0 0.9875739 -0.157155 -1 0 0 1 0 0 -1 0 0 0 0.9875741 0.1571538 0 0.9875739 0.1571552 -1 0 0 0 0.8819082 0.4714213 0 0.8819089 0.47142 -1 0 0 0 0.6410377 0.7675094 0 0.6410376 0.7675095 -1 0 0 0 0.2412923 0.9704524 0 0.2412924 0.9704525 -1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 -1 0 0 0 -0.6410377 0.7675094 0 -0.6410376 0.7675095 -1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 -1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 -1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 -1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 -1 0 0 0 -0.6410377 -0.7675094 0 -0.6410377 -0.7675094 -1 0 0 0 -0.2412918 -0.9704526 0 -0.2412918 -0.9704526 -1 0 0 0 0.2412922 -0.9704526 0 0.2412922 -0.9704526 -1 0 0 0 0.6410377 -0.7675094 0 0.6410377 -0.7675094 -1 0 0 0 0.8819082 -0.4714213 0 0.8819087 -0.4714201 -1 0 0 0 0.9875741 -0.1571537 0 0.9875739 -0.157155 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_FR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Wheel_FR-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Wheel_FR-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCTyre-material" count="78">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_FR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="VauxhallCorsaCHub-material" count="46">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_FR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Wheel_FL-mesh" name="VauxhallCorsaC_Wheel_FL">
+      <mesh>
+        <source id="VauxhallCorsaC_Wheel_FL-mesh-positions">
+          <float_array id="VauxhallCorsaC_Wheel_FL-mesh-positions-array" count="192">0.5515741 -0.4815577 0.212826 0.5515741 -0.4945181 0.294271 0.5515741 -0.5314263 0.3633167 0.5515741 -0.5866633 0.4094516 0.5515741 -0.6518197 0.425652 0.5515741 -0.7169762 0.4094516 0.5515741 -0.7722131 0.3633167 0.5515741 -0.8091213 0.294271 0.5515741 -0.8220817 0.212826 0.5515741 -0.8091213 0.131381 0.5515741 -0.7722131 0.06233525 0.5515741 -0.7169762 0.01620036 0.5515741 -0.6518197 0 0.5515741 -0.5866633 0.01620036 0.5515741 -0.5314263 0.06233525 0.5515741 -0.4945181 0.131381 0.4203313 -0.4815577 0.212826 0.4203313 -0.4945181 0.294271 0.4203313 -0.5314263 0.3633167 0.4203313 -0.5866633 0.4094516 0.4203313 -0.6518197 0.425652 0.4203313 -0.7169762 0.4094516 0.4203313 -0.7722131 0.3633167 0.4203313 -0.8091213 0.294271 0.4203313 -0.8220817 0.212826 0.4203313 -0.8091213 0.131381 0.4203313 -0.7722131 0.06233525 0.4203313 -0.7169762 0.01620036 0.4203313 -0.6518197 0 0.4203313 -0.5866633 0.01620036 0.4203313 -0.5314263 0.06233525 0.4203313 -0.4945181 0.131381 0.5515741 -0.5581756 0.212826 0.5515741 -0.5653039 0.2576207 0.5515741 -0.5856033 0.2955959 0.5515741 -0.6159836 0.3209701 0.5515741 -0.6518197 0.3298803 0.5515741 -0.6876558 0.3209701 0.5515741 -0.7180361 0.2955959 0.5515741 -0.7383356 0.2576207 0.5515741 -0.7454638 0.212826 0.5515741 -0.7383356 0.1680312 0.5515741 -0.7180361 0.1300561 0.5515741 -0.6876558 0.1046819 0.5515741 -0.6518197 0.09577167 0.5515741 -0.6159836 0.1046819 0.5515741 -0.5856033 0.1300561 0.5515741 -0.5653039 0.1680312 0.5572494 -0.5581756 0.212826 0.5572494 -0.5653039 0.2576207 0.5572494 -0.5856033 0.2955959 0.5572494 -0.6159836 0.3209701 0.5572494 -0.6518197 0.3298803 0.5572494 -0.6876558 0.3209701 0.5572494 -0.7180361 0.2955959 0.5572494 -0.7383356 0.2576207 0.5572494 -0.7454638 0.212826 0.5572494 -0.7383356 0.1680312 0.5572494 -0.7180361 0.1300561 0.5572494 -0.6876558 0.1046819 0.5572494 -0.6518197 0.09577167 0.5572494 -0.6159836 0.1046819 0.5572494 -0.5856033 0.1300561 0.5572494 -0.5653039 0.1680312</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_FL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Wheel_FL-mesh-normals">
+          <float_array id="VauxhallCorsaC_Wheel_FL-mesh-normals-array" count="372">0 0.9875741 0.1571538 0 0.9875739 0.1571552 1 0 0 0 0.8819082 0.4714213 0 0.8819089 0.47142 1 0 0 0 0.6410377 0.7675094 0 0.6410376 0.7675095 1 0 0 0 0.2412923 0.9704524 0 0.2412924 0.9704525 1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 1 0 0 0 -0.6410377 0.7675094 0 -0.6410376 0.7675095 1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 1 0 0 0 -0.6410377 -0.7675094 0 -0.6410377 -0.7675094 1 0 0 0 -0.2412918 -0.9704526 0 -0.2412918 -0.9704526 1 0 0 0 0.2412922 -0.9704526 0 0.2412922 -0.9704526 1 0 0 0 0.6410377 -0.7675094 0 0.6410377 -0.7675094 1 0 0 0 0.8819082 -0.4714213 0 0.8819087 -0.4714201 1 0 0 0 0.9875741 -0.1571537 0 0.9875739 -0.157155 1 0 0 -1 0 0 1 0 0 0 0.9875741 0.1571538 0 0.9875739 0.1571552 1 0 0 0 0.8819082 0.4714213 0 0.8819089 0.47142 1 0 0 0 0.6410377 0.7675094 0 0.6410376 0.7675095 1 0 0 0 0.2412923 0.9704524 0 0.2412924 0.9704525 1 0 0 0 -0.2412919 0.9704526 0 -0.2412919 0.9704526 1 0 0 0 -0.6410377 0.7675094 0 -0.6410376 0.7675095 1 0 0 0 -0.8819083 0.471421 0 -0.8819082 0.4714211 1 0 0 0 -0.9875741 0.1571538 0 -0.9875741 0.1571539 1 0 0 0 -0.9875741 -0.1571537 0 -0.9875741 -0.1571537 1 0 0 0 -0.8819083 -0.471421 0 -0.8819082 -0.4714212 1 0 0 0 -0.6410377 -0.7675094 0 -0.6410377 -0.7675094 1 0 0 0 -0.2412918 -0.9704526 0 -0.2412918 -0.9704526 1 0 0 0 0.2412922 -0.9704526 0 0.2412922 -0.9704526 1 0 0 0 0.6410377 -0.7675094 0 0.6410377 -0.7675094 1 0 0 0 0.8819082 -0.4714213 0 0.8819087 -0.4714201 1 0 0 0 0.9875741 -0.1571537 0 0.9875739 -0.157155 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Wheel_FL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Wheel_FL-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Wheel_FL-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCTyre-material" count="78">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_FL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="VauxhallCorsaCHub-material" count="46">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Wheel_FL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Cabin-mesh" name="VauxhallCorsaC_Cabin">
+      <mesh>
+        <source id="VauxhallCorsaC_Cabin-mesh-positions">
+          <float_array id="VauxhallCorsaC_Cabin-mesh-positions-array" count="120">0 -0.340524 0.6902657 0.5417929 -0.340524 0.6902657 0.539084 -0.340524 0.6916846 0.5417929 -0.340524 0.6931033 0 -0.340524 0.6931033 -0.5417929 -0.340524 0.6931033 -0.539084 -0.340524 0.6916846 -0.5417929 -0.340524 0.6902657 0 -0.113508 0.6919761 0.5417929 -0.113508 0.6919761 0.5013481 -0.113508 0.8514499 0.4659419 -0.113508 1.010923 0 -0.113508 1.017308 -0.4659419 -0.113508 1.010923 -0.5013481 -0.113508 0.8514499 -0.5417929 -0.113508 0.6919761 0 0.3518748 0.6954826 0.5417929 0.3518748 0.6954826 0.5013481 0.3518748 0.8553313 0.4659419 0.3518748 1.01518 0 0.3518748 1.021565 -0.4659419 0.3518748 1.01518 -0.5013481 0.3518748 0.8553313 -0.5417929 0.3518748 0.6954826 0 0.8172577 0.6989891 0.5149418 0.8172577 0.6989891 0.4765014 0.8172577 0.8549563 0.4428499 0.8172577 1.010923 0 0.8172577 1.017308 -0.4428499 0.8172577 1.010923 -0.4765014 0.8172577 0.8549563 -0.5149418 0.8172577 0.6989891 0 1.071799 0.7009069 0.4801232 1.071799 0.7009069 0.4777225 1.071799 0.7023258 0.4801232 1.071799 0.7037447 0 1.071799 0.7037447 -0.4801232 1.071799 0.7037447 -0.4777225 1.071799 0.7023258 -0.4801232 1.071799 0.7009069</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Cabin-mesh-positions-array" count="40" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Cabin-mesh-normals">
+          <float_array id="VauxhallCorsaC_Cabin-mesh-normals-array" count="228">0 0.007534384 -0.9999716 0.4639719 -0.006674289 0.8858248 0.3799847 0.5737679 -0.7255357 0 -0.8137316 0.5812409 0 -0.8137315 0.5812409 -0.3799824 0.5737681 -0.7255367 -0.4639719 -0.006674289 0.8858248 0 0.007534384 -0.9999716 0 0.007534384 -0.9999716 0.9693109 -0.001852214 0.2458313 0.9762275 -0.001807689 0.216741 0.01370096 -0.009144961 0.9998643 -0.01370096 -0.009144961 0.9998643 -0.9762275 -0.001807689 0.216741 -0.9693109 -0.001852214 0.2458313 0 0.007534384 -0.9999716 0 0.007534384 -0.9999716 0.9680349 0.05400705 0.2449318 0.975004 0.05222928 0.2159615 0.01370114 0.009824693 0.9998579 -0.01370114 0.009824693 0.9998579 -0.975004 0.05222928 0.2159615 -0.9680349 0.05400705 0.2449318 0 0.007534384 -0.9999716 0 0.007534265 -0.9999716 0.9617204 0.1375163 0.2370302 0.9714987 0.1106969 0.2096104 0.009086191 0.7763592 0.6302254 -0.009086191 0.7763592 0.6302254 -0.9714987 0.1106969 0.2096103 -0.9617204 0.1375163 0.2370302 0 0.007534265 -0.9999716 0 -1 0 0 1 0 0 0.007534384 -0.9999716 0.9692441 -0.01188164 0.2458144 0.9759767 0.02273786 0.2166852 0.007859468 -0.8191205 0.5735677 -0.007859468 -0.8191205 0.5735677 -0.9759767 0.02273786 0.2166852 -0.9692441 -0.01188164 0.2458144 0 0.007534384 -0.9999716 0 0.007534384 -0.9999716 0.9694479 -0.00204575 0.2452893 0.9763346 -0.00197792 0.2162562 0.0137012 -0.0091452 0.9998643 -0.0137012 -0.0091452 0.9998643 -0.9763346 -0.00197792 0.2162562 -0.9694479 -0.00204575 0.2452893 0 0.007534384 -0.9999716 0 0.007534384 -0.9999716 0.9696331 0.05196106 0.2389804 0.9762655 0.05036813 0.2106388 0.01441526 0.009145081 0.9998543 -0.01441526 0.009145081 0.9998543 -0.9762655 0.05036813 0.2106388 -0.9696331 0.05196106 0.2389804 0 0.007534384 -0.9999716 0 0.007534265 -0.9999716 0.5078068 0.06298929 0.8591651 0.4516661 -0.4604104 -0.764212 0 0.7699944 0.6380506 0 0.7699944 0.6380506 -0.4516661 -0.4604104 -0.764212 -0.5078068 0.06298929 0.8591651 0 0.007534265 -0.9999716 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Cabin-mesh-normals-array" count="76" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Cabin-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Cabin-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCPaint-material" count="52">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Cabin-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Cabin-mesh-normals" offset="1"/>
+          <p>8 0 1 0 0 0 9 1 2 1 1 1 10 2 3 2 2 2 5 5 14 5 6 5 6 6 15 6 7 6 15 7 0 7 7 7 16 8 9 8 8 8 19 11 12 11 11 11 12 12 21 12 13 12 23 15 8 15 15 15 16 16 25 16 17 16 27 19 20 19 19 19 20 20 29 20 21 20 31 23 16 23 23 23 24 24 33 24 25 24 25 25 34 25 26 25 26 26 35 26 27 26 37 29 30 29 29 29 38 30 31 30 30 30 39 31 24 31 31 31 0 32 2 32 4 32 32 33 36 33 34 33 8 34 9 34 1 34 9 35 10 35 2 35 10 36 11 36 3 36 5 39 13 39 14 39 6 40 14 40 15 40 15 41 8 41 0 41 16 42 17 42 9 42 19 45 20 45 12 45 12 46 20 46 21 46 23 49 16 49 8 49 16 50 24 50 25 50 27 53 28 53 20 53 20 54 28 54 29 54 31 57 24 57 16 57 24 58 32 58 33 58 25 59 33 59 34 59 26 60 34 60 35 60 37 63 38 63 30 63 38 64 39 64 31 64 39 65 32 65 24 65 6 66 7 66 0 66 0 67 1 67 2 67 2 68 3 68 4 68 4 69 5 69 6 69 6 70 0 70 4 70 32 71 39 71 38 71 38 72 37 72 36 72 36 73 35 73 34 73 34 74 33 74 32 74 32 75 38 75 36 75</p>
+        </triangles>
+        <triangles material="VauxhallCorsaCGlass-material" count="24">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Cabin-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Cabin-mesh-normals" offset="1"/>
+          <p>11 3 4 3 3 3 4 4 13 4 5 4 17 9 10 9 9 9 18 10 11 10 10 10 13 13 22 13 14 13 14 14 23 14 15 14 25 17 18 17 17 17 26 18 19 18 18 18 21 21 30 21 22 21 22 22 31 22 23 22 27 27 36 27 28 27 36 28 29 28 28 28 11 37 12 37 4 37 4 38 12 38 13 38 17 43 18 43 10 43 18 44 19 44 11 44 13 47 21 47 22 47 14 48 22 48 23 48 25 51 26 51 18 51 26 52 27 52 19 52 21 55 29 55 30 55 22 56 30 56 31 56 27 61 35 61 36 61 36 62 37 62 29 62</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VauxhallCorsaC_Hull-mesh" name="VauxhallCorsaC_Hull">
+      <mesh>
+        <source id="VauxhallCorsaC_Hull-mesh-positions">
+          <float_array id="VauxhallCorsaC_Hull-mesh-positions-array" count="570">0 -1.08315 0.1986376 0.2770535 -1.08315 0.1986376 0.5037338 -1.08315 0.212826 0.5193132 -1.08315 0.2985239 0.5011373 -1.08315 0.6526664 0 -1.08315 0.6526664 -0.5011373 -1.08315 0.6526664 -0.5193132 -1.08315 0.2985239 -0.5037338 -1.08315 0.212826 -0.2770535 -1.08315 0.1986376 0 -1.060449 0.1986376 0.2776259 -1.060449 0.1986376 0.5047745 -1.060449 0.212826 0.520386 -1.060449 0.2985518 0.5021725 -1.060449 0.6527931 0 -1.060449 0.6527931 -0.5021725 -1.060449 0.6527931 -0.520386 -1.060449 0.2985518 -0.5047745 -1.060449 0.212826 -0.2776259 -1.060449 0.1986376 0 -1.003694 0.1986376 0.2827484 -1.003694 0.1986376 0.514088 -1.003694 0.212826 0.5299876 -1.003694 0.2988474 0.5114381 -1.003694 0.654137 0 -1.003694 0.654137 -0.5114381 -1.003694 0.654137 -0.5299876 -1.003694 0.2988474 -0.514088 -1.003694 0.212826 -0.2827484 -1.003694 0.1986376 0 -0.8901865 0.1986376 0.2951113 -0.8901865 0.1986376 0.536566 -0.8901865 0.212826 0.5531608 -0.8901865 0.3002228 0.5338002 -0.8901865 0.6603885 0 -0.8901865 0.6603885 -0.5338002 -0.8901865 0.6603885 -0.5531608 -0.8901865 0.3002228 -0.536566 -0.8901865 0.212826 -0.2951113 -0.8901865 0.1986376 0 -0.6518197 0.2695796 0.3034098 -0.6518197 0.2695796 0.5516541 -0.6518197 0.283768 0.5687156 -0.6518197 0.3601501 0.5488106 -0.6518197 0.6812639 0 -0.6518197 0.6812639 -0.5488106 -0.6518197 0.6812639 -0.5687156 -0.6518197 0.3601501 -0.5516541 -0.6518197 0.283768 -0.3034098 -0.6518197 0.2695796 0 -0.425655 0.2057148 0.3112962 -0.425655 0.2057148 0.565993 -0.425655 0.2199032 0.583498 -0.425655 0.3138195 0.5630756 -0.425655 0.6970997 0 -0.425655 0.6970997 -0.5630756 -0.425655 0.6970997 -0.583498 -0.425655 0.3138195 -0.565993 -0.425655 0.2199032 -0.3112962 -0.425655 0.2057148 0 -0.4134529 0.1986376 0.3112962 -0.4134529 0.1986376 0.565993 -0.4134529 0.212826 0.583498 -0.4134529 0.3083943 0.5630756 -0.4134529 0.6975319 0 -0.4134529 0.6975319 -0.5630756 -0.4134529 0.6975319 -0.583498 -0.4134529 0.3083943 -0.565993 -0.4134529 0.212826 -0.3112962 -0.4134529 0.1986376 0 -0.340524 0.1986376 0.3112962 -0.340524 0.1986376 0.565993 -0.340524 0.212826 0.583498 -0.340524 0.3086686 0.5630756 -0.340524 0.6987787 0 -0.340524 0.6987787 -0.5630756 -0.340524 0.6987787 -0.583498 -0.340524 0.3086686 -0.565993 -0.340524 0.212826 -0.3112962 -0.340524 0.1986376 0 -0.227016 0.1986376 0.3112962 -0.227016 0.1986376 0.565993 -0.227016 0.212826 0.583498 -0.227016 0.3088568 0.5630756 -0.227016 0.6996339 0 -0.227016 0.6996339 -0.5630756 -0.227016 0.6996339 -0.583498 -0.227016 0.3088568 -0.565993 -0.227016 0.212826 -0.3112962 -0.227016 0.1986376 0 -0.113508 0.1986376 0.3112962 -0.113508 0.1986376 0.565993 -0.113508 0.212826 0.583498 -0.113508 0.309045 0.5630756 -0.113508 0.7004892 0 -0.113508 0.7004892 -0.5630756 -0.113508 0.7004892 -0.583498 -0.113508 0.309045 -0.565993 -0.113508 0.212826 -0.3112962 -0.113508 0.1986376 0 0.3518748 0.1986376 0.3112962 0.3518748 0.1986376 0.565993 0.3518748 0.212826 0.583498 0.3518748 0.3098164 0.5630756 0.3518748 0.7039957 0 0.3518748 0.7039957 -0.5630756 0.3518748 0.7039957 -0.583498 0.3518748 0.3098164 -0.565993 0.3518748 0.212826 -0.3112962 0.3518748 0.1986376 0 0.5235556 0.1986376 0.3108988 0.5235556 0.1986376 0.5652706 0.5235556 0.212826 0.5827532 0.5235556 0.3101009 0.5623568 0.5235556 0.7052892 0 0.5235556 0.7052892 -0.5623568 0.5235556 0.7052892 -0.5827532 0.5235556 0.3101009 -0.5652706 0.5235556 0.212826 -0.3108988 0.5235556 0.1986376 0 0.7619224 0.2695796 0.2986322 0.7619224 0.2695796 0.5429675 0.7619224 0.283768 0.5597603 0.7619224 0.3658308 0.5401688 0.7619224 0.7070852 0 0.7619224 0.7070852 -0.5401688 0.7619224 0.7070852 -0.5597603 0.7619224 0.3658308 -0.5429675 0.7619224 0.283768 -0.2986322 0.7619224 0.2695796 0 0.8172577 0.2657565 0.2964515 0.8172577 0.2657565 0.5390027 0.8172577 0.2799449 0.555673 0.8172577 0.3629406 0.5362244 0.8172577 0.7075021 0 0.8172577 0.7075021 -0.5362244 0.8172577 0.7075021 -0.555673 0.8172577 0.3629406 -0.5390027 0.8172577 0.2799449 -0.2964515 0.8172577 0.2657565 0 0.9866683 0.2065136 0.2848682 0.9866683 0.2065136 0.5179421 0.9866683 0.220702 0.5339609 0.9866683 0.3170119 0.5152723 0.9866683 0.7087786 0 0.9866683 0.7087786 -0.5152723 0.9866683 0.7087786 -0.5339609 0.9866683 0.3170119 -0.5179421 0.9866683 0.220702 -0.2848682 0.9866683 0.2065136 0 1.000289 0.1986376 0.2831611 1.000289 0.1986376 0.5148383 1.000289 0.212826 0.5307612 1.000289 0.3108912 0.5121846 1.000289 0.7088812 0 1.000289 0.7088812 -0.5121846 1.000289 0.7088812 -0.5307612 1.000289 0.3108912 -0.5148383 1.000289 0.212826 -0.2831611 1.000289 0.1986376 0 1.026396 0.1986376 0.2802278 1.026396 0.1986376 0.5095051 1.026396 0.212826 0.525263 1.026396 0.3109344 0.5068788 1.026396 0.7090779 0 1.026396 0.7090779 -0.5068788 1.026396 0.7090779 -0.525263 1.026396 0.3109344 -0.5095051 1.026396 0.212826 -0.2802278 1.026396 0.1986376 0 1.071799 0.1986376 0.277202 1.071799 0.1986376 0.5040037 1.071799 0.212826 0.5195915 1.071799 0.3110097 0.5014057 1.071799 0.70942 0 1.071799 0.70942 -0.5014057 1.071799 0.70942 -0.5195915 1.071799 0.3110097 -0.5040037 1.071799 0.212826 -0.277202 1.071799 0.1986376 0 1.08315 0.1986376 0.2770535 1.08315 0.1986376 0.5037338 1.08315 0.212826 0.5193132 1.08315 0.3078883 0.5011373 1.08315 0.6952316 0 1.08315 0.6952316 -0.5011373 1.08315 0.6952316 -0.5193132 1.08315 0.3078883 -0.5037338 1.08315 0.212826 -0.2770535 1.08315 0.1986376</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Hull-mesh-positions-array" count="190" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VauxhallCorsaC_Hull-mesh-normals">
+          <float_array id="VauxhallCorsaC_Hull-mesh-normals-array" count="1128">0 0 -1 0.06246984 -0.001575052 -0.9980456 0.9828748 -0.04505759 -0.1786818 0.9975723 -0.0472033 0.05119925 0 -0.005579233 0.9999845 0 -0.005579233 0.9999845 -0.9975723 -0.0472033 0.05119925 -0.9828748 -0.04505753 -0.1786818 -0.06246984 -0.001575052 -0.9980456 0 0 -1 0 0 -1 0.06234061 -0.005626678 -0.9980391 0.9712427 -0.1593849 -0.1768731 0.9846813 -0.1668519 0.05062788 0 -0.02367383 0.9997198 0 -0.02367383 0.9997198 -0.9846813 -0.1668519 0.05062788 -0.9712427 -0.1593849 -0.1768731 -0.06234061 -0.005626618 -0.9980391 0 0 -1 0 0 -1 0.0612151 -0.006667315 -0.9981024 0.9652135 -0.1911413 -0.1784032 0.9783895 -0.2003616 0.05108141 0 -0.05499166 0.9984868 0 -0.05499166 0.9984868 -0.9783895 -0.2003615 0.05108141 -0.9652135 -0.1911413 -0.1784032 -0.0612151 -0.006667315 -0.9981024 0 0 -1 0 0.2852516 -0.9584527 0.05626291 0.2829999 -0.9574683 0.9824246 -0.006667375 -0.1865413 0.9954836 -0.07841426 0.05351191 0 -0.08724308 0.9961871 0 -0.08724308 0.9961871 -0.9954836 -0.07841426 0.05351191 -0.9824246 -0.006667375 -0.1865413 -0.05626291 0.2829999 -0.9574683 0 0.2852516 -0.9584527 0 -0.2717548 -0.9623665 0.05489242 -0.2731173 -0.9604134 0.9702606 -0.1078146 -0.216727 0.9958326 -0.06713283 0.06172913 0 -0.0698477 0.9975577 0 -0.0698477 0.9975577 -0.9958326 -0.06713283 0.06172913 -0.9702606 -0.1078146 -0.216727 -0.05489242 -0.2731173 -0.9604134 0 -0.2717548 -0.9623665 0 -0.5017176 -0.8650315 0.04813241 -0.5011345 -0.8640298 0.9798234 -0.08119779 -0.1826279 0.9985817 -0.001884579 0.05320763 0 -0.03539735 0.9993733 0 -0.03539735 0.9993733 -0.9985817 -0.00188452 0.05320763 -0.9798234 -0.08119779 -0.1826279 -0.04813241 -0.5011345 -0.8640298 0 -0.5017176 -0.8650315 0 0 -1 0.05562078 0 -0.9984519 0.9836357 0 -0.1801692 0.9986257 -1.97122e-4 0.05240905 0 -0.01709371 0.9998539 0 -0.01709371 0.9998539 -0.9986257 -1.97121e-4 0.05240905 -0.9836357 0 -0.1801692 -0.05562078 0 -0.9984519 0 0 -1 0 0 -1 0.05562078 0 -0.998452 0.9837269 0 -0.1796702 0.9986325 -8.66605e-5 0.05227875 0 -0.007534086 0.9999717 0 -0.007534086 0.9999717 -0.9986325 -8.66669e-5 0.05227875 -0.9837269 0 -0.1796702 -0.05562078 0 -0.998452 0 0 -1 0 0 -1 0.05562078 0 -0.998452 0.983789 0 -0.1793295 0.9986373 -8.6513e-5 0.05218976 0 -0.007534623 0.9999717 0 -0.007534623 0.9999717 -0.9986372 -8.65057e-5 0.05218976 -0.983789 0 -0.1793295 -0.05562078 0 -0.998452 0 0 -1 0 0 -1 0.05562078 0 -0.998452 0.9838508 0 -0.1789901 0.9986418 -8.63629e-5 0.05210101 0 -0.007534384 0.9999716 0 -0.007534384 0.9999716 -0.9986418 -8.6361e-5 0.05210101 -0.9838508 0 -0.1789901 -0.05562078 0 -0.998452 0 0 -1 0 0 -1 0.05562078 2.34064e-4 -0.998452 0.9840922 0.004141211 -0.17761 0.9986516 0.004246413 0.05174005 0 -0.007534325 0.9999716 0 -0.007534325 0.9999716 -0.9986516 0.004246413 0.05174005 -0.9840922 0.004141211 -0.17761 -0.05562078 2.34062e-4 -0.998452 0 0 -1 0 0.2852517 -0.9584527 0.05330806 0.2894248 -0.9557152 0.9740808 0.1432434 -0.1750656 0.9951427 0.08398324 0.05136102 0 -0.007534384 0.9999716 0 -0.007534384 0.9999716 -0.9951427 0.08398324 0.05136102 -0.9740808 0.1432434 -0.1750656 -0.05330806 0.2894248 -0.9557152 0 0.2852517 -0.9584527 0 -0.06892496 -0.9976218 0.0578503 -0.06468367 -0.9962276 0.9778267 0.06177657 -0.2000964 0.995868 0.07055652 0.05717319 0 -0.007534444 0.9999716 0 -0.007534444 0.9999716 -0.995868 0.07055652 0.05717319 -0.9778267 0.06177657 -0.2000964 -0.0578503 -0.06468367 -0.9962276 0 -0.06892496 -0.9976218 0 -0.3300982 -0.9439467 0.05525726 -0.323466 -0.944625 0.9778689 0.07207679 -0.1964115 0.9909364 0.1221337 0.05593281 0 -0.007534325 0.9999716 0 -0.007534325 0.9999716 -0.9909363 0.1221337 0.05593281 -0.9778689 0.07207679 -0.1964115 -0.05525726 -0.323466 -0.944625 0 -0.3300982 -0.9439467 0 -0.5005673 -0.8656977 0.05294084 -0.4907965 -0.8696644 0.974361 0.1560665 -0.1620612 0.974277 0.2205091 0.04647636 0 -0.007535099 0.9999716 0 -0.007535099 0.9999716 -0.974277 0.2205092 0.04647636 -0.974361 0.1560665 -0.1620612 -0.05294084 -0.4907965 -0.8696644 0 -0.5005673 -0.8656977 0 0 -1 0.06112283 0.01248645 -0.9980522 0.9663609 0.2037805 -0.156908 0.9775304 0.2057971 0.04562729 0 -0.007534027 0.9999716 0 -0.007534027 0.9999716 -0.9775304 0.2057971 0.04562729 -0.9663609 0.2037805 -0.156908 -0.06112283 0.01248651 -0.9980522 0 0 -1 0 0 -1 0.06176328 0.007483661 -0.9980628 0.9798893 0.1226631 -0.1573866 0.9912577 0.1237464 0.045771 0 -0.007535159 0.9999716 0 -0.007535159 0.9999716 -0.9912577 0.1237464 0.045771 -0.9798893 0.1226631 -0.1573866 -0.06176328 0.007483661 -0.9980628 0 0 -1 0 0 -1 0.06243652 0.00148487 -0.9980478 0.9874542 -0.01890671 -0.1567692 0.9957289 0.08036357 0.04545074 0 0.7808682 0.6246959 0 0.7808682 0.6246959 -0.9957289 0.08036363 0.04545074 -0.9874542 -0.01890677 -0.1567692 -0.06243652 0.001484811 -0.9980478 0 0 -1 0 -1 0 0 1 0 0 0 -1 0.06234139 -0.002857863 -0.9980508 0.9827679 -0.04622119 -0.1789719 0.9976338 -0.04577934 0.05129384 0 -0.005579233 0.9999845 0 -0.005579233 0.9999845 -0.9976338 -0.04577934 0.05129384 -0.9827679 -0.04622119 -0.1789719 -0.06234139 -0.002857863 -0.9980508 0 0 -1 0 0 -1 0.06121337 -0.01004534 -0.9980742 0.9701607 -0.1631975 -0.1793177 0.9854325 -0.1620987 0.05144912 0 -0.02367383 0.9997197 0 -0.02367383 0.9997197 -0.9854325 -0.1620987 0.05144912 -0.9701607 -0.1631975 -0.1793177 -0.06121337 -0.01004534 -0.9980742 0 0 -1 0 0 -1 0.05865705 -0.01161581 -0.9982106 0.9636797 -0.1945224 -0.182982 0.979227 -0.1958158 0.05263805 0 -0.05499166 0.9984868 0 -0.05499166 0.9984868 -0.979227 -0.1958158 0.05263805 -0.9636797 -0.1945224 -0.182982 -0.05865705 -0.01161581 -0.9982106 0 0 -1 0 0.2852516 -0.9584527 0.05475205 0.2816385 -0.9579572 0.9759108 -0.008879423 -0.2179891 0.9957665 -0.06811076 0.06172502 0 -0.08724308 0.9961871 0 -0.08724308 0.9961871 -0.9957665 -0.06811076 0.06172502 -0.9759108 -0.008879423 -0.2179891 -0.05475205 0.2816385 -0.9579572 0 0.2852516 -0.9584527 0 -0.2717548 -0.9623665 0.05348402 -0.2745049 -0.9600971 0.9767356 -0.1133337 -0.1820524 0.9971109 -0.0542885 0.05312925 0 -0.0698477 0.9975576 0 -0.0698477 0.9975576 -0.9971109 -0.0542885 0.05312925 -0.9767356 -0.1133337 -0.1820524 -0.05348402 -0.2745049 -0.9600971 0 -0.2717548 -0.9623665 0 -0.5017176 -0.8650315 0.04813247 -0.5011361 -0.8640288 0.9783087 -0.1039317 -0.1791935 0.9983547 0.0232951 0.0523948 0 -0.03539735 0.9993733 0 -0.03539735 0.9993733 -0.9983547 0.0232951 0.0523948 -0.9783087 -0.1039317 -0.1791935 -0.04813247 -0.5011361 -0.8640288 0 -0.5017176 -0.8650315 0 0 -1 0.05562078 0 -0.9984519 0.9837266 6.75777e-4 -0.1796702 0.9986322 -8.9377e-4 0.05227869 0 -0.01709371 0.9998539 0 -0.01709371 0.9998539 -0.9986322 -8.9377e-4 0.05227869 -0.9837266 6.75777e-4 -0.1796702 -0.05562078 0 -0.9984519 0 0 -1 0 0 -1 0.05562078 0 -0.998452 0.983789 2.9729e-4 -0.1793295 0.9986372 -3.93215e-4 0.05218976 0 -0.007534086 0.9999717 0 -0.007534086 0.9999717 -0.9986372 -3.93215e-4 0.05218976 -0.983789 2.9729e-4 -0.1793295 -0.05562078 0 -0.998452 0 0 -1 0 0 -1 0.05562078 0 -0.998452 0.9838509 2.9668e-4 -0.1789901 0.9986417 -3.92574e-4 0.05210101 0 -0.007534623 0.9999717 0 -0.007534623 0.9999717 -0.9986417 -3.92574e-4 0.05210101 -0.9838509 2.9668e-4 -0.1789901 -0.05562078 0 -0.998452 0 0 -1 0 0 -1 0.05562078 0 -0.998452 0.9841006 2.94403e-4 -0.1776116 0.9986605 -3.89845e-4 0.05174052 0 -0.007534384 0.9999716 0 -0.007534384 0.9999716 -0.9986605 -3.89845e-4 0.05174052 -0.9841006 2.94403e-4 -0.1776116 -0.05562078 0 -0.998452 0 0 -1 0 0 -1 0.05569165 1.28898e-4 -0.998448 0.9842205 0.004562795 -0.176888 0.9986636 0.003792345 0.05154275 0 -0.007534325 0.9999717 0 -0.007534325 0.9999717 -0.9986636 0.003792345 0.05154275 -0.9842205 0.004562795 -0.176888 -0.05569165 1.28898e-4 -0.998448 0 0 -1 0 0.2852517 -0.9584527 0.0555253 0.2874354 -0.9561892 0.970052 0.1399815 -0.1985054 0.9941123 0.09210562 0.0570724 0 -0.007534384 0.9999716 0 -0.007534384 0.9999716 -0.9941123 0.09210562 0.0570724 -0.970052 0.1399815 -0.1985054 -0.0555253 0.2874354 -0.9561892 0 0.2852517 -0.9584527 0 -0.06892496 -0.9976219 0.05826735 -0.06652241 -0.9960821 0.9788499 0.05655127 -0.1966086 0.9954875 0.07646751 0.05618971 0 -0.007534444 0.9999716 0 -0.007534444 0.9999716 -0.9954875 0.07646751 0.05618971 -0.9788499 0.05655127 -0.1966086 -0.05826735 -0.06652241 -0.9960821 0 -0.06892496 -0.9976219 0 -0.3300981 -0.9439465 0.057442 -0.3260512 -0.9436054 0.9843548 0.06511765 -0.1637235 0.9890896 0.1395553 0.04718297 0 -0.007534325 0.9999717 0 -0.007534325 0.9999717 -0.9890896 0.1395553 0.04718297 -0.9843548 0.06511765 -0.1637235 -0.057442 -0.3260512 -0.9436054 0 -0.3300981 -0.9439465 0 -0.5005672 -0.8656977 0.0531181 -0.4948632 -0.8673459 0.9785528 0.131108 -0.1588876 0.9677967 0.2476467 0.04517292 0 -0.007535099 0.9999716 0 -0.007535099 0.9999716 -0.9677967 0.2476467 0.04517292 -0.9785528 0.131108 -0.1588876 -0.0531181 -0.4948632 -0.8673459 0 -0.5005672 -0.8656977 0 0 -1 0.06176352 0.00693953 -0.9980667 0.9678542 0.1977185 -0.1554536 0.9790313 0.1986307 0.04520648 0 -0.007534027 0.9999716 0 -0.007534027 0.9999716 -0.9790313 0.1986307 0.04520648 -0.9678542 0.1977185 -0.1554536 -0.06176352 0.00693953 -0.9980667 0 0 -1 0 0 -1 0.06243604 0.004160881 -0.9980403 0.9806341 0.1188211 -0.1556864 0.9918353 0.1192187 0.04527306 0 -0.007535159 0.9999716 0 -0.007535159 0.9999716 -0.9918353 0.1192187 0.04527306 -0.9806341 0.1188211 -0.1556864 -0.06243604 0.004160881 -0.9980403 0 0 -1 0 0 -1 0.06246989 8.17147e-4 -0.9980465 0.9865635 0.02346295 -0.1616848 0.9982039 0.03734952 0.04684036 0 0.7808682 0.6246959 0 0.7808682 0.6246959 -0.9982039 0.03734952 0.04684036 -0.9865635 0.02346295 -0.1616848 -0.06246989 8.17147e-4 -0.9980465 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#VauxhallCorsaC_Hull-mesh-normals-array" count="376" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VauxhallCorsaC_Hull-mesh-vertices">
+          <input semantic="POSITION" source="#VauxhallCorsaC_Hull-mesh-positions"/>
+        </vertices>
+        <triangles material="VauxhallCorsaCPaint-material" count="268">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Hull-mesh-normals" offset="1"/>
+          <p>11 1 2 1 1 1 12 2 3 2 2 2 13 3 4 3 3 3 4 4 15 4 5 4 15 5 6 5 5 5 6 6 17 6 7 6 7 7 18 7 8 7 21 11 12 11 11 11 22 12 13 12 12 12 23 13 14 13 13 13 14 14 25 14 15 14 25 15 16 15 15 15 16 16 27 16 17 16 17 17 28 17 18 17 31 21 22 21 21 21 32 22 23 22 22 22 33 23 24 23 23 23 24 24 35 24 25 24 35 25 26 25 25 25 26 26 37 26 27 26 27 27 38 27 28 27 41 31 32 31 31 31 42 32 33 32 32 32 43 33 34 33 33 33 34 34 45 34 35 34 45 35 36 35 35 35 36 36 47 36 37 36 37 37 48 37 38 37 51 41 42 41 41 41 42 42 53 42 43 42 43 43 54 43 44 43 44 44 55 44 45 44 55 45 46 45 45 45 56 46 47 46 46 46 57 47 48 47 47 47 51 51 62 51 52 51 52 52 63 52 53 52 53 53 64 53 54 53 64 54 55 54 54 54 65 55 56 55 55 55 66 56 57 56 56 56 67 57 58 57 57 57 71 61 62 61 61 61 72 62 63 62 62 62 73 63 64 63 63 63 74 64 65 64 64 64 75 65 66 65 65 65 66 66 77 66 67 66 67 67 78 67 68 67 81 71 72 71 71 71 82 72 73 72 72 72 83 73 74 73 73 73 84 74 75 74 74 74 85 75 76 75 75 75 76 76 87 76 77 76 77 77 88 77 78 77 91 81 82 81 81 81 92 82 83 82 82 82 93 83 84 83 83 83 94 84 85 84 84 84 95 85 86 85 85 85 86 86 97 86 87 86 87 87 98 87 88 87 101 91 92 91 91 91 102 92 93 92 92 92 103 93 94 93 93 93 104 94 95 94 94 94 105 95 96 95 95 95 96 96 107 96 97 96 97 97 108 97 98 97 101 101 112 101 102 101 112 102 103 102 102 102 113 103 104 103 103 103 114 104 105 104 104 104 105 105 116 105 106 105 106 106 117 106 107 106 107 107 118 107 108 107 111 111 122 111 112 111 122 112 113 112 112 112 123 113 114 113 113 113 124 114 115 114 114 114 115 115 126 115 116 115 116 116 127 116 117 116 117 117 128 117 118 117 121 121 132 121 122 121 122 122 133 122 123 122 123 123 134 123 124 123 134 124 125 124 124 124 125 125 136 125 126 125 136 126 127 126 126 126 137 127 128 127 127 127 131 131 142 131 132 131 132 132 143 132 133 132 133 133 144 133 134 133 144 134 135 134 134 134 135 135 146 135 136 135 146 136 137 136 136 136 147 137 138 137 137 137 141 141 152 141 142 141 142 142 153 142 143 142 143 143 154 143 144 143 154 144 145 144 144 144 145 145 156 145 146 145 156 146 147 146 146 146 157 147 148 147 147 147 151 151 162 151 152 151 152 152 163 152 153 152 163 153 154 153 153 153 164 154 155 154 154 154 155 155 166 155 156 155 156 156 167 156 157 156 167 157 158 157 157 157 161 161 172 161 162 161 162 162 173 162 163 162 173 163 164 163 163 163 174 164 165 164 164 164 165 165 176 165 166 165 166 166 177 166 167 166 177 167 168 167 167 167 171 171 182 171 172 171 172 172 183 172 173 172 173 173 184 173 174 173 184 174 175 174 174 174 175 175 186 175 176 175 186 176 177 176 176 176 187 177 178 177 177 177 6 180 7 180 9 180 183 181 182 181 181 181 11 183 12 183 2 183 12 184 13 184 3 184 13 185 14 185 4 185 4 186 14 186 15 186 15 187 16 187 6 187 6 188 16 188 17 188 7 189 17 189 18 189 21 193 22 193 12 193 22 194 23 194 13 194 23 195 24 195 14 195 14 196 24 196 25 196 25 197 26 197 16 197 16 198 26 198 27 198 17 199 27 199 28 199 31 203 32 203 22 203 32 204 33 204 23 204 33 205 34 205 24 205 24 206 34 206 35 206 35 207 36 207 26 207 26 208 36 208 37 208 27 209 37 209 38 209 41 213 42 213 32 213 42 214 43 214 33 214 43 215 44 215 34 215 34 216 44 216 45 216 45 217 46 217 36 217 36 218 46 218 47 218 37 219 47 219 48 219 51 223 52 223 42 223 42 224 52 224 53 224 43 225 53 225 54 225 44 226 54 226 55 226 55 227 56 227 46 227 56 228 57 228 47 228 57 229 58 229 48 229 51 233 61 233 62 233 52 234 62 234 63 234 53 235 63 235 64 235 64 236 65 236 55 236 65 237 66 237 56 237 66 238 67 238 57 238 67 239 68 239 58 239 71 243 72 243 62 243 72 244 73 244 63 244 73 245 74 245 64 245 74 246 75 246 65 246 75 247 76 247 66 247 66 248 76 248 77 248 67 249 77 249 78 249 81 253 82 253 72 253 82 254 83 254 73 254 83 255 84 255 74 255 84 256 85 256 75 256 85 257 86 257 76 257 76 258 86 258 87 258 77 259 87 259 88 259 91 263 92 263 82 263 92 264 93 264 83 264 93 265 94 265 84 265 94 266 95 266 85 266 95 267 96 267 86 267 86 268 96 268 97 268 87 269 97 269 98 269 101 273 102 273 92 273 102 274 103 274 93 274 103 275 104 275 94 275 104 276 105 276 95 276 105 277 106 277 96 277 96 278 106 278 107 278 97 279 107 279 108 279 101 283 111 283 112 283 112 284 113 284 103 284 113 285 114 285 104 285 114 286 115 286 105 286 105 287 115 287 116 287 106 288 116 288 117 288 107 289 117 289 118 289 111 293 121 293 122 293 122 294 123 294 113 294 123 295 124 295 114 295 124 296 125 296 115 296 115 297 125 297 126 297 116 298 126 298 127 298 117 299 127 299 128 299 121 303 131 303 132 303 122 304 132 304 133 304 123 305 133 305 134 305 134 306 135 306 125 306 125 307 135 307 136 307 136 308 137 308 127 308 137 309 138 309 128 309 131 313 141 313 142 313 132 314 142 314 143 314 133 315 143 315 144 315 144 316 145 316 135 316 135 317 145 317 146 317 146 318 147 318 137 318 147 319 148 319 138 319 141 323 151 323 152 323 142 324 152 324 153 324 143 325 153 325 154 325 154 326 155 326 145 326 145 327 155 327 156 327 156 328 157 328 147 328 157 329 158 329 148 329 151 333 161 333 162 333 152 334 162 334 163 334 163 335 164 335 154 335 164 336 165 336 155 336 155 337 165 337 166 337 156 338 166 338 167 338 167 339 168 339 158 339 161 343 171 343 172 343 162 344 172 344 173 344 173 345 174 345 164 345 174 346 175 346 165 346 165 347 175 347 176 347 166 348 176 348 177 348 177 349 178 349 168 349 171 353 181 353 182 353 172 354 182 354 183 354 173 355 183 355 184 355 184 356 185 356 175 356 175 357 185 357 186 357 186 358 187 358 177 358 187 359 188 359 178 359 8 362 9 362 7 362 9 363 0 363 5 363 0 364 1 364 5 364 1 365 2 365 3 365 5 366 1 366 4 366 3 367 4 367 1 367 5 368 6 368 9 368 180 369 189 369 185 369 189 370 188 370 187 370 185 371 189 371 186 371 187 372 186 372 189 372 185 373 184 373 181 373 184 374 183 374 181 374 181 375 180 375 185 375</p>
+        </triangles>
+        <triangles material="VauxhallCorsaCBumper-material" count="108">
+          <input semantic="VERTEX" source="#VauxhallCorsaC_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VauxhallCorsaC_Hull-mesh-normals" offset="1"/>
+          <p>10 0 1 0 0 0 8 8 19 8 9 8 9 9 10 9 0 9 20 10 11 10 10 10 18 18 29 18 19 18 19 19 20 19 10 19 30 20 21 20 20 20 28 28 39 28 29 28 29 29 30 29 20 29 40 30 31 30 30 30 38 38 49 38 39 38 39 39 40 39 30 39 50 40 41 40 40 40 48 48 59 48 49 48 49 49 50 49 40 49 60 50 51 50 50 50 68 58 59 58 58 58 69 59 50 59 59 59 70 60 61 60 60 60 78 68 69 68 68 68 79 69 60 69 69 69 80 70 71 70 70 70 88 78 79 78 78 78 89 79 70 79 79 79 90 80 81 80 80 80 98 88 89 88 88 88 99 89 80 89 89 89 100 90 91 90 90 90 108 98 99 98 98 98 109 99 90 99 99 99 100 100 111 100 101 100 118 108 109 108 108 108 119 109 100 109 109 109 110 110 121 110 111 110 128 118 119 118 118 118 129 119 110 119 119 119 120 120 131 120 121 120 138 128 129 128 128 128 139 129 120 129 129 129 130 130 141 130 131 130 148 138 139 138 138 138 149 139 130 139 139 139 140 140 151 140 141 140 158 148 149 148 148 148 159 149 140 149 149 149 150 150 161 150 151 150 168 158 159 158 158 158 169 159 150 159 159 159 160 160 171 160 161 160 178 168 169 168 168 168 179 169 160 169 169 169 170 170 181 170 171 170 188 178 179 178 178 178 189 179 170 179 179 179 10 182 11 182 1 182 8 190 18 190 19 190 9 191 19 191 10 191 20 192 21 192 11 192 18 200 28 200 29 200 19 201 29 201 20 201 30 202 31 202 21 202 28 210 38 210 39 210 29 211 39 211 30 211 40 212 41 212 31 212 38 220 48 220 49 220 39 221 49 221 40 221 50 222 51 222 41 222 48 230 58 230 59 230 49 231 59 231 50 231 60 232 61 232 51 232 68 240 69 240 59 240 69 241 60 241 50 241 70 242 71 242 61 242 78 250 79 250 69 250 79 251 70 251 60 251 80 252 81 252 71 252 88 260 89 260 79 260 89 261 80 261 70 261 90 262 91 262 81 262 98 270 99 270 89 270 99 271 90 271 80 271 100 272 101 272 91 272 108 280 109 280 99 280 109 281 100 281 90 281 100 282 110 282 111 282 118 290 119 290 109 290 119 291 110 291 100 291 110 292 120 292 121 292 128 300 129 300 119 300 129 301 120 301 110 301 120 302 130 302 131 302 138 310 139 310 129 310 139 311 130 311 120 311 130 312 140 312 141 312 148 320 149 320 139 320 149 321 140 321 130 321 140 322 150 322 151 322 158 330 159 330 149 330 159 331 150 331 140 331 150 332 160 332 161 332 168 340 169 340 159 340 169 341 160 341 150 341 160 342 170 342 171 342 178 350 179 350 169 350 179 351 170 351 160 351 170 352 180 352 181 352 188 360 189 360 179 360 189 361 180 361 170 361</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="VauxhallCorsaC_Plate_R" name="VauxhallCorsaC_Plate_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Plate_R-mesh" name="VauxhallCorsaC_Plate_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCPlate-material" target="#VauxhallCorsaCPlate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Plate_F" name="VauxhallCorsaC_Plate_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Plate_F-mesh" name="VauxhallCorsaC_Plate_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCPlate-material" target="#VauxhallCorsaCPlate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Bumper_R" name="VauxhallCorsaC_Bumper_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Bumper_R-mesh" name="VauxhallCorsaC_Bumper_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCPaint-material" target="#VauxhallCorsaCPaint-material"/>
+              <instance_material symbol="VauxhallCorsaCBumper-material" target="#VauxhallCorsaCBumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Bumper_F" name="VauxhallCorsaC_Bumper_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Bumper_F-mesh" name="VauxhallCorsaC_Bumper_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCPaint-material" target="#VauxhallCorsaCPaint-material"/>
+              <instance_material symbol="VauxhallCorsaCBumper-material" target="#VauxhallCorsaCBumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Grille" name="VauxhallCorsaC_Grille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Grille-mesh" name="VauxhallCorsaC_Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCGrille-material" target="#VauxhallCorsaCGrille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Taillamp_R" name="VauxhallCorsaC_Taillamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Taillamp_R-mesh" name="VauxhallCorsaC_Taillamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCTail-material" target="#VauxhallCorsaCTail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Taillamp_L" name="VauxhallCorsaC_Taillamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Taillamp_L-mesh" name="VauxhallCorsaC_Taillamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCTail-material" target="#VauxhallCorsaCTail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Headlamp_R" name="VauxhallCorsaC_Headlamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Headlamp_R-mesh" name="VauxhallCorsaC_Headlamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCLamp-material" target="#VauxhallCorsaCLamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Headlamp_L" name="VauxhallCorsaC_Headlamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Headlamp_L-mesh" name="VauxhallCorsaC_Headlamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCLamp-material" target="#VauxhallCorsaCLamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Wheel_RR" name="VauxhallCorsaC_Wheel_RR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Wheel_RR-mesh" name="VauxhallCorsaC_Wheel_RR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCTyre-material" target="#VauxhallCorsaCTyre-material"/>
+              <instance_material symbol="VauxhallCorsaCHub-material" target="#VauxhallCorsaCHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Wheel_RL" name="VauxhallCorsaC_Wheel_RL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Wheel_RL-mesh" name="VauxhallCorsaC_Wheel_RL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCTyre-material" target="#VauxhallCorsaCTyre-material"/>
+              <instance_material symbol="VauxhallCorsaCHub-material" target="#VauxhallCorsaCHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Wheel_FR" name="VauxhallCorsaC_Wheel_FR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Wheel_FR-mesh" name="VauxhallCorsaC_Wheel_FR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCTyre-material" target="#VauxhallCorsaCTyre-material"/>
+              <instance_material symbol="VauxhallCorsaCHub-material" target="#VauxhallCorsaCHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Wheel_FL" name="VauxhallCorsaC_Wheel_FL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Wheel_FL-mesh" name="VauxhallCorsaC_Wheel_FL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCTyre-material" target="#VauxhallCorsaCTyre-material"/>
+              <instance_material symbol="VauxhallCorsaCHub-material" target="#VauxhallCorsaCHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Cabin" name="VauxhallCorsaC_Cabin" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Cabin-mesh" name="VauxhallCorsaC_Cabin">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCPaint-material" target="#VauxhallCorsaCPaint-material"/>
+              <instance_material symbol="VauxhallCorsaCGlass-material" target="#VauxhallCorsaCGlass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VauxhallCorsaC_Hull" name="VauxhallCorsaC_Hull" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#VauxhallCorsaC_Hull-mesh" name="VauxhallCorsaC_Hull">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VauxhallCorsaCPaint-material" target="#VauxhallCorsaCPaint-material"/>
+              <instance_material symbol="VauxhallCorsaCBumper-material" target="#VauxhallCorsaCBumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

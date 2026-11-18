@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-16T10:30:43</created>
+    <modified>2026-11-16T10:30:43</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="FordGranadaMk2Glass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.105 0.19 0.25 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2Black-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.018 0.022 0.025 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2Plate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.85 0.86 0.79 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2RearPlate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.95 0.65 0.08 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2Red-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.6 0.025 0.018 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2Lamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.88 0.9 0.8 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2Chrome-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.57 0.58 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordGranadaMk2Paint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.1 0.18 0.36 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="FordGranadaMk2Glass-material" name="FordGranadaMk2Glass">
+      <instance_effect url="#FordGranadaMk2Glass-effect"/>
+    </material>
+    <material id="FordGranadaMk2Black-material" name="FordGranadaMk2Black">
+      <instance_effect url="#FordGranadaMk2Black-effect"/>
+    </material>
+    <material id="FordGranadaMk2Plate-material" name="FordGranadaMk2Plate">
+      <instance_effect url="#FordGranadaMk2Plate-effect"/>
+    </material>
+    <material id="FordGranadaMk2RearPlate-material" name="FordGranadaMk2RearPlate">
+      <instance_effect url="#FordGranadaMk2RearPlate-effect"/>
+    </material>
+    <material id="FordGranadaMk2Red-material" name="FordGranadaMk2Red">
+      <instance_effect url="#FordGranadaMk2Red-effect"/>
+    </material>
+    <material id="FordGranadaMk2Lamp-material" name="FordGranadaMk2Lamp">
+      <instance_effect url="#FordGranadaMk2Lamp-effect"/>
+    </material>
+    <material id="FordGranadaMk2Chrome-material" name="FordGranadaMk2Chrome">
+      <instance_effect url="#FordGranadaMk2Chrome-effect"/>
+    </material>
+    <material id="FordGranadaMk2Paint-material" name="FordGranadaMk2Paint">
+      <instance_effect url="#FordGranadaMk2Paint-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="FordGranadaMk2Windscreen-mesh" name="FordGranadaMk2Windscreen">
+      <mesh>
+        <source id="FordGranadaMk2Windscreen-mesh-positions">
+          <float_array id="FordGranadaMk2Windscreen-mesh-positions-array" count="72">-0.5568947 -0.4726874 0.6704019 0.5568947 -0.4726874 0.6704019 0.4710549 -0.21747 0.9449475 -0.4710549 -0.21747 0.9449475 -0.5604418 0.7042423 0.6711113 -0.4703454 0.4986035 0.9435287 0.4703454 0.4986035 0.9435287 0.5604418 0.7042423 0.6711113 -0.6034598 -0.4338132 0.6704019 -0.6034598 0.02816969 0.6704019 -0.5174238 0.02816969 0.9399815 -0.5174238 -0.1718351 0.9399815 -0.6034598 0.06479024 0.6704019 -0.6034598 0.6535368 0.6704019 -0.5174238 0.447898 0.9399815 -0.5174238 0.06479024 0.9399815 0.6034598 -0.4338132 0.6704019 0.6034598 0.02816969 0.6704019 0.5174238 0.02816969 0.9399815 0.5174238 -0.1718351 0.9399815 0.6034598 0.06479024 0.6704019 0.6034598 0.6535368 0.6704019 0.5174238 0.447898 0.9399815 0.5174238 0.06479024 0.9399815</float_array>
+          <technique_common>
+            <accessor source="#FordGranadaMk2Windscreen-mesh-positions-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordGranadaMk2Windscreen-mesh-normals">
+          <float_array id="FordGranadaMk2Windscreen-mesh-normals-array" count="36">0 -0.732418 0.6808552 0 0.7981317 0.602483 0.9526593 0 -0.3040398 0.9526593 0 -0.3040398 0.9526593 0 0.3040398 0.9526593 0 0.3040398 0 -0.732418 0.6808552 0 0.7981317 0.602483 0.9526593 0 -0.3040398 0.9526593 0 -0.3040399 0.9526593 0 0.3040398 0.9526593 0 0.3040399</float_array>
+          <technique_common>
+            <accessor source="#FordGranadaMk2Windscreen-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordGranadaMk2Windscreen-mesh-vertices">
+          <input semantic="POSITION" source="#FordGranadaMk2Windscreen-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Glass-material" count="12">
+          <input semantic="VERTEX" source="#FordGranadaMk2Windscreen-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordGranadaMk2Windscreen-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 9 2 11 2 8 2 12 3 14 3 15 3 17 4 19 4 16 4 20 5 22 5 23 5 1 6 2 6 3 6 5 7 6 7 7 7 9 8 10 8 11 8 12 9 13 9 14 9 17 10 18 10 19 10 20 11 21 11 22 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cube_1338-mesh" name="Cube.1338">
+      <mesh>
+        <source id="Cube_1338-mesh-positions">
+          <float_array id="Cube_1338-mesh-positions-array" count="48">-0.02837675 -0.0535224 -0.03901809 -0.02837675 -0.0535224 0.03901809 -0.02837675 0.0535224 -0.03901809 -0.02837675 0.0535224 0.03901809 0.02837675 -0.0535224 -0.03901809 0.02837675 -0.0535224 0.03901809 0.02837675 0.0535224 -0.03901809 0.02837675 0.0535224 0.03901809 1.19892 -0.0535224 -0.03901809 1.19892 -0.0535224 0.03901809 1.19892 0.0535224 -0.03901809 1.19892 0.0535224 0.03901809 1.255673 -0.0535224 -0.03901809 1.255673 -0.0535224 0.03901809 1.255673 0.0535224 -0.03901809 1.255673 0.0535224 0.03901809</float_array>
+          <technique_common>
+            <accessor source="#Cube_1338-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1338-mesh-normals">
+          <float_array id="Cube_1338-mesh-normals-array" count="72">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#Cube_1338-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1338-mesh-map-0">
+          <float_array id="Cube_1338-mesh-map-0-array" count="144">0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#Cube_1338-mesh-map-0-array" count="72" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube_1338-mesh-vertices">
+          <input semantic="POSITION" source="#Cube_1338-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="24">
+          <input semantic="VERTEX" source="#Cube_1338-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1338-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1338-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 6 1 4 2 1 5 7 2 6 4 2 7 6 2 8 5 3 9 0 3 10 4 3 11 6 4 12 0 4 13 2 4 14 3 5 15 5 5 16 7 5 17 9 6 18 10 6 19 8 6 20 11 7 21 14 7 22 10 7 23 15 8 24 12 8 25 14 8 26 13 9 27 8 9 28 12 9 29 14 10 30 8 10 31 10 10 32 11 11 33 13 11 34 15 11 35 1 12 36 3 12 37 2 12 38 3 13 39 7 13 40 6 13 41 7 14 42 5 14 43 4 14 44 5 15 45 1 15 46 0 15 47 6 16 48 4 16 49 0 16 50 3 17 51 1 17 52 5 17 53 9 18 54 11 18 55 10 18 56 11 19 57 15 19 58 14 19 59 15 20 60 13 20 61 12 20 62 13 21 63 9 21 64 8 21 65 14 22 66 12 22 67 8 22 68 11 23 69 9 23 70 13 23 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cube_1336-mesh" name="Cube.1336">
+      <mesh>
+        <source id="Cube_1336-mesh-positions">
+          <float_array id="Cube_1336-mesh-positions-array" count="48">-0.1525253 -0.005070507 -0.04256516 -0.1525253 -0.005070507 0.04256516 -0.1525253 0.005070507 -0.04256516 -0.1525253 0.005070507 0.04256516 0.1525253 -0.005070507 -0.04256516 0.1525253 -0.005070507 0.04256516 0.1525253 0.005070507 -0.04256516 0.1525253 0.005070507 0.04256516 -0.1525253 2.606823 0.106413 -0.1525253 2.606823 0.1915434 -0.1525253 2.616964 0.106413 -0.1525253 2.616964 0.1915434 0.1525253 2.606823 0.106413 0.1525253 2.606823 0.1915434 0.1525253 2.616964 0.106413 0.1525253 2.616964 0.1915434</float_array>
+          <technique_common>
+            <accessor source="#Cube_1336-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1336-mesh-normals">
+          <float_array id="Cube_1336-mesh-normals-array" count="72">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#Cube_1336-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1336-mesh-map-0">
+          <float_array id="Cube_1336-mesh-map-0-array" count="144">0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#Cube_1336-mesh-map-0-array" count="72" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube_1336-mesh-vertices">
+          <input semantic="POSITION" source="#Cube_1336-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Plate-material" count="12">
+          <input semantic="VERTEX" source="#Cube_1336-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1336-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1336-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 6 1 4 2 1 5 7 2 6 4 2 7 6 2 8 5 3 9 0 3 10 4 3 11 6 4 12 0 4 13 2 4 14 3 5 15 5 5 16 7 5 17 1 12 36 3 12 37 2 12 38 3 13 39 7 13 40 6 13 41 7 14 42 5 14 43 4 14 44 5 15 45 1 15 46 0 15 47 6 16 48 4 16 49 0 16 50 3 17 51 1 17 52 5 17 53</p>
+        </triangles>
+        <triangles material="FordGranadaMk2RearPlate-material" count="12">
+          <input semantic="VERTEX" source="#Cube_1336-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1336-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1336-mesh-map-0" offset="2" set="0"/>
+          <p>9 6 18 10 6 19 8 6 20 11 7 21 14 7 22 10 7 23 15 8 24 12 8 25 14 8 26 13 9 27 8 9 28 12 9 29 14 10 30 8 10 31 10 10 32 11 11 33 13 11 34 15 11 35 9 18 54 11 18 55 10 18 56 11 19 57 15 19 58 14 19 59 15 20 60 13 20 61 12 20 62 13 21 63 9 21 64 8 21 65 14 22 66 12 22 67 8 22 68 11 23 69 9 23 70 13 23 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cube_1335-mesh" name="Cube.1335">
+      <mesh>
+        <source id="Cube_1335-mesh-positions">
+          <float_array id="Cube_1335-mesh-positions-array" count="24">-0.3227861 -0.007042407 -0.06739485 -0.3227861 -0.007042407 0.06739485 -0.3227861 0.007042407 -0.06739485 -0.3227861 0.007042407 0.06739485 0.3227861 -0.007042407 -0.06739485 0.3227861 -0.007042407 0.06739485 0.3227861 0.007042407 -0.06739485 0.3227861 0.007042407 0.06739485</float_array>
+          <technique_common>
+            <accessor source="#Cube_1335-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1335-mesh-normals">
+          <float_array id="Cube_1335-mesh-normals-array" count="36">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#Cube_1335-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1335-mesh-map-0">
+          <float_array id="Cube_1335-mesh-map-0-array" count="72">0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#Cube_1335-mesh-map-0-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube_1335-mesh-vertices">
+          <input semantic="POSITION" source="#Cube_1335-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="12">
+          <input semantic="VERTEX" source="#Cube_1335-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1335-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1335-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 6 1 4 2 1 5 7 2 6 4 2 7 6 2 8 5 3 9 0 3 10 4 3 11 6 4 12 0 4 13 2 4 14 3 5 15 5 5 16 7 5 17 1 6 18 3 6 19 2 6 20 3 7 21 7 7 22 6 7 23 7 8 24 5 8 25 4 8 26 5 9 27 1 9 28 0 9 29 6 10 30 4 10 31 0 10 32 3 11 33 1 11 34 5 11 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cube_1333-mesh" name="Cube.1333">
+      <mesh>
+        <source id="Cube_1333-mesh-positions">
+          <float_array id="Cube_1333-mesh-positions-array" count="48">-0.1950905 -0.006760716 -0.06384778 -0.1950905 -0.006760716 0.06384778 -0.1950905 0.006760716 -0.06384778 -0.1950905 0.006760716 0.06384778 0.1950905 -0.006760716 -0.06384778 0.1950905 -0.006760716 0.06384778 0.1950905 0.006760716 -0.06384778 0.1950905 0.006760716 0.06384778 0.6207425 -0.006760716 -0.06384778 0.6207425 -0.006760716 0.06384778 0.6207425 0.006760716 -0.06384778 0.6207425 0.006760716 0.06384778 1.010923 -0.006760716 -0.06384778 1.010923 -0.006760716 0.06384778 1.010923 0.006760716 -0.06384778 1.010923 0.006760716 0.06384778</float_array>
+          <technique_common>
+            <accessor source="#Cube_1333-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1333-mesh-normals">
+          <float_array id="Cube_1333-mesh-normals-array" count="72">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#Cube_1333-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1333-mesh-map-0">
+          <float_array id="Cube_1333-mesh-map-0-array" count="144">0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#Cube_1333-mesh-map-0-array" count="72" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube_1333-mesh-vertices">
+          <input semantic="POSITION" source="#Cube_1333-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Red-material" count="24">
+          <input semantic="VERTEX" source="#Cube_1333-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1333-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1333-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 6 1 4 2 1 5 7 2 6 4 2 7 6 2 8 5 3 9 0 3 10 4 3 11 6 4 12 0 4 13 2 4 14 3 5 15 5 5 16 7 5 17 9 6 18 10 6 19 8 6 20 11 7 21 14 7 22 10 7 23 15 8 24 12 8 25 14 8 26 13 9 27 8 9 28 12 9 29 14 10 30 8 10 31 10 10 32 11 11 33 13 11 34 15 11 35 1 12 36 3 12 37 2 12 38 3 13 39 7 13 40 6 13 41 7 14 42 5 14 43 4 14 44 5 15 45 1 15 46 0 15 47 6 16 48 4 16 49 0 16 50 3 17 51 1 17 52 5 17 53 9 18 54 11 18 55 10 18 56 11 19 57 15 19 58 14 19 59 15 20 60 13 20 61 12 20 62 13 21 63 9 21 64 8 21 65 14 22 66 12 22 67 8 22 68 11 23 69 9 23 70 13 23 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cube_1331-mesh" name="Cube.1331">
+      <mesh>
+        <source id="Cube_1331-mesh-positions">
+          <float_array id="Cube_1331-mesh-positions-array" count="48">-0.1241485 -0.007042407 -0.06739485 -0.1241485 -0.007042407 0.06739485 -0.1241485 0.007042407 -0.06739485 -0.1241485 0.007042407 0.06739485 0.1241485 -0.007042407 -0.06739485 0.1241485 -0.007042407 0.06739485 0.1241485 0.007042407 -0.06739485 0.1241485 0.007042407 0.06739485 0.7980975 -0.007042407 -0.06739485 0.7980975 -0.007042407 0.06739485 0.7980975 0.007042407 -0.06739485 0.7980975 0.007042407 0.06739485 1.046394 -0.007042407 -0.06739485 1.046394 -0.007042407 0.06739485 1.046394 0.007042407 -0.06739485 1.046394 0.007042407 0.06739485</float_array>
+          <technique_common>
+            <accessor source="#Cube_1331-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1331-mesh-normals">
+          <float_array id="Cube_1331-mesh-normals-array" count="72">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#Cube_1331-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1331-mesh-map-0">
+          <float_array id="Cube_1331-mesh-map-0-array" count="144">0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#Cube_1331-mesh-map-0-array" count="72" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube_1331-mesh-vertices">
+          <input semantic="POSITION" source="#Cube_1331-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Lamp-material" count="24">
+          <input semantic="VERTEX" source="#Cube_1331-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1331-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1331-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 6 1 4 2 1 5 7 2 6 4 2 7 6 2 8 5 3 9 0 3 10 4 3 11 6 4 12 0 4 13 2 4 14 3 5 15 5 5 16 7 5 17 9 6 18 10 6 19 8 6 20 11 7 21 14 7 22 10 7 23 15 8 24 12 8 25 14 8 26 13 9 27 8 9 28 12 9 29 14 10 30 8 10 31 10 10 32 11 11 33 13 11 34 15 11 35 1 12 36 3 12 37 2 12 38 3 13 39 7 13 40 6 13 41 7 14 42 5 14 43 4 14 44 5 15 45 1 15 46 0 15 47 6 16 48 4 16 49 0 16 50 3 17 51 1 17 52 5 17 53 9 18 54 11 18 55 10 18 56 11 19 57 15 19 58 14 19 59 15 20 60 13 20 61 12 20 62 13 21 63 9 21 64 8 21 65 14 22 66 12 22 67 8 22 68 11 23 69 9 23 70 13 23 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cube_1329-mesh" name="Cube.1329">
+      <mesh>
+        <source id="Cube_1329-mesh-positions">
+          <float_array id="Cube_1329-mesh-positions-array" count="48">-0.6349309 -0.03943753 -0.04965937 -0.6349309 -0.03943753 0.04965937 -0.6349309 0.03943753 -0.04965937 -0.6349309 0.03943753 0.04965937 0.6349309 -0.03943753 -0.04965937 0.6349309 -0.03943753 0.04965937 0.6349309 0.03943753 -0.04965937 0.6349309 0.03943753 0.04965937 -0.6349309 2.484567 -0.04965937 -0.6349309 2.484567 0.04965937 -0.6349309 2.563442 -0.04965937 -0.6349309 2.563442 0.04965937 0.6349309 2.484567 -0.04965937 0.6349309 2.484567 0.04965937 0.6349309 2.563442 -0.04965937 0.6349309 2.563442 0.04965937</float_array>
+          <technique_common>
+            <accessor source="#Cube_1329-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1329-mesh-normals">
+          <float_array id="Cube_1329-mesh-normals-array" count="72">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#Cube_1329-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube_1329-mesh-map-0">
+          <float_array id="Cube_1329-mesh-map-0-array" count="144">0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.375 0.25 0.375 0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1 0.375 1 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#Cube_1329-mesh-map-0-array" count="72" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube_1329-mesh-vertices">
+          <input semantic="POSITION" source="#Cube_1329-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="24">
+          <input semantic="VERTEX" source="#Cube_1329-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube_1329-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube_1329-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 6 1 4 2 1 5 7 2 6 4 2 7 6 2 8 5 3 9 0 3 10 4 3 11 6 4 12 0 4 13 2 4 14 3 5 15 5 5 16 7 5 17 9 6 18 10 6 19 8 6 20 11 7 21 14 7 22 10 7 23 15 8 24 12 8 25 14 8 26 13 9 27 8 9 28 12 9 29 14 10 30 8 10 31 10 10 32 11 11 33 13 11 34 15 11 35 1 12 36 3 12 37 2 12 38 3 13 39 7 13 40 6 13 41 7 14 42 5 14 43 4 14 44 5 15 45 1 15 46 0 15 47 6 16 48 4 16 49 0 16 50 3 17 51 1 17 52 5 17 53 9 18 54 11 18 55 10 18 56 11 19 57 15 19 58 14 19 59 15 20 60 13 20 61 12 20 62 13 21 63 9 21 64 8 21 65 14 22 66 12 22 67 8 22 68 11 23 69 9 23 70 13 23 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_1156-mesh" name="Cylinder.1156">
+      <mesh>
+        <source id="Cylinder_1156-mesh-positions">
+          <float_array id="Cylinder_1156-mesh-positions-array" count="168">0 0.183103 -0.08158326 0 0.183103 0.08158326 0.08823204 0.1691651 -0.08158326 0.08823204 0.1691651 0.08158326 0.1630316 0.1294733 -0.08158326 0.1630316 0.1294733 0.08158326 0.213011 0.07007044 -0.08158326 0.213011 0.07007044 0.08158326 0.2305614 0 -0.08158326 0.2305614 0 0.08158326 0.213011 -0.07007044 -0.08158326 0.213011 -0.07007044 0.08158326 0.1630316 -0.1294733 -0.08158326 0.1630316 -0.1294733 0.08158326 0.08823204 -0.1691651 -0.08158326 0.08823204 -0.1691651 0.08158326 0 -0.183103 -0.08158326 0 -0.183103 0.08158326 -0.08823204 -0.1691651 -0.08158326 -0.08823204 -0.1691651 0.08158326 -0.1630316 -0.1294733 -0.08158326 -0.1630316 -0.1294733 0.08158326 -0.213011 -0.07007044 -0.08158326 -0.213011 -0.07007044 0.08158326 -0.2305614 0 -0.08158326 -0.2305614 0 0.08158326 -0.213011 0.07007044 -0.08158326 -0.213011 0.07007044 0.08158326 -0.1630316 0.1294733 -0.08158326 -0.1630316 0.1294733 0.08158326 -0.08823204 0.1691651 -0.08158326 -0.08823204 0.1691651 0.08158326 0 0.1154957 0.08087384 0 0.1154957 0.08938688 0.07271552 0.1000222 0.08087384 0.07271552 0.1000222 0.08938688 0.125947 0.05774784 0.08087384 0.125947 0.05774784 0.08938688 0.1454311 0 0.08087384 0.1454311 0 0.08938688 0.125947 -0.05774784 0.08087384 0.125947 -0.05774784 0.08938688 0.07271552 -0.1000222 0.08087384 0.07271552 -0.1000222 0.08938688 0 -0.1154957 0.08087384 0 -0.1154957 0.08938688 -0.07271552 -0.1000222 0.08087384 -0.07271552 -0.1000222 0.08938688 -0.125947 -0.05774784 0.08087384 -0.125947 -0.05774784 0.08938688 -0.1454311 0 0.08087384 -0.1454311 0 0.08938688 -0.125947 0.05774784 0.08087384 -0.125947 0.05774784 0.08938688 -0.07271552 0.1000222 0.08087384 -0.07271552 0.1000222 0.08938688</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1156-mesh-positions-array" count="56" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1156-mesh-normals">
+          <float_array id="Cylinder_1156-mesh-normals-array" count="312">0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0.2081346 0.9781002 0 0.6219031 0.7830942 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.6219031 -0.7830942 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.621903 -0.7830943 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 -0.621903 0.7830943 0 -0.2081346 0.9781002 0 0 0 -1 0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.2081346 0.9781002 0 0.6219031 0.7830942 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.6219031 -0.7830942 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.621903 -0.7830943 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.621903 0.7830943 0 -0.2081346 0.9781002 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1156-mesh-normals-array" count="104" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1156-mesh-map-0">
+          <float_array id="Cylinder_1156-mesh-map-0-array" count="624">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.4197056 0.4197056 0.4717311 0.1581559 0.4717311 0.341844 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.5282689 0.341844 0.5802944 0.4197056 0.5282689 0.1581559 1 1 0.9166667 0.5 1 0.5 0.9166667 1 0.8333334 0.5 0.9166667 0.5 0.8333334 1 0.7500001 0.5 0.8333334 0.5 0.7500001 1 0.6666668 0.5 0.7500001 0.5 0.6666668 1 0.5833334 0.5 0.6666668 0.5 0.5833334 1 0.5000001 0.5 0.5833334 0.5 0.5000001 1 0.4166668 0.5 0.5000001 0.5 0.4166668 1 0.3333334 0.5 0.4166668 0.5 0.3333334 1 0.2500001 0.5 0.3333334 0.5 0.2500001 1 0.1666667 0.5 0.2500001 0.5 0.4578461 0.1299999 0.49 0.25 0.4578461 0.37 0.1666667 1 0.08333337 0.5 0.1666667 0.5 0.08333337 1 0 0.5 0.08333337 0.5 0.5421539 0.37 0.63 0.4578461 0.63 0.04215389 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.341844 0.02826887 0.341844 0.4717311 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1581559 0.4717311 0.1581559 0.02826887 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.08029437 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.02826887 0.341844 0.02826887 0.1581559 0.08029437 0.08029437 0.1581559 0.02826887 0.1581559 0.4717311 0.1581559 0.02826887 0.25 0.00999999 0.25 0.49 0.25 0.00999999 0.341844 0.02826887 0.341844 0.4717311 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4717311 0.1581559 0.4197056 0.4197056 0.4717311 0.1581559 0.49 0.25 0.4717311 0.341844 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.75 0.00999999 0.75 0.49 0.841844 0.4717311 0.841844 0.02826887 0.841844 0.4717311 0.9197056 0.4197056 0.841844 0.02826887 0.9197056 0.4197056 0.9717311 0.341844 0.9197056 0.08029437 0.841844 0.02826887 0.9197056 0.4197056 0.9197056 0.08029437 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.9717311 0.341844 0.841844 0.02826887 0.75 0.00999999 0.75 0.49 0.75 0.00999999 0.658156 0.02826887 0.658156 0.4717311 0.658156 0.02826887 0.5802944 0.08029437 0.658156 0.4717311 0.5802944 0.08029437 0.5282689 0.1581559 0.5802944 0.4197056 0.658156 0.4717311 0.5802944 0.08029437 0.5802944 0.4197056 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 1 1 0.9166667 1 0.9166667 0.5 0.9166667 1 0.8333334 1 0.8333334 0.5 0.8333334 1 0.7500001 1 0.7500001 0.5 0.7500001 1 0.6666668 1 0.6666668 0.5 0.6666668 1 0.5833334 1 0.5833334 0.5 0.5833334 1 0.5000001 1 0.5000001 0.5 0.5000001 1 0.4166668 1 0.4166668 0.5 0.4166668 1 0.3333334 1 0.3333334 0.5 0.3333334 1 0.2500001 1 0.2500001 0.5 0.2500001 1 0.1666667 1 0.1666667 0.5 0.4578461 0.37 0.37 0.4578461 0.37 0.04215389 0.37 0.4578461 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1299999 0.4578461 0.25 0.00999999 0.1299999 0.4578461 0.04215389 0.37 0.1299999 0.04215389 0.25 0.00999999 0.1299999 0.4578461 0.1299999 0.04215389 0.04215389 0.37 0.00999999 0.25 0.04215389 0.1299999 0.04215389 0.1299999 0.1299999 0.04215389 0.04215389 0.37 0.25 0.00999999 0.37 0.04215389 0.37 0.4578461 0.37 0.04215389 0.4578461 0.1299999 0.4578461 0.37 0.1666667 1 0.08333337 1 0.08333337 0.5 0.08333337 1 0 1 0 0.5 0.63 0.4578461 0.75 0.49 0.63 0.04215389 0.75 0.49 0.87 0.4578461 0.75 0.00999999 0.63 0.04215389 0.75 0.49 0.75 0.00999999 0.87 0.4578461 0.9578461 0.37 0.87 0.04215389 0.9578461 0.37 0.99 0.25 0.9578461 0.1299999 0.87 0.04215389 0.9578461 0.37 0.9578461 0.1299999 0.87 0.04215389 0.75 0.00999999 0.87 0.4578461 0.63 0.04215389 0.5421539 0.1299999 0.5421539 0.37 0.5421539 0.1299999 0.51 0.25 0.5421539 0.37</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1156-mesh-map-0-array" count="312" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_1156-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_1156-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_1156-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1156-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1156-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 5 14 42 11 14 43 7 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 26 17 51 28 17 52 22 17 53 1 32 96 3 32 97 2 32 98 3 33 99 5 33 100 4 33 101 5 34 102 7 34 103 6 34 104 7 35 105 9 35 106 8 35 107 9 36 108 11 36 109 10 36 110 11 37 111 13 37 112 12 37 113 13 38 114 15 38 115 14 38 116 15 39 117 17 39 118 16 39 119 17 40 120 19 40 121 18 40 122 19 41 123 21 41 124 20 41 125 21 42 126 23 42 127 22 42 128 23 43 129 25 43 130 24 43 131 25 44 132 27 44 133 26 44 134 27 45 135 29 45 136 28 45 137 5 46 138 3 46 139 15 46 140 3 47 141 1 47 142 17 47 143 1 48 144 31 48 145 19 48 146 31 49 147 29 49 148 21 49 149 29 50 150 27 50 151 21 50 152 27 51 153 25 51 154 23 51 155 21 52 156 27 52 157 23 52 158 21 53 159 19 53 160 31 53 161 19 54 162 17 54 163 1 54 164 17 55 165 15 55 166 3 55 167 15 56 168 13 56 169 5 56 170 13 57 171 11 57 172 5 57 173 11 58 174 9 58 175 7 58 176 29 59 177 31 59 178 30 59 179 31 60 180 1 60 181 0 60 182 30 61 183 0 61 184 16 61 185 0 62 186 2 62 187 14 62 188 2 63 189 4 63 190 14 63 191 4 64 192 6 64 193 12 64 194 14 65 195 4 65 196 12 65 197 6 66 198 8 66 199 10 66 200 10 67 201 12 67 202 6 67 203 14 68 204 16 68 205 0 68 206 16 69 207 18 69 208 30 69 209 18 70 210 20 70 211 30 70 212 20 71 213 22 71 214 28 71 215 30 72 216 20 72 217 28 72 218 22 73 219 24 73 220 26 73 221</p>
+        </triangles>
+        <triangles material="FordGranadaMk2Chrome-material" count="44">
+          <input semantic="VERTEX" source="#Cylinder_1156-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1156-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1156-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 41 28 84 39 28 85 37 28 86 53 29 87 54 29 88 52 29 89 55 30 90 32 30 91 54 30 92 52 31 93 54 31 94 46 31 95 33 74 222 35 74 223 34 74 224 35 75 225 37 75 226 36 75 227 37 76 228 39 76 229 38 76 230 39 77 231 41 77 232 40 77 233 41 78 234 43 78 235 42 78 236 43 79 237 45 79 238 44 79 239 45 80 240 47 80 241 46 80 242 47 81 243 49 81 244 48 81 245 49 82 246 51 82 247 50 82 248 51 83 249 53 83 250 52 83 251 37 84 252 35 84 253 43 84 254 35 85 255 33 85 256 45 85 257 33 86 258 55 86 259 45 86 260 55 87 261 53 87 262 47 87 263 45 88 264 55 88 265 47 88 266 53 89 267 51 89 268 49 89 269 49 90 270 47 90 271 53 90 272 45 91 273 43 91 274 35 91 275 43 92 276 41 92 277 37 92 278 53 93 279 55 93 280 54 93 281 55 94 282 33 94 283 32 94 284 54 95 285 32 95 286 46 95 287 32 96 288 34 96 289 44 96 290 46 97 291 32 97 292 44 97 293 34 98 294 36 98 295 42 98 296 36 99 297 38 99 298 40 99 299 42 100 300 36 100 301 40 100 302 42 101 303 44 101 304 34 101 305 46 102 306 48 102 307 52 102 308 48 103 309 50 103 310 52 103 311</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_1154-mesh" name="Cylinder.1154">
+      <mesh>
+        <source id="Cylinder_1154-mesh-positions">
+          <float_array id="Cylinder_1154-mesh-positions-array" count="168">0 0.183103 -0.08158326 0 0.183103 0.08158326 0.08823204 0.1691651 -0.08158326 0.08823204 0.1691651 0.08158326 0.1630316 0.1294733 -0.08158326 0.1630316 0.1294733 0.08158326 0.213011 0.07007044 -0.08158326 0.213011 0.07007044 0.08158326 0.2305614 0 -0.08158326 0.2305614 0 0.08158326 0.213011 -0.07007044 -0.08158326 0.213011 -0.07007044 0.08158326 0.1630316 -0.1294733 -0.08158326 0.1630316 -0.1294733 0.08158326 0.08823204 -0.1691651 -0.08158326 0.08823204 -0.1691651 0.08158326 0 -0.183103 -0.08158326 0 -0.183103 0.08158326 -0.08823204 -0.1691651 -0.08158326 -0.08823204 -0.1691651 0.08158326 -0.1630316 -0.1294733 -0.08158326 -0.1630316 -0.1294733 0.08158326 -0.213011 -0.07007044 -0.08158326 -0.213011 -0.07007044 0.08158326 -0.2305614 0 -0.08158326 -0.2305614 0 0.08158326 -0.213011 0.07007044 -0.08158326 -0.213011 0.07007044 0.08158326 -0.1630316 0.1294733 -0.08158326 -0.1630316 0.1294733 0.08158326 -0.08823204 0.1691651 -0.08158326 -0.08823204 0.1691651 0.08158326 0 0.1154957 0.08087384 0 0.1154957 0.08938688 0.07271552 0.1000222 0.08087384 0.07271552 0.1000222 0.08938688 0.125947 0.05774784 0.08087384 0.125947 0.05774784 0.08938688 0.1454311 0 0.08087384 0.1454311 0 0.08938688 0.125947 -0.05774784 0.08087384 0.125947 -0.05774784 0.08938688 0.07271552 -0.1000222 0.08087384 0.07271552 -0.1000222 0.08938688 0 -0.1154957 0.08087384 0 -0.1154957 0.08938688 -0.07271552 -0.1000222 0.08087384 -0.07271552 -0.1000222 0.08938688 -0.125947 -0.05774784 0.08087384 -0.125947 -0.05774784 0.08938688 -0.1454311 0 0.08087384 -0.1454311 0 0.08938688 -0.125947 0.05774784 0.08087384 -0.125947 0.05774784 0.08938688 -0.07271552 0.1000222 0.08087384 -0.07271552 0.1000222 0.08938688</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1154-mesh-positions-array" count="56" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1154-mesh-normals">
+          <float_array id="Cylinder_1154-mesh-normals-array" count="312">0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0.2081346 0.9781002 0 0.6219031 0.7830942 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.6219031 -0.7830942 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.621903 -0.7830943 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 -0.621903 0.7830943 0 -0.2081346 0.9781002 0 0 0 -1 0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.2081346 0.9781002 0 0.6219031 0.7830942 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.6219031 -0.7830942 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.621903 -0.7830943 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.621903 0.7830943 0 -0.2081346 0.9781002 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1154-mesh-normals-array" count="104" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1154-mesh-map-0">
+          <float_array id="Cylinder_1154-mesh-map-0-array" count="624">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.4197056 0.4197056 0.4717311 0.1581559 0.4717311 0.341844 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.5282689 0.341844 0.5802944 0.4197056 0.5282689 0.1581559 1 1 0.9166667 0.5 1 0.5 0.9166667 1 0.8333334 0.5 0.9166667 0.5 0.8333334 1 0.7500001 0.5 0.8333334 0.5 0.7500001 1 0.6666668 0.5 0.7500001 0.5 0.6666668 1 0.5833334 0.5 0.6666668 0.5 0.5833334 1 0.5000001 0.5 0.5833334 0.5 0.5000001 1 0.4166668 0.5 0.5000001 0.5 0.4166668 1 0.3333334 0.5 0.4166668 0.5 0.3333334 1 0.2500001 0.5 0.3333334 0.5 0.2500001 1 0.1666667 0.5 0.2500001 0.5 0.4578461 0.1299999 0.49 0.25 0.4578461 0.37 0.1666667 1 0.08333337 0.5 0.1666667 0.5 0.08333337 1 0 0.5 0.08333337 0.5 0.5421539 0.37 0.63 0.4578461 0.63 0.04215389 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.341844 0.02826887 0.341844 0.4717311 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1581559 0.4717311 0.1581559 0.02826887 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.08029437 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.02826887 0.341844 0.02826887 0.1581559 0.08029437 0.08029437 0.1581559 0.02826887 0.1581559 0.4717311 0.1581559 0.02826887 0.25 0.00999999 0.25 0.49 0.25 0.00999999 0.341844 0.02826887 0.341844 0.4717311 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4717311 0.1581559 0.4197056 0.4197056 0.4717311 0.1581559 0.49 0.25 0.4717311 0.341844 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.75 0.00999999 0.75 0.49 0.841844 0.4717311 0.841844 0.02826887 0.841844 0.4717311 0.9197056 0.4197056 0.841844 0.02826887 0.9197056 0.4197056 0.9717311 0.341844 0.9197056 0.08029437 0.841844 0.02826887 0.9197056 0.4197056 0.9197056 0.08029437 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.9717311 0.341844 0.841844 0.02826887 0.75 0.00999999 0.75 0.49 0.75 0.00999999 0.658156 0.02826887 0.658156 0.4717311 0.658156 0.02826887 0.5802944 0.08029437 0.658156 0.4717311 0.5802944 0.08029437 0.5282689 0.1581559 0.5802944 0.4197056 0.658156 0.4717311 0.5802944 0.08029437 0.5802944 0.4197056 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 1 1 0.9166667 1 0.9166667 0.5 0.9166667 1 0.8333334 1 0.8333334 0.5 0.8333334 1 0.7500001 1 0.7500001 0.5 0.7500001 1 0.6666668 1 0.6666668 0.5 0.6666668 1 0.5833334 1 0.5833334 0.5 0.5833334 1 0.5000001 1 0.5000001 0.5 0.5000001 1 0.4166668 1 0.4166668 0.5 0.4166668 1 0.3333334 1 0.3333334 0.5 0.3333334 1 0.2500001 1 0.2500001 0.5 0.2500001 1 0.1666667 1 0.1666667 0.5 0.4578461 0.37 0.37 0.4578461 0.37 0.04215389 0.37 0.4578461 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1299999 0.4578461 0.25 0.00999999 0.1299999 0.4578461 0.04215389 0.37 0.1299999 0.04215389 0.25 0.00999999 0.1299999 0.4578461 0.1299999 0.04215389 0.04215389 0.37 0.00999999 0.25 0.04215389 0.1299999 0.04215389 0.1299999 0.1299999 0.04215389 0.04215389 0.37 0.25 0.00999999 0.37 0.04215389 0.37 0.4578461 0.37 0.04215389 0.4578461 0.1299999 0.4578461 0.37 0.1666667 1 0.08333337 1 0.08333337 0.5 0.08333337 1 0 1 0 0.5 0.63 0.4578461 0.75 0.49 0.63 0.04215389 0.75 0.49 0.87 0.4578461 0.75 0.00999999 0.63 0.04215389 0.75 0.49 0.75 0.00999999 0.87 0.4578461 0.9578461 0.37 0.87 0.04215389 0.9578461 0.37 0.99 0.25 0.9578461 0.1299999 0.87 0.04215389 0.9578461 0.37 0.9578461 0.1299999 0.87 0.04215389 0.75 0.00999999 0.87 0.4578461 0.63 0.04215389 0.5421539 0.1299999 0.5421539 0.37 0.5421539 0.1299999 0.51 0.25 0.5421539 0.37</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1154-mesh-map-0-array" count="312" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_1154-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_1154-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_1154-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1154-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1154-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 5 14 42 11 14 43 7 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 26 17 51 28 17 52 22 17 53 1 32 96 3 32 97 2 32 98 3 33 99 5 33 100 4 33 101 5 34 102 7 34 103 6 34 104 7 35 105 9 35 106 8 35 107 9 36 108 11 36 109 10 36 110 11 37 111 13 37 112 12 37 113 13 38 114 15 38 115 14 38 116 15 39 117 17 39 118 16 39 119 17 40 120 19 40 121 18 40 122 19 41 123 21 41 124 20 41 125 21 42 126 23 42 127 22 42 128 23 43 129 25 43 130 24 43 131 25 44 132 27 44 133 26 44 134 27 45 135 29 45 136 28 45 137 5 46 138 3 46 139 15 46 140 3 47 141 1 47 142 17 47 143 1 48 144 31 48 145 19 48 146 31 49 147 29 49 148 21 49 149 29 50 150 27 50 151 21 50 152 27 51 153 25 51 154 23 51 155 21 52 156 27 52 157 23 52 158 21 53 159 19 53 160 31 53 161 19 54 162 17 54 163 1 54 164 17 55 165 15 55 166 3 55 167 15 56 168 13 56 169 5 56 170 13 57 171 11 57 172 5 57 173 11 58 174 9 58 175 7 58 176 29 59 177 31 59 178 30 59 179 31 60 180 1 60 181 0 60 182 30 61 183 0 61 184 16 61 185 0 62 186 2 62 187 14 62 188 2 63 189 4 63 190 14 63 191 4 64 192 6 64 193 12 64 194 14 65 195 4 65 196 12 65 197 6 66 198 8 66 199 10 66 200 10 67 201 12 67 202 6 67 203 14 68 204 16 68 205 0 68 206 16 69 207 18 69 208 30 69 209 18 70 210 20 70 211 30 70 212 20 71 213 22 71 214 28 71 215 30 72 216 20 72 217 28 72 218 22 73 219 24 73 220 26 73 221</p>
+        </triangles>
+        <triangles material="FordGranadaMk2Chrome-material" count="44">
+          <input semantic="VERTEX" source="#Cylinder_1154-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1154-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1154-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 41 28 84 39 28 85 37 28 86 53 29 87 54 29 88 52 29 89 55 30 90 32 30 91 54 30 92 52 31 93 54 31 94 46 31 95 33 74 222 35 74 223 34 74 224 35 75 225 37 75 226 36 75 227 37 76 228 39 76 229 38 76 230 39 77 231 41 77 232 40 77 233 41 78 234 43 78 235 42 78 236 43 79 237 45 79 238 44 79 239 45 80 240 47 80 241 46 80 242 47 81 243 49 81 244 48 81 245 49 82 246 51 82 247 50 82 248 51 83 249 53 83 250 52 83 251 37 84 252 35 84 253 43 84 254 35 85 255 33 85 256 45 85 257 33 86 258 55 86 259 45 86 260 55 87 261 53 87 262 47 87 263 45 88 264 55 88 265 47 88 266 53 89 267 51 89 268 49 89 269 49 90 270 47 90 271 53 90 272 45 91 273 43 91 274 35 91 275 43 92 276 41 92 277 37 92 278 53 93 279 55 93 280 54 93 281 55 94 282 33 94 283 32 94 284 54 95 285 32 95 286 46 95 287 32 96 288 34 96 289 44 96 290 46 97 291 32 97 292 44 97 293 34 98 294 36 98 295 42 98 296 36 99 297 38 99 298 40 99 299 42 100 300 36 100 301 40 100 302 42 101 303 44 101 304 34 101 305 46 102 306 48 102 307 52 102 308 48 103 309 50 103 310 52 103 311</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_1152-mesh" name="Cylinder.1152">
+      <mesh>
+        <source id="Cylinder_1152-mesh-positions">
+          <float_array id="Cylinder_1152-mesh-positions-array" count="168">0 0.183103 -0.08158326 0 0.183103 0.08158326 0.08823204 0.1691651 -0.08158326 0.08823204 0.1691651 0.08158326 0.1630316 0.1294733 -0.08158326 0.1630316 0.1294733 0.08158326 0.213011 0.07007044 -0.08158326 0.213011 0.07007044 0.08158326 0.2305614 0 -0.08158326 0.2305614 0 0.08158326 0.213011 -0.07007044 -0.08158326 0.213011 -0.07007044 0.08158326 0.1630316 -0.1294733 -0.08158326 0.1630316 -0.1294733 0.08158326 0.08823204 -0.1691651 -0.08158326 0.08823204 -0.1691651 0.08158326 0 -0.183103 -0.08158326 0 -0.183103 0.08158326 -0.08823204 -0.1691651 -0.08158326 -0.08823204 -0.1691651 0.08158326 -0.1630316 -0.1294733 -0.08158326 -0.1630316 -0.1294733 0.08158326 -0.213011 -0.07007044 -0.08158326 -0.213011 -0.07007044 0.08158326 -0.2305614 0 -0.08158326 -0.2305614 0 0.08158326 -0.213011 0.07007044 -0.08158326 -0.213011 0.07007044 0.08158326 -0.1630316 0.1294733 -0.08158326 -0.1630316 0.1294733 0.08158326 -0.08823204 0.1691651 -0.08158326 -0.08823204 0.1691651 0.08158326 0 0.1154957 -0.08938688 0 0.1154957 -0.08087384 0.07271552 0.1000222 -0.08938688 0.07271552 0.1000222 -0.08087384 0.125947 0.05774784 -0.08938688 0.125947 0.05774784 -0.08087384 0.1454311 0 -0.08938688 0.1454311 0 -0.08087384 0.125947 -0.05774784 -0.08938688 0.125947 -0.05774784 -0.08087384 0.07271552 -0.1000222 -0.08938688 0.07271552 -0.1000222 -0.08087384 0 -0.1154957 -0.08938688 0 -0.1154957 -0.08087384 -0.07271552 -0.1000222 -0.08938688 -0.07271552 -0.1000222 -0.08087384 -0.125947 -0.05774784 -0.08938688 -0.125947 -0.05774784 -0.08087384 -0.1454311 0 -0.08938688 -0.1454311 0 -0.08087384 -0.125947 0.05774784 -0.08938688 -0.125947 0.05774784 -0.08087384 -0.07271552 0.1000222 -0.08938688 -0.07271552 0.1000222 -0.08087384</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1152-mesh-positions-array" count="56" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1152-mesh-normals">
+          <float_array id="Cylinder_1152-mesh-normals-array" count="312">0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0.2081346 0.9781002 0 0.621903 0.7830943 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.621903 -0.7830943 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.6219031 -0.7830942 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 -0.6219031 0.7830942 0 -0.2081346 0.9781002 0 0 0 -1 0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.2081346 0.9781002 0 0.621903 0.7830943 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.621903 -0.7830943 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.6219031 -0.7830942 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.6219031 0.7830942 0 -0.2081346 0.9781002 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1152-mesh-normals-array" count="104" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1152-mesh-map-0">
+          <float_array id="Cylinder_1152-mesh-map-0-array" count="624">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.4197056 0.4197056 0.4717311 0.1581559 0.4717311 0.341844 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.5282689 0.341844 0.5802944 0.4197056 0.5282689 0.1581559 1 1 0.9166667 0.5 1 0.5 0.9166667 1 0.8333334 0.5 0.9166667 0.5 0.8333334 1 0.7500001 0.5 0.8333334 0.5 0.7500001 1 0.6666668 0.5 0.7500001 0.5 0.6666668 1 0.5833334 0.5 0.6666668 0.5 0.5833334 1 0.5000001 0.5 0.5833334 0.5 0.5000001 1 0.4166668 0.5 0.5000001 0.5 0.4166668 1 0.3333334 0.5 0.4166668 0.5 0.3333334 1 0.2500001 0.5 0.3333334 0.5 0.2500001 1 0.1666667 0.5 0.2500001 0.5 0.4578461 0.1299999 0.49 0.25 0.4578461 0.37 0.1666667 1 0.08333337 0.5 0.1666667 0.5 0.08333337 1 0 0.5 0.08333337 0.5 0.5421539 0.37 0.63 0.4578461 0.63 0.04215389 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.341844 0.02826887 0.341844 0.4717311 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1581559 0.4717311 0.1581559 0.02826887 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.08029437 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.02826887 0.341844 0.02826887 0.1581559 0.08029437 0.08029437 0.1581559 0.02826887 0.1581559 0.4717311 0.1581559 0.02826887 0.25 0.00999999 0.25 0.49 0.25 0.00999999 0.341844 0.02826887 0.341844 0.4717311 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4717311 0.1581559 0.4197056 0.4197056 0.4717311 0.1581559 0.49 0.25 0.4717311 0.341844 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.75 0.00999999 0.75 0.49 0.841844 0.4717311 0.841844 0.02826887 0.841844 0.4717311 0.9197056 0.4197056 0.841844 0.02826887 0.9197056 0.4197056 0.9717311 0.341844 0.9197056 0.08029437 0.841844 0.02826887 0.9197056 0.4197056 0.9197056 0.08029437 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.9717311 0.341844 0.841844 0.02826887 0.75 0.00999999 0.75 0.49 0.75 0.00999999 0.658156 0.02826887 0.658156 0.4717311 0.658156 0.02826887 0.5802944 0.08029437 0.658156 0.4717311 0.5802944 0.08029437 0.5282689 0.1581559 0.5802944 0.4197056 0.658156 0.4717311 0.5802944 0.08029437 0.5802944 0.4197056 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 1 1 0.9166667 1 0.9166667 0.5 0.9166667 1 0.8333334 1 0.8333334 0.5 0.8333334 1 0.7500001 1 0.7500001 0.5 0.7500001 1 0.6666668 1 0.6666668 0.5 0.6666668 1 0.5833334 1 0.5833334 0.5 0.5833334 1 0.5000001 1 0.5000001 0.5 0.5000001 1 0.4166668 1 0.4166668 0.5 0.4166668 1 0.3333334 1 0.3333334 0.5 0.3333334 1 0.2500001 1 0.2500001 0.5 0.2500001 1 0.1666667 1 0.1666667 0.5 0.4578461 0.37 0.37 0.4578461 0.37 0.04215389 0.37 0.4578461 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1299999 0.4578461 0.25 0.00999999 0.1299999 0.4578461 0.04215389 0.37 0.1299999 0.04215389 0.25 0.00999999 0.1299999 0.4578461 0.1299999 0.04215389 0.04215389 0.37 0.00999999 0.25 0.04215389 0.1299999 0.04215389 0.1299999 0.1299999 0.04215389 0.04215389 0.37 0.25 0.00999999 0.37 0.04215389 0.37 0.4578461 0.37 0.04215389 0.4578461 0.1299999 0.4578461 0.37 0.1666667 1 0.08333337 1 0.08333337 0.5 0.08333337 1 0 1 0 0.5 0.63 0.4578461 0.75 0.49 0.63 0.04215389 0.75 0.49 0.87 0.4578461 0.75 0.00999999 0.63 0.04215389 0.75 0.49 0.75 0.00999999 0.87 0.4578461 0.9578461 0.37 0.87 0.04215389 0.9578461 0.37 0.99 0.25 0.9578461 0.1299999 0.87 0.04215389 0.9578461 0.37 0.9578461 0.1299999 0.87 0.04215389 0.75 0.00999999 0.87 0.4578461 0.63 0.04215389 0.5421539 0.1299999 0.5421539 0.37 0.5421539 0.1299999 0.51 0.25 0.5421539 0.37</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1152-mesh-map-0-array" count="312" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_1152-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_1152-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_1152-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1152-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1152-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 5 14 42 11 14 43 7 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 26 17 51 28 17 52 22 17 53 1 32 96 3 32 97 2 32 98 3 33 99 5 33 100 4 33 101 5 34 102 7 34 103 6 34 104 7 35 105 9 35 106 8 35 107 9 36 108 11 36 109 10 36 110 11 37 111 13 37 112 12 37 113 13 38 114 15 38 115 14 38 116 15 39 117 17 39 118 16 39 119 17 40 120 19 40 121 18 40 122 19 41 123 21 41 124 20 41 125 21 42 126 23 42 127 22 42 128 23 43 129 25 43 130 24 43 131 25 44 132 27 44 133 26 44 134 27 45 135 29 45 136 28 45 137 5 46 138 3 46 139 15 46 140 3 47 141 1 47 142 17 47 143 1 48 144 31 48 145 19 48 146 31 49 147 29 49 148 21 49 149 29 50 150 27 50 151 21 50 152 27 51 153 25 51 154 23 51 155 21 52 156 27 52 157 23 52 158 21 53 159 19 53 160 31 53 161 19 54 162 17 54 163 1 54 164 17 55 165 15 55 166 3 55 167 15 56 168 13 56 169 5 56 170 13 57 171 11 57 172 5 57 173 11 58 174 9 58 175 7 58 176 29 59 177 31 59 178 30 59 179 31 60 180 1 60 181 0 60 182 30 61 183 0 61 184 16 61 185 0 62 186 2 62 187 14 62 188 2 63 189 4 63 190 14 63 191 4 64 192 6 64 193 12 64 194 14 65 195 4 65 196 12 65 197 6 66 198 8 66 199 10 66 200 10 67 201 12 67 202 6 67 203 14 68 204 16 68 205 0 68 206 16 69 207 18 69 208 30 69 209 18 70 210 20 70 211 30 70 212 20 71 213 22 71 214 28 71 215 30 72 216 20 72 217 28 72 218 22 73 219 24 73 220 26 73 221</p>
+        </triangles>
+        <triangles material="FordGranadaMk2Chrome-material" count="44">
+          <input semantic="VERTEX" source="#Cylinder_1152-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1152-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1152-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 41 28 84 39 28 85 37 28 86 53 29 87 54 29 88 52 29 89 55 30 90 32 30 91 54 30 92 52 31 93 54 31 94 46 31 95 33 74 222 35 74 223 34 74 224 35 75 225 37 75 226 36 75 227 37 76 228 39 76 229 38 76 230 39 77 231 41 77 232 40 77 233 41 78 234 43 78 235 42 78 236 43 79 237 45 79 238 44 79 239 45 80 240 47 80 241 46 80 242 47 81 243 49 81 244 48 81 245 49 82 246 51 82 247 50 82 248 51 83 249 53 83 250 52 83 251 37 84 252 35 84 253 43 84 254 35 85 255 33 85 256 45 85 257 33 86 258 55 86 259 45 86 260 55 87 261 53 87 262 47 87 263 45 88 264 55 88 265 47 88 266 53 89 267 51 89 268 49 89 269 49 90 270 47 90 271 53 90 272 45 91 273 43 91 274 35 91 275 43 92 276 41 92 277 37 92 278 53 93 279 55 93 280 54 93 281 55 94 282 33 94 283 32 94 284 54 95 285 32 95 286 46 95 287 32 96 288 34 96 289 44 96 290 46 97 291 32 97 292 44 97 293 34 98 294 36 98 295 42 98 296 36 99 297 38 99 298 40 99 299 42 100 300 36 100 301 40 100 302 42 101 303 44 101 304 34 101 305 46 102 306 48 102 307 52 102 308 48 103 309 50 103 310 52 103 311</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder_1150-mesh" name="Cylinder.1150">
+      <mesh>
+        <source id="Cylinder_1150-mesh-positions">
+          <float_array id="Cylinder_1150-mesh-positions-array" count="168">0 0.183103 -0.08158326 0 0.183103 0.08158326 0.08823204 0.1691651 -0.08158326 0.08823204 0.1691651 0.08158326 0.1630316 0.1294733 -0.08158326 0.1630316 0.1294733 0.08158326 0.213011 0.07007044 -0.08158326 0.213011 0.07007044 0.08158326 0.2305614 0 -0.08158326 0.2305614 0 0.08158326 0.213011 -0.07007044 -0.08158326 0.213011 -0.07007044 0.08158326 0.1630316 -0.1294733 -0.08158326 0.1630316 -0.1294733 0.08158326 0.08823204 -0.1691651 -0.08158326 0.08823204 -0.1691651 0.08158326 0 -0.183103 -0.08158326 0 -0.183103 0.08158326 -0.08823204 -0.1691651 -0.08158326 -0.08823204 -0.1691651 0.08158326 -0.1630316 -0.1294733 -0.08158326 -0.1630316 -0.1294733 0.08158326 -0.213011 -0.07007044 -0.08158326 -0.213011 -0.07007044 0.08158326 -0.2305614 0 -0.08158326 -0.2305614 0 0.08158326 -0.213011 0.07007044 -0.08158326 -0.213011 0.07007044 0.08158326 -0.1630316 0.1294733 -0.08158326 -0.1630316 0.1294733 0.08158326 -0.08823204 0.1691651 -0.08158326 -0.08823204 0.1691651 0.08158326 0 0.1154957 -0.08938688 0 0.1154957 -0.08087384 0.07271552 0.1000222 -0.08938688 0.07271552 0.1000222 -0.08087384 0.125947 0.05774784 -0.08938688 0.125947 0.05774784 -0.08087384 0.1454311 0 -0.08938688 0.1454311 0 -0.08087384 0.125947 -0.05774784 -0.08938688 0.125947 -0.05774784 -0.08087384 0.07271552 -0.1000222 -0.08938688 0.07271552 -0.1000222 -0.08087384 0 -0.1154957 -0.08938688 0 -0.1154957 -0.08087384 -0.07271552 -0.1000222 -0.08938688 -0.07271552 -0.1000222 -0.08087384 -0.125947 -0.05774784 -0.08938688 -0.125947 -0.05774784 -0.08087384 -0.1454311 0 -0.08938688 -0.1454311 0 -0.08087384 -0.125947 0.05774784 -0.08938688 -0.125947 0.05774784 -0.08087384 -0.07271552 0.1000222 -0.08938688 -0.07271552 0.1000222 -0.08087384</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1150-mesh-positions-array" count="56" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1150-mesh-normals">
+          <float_array id="Cylinder_1150-mesh-normals-array" count="312">0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0.2081346 0.9781002 0 0.621903 0.7830943 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.621903 -0.7830943 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.6219031 -0.7830942 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 -0.6219031 0.7830942 0 -0.2081346 0.9781002 0 0 0 -1 0.1560336 0.9877517 0 0.4687361 0.8833383 0 0.7651906 0.6438038 0 0.9700354 0.2429634 0 0.9700354 -0.2429634 0 0.7651906 -0.6438038 0 0.4687361 -0.8833383 0 0.1560336 -0.9877517 0 -0.1560336 -0.9877517 0 -0.4687361 -0.8833383 0 -0.7651906 -0.6438038 0 -0.9700354 -0.2429634 0 -0.9700354 0.2429634 0 -0.7651906 0.6438038 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.4687361 0.8833383 0 -0.1560336 0.9877517 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.2081346 0.9781002 0 0.621903 0.7830943 0 0.9475212 0.3196927 0 0.9475212 -0.3196927 0 0.621903 -0.7830943 0 0.2081346 -0.9781002 0 -0.2081346 -0.9781002 0 -0.6219031 -0.7830942 0 -0.9475212 -0.3196927 0 -0.9475212 0.3196927 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 -0.6219031 0.7830942 0 -0.2081346 0.9781002 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1150-mesh-normals-array" count="104" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder_1150-mesh-map-0">
+          <float_array id="Cylinder_1150-mesh-map-0-array" count="624">1 1 0.9375 0.5 1 0.5 0.9375 1 0.875 0.5 0.9375 0.5 0.875 1 0.8125 0.5 0.875 0.5 0.8125 1 0.75 0.5 0.8125 0.5 0.75 1 0.6875 0.5 0.75 0.5 0.6875 1 0.625 0.5 0.6875 0.5 0.625 1 0.5625 0.5 0.625 0.5 0.5625 1 0.5 0.5 0.5625 0.5 0.5 1 0.4375 0.5 0.5 0.5 0.4375 1 0.375 0.5 0.4375 0.5 0.375 1 0.3125 0.5 0.375 0.5 0.3125 1 0.25 0.5 0.3125 0.5 0.25 1 0.1875 0.5 0.25 0.5 0.1875 1 0.125 0.5 0.1875 0.5 0.4197056 0.4197056 0.4717311 0.1581559 0.4717311 0.341844 0.125 1 0.0625 0.5 0.125 0.5 0.0625 1 0 0.5 0.0625 0.5 0.5282689 0.341844 0.5802944 0.4197056 0.5282689 0.1581559 1 1 0.9166667 0.5 1 0.5 0.9166667 1 0.8333334 0.5 0.9166667 0.5 0.8333334 1 0.7500001 0.5 0.8333334 0.5 0.7500001 1 0.6666668 0.5 0.7500001 0.5 0.6666668 1 0.5833334 0.5 0.6666668 0.5 0.5833334 1 0.5000001 0.5 0.5833334 0.5 0.5000001 1 0.4166668 0.5 0.5000001 0.5 0.4166668 1 0.3333334 0.5 0.4166668 0.5 0.3333334 1 0.2500001 0.5 0.3333334 0.5 0.2500001 1 0.1666667 0.5 0.2500001 0.5 0.4578461 0.1299999 0.49 0.25 0.4578461 0.37 0.1666667 1 0.08333337 0.5 0.1666667 0.5 0.08333337 1 0 0.5 0.08333337 0.5 0.5421539 0.37 0.63 0.4578461 0.63 0.04215389 1 1 0.9375 1 0.9375 0.5 0.9375 1 0.875 1 0.875 0.5 0.875 1 0.8125 1 0.8125 0.5 0.8125 1 0.75 1 0.75 0.5 0.75 1 0.6875 1 0.6875 0.5 0.6875 1 0.625 1 0.625 0.5 0.625 1 0.5625 1 0.5625 0.5 0.5625 1 0.5 1 0.5 0.5 0.5 1 0.4375 1 0.4375 0.5 0.4375 1 0.375 1 0.375 0.5 0.375 1 0.3125 1 0.3125 0.5 0.3125 1 0.25 1 0.25 0.5 0.25 1 0.1875 1 0.1875 0.5 0.1875 1 0.125 1 0.125 0.5 0.4197056 0.4197056 0.341844 0.4717311 0.341844 0.02826887 0.341844 0.4717311 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1581559 0.4717311 0.1581559 0.02826887 0.1581559 0.4717311 0.08029437 0.4197056 0.08029437 0.08029437 0.08029437 0.4197056 0.02826887 0.341844 0.08029437 0.08029437 0.02826887 0.341844 0.00999999 0.25 0.02826887 0.1581559 0.08029437 0.08029437 0.02826887 0.341844 0.02826887 0.1581559 0.08029437 0.08029437 0.1581559 0.02826887 0.1581559 0.4717311 0.1581559 0.02826887 0.25 0.00999999 0.25 0.49 0.25 0.00999999 0.341844 0.02826887 0.341844 0.4717311 0.341844 0.02826887 0.4197056 0.08029437 0.4197056 0.4197056 0.4197056 0.08029437 0.4717311 0.1581559 0.4197056 0.4197056 0.4717311 0.1581559 0.49 0.25 0.4717311 0.341844 0.125 1 0.0625 1 0.0625 0.5 0.0625 1 0 1 0 0.5 0.658156 0.4717311 0.75 0.49 0.75 0.00999999 0.75 0.49 0.841844 0.4717311 0.841844 0.02826887 0.841844 0.4717311 0.9197056 0.4197056 0.841844 0.02826887 0.9197056 0.4197056 0.9717311 0.341844 0.9197056 0.08029437 0.841844 0.02826887 0.9197056 0.4197056 0.9197056 0.08029437 0.9717311 0.341844 0.99 0.25 0.9717311 0.1581559 0.9717311 0.1581559 0.9197056 0.08029437 0.9717311 0.341844 0.841844 0.02826887 0.75 0.00999999 0.75 0.49 0.75 0.00999999 0.658156 0.02826887 0.658156 0.4717311 0.658156 0.02826887 0.5802944 0.08029437 0.658156 0.4717311 0.5802944 0.08029437 0.5282689 0.1581559 0.5802944 0.4197056 0.658156 0.4717311 0.5802944 0.08029437 0.5802944 0.4197056 0.5282689 0.1581559 0.51 0.25 0.5282689 0.341844 1 1 0.9166667 1 0.9166667 0.5 0.9166667 1 0.8333334 1 0.8333334 0.5 0.8333334 1 0.7500001 1 0.7500001 0.5 0.7500001 1 0.6666668 1 0.6666668 0.5 0.6666668 1 0.5833334 1 0.5833334 0.5 0.5833334 1 0.5000001 1 0.5000001 0.5 0.5000001 1 0.4166668 1 0.4166668 0.5 0.4166668 1 0.3333334 1 0.3333334 0.5 0.3333334 1 0.2500001 1 0.2500001 0.5 0.2500001 1 0.1666667 1 0.1666667 0.5 0.4578461 0.37 0.37 0.4578461 0.37 0.04215389 0.37 0.4578461 0.25 0.49 0.25 0.00999999 0.25 0.49 0.1299999 0.4578461 0.25 0.00999999 0.1299999 0.4578461 0.04215389 0.37 0.1299999 0.04215389 0.25 0.00999999 0.1299999 0.4578461 0.1299999 0.04215389 0.04215389 0.37 0.00999999 0.25 0.04215389 0.1299999 0.04215389 0.1299999 0.1299999 0.04215389 0.04215389 0.37 0.25 0.00999999 0.37 0.04215389 0.37 0.4578461 0.37 0.04215389 0.4578461 0.1299999 0.4578461 0.37 0.1666667 1 0.08333337 1 0.08333337 0.5 0.08333337 1 0 1 0 0.5 0.63 0.4578461 0.75 0.49 0.63 0.04215389 0.75 0.49 0.87 0.4578461 0.75 0.00999999 0.63 0.04215389 0.75 0.49 0.75 0.00999999 0.87 0.4578461 0.9578461 0.37 0.87 0.04215389 0.9578461 0.37 0.99 0.25 0.9578461 0.1299999 0.87 0.04215389 0.9578461 0.37 0.9578461 0.1299999 0.87 0.04215389 0.75 0.00999999 0.87 0.4578461 0.63 0.04215389 0.5421539 0.1299999 0.5421539 0.37 0.5421539 0.1299999 0.51 0.25 0.5421539 0.37</float_array>
+          <technique_common>
+            <accessor source="#Cylinder_1150-mesh-map-0-array" count="312" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder_1150-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder_1150-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Black-material" count="60">
+          <input semantic="VERTEX" source="#Cylinder_1150-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1150-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1150-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 3 1 3 4 1 4 2 1 5 5 2 6 6 2 7 4 2 8 7 3 9 8 3 10 6 3 11 9 4 12 10 4 13 8 4 14 11 5 15 12 5 16 10 5 17 13 6 18 14 6 19 12 6 20 15 7 21 16 7 22 14 7 23 17 8 24 18 8 25 16 8 26 19 9 27 20 9 28 18 9 29 21 10 30 22 10 31 20 10 32 23 11 33 24 11 34 22 11 35 25 12 36 26 12 37 24 12 38 27 13 39 28 13 40 26 13 41 5 14 42 11 14 43 7 14 44 29 15 45 30 15 46 28 15 47 31 16 48 0 16 49 30 16 50 26 17 51 28 17 52 22 17 53 1 32 96 3 32 97 2 32 98 3 33 99 5 33 100 4 33 101 5 34 102 7 34 103 6 34 104 7 35 105 9 35 106 8 35 107 9 36 108 11 36 109 10 36 110 11 37 111 13 37 112 12 37 113 13 38 114 15 38 115 14 38 116 15 39 117 17 39 118 16 39 119 17 40 120 19 40 121 18 40 122 19 41 123 21 41 124 20 41 125 21 42 126 23 42 127 22 42 128 23 43 129 25 43 130 24 43 131 25 44 132 27 44 133 26 44 134 27 45 135 29 45 136 28 45 137 5 46 138 3 46 139 15 46 140 3 47 141 1 47 142 17 47 143 1 48 144 31 48 145 19 48 146 31 49 147 29 49 148 21 49 149 29 50 150 27 50 151 21 50 152 27 51 153 25 51 154 23 51 155 21 52 156 27 52 157 23 52 158 21 53 159 19 53 160 31 53 161 19 54 162 17 54 163 1 54 164 17 55 165 15 55 166 3 55 167 15 56 168 13 56 169 5 56 170 13 57 171 11 57 172 5 57 173 11 58 174 9 58 175 7 58 176 29 59 177 31 59 178 30 59 179 31 60 180 1 60 181 0 60 182 30 61 183 0 61 184 16 61 185 0 62 186 2 62 187 14 62 188 2 63 189 4 63 190 14 63 191 4 64 192 6 64 193 12 64 194 14 65 195 4 65 196 12 65 197 6 66 198 8 66 199 10 66 200 10 67 201 12 67 202 6 67 203 14 68 204 16 68 205 0 68 206 16 69 207 18 69 208 30 69 209 18 70 210 20 70 211 30 70 212 20 71 213 22 71 214 28 71 215 30 72 216 20 72 217 28 72 218 22 73 219 24 73 220 26 73 221</p>
+        </triangles>
+        <triangles material="FordGranadaMk2Chrome-material" count="44">
+          <input semantic="VERTEX" source="#Cylinder_1150-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder_1150-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder_1150-mesh-map-0" offset="2" set="0"/>
+          <p>33 18 54 34 18 55 32 18 56 35 19 57 36 19 58 34 19 59 37 20 60 38 20 61 36 20 62 39 21 63 40 21 64 38 21 65 41 22 66 42 22 67 40 22 68 43 23 69 44 23 70 42 23 71 45 24 72 46 24 73 44 24 74 47 25 75 48 25 76 46 25 77 49 26 78 50 26 79 48 26 80 51 27 81 52 27 82 50 27 83 41 28 84 39 28 85 37 28 86 53 29 87 54 29 88 52 29 89 55 30 90 32 30 91 54 30 92 52 31 93 54 31 94 46 31 95 33 74 222 35 74 223 34 74 224 35 75 225 37 75 226 36 75 227 37 76 228 39 76 229 38 76 230 39 77 231 41 77 232 40 77 233 41 78 234 43 78 235 42 78 236 43 79 237 45 79 238 44 79 239 45 80 240 47 80 241 46 80 242 47 81 243 49 81 244 48 81 245 49 82 246 51 82 247 50 82 248 51 83 249 53 83 250 52 83 251 37 84 252 35 84 253 43 84 254 35 85 255 33 85 256 45 85 257 33 86 258 55 86 259 45 86 260 55 87 261 53 87 262 47 87 263 45 88 264 55 88 265 47 88 266 53 89 267 51 89 268 49 89 269 49 90 270 47 90 271 53 90 272 45 91 273 43 91 274 35 91 275 43 92 276 41 92 277 37 92 278 53 93 279 55 93 280 54 93 281 55 94 282 33 94 283 32 94 284 54 95 285 32 95 286 46 95 287 32 96 288 34 96 289 44 96 290 46 97 291 32 97 292 44 97 293 34 98 294 36 98 295 42 98 296 36 99 297 38 99 298 40 99 299 42 100 300 36 100 301 40 100 302 42 101 303 44 101 304 34 101 305 46 102 306 48 102 307 52 102 308 48 103 309 50 103 310 52 103 311</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordGranadaMk2Body-mesh" name="FordGranadaMk2Body">
+      <mesh>
+        <source id="FordGranadaMk2Body-mesh-positions">
+          <float_array id="FordGranadaMk2Body-mesh-positions-array" count="240">-0.5817244 -1.262002 0.2199202 0.5817244 -1.262002 0.2199202 0.5817244 -1.262002 0.5391592 -0.5817244 -1.262002 0.5391592 -0.6242896 -1.154957 0.212826 0.6242896 -1.154957 0.212826 0.6242896 -1.154957 0.5959128 -0.6242896 -1.154957 0.5959128 -0.6313838 -0.4901526 0.212826 0.6313838 -0.4901526 0.212826 0.6313838 -0.4901526 0.6455723 -0.6313838 -0.4901526 0.6455723 -0.6313838 0.5295902 0.212826 0.6313838 0.5295902 0.212826 0.6313838 0.5295902 0.6455723 -0.6313838 0.5295902 0.6455723 -0.603007 1.256368 0.2270144 0.603007 1.256368 0.2270144 0.603007 1.256368 0.5959128 -0.603007 1.256368 0.5959128 0.6261892 -0.9769476 0.212826 0.6304101 -0.5813997 0.212826 -0.6261892 -0.9769476 0.212826 -0.6304101 -0.5813997 0.212826 0.626573 -0.9409809 0.3785917 0.6282997 -0.7791736 0.4824056 0.6276401 -0.8409785 0.4700795 0.6270451 -0.8967336 0.4343076 0.6261653 -0.9791785 0.2305614 0.6262698 -0.9693895 0.3083856 0.6300263 -0.6173664 0.3785917 0.6295542 -0.6616138 0.4343076 0.6304339 -0.5791689 0.2305614 0.6303294 -0.5889578 0.3083856 0.6289591 -0.7173688 0.4700795 -0.6261653 -0.9791785 0.2305614 -0.6262698 -0.9693895 0.3083856 -0.626573 -0.9409809 0.3785917 -0.6270451 -0.8967336 0.4343076 -0.6304339 -0.5791689 0.2305614 -0.6276401 -0.8409785 0.4700795 -0.6289591 -0.7173688 0.4700795 -0.6282997 -0.7791736 0.4824056 -0.6300263 -0.6173664 0.3785917 -0.6303294 -0.5889578 0.3083856 -0.6295542 -0.6616138 0.4343076 -0.6293659 0.5812728 0.213835 -0.6138739 0.9780489 0.2215809 0.6293659 0.5812728 0.213835 0.6138739 0.9780489 0.2215809 0.629448 0.5791689 0.2305614 0.6138298 0.9791785 0.2305614 0.614212 0.9693895 0.3083856 0.6153212 0.9409809 0.3785917 0.6279566 0.6173664 0.3785917 0.6290658 0.5889578 0.3083856 0.626229 0.6616138 0.4343076 0.6216389 0.7791736 0.4824056 0.6240521 0.7173688 0.4700795 0.6170488 0.8967336 0.4343076 0.6192258 0.8409785 0.4700795 -0.6192258 0.8409785 0.4700795 -0.6170488 0.8967336 0.4343076 -0.629448 0.5791689 0.2305614 -0.6290658 0.5889578 0.3083856 -0.6279566 0.6173664 0.3785917 -0.6240521 0.7173688 0.4700795 -0.626229 0.6616138 0.4343076 -0.614212 0.9693895 0.3083856 -0.6138298 0.9791785 0.2305614 -0.6153212 0.9409809 0.3785917 -0.6216389 0.7791736 0.4824056 -0.603007 -0.4901526 0.638478 0.603007 -0.4901526 0.638478 0.496594 -0.180286 0.9719054 -0.496594 -0.180286 0.9719054 -0.603007 0.721144 0.638478 0.603007 0.721144 0.638478 0.496594 0.4676169 0.9719054 -0.496594 0.4676169 0.9719054</float_array>
+          <technique_common>
+            <accessor source="#FordGranadaMk2Body-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordGranadaMk2Body-mesh-normals">
+          <float_array id="FordGranadaMk2Body-mesh-normals-array" count="450">0 -1 0 0 -0.06612789 -0.9978111 0.9292315 -0.369498 0 0 -0.4684209 0.8835054 -0.9292315 -0.369498 0 0 0 -1 0 0 -1 0.9999431 -0.01067048 3.68565e-7 0 -0.0744903 0.9972218 -0.9999431 -0.01067048 3.66091e-7 0 0 -1 1 0 0 0 0 1 -1 0 0 0 0.01951861 -0.9998095 0 0.01951843 -0.9998095 0.9992387 0.03901487 0 0 0.06816929 0.9976738 -0.9992386 0.03901493 1.76776e-7 0 1 0 0 -0.9921819 0.1247997 0 0.9921815 0.124803 0 0.9921819 -0.1248001 0 0.9269844 -0.3751 0 0.7830945 -0.6219027 0 0.5400025 -0.8416635 0 0.1955838 -0.980687 0 -0.1955839 -0.9806869 0 -0.5400029 -0.8416632 0 -0.7830942 -0.6219032 0 -0.9269844 -0.3750999 0 -0.992182 -0.1247993 0 -0.9921816 0.1248026 0 0.9921818 0.1248003 0 0.992182 -0.1247993 0 0.9269844 -0.3751 0 0.7830942 -0.6219033 0 0.5400029 -0.8416632 0 0.195584 -0.980687 0 -0.1955838 -0.980687 0 -0.5400025 -0.8416634 0 -0.7830945 -0.6219027 0 -0.9269844 -0.3751 0 -0.9921819 -0.1248001 0 -0.7325137 0.6807524 0.9526591 0 0.3040403 0 0.7960215 0.6052684 -0.9526592 0 0.3040403 0 0 1 0 -1 0 0 -0.06612789 -0.9978111 0.9292315 -0.369498 0 0 -0.4684209 0.8835054 -0.9292315 -0.369498 0 0 0 -1 0 0 -1 0.999943 -0.01067042 -2.06594e-6 0.9999431 -0.01067066 0 0.9999431 -0.01067072 1.99441e-6 0.9999431 -0.01067048 -3.56338e-7 0.9999431 -0.01066988 4.33043e-7 0.9999431 -0.01067036 0 0.9999431 -0.01067054 0 0.9999431 -0.01067036 0 0.999943 -0.01066988 -2.33844e-7 0.9999431 -0.01067012 4.53671e-7 0.999943 -0.01067101 -9.47348e-7 0.999943 -0.01067113 8.00155e-7 0.9999431 -0.01067054 3.22324e-7 0.9999431 -0.0106697 -1.04492e-6 0 -0.0744903 0.9972218 -0.9999431 -0.01067072 1.99441e-6 -0.9999431 -0.01067036 0 -0.999943 -0.01067042 -2.06594e-6 -0.9999431 -0.01066988 4.32908e-7 -0.999943 -0.01067048 -3.57684e-7 -0.9999431 -0.01067066 0 -0.9999431 -0.01067036 0 -0.9999431 -0.01067054 0 -0.9999431 -0.01067012 4.53671e-7 -0.999943 -0.01066988 -2.33844e-7 -0.999943 -0.01067113 8.00155e-7 -0.999943 -0.01067101 -9.47348e-7 -0.9999431 -0.0106697 -1.04492e-6 -0.9999431 -0.01067054 3.22324e-7 0 0 -1 1 0 0 0 0 1 -1 0 0 0 0.01951855 -0.9998095 0 0.01951843 -0.9998095 0.9992386 0.03901487 1.86621e-7 0.9992386 0.03901481 0 0.9992387 0.03901487 2.91663e-7 0.9992386 0.03901463 6.70648e-7 0.9992386 0.03901493 -2.69819e-7 0.9992387 0.03901451 0 0.9992386 0.03901427 0 0.9992387 0.03901463 1.84868e-7 0.9992386 0.03901493 -2.93085e-7 0.9992386 0.03901505 2.00218e-7 0.9992386 0.03901493 1.2865e-7 0.9992387 0.03901487 0 0.9992386 0.03901493 1.76776e-7 0.9992387 0.03901499 2.48983e-7 0 0.06816929 0.9976738 -0.9992386 0.03901463 6.70648e-7 -0.9992386 0.03901481 0 -0.9992386 0.03901487 1.71313e-7 -0.9992387 0.03901487 2.91663e-7 -0.9992386 0.03901493 -2.68339e-7 -0.9992387 0.03901451 0 -0.9992387 0.03901463 1.84868e-7 -0.9992386 0.03901427 0 -0.9992386 0.03901505 2.00218e-7 -0.9992386 0.03901493 -2.93085e-7 -0.9992387 0.03901487 0 -0.9992386 0.03901493 1.2865e-7 -0.9992387 0.03901487 0 -0.9992387 0.03901499 2.48983e-7 0 1 0 0 -0.992182 0.1247997 0 0.9921815 0.124803 0 0.9921819 -0.1248001 0 0.9269844 -0.3750999 0 0.7830945 -0.6219027 0 0.5400025 -0.8416634 0 0.1955838 -0.980687 0 -0.195584 -0.980687 0 -0.540003 -0.8416632 0 -0.7830941 -0.6219031 0 -0.9269844 -0.3751 0 -0.992182 -0.1247993 0 -0.9921816 0.1248026 0 0.9921819 0.1248003 0 0.992182 -0.1247993 0 0.9269844 -0.3750999 0 0.7830942 -0.6219032 0 0.5400028 -0.8416631 0 0.195584 -0.9806869 0 -0.1955838 -0.980687 0 -0.5400025 -0.8416635 0 -0.7830945 -0.6219027 0 -0.9269844 -0.3751 0 -0.9921819 -0.1248001 0 -0.7325136 0.6807524 0.9526592 0 0.3040403 0 0.7960215 0.6052684 -0.9526591 0 0.3040403 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#FordGranadaMk2Body-mesh-normals-array" count="150" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordGranadaMk2Body-mesh-map-0">
+          <float_array id="FordGranadaMk2Body-mesh-map-0-array" count="900">0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9886054 0.9519608 1 0.5480316 0.9886054 0.5480392 0.5113945 0.5493914 0.4999999 0.9506009 0.5113945 0.9506086 0.4999999 0.5493991 0.4499999 0.9506344 0.4999999 0.9506009 0.4499999 0.5493656 0.3999999 0.9507315 0.4499999 0.9506344 0.3999999 0.5492685 0.3499999 0.9508828 0.3999999 0.9507315 0.3499999 0.5491172 0.2999998 0.9510734 0.3499999 0.9508828 0.2999998 0.5489266 0.2499998 0.9512847 0.2999998 0.9510734 0.2499998 0.5487153 0.1999998 0.951496 0.2499998 0.9512847 0.1999998 0.548504 0.1499998 0.9516866 0.1999998 0.951496 0.1499998 0.5483134 0.09999984 0.9518378 0.1499998 0.9516866 0.09999984 0.9518378 0.04999983 0.5480651 0.04999983 0.9519349 0.04999983 0.9519349 -1.56462e-7 0.5480316 -1.56462e-7 0.9519684 1 0.946649 0.9942303 0.5533369 0.9942303 0.9466632 0.4999999 0.5483474 0.5107463 0.9516263 0.5107463 0.5483737 0.4999999 0.9516525 0.4499999 0.5484699 0.4499999 0.9515301 0.4499999 0.9515301 0.3999999 0.5488253 0.3999999 0.9511747 0.3999999 0.9511747 0.3499999 0.5493786 0.3499999 0.9506213 0.3499999 0.9506213 0.2999998 0.5500761 0.2999998 0.9499239 0.2999998 0.9499239 0.2499998 0.5508492 0.2499998 0.9491508 0.2499998 0.9491508 0.1999998 0.5516223 0.1999998 0.9483777 0.1999998 0.9483777 0.1499998 0.5523197 0.1499998 0.9476804 0.1499998 0.9476804 0.09999984 0.5528731 0.09999984 0.9471269 0.04999983 0.9467715 0.09999984 0.5528731 0.04999983 0.5532285 -1.56462e-7 0.9466491 0.04999983 0.5532285 -1.56462e-7 0.553351 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9886054 0.9519608 1 0.9519684 1 0.5480316 0.5113945 0.5493914 0.4999999 0.5493991 0.4999999 0.9506009 0.4999999 0.5493991 0.4499999 0.5493656 0.4499999 0.9506344 0.4499999 0.5493656 0.3999999 0.5492685 0.3999999 0.9507315 0.3999999 0.5492685 0.3499999 0.5491172 0.3499999 0.9508828 0.3499999 0.5491172 0.2999998 0.5489266 0.2999998 0.9510734 0.2999998 0.5489266 0.2499998 0.5487153 0.2499998 0.9512847 0.2499998 0.5487153 0.1999998 0.548504 0.1999998 0.951496 0.1999998 0.548504 0.1499998 0.5483134 0.1499998 0.9516866 0.1499998 0.5483134 0.09999984 0.5481622 0.09999984 0.9518378 0.09999984 0.9518378 0.09999984 0.5481622 0.04999983 0.5480651 0.04999983 0.9519349 0.04999983 0.5480651 -1.56462e-7 0.5480316 1 0.946649 1 0.5533509 0.9942303 0.5533369 0.4999999 0.5483474 0.4999999 0.9516525 0.5107463 0.9516263 0.4999999 0.9516525 0.4999999 0.5483474 0.4499999 0.5484699 0.4499999 0.9515301 0.4499999 0.5484699 0.3999999 0.5488253 0.3999999 0.9511747 0.3999999 0.5488253 0.3499999 0.5493786 0.3499999 0.9506213 0.3499999 0.5493786 0.2999998 0.5500761 0.2999998 0.9499239 0.2999998 0.5500761 0.2499998 0.5508492 0.2499998 0.9491508 0.2499998 0.5508492 0.1999998 0.5516223 0.1999998 0.9483777 0.1999998 0.5516223 0.1499998 0.5523197 0.1499998 0.9476804 0.1499998 0.5523197 0.09999984 0.5528731 0.04999983 0.9467715 0.09999984 0.9471269 0.09999984 0.5528731 -1.56462e-7 0.9466491 0.04999983 0.9467715 0.04999983 0.5532285 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordGranadaMk2Body-mesh-map-0-array" count="450" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordGranadaMk2Body-mesh-vertices">
+          <input semantic="POSITION" source="#FordGranadaMk2Body-mesh-positions"/>
+        </vertices>
+        <triangles material="FordGranadaMk2Paint-material" count="150">
+          <input semantic="VERTEX" source="#FordGranadaMk2Body-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordGranadaMk2Body-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#FordGranadaMk2Body-mesh-map-0" offset="2" set="0"/>
+          <p>0 0 0 2 0 1 3 0 2 4 1 3 1 1 4 0 1 5 5 2 6 2 2 7 1 2 8 6 3 9 3 3 10 2 3 11 3 4 12 4 4 13 0 4 14 4 5 15 20 5 16 5 5 17 9 6 18 23 6 19 8 6 20 10 7 21 6 7 22 25 7 23 10 8 24 7 8 25 6 8 26 7 9 27 11 9 28 42 9 29 12 10 30 9 10 31 8 10 32 13 11 33 10 11 34 9 11 35 14 12 36 11 12 37 10 12 38 15 13 39 8 13 40 11 13 41 17 14 42 47 14 43 16 14 44 12 15 45 48 15 46 13 15 47 60 16 48 18 16 49 14 16 50 18 17 51 15 17 52 14 17 53 71 18 54 66 18 55 15 18 56 19 19 57 17 19 58 16 19 59 21 20 60 39 20 61 23 20 62 22 21 63 28 21 64 20 21 65 35 22 66 29 22 67 28 22 68 36 23 69 24 23 70 29 23 71 37 24 72 27 24 73 24 24 74 38 25 75 26 25 76 27 25 77 40 26 78 25 26 79 26 26 80 42 27 81 34 27 82 25 27 83 41 28 84 31 28 85 34 28 86 45 29 87 30 29 88 31 29 89 30 30 90 44 30 91 33 30 92 33 31 93 39 31 94 32 31 95 51 32 96 47 32 97 49 32 98 63 33 99 48 33 100 46 33 101 50 34 102 64 34 103 55 34 104 55 35 105 65 35 106 54 35 107 54 36 108 67 36 109 56 36 110 56 37 111 66 37 112 58 37 113 58 38 114 71 38 115 57 38 116 57 39 117 61 39 118 60 39 119 60 40 120 62 40 121 59 40 122 59 41 123 70 41 124 53 41 125 52 42 126 70 42 127 68 42 128 51 43 129 68 43 130 69 43 131 73 44 132 75 44 133 72 44 134 77 45 135 74 45 136 73 45 137 76 46 138 78 46 139 77 46 140 76 47 141 75 47 142 79 47 143 74 48 144 79 48 145 75 48 146 0 49 147 1 49 148 2 49 149 4 50 150 5 50 151 1 50 152 5 51 153 6 51 154 2 51 155 6 52 156 7 52 157 3 52 158 3 53 159 7 53 160 4 53 161 4 54 162 22 54 163 20 54 164 9 55 165 21 55 166 23 55 167 32 56 168 21 56 169 9 56 170 6 57 171 5 57 172 29 57 173 5 58 174 20 58 175 28 58 176 5 59 177 28 59 178 29 59 179 32 60 180 9 60 181 33 60 182 9 61 183 10 61 184 33 61 185 6 62 186 29 62 187 24 62 188 30 63 189 33 63 190 10 63 191 31 64 192 30 64 193 10 64 194 6 65 195 24 65 196 27 65 197 6 66 198 27 66 199 26 66 200 34 67 201 31 67 202 10 67 203 6 68 204 26 68 205 25 68 206 25 69 207 34 69 208 10 69 209 10 70 210 11 70 211 7 70 212 35 71 213 22 71 214 4 71 215 11 72 216 8 72 217 44 72 218 8 73 219 23 73 220 39 73 221 8 74 222 39 74 223 44 74 224 35 75 225 4 75 226 36 75 227 4 76 228 7 76 229 36 76 230 11 77 231 44 77 232 43 77 233 37 78 234 36 78 235 7 78 236 38 79 237 37 79 238 7 79 239 11 80 240 43 80 241 45 80 242 11 81 243 45 81 244 41 81 245 40 82 246 38 82 247 7 82 248 11 83 249 41 83 250 42 83 251 42 84 252 40 84 253 7 84 254 12 85 255 13 85 256 9 85 257 13 86 258 14 86 259 10 86 260 14 87 261 15 87 262 11 87 263 15 88 264 12 88 265 8 88 266 17 89 267 49 89 268 47 89 269 12 90 270 46 90 271 48 90 272 49 91 273 17 91 274 51 91 275 17 92 276 18 92 277 52 92 278 51 93 279 17 93 280 52 93 281 13 94 282 48 94 283 50 94 284 13 95 285 50 95 286 55 95 287 14 96 288 13 96 289 55 96 290 14 97 291 55 97 292 54 97 293 53 98 294 52 98 295 18 98 296 59 99 297 53 99 298 18 99 299 14 100 300 54 100 301 56 100 302 14 101 303 56 101 304 58 101 305 60 102 306 59 102 307 18 102 308 14 103 309 58 103 310 57 103 311 57 104 312 60 104 313 14 104 314 18 105 315 19 105 316 15 105 317 63 106 318 46 106 319 12 106 320 19 107 321 16 107 322 68 107 323 16 108 324 47 108 325 69 108 326 16 109 327 69 109 328 68 109 329 63 110 330 12 110 331 64 110 332 12 111 333 15 111 334 64 111 335 19 112 336 68 112 337 70 112 338 65 113 339 64 113 340 15 113 341 67 114 342 65 114 343 15 114 344 19 115 345 70 115 346 62 115 347 19 116 348 62 116 349 61 116 350 66 117 351 67 117 352 15 117 353 19 118 354 61 118 355 15 118 356 61 119 357 71 119 358 15 119 359 19 120 360 18 120 361 17 120 362 21 121 363 32 121 364 39 121 365 22 122 366 35 122 367 28 122 368 35 123 369 36 123 370 29 123 371 36 124 372 37 124 373 24 124 374 37 125 375 38 125 376 27 125 377 38 126 378 40 126 379 26 126 380 40 127 381 42 127 382 25 127 383 42 128 384 41 128 385 34 128 386 41 129 387 45 129 388 31 129 389 45 130 390 43 130 391 30 130 392 30 131 393 43 131 394 44 131 395 33 132 396 44 132 397 39 132 398 51 133 399 69 133 400 47 133 401 63 134 402 50 134 403 48 134 404 50 135 405 63 135 406 64 135 407 55 136 408 64 136 409 65 136 410 54 137 411 65 137 412 67 137 413 56 138 414 67 138 415 66 138 416 58 139 417 66 139 418 71 139 419 57 140 420 71 140 421 61 140 422 60 141 423 61 141 424 62 141 425 59 142 426 62 142 427 70 142 428 52 143 429 53 143 430 70 143 431 51 144 432 52 144 433 68 144 434 73 145 435 74 145 436 75 145 437 77 146 438 78 146 439 74 146 440 76 147 441 79 147 442 78 147 443 76 148 444 72 148 445 75 148 446 74 149 447 78 149 448 79 149 449</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="FordGranadaMk2Glazing" name="FordGranadaMk2Glazing" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordGranadaMk2Windscreen-mesh" name="FordGranadaMk2Glazing">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Glass-material" target="#FordGranadaMk2Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Mirrors" name="FordGranadaMk2Mirrors" type="NODE">
+        <matrix sid="transform">1 0 0 -0.6136483 0 1 0 -0.3831078 0 0 1 0.6952316 0 0 0 1</matrix>
+        <instance_geometry url="#Cube_1338-mesh" name="FordGranadaMk2Mirrors">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Plates" name="FordGranadaMk2Plates" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 -1.305947 0 0 1 0.3121448 0 0 0 1</matrix>
+        <instance_geometry url="#Cube_1336-mesh" name="FordGranadaMk2Plates">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Plate-material" target="#FordGranadaMk2Plate-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="FordGranadaMk2RearPlate-material" target="#FordGranadaMk2RearPlate-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Grille" name="FordGranadaMk2Grille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 -1.270453 0 0 1 0.4824056 0 0 0 1</matrix>
+        <instance_geometry url="#Cube_1335-mesh" name="FordGranadaMk2Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Taillamps" name="FordGranadaMk2Taillamps" type="NODE">
+        <matrix sid="transform">1 0 0 -0.4079165 0 1 0 1.267073 0 0 1 0.4859527 0 0 0 1</matrix>
+        <instance_geometry url="#Cube_1333-mesh" name="FordGranadaMk2Taillamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Red-material" target="#FordGranadaMk2Red-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Headlamps" name="FordGranadaMk2Headlamps" type="NODE">
+        <matrix sid="transform">1 0 0 -0.461123 0 1 0 -1.26989 0 0 1 0.4824056 0 0 0 1</matrix>
+        <instance_geometry url="#Cube_1331-mesh" name="FordGranadaMk2Headlamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Lamp-material" target="#FordGranadaMk2Lamp-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Bumpers" name="FordGranadaMk2Bumpers" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 -1.262002 0 0 1 0.3121448 0 0 0 1</matrix>
+        <instance_geometry url="#Cube_1329-mesh" name="FordGranadaMk2Bumpers">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Wheel1_1" name="FordGranadaMk2Wheel1_1" type="NODE">
+        <matrix sid="transform">-4.37114e-8 0 1 0.5498005 0 1 0 0.7791736 -1 0 -4.37114e-8 0.2305615 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_1156-mesh" name="FordGranadaMk2Wheel1_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="FordGranadaMk2Chrome-material" target="#FordGranadaMk2Chrome-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Wheel1_0" name="FordGranadaMk2Wheel1_0" type="NODE">
+        <matrix sid="transform">-4.37114e-8 0 1 0.5498005 0 1 0 -0.7791736 -1 0 -4.37114e-8 0.2305615 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_1154-mesh" name="FordGranadaMk2Wheel1_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="FordGranadaMk2Chrome-material" target="#FordGranadaMk2Chrome-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Wheel-1_1" name="FordGranadaMk2Wheel-1_1" type="NODE">
+        <matrix sid="transform">-4.37114e-8 0 1 -0.5498005 0 1 0 0.7791736 -1 0 -4.37114e-8 0.2305615 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_1152-mesh" name="FordGranadaMk2Wheel-1_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="FordGranadaMk2Chrome-material" target="#FordGranadaMk2Chrome-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Wheel-1_0" name="FordGranadaMk2Wheel-1_0" type="NODE">
+        <matrix sid="transform">-4.37114e-8 0 1 -0.5498005 0 1 0 -0.7791736 -1 0 -4.37114e-8 0.2305615 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder_1150-mesh" name="FordGranadaMk2Wheel-1_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Black-material" target="#FordGranadaMk2Black-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="FordGranadaMk2Chrome-material" target="#FordGranadaMk2Chrome-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordGranadaMk2Body" name="FordGranadaMk2Body" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordGranadaMk2Body-mesh" name="FordGranadaMk2Body">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordGranadaMk2Paint-material" target="#FordGranadaMk2Paint-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

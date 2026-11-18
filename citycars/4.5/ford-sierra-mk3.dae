@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-16T03:21:58</created>
+    <modified>2026-11-16T03:21:58</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="FordSierraMk3Glass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.075 0.15 0.2 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3Paint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.08 0.08 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3PlateWhite-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.85 0.85 0.8 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3PlateYellow-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.82 0.59 0.07 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3Rubber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.026 0.03 0.035 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3Taillight-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.56 0.018 0.028 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3Headlight-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.82 0.88 0.8 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordSierraMk3Silver-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.48 0.5 0.51 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="FordSierraMk3Glass-material" name="FordSierraMk3Glass">
+      <instance_effect url="#FordSierraMk3Glass-effect"/>
+    </material>
+    <material id="FordSierraMk3Paint-material" name="FordSierraMk3Paint">
+      <instance_effect url="#FordSierraMk3Paint-effect"/>
+    </material>
+    <material id="FordSierraMk3PlateWhite-material" name="FordSierraMk3PlateWhite">
+      <instance_effect url="#FordSierraMk3PlateWhite-effect"/>
+    </material>
+    <material id="FordSierraMk3PlateYellow-material" name="FordSierraMk3PlateYellow">
+      <instance_effect url="#FordSierraMk3PlateYellow-effect"/>
+    </material>
+    <material id="FordSierraMk3Rubber-material" name="FordSierraMk3Rubber">
+      <instance_effect url="#FordSierraMk3Rubber-effect"/>
+    </material>
+    <material id="FordSierraMk3Taillight-material" name="FordSierraMk3Taillight">
+      <instance_effect url="#FordSierraMk3Taillight-effect"/>
+    </material>
+    <material id="FordSierraMk3Headlight-material" name="FordSierraMk3Headlight">
+      <instance_effect url="#FordSierraMk3Headlight-effect"/>
+    </material>
+    <material id="FordSierraMk3Silver-material" name="FordSierraMk3Silver">
+      <instance_effect url="#FordSierraMk3Silver-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="FordSierraMk3Windscreen-mesh" name="FordSierraMk3Windscreen">
+      <mesh>
+        <source id="FordSierraMk3Windscreen-mesh-positions">
+          <float_array id="FordSierraMk3Windscreen-mesh-positions-array" count="108">-0.5247757 -0.536455 0.6975896 0.5247757 -0.536455 0.6975896 0.4426497 -0.2583036 0.9463655 -0.4426497 -0.2583036 0.9463655 -0.4357258 0.4782469 0.9551132 -0.5191536 0.8071931 0.7191317 0.5191536 0.8071931 0.7191317 0.4357258 0.4782469 0.9551132 -0.5610671 -0.4767336 0.6938127 -0.5619843 0.0879687 0.7009069 -0.4877156 0.0879687 0.9578944 -0.488161 0.05675399 0.9598453 -0.4845871 -0.227016 0.9286308 -0.5562727 -0.4767336 0.7095423 -0.5617943 0.1390473 0.7016164 -0.5605093 0.5561892 0.7080012 -0.5122006 0.5561892 0.8521677 -0.4828029 0.4426812 0.935725 -0.4869911 0.1390473 0.954702 -0.5604348 0.5817285 0.7087106 -0.5611764 0.7576659 0.7115483 -0.5193508 0.5817285 0.8317179 0.5610671 -0.4767336 0.6938127 0.5619843 0.0879687 0.7009069 0.4877156 0.0879687 0.9578944 0.488161 0.05675399 0.9598453 0.4845871 -0.227016 0.9286308 0.5562727 -0.4767336 0.7095423 0.5617943 0.1390473 0.7016164 0.5605093 0.5561892 0.7080012 0.5122006 0.5561892 0.8521677 0.4828029 0.4426812 0.935725 0.4869911 0.1390473 0.954702 0.5604348 0.5817285 0.7087106 0.5611764 0.7576659 0.7115483 0.5193508 0.5817285 0.8317179</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Windscreen-mesh-positions-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Windscreen-mesh-normals">
+          <float_array id="FordSierraMk3Windscreen-mesh-normals-array" count="60">0 0.6666514 -0.7453696 0 0.5829053 0.8125402 -0.9602233 0.03104597 0.2775019 0.9481177 0.01168131 -0.3177047 0.9484549 0.009106814 -0.3167811 0.9621573 -0.04173827 0.2692792 -0.9481177 0.01168131 -0.3177047 -0.9484549 0.009106814 -0.3167811 0 0.6666514 -0.7453697 0 0.5829052 0.8125401 -0.9490878 -0.00549829 0.3149639 -0.9563835 0.01879161 0.2915089 -0.9621573 -0.04173827 0.2692793 0.9585301 -0.03092801 -0.2833079 0.9467214 0.002012968 -0.3220474 0.9563835 0.01879161 0.2915089 0.9490878 -0.00549829 0.3149639 0.9602233 0.03104597 0.2775019 -0.9467214 0.002012968 -0.3220474 -0.9585301 -0.03092801 -0.2833079</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Windscreen-mesh-normals-array" count="20" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Windscreen-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Windscreen-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Glass-material" count="20">
+          <input semantic="VERTEX" source="#FordSierraMk3Windscreen-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Windscreen-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 7 1 5 1 4 1 11 2 10 2 9 2 15 3 16 3 17 3 19 4 20 4 21 4 25 5 26 5 23 5 31 6 30 6 29 6 33 7 35 7 34 7 3 8 2 8 1 8 7 9 6 9 5 9 9 10 8 10 12 10 8 11 13 11 12 11 12 12 11 12 9 12 18 13 14 13 17 13 14 14 15 14 17 14 27 15 22 15 26 15 22 16 23 16 26 16 23 17 24 17 25 17 29 18 28 18 31 18 28 19 32 19 31 19</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Mirror-mesh" name="FordSierraMk3Mirror">
+      <mesh>
+        <source id="FordSierraMk3Mirror-mesh-positions">
+          <float_array id="FordSierraMk3Mirror-mesh-positions-array" count="48">-0.6129389 -0.4710582 0.6455723 -0.5490911 -0.4710582 0.6455723 -0.5490911 -0.3632256 0.6455723 -0.6129389 -0.3632256 0.6455723 -0.6129389 -0.4710582 0.7271555 -0.5490911 -0.4710582 0.7271555 -0.5490911 -0.3632256 0.7271555 -0.6129389 -0.3632256 0.7271555 0.5490911 -0.4710582 0.6455723 0.6129389 -0.4710582 0.6455723 0.6129389 -0.3632256 0.6455723 0.5490911 -0.3632256 0.6455723 0.5490911 -0.4710582 0.7271555 0.6129389 -0.4710582 0.7271555 0.6129389 -0.3632256 0.7271555 0.5490911 -0.3632256 0.7271555</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Mirror-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Mirror-mesh-normals">
+          <float_array id="FordSierraMk3Mirror-mesh-normals-array" count="72">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Mirror-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Mirror-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Mirror-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Paint-material" count="24">
+          <input semantic="VERTEX" source="#FordSierraMk3Mirror-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Mirror-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 3 12 2 12 1 12 1 13 5 13 4 13 2 14 6 14 5 14 3 15 7 15 6 15 0 16 4 16 7 16 5 17 6 17 7 17 11 18 10 18 9 18 9 19 13 19 12 19 10 20 14 20 13 20 11 21 15 21 14 21 8 22 12 22 15 22 13 23 14 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3FrontPlate-mesh" name="FordSierraMk3FrontPlate">
+      <mesh>
+        <source id="FordSierraMk3FrontPlate-mesh-positions">
+          <float_array id="FordSierraMk3FrontPlate-mesh-positions-array" count="48">-0.1454311 -1.267884 0.2511347 0.1454311 -1.267884 0.2511347 0.1454311 -1.265614 0.2511347 -0.1454311 -1.265614 0.2511347 -0.1454311 -1.267884 0.3085977 0.1454311 -1.267884 0.3085977 0.1454311 -1.265614 0.3085977 -0.1454311 -1.265614 0.3085977 -0.1454311 1.267884 0.4519006 0.1454311 1.267884 0.4519006 0.1454311 1.265614 0.4519006 -0.1454311 1.265614 0.4519006 -0.1454311 1.267884 0.5228425 0.1454311 1.267884 0.5228425 0.1454311 1.265614 0.5228425 -0.1454311 1.265614 0.5228425</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3FrontPlate-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3FrontPlate-mesh-normals">
+          <float_array id="FordSierraMk3FrontPlate-mesh-normals-array" count="72">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 1 0 1 0 0 0 -1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 1 0 1 0 0 0 -1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3FrontPlate-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3FrontPlate-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3FrontPlate-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3PlateWhite-material" count="12">
+          <input semantic="VERTEX" source="#FordSierraMk3FrontPlate-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3FrontPlate-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 3 12 2 12 1 12 1 13 5 13 4 13 2 14 6 14 5 14 3 15 7 15 6 15 0 16 4 16 7 16 5 17 6 17 7 17</p>
+        </triangles>
+        <triangles material="FordSierraMk3PlateYellow-material" count="12">
+          <input semantic="VERTEX" source="#FordSierraMk3FrontPlate-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3FrontPlate-mesh-normals" offset="1"/>
+          <p>9 6 11 6 8 6 12 7 9 7 8 7 13 8 10 8 9 8 14 9 11 9 10 9 15 10 8 10 11 10 15 11 13 11 12 11 9 18 10 18 11 18 12 19 13 19 9 19 13 20 14 20 10 20 14 21 15 21 11 21 15 22 12 22 8 22 15 23 14 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Grille-mesh" name="FordSierraMk3Grille">
+      <mesh>
+        <source id="FordSierraMk3Grille-mesh-positions">
+          <float_array id="FordSierraMk3Grille-mesh-positions-array" count="72">-0.2021847 -1.266182 0.4519006 0.2021847 -1.266182 0.4519006 0.2021847 -1.255966 0.4519006 -0.2021847 -1.255966 0.4519006 -0.2021847 -1.266182 0.5448346 0.2021847 -1.266182 0.5448346 0.2021847 -1.255966 0.5448346 -0.2021847 -1.255966 0.5448346 -0.177355 -1.267884 0.4540288 0.177355 -1.267884 0.4540288 0.177355 -1.266749 0.4540288 -0.177355 -1.266749 0.4540288 -0.177355 -1.267884 0.4689266 0.177355 -1.267884 0.4689266 0.177355 -1.266749 0.4689266 -0.177355 -1.266749 0.4689266 -0.0326333 -1.267884 0.4937563 0.0326333 -1.267884 0.4937563 0.0326333 -1.266749 0.4937563 -0.0326333 -1.266749 0.4937563 -0.0326333 -1.267884 0.5157483 0.0326333 -1.267884 0.5157483 0.0326333 -1.266749 0.5157483 -0.0326333 -1.266749 0.5157483</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Grille-mesh-positions-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Grille-mesh-normals">
+          <float_array id="FordSierraMk3Grille-mesh-normals-array" count="108">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Grille-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Grille-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Grille-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Paint-material" count="12">
+          <input semantic="VERTEX" source="#FordSierraMk3Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Grille-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 3 18 2 18 1 18 1 19 5 19 4 19 2 20 6 20 5 20 3 21 7 21 6 21 0 22 4 22 7 22 5 23 6 23 7 23</p>
+        </triangles>
+        <triangles material="FordSierraMk3Rubber-material" count="12">
+          <input semantic="VERTEX" source="#FordSierraMk3Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Grille-mesh-normals" offset="1"/>
+          <p>11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 11 24 10 24 9 24 9 25 13 25 12 25 10 26 14 26 13 26 11 27 15 27 14 27 8 28 12 28 15 28 13 29 14 29 15 29</p>
+        </triangles>
+        <triangles material="FordSierraMk3Glass-material" count="12">
+          <input semantic="VERTEX" source="#FordSierraMk3Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Grille-mesh-normals" offset="1"/>
+          <p>19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 19 30 18 30 17 30 17 31 21 31 20 31 18 32 22 32 21 32 19 33 23 33 22 33 16 34 20 34 23 34 21 35 22 35 23 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3RearPanel-mesh" name="FordSierraMk3RearPanel">
+      <mesh>
+        <source id="FordSierraMk3RearPanel-mesh-positions">
+          <float_array id="FordSierraMk3RearPanel-mesh-positions-array" count="60">-0.5249708 1.262776 0.425652 0.5249708 1.262776 0.425652 0.5249708 1.267884 0.425652 -0.5249708 1.267884 0.425652 -0.5249708 1.262776 0.5795961 0.5249708 1.262776 0.5795961 0.5249708 1.267884 0.5795961 -0.5249708 1.267884 0.5795961 -0.3405216 1.267884 0.4398404 -0.5285179 1.267884 0.4398404 -0.5966222 1.146431 0.4540288 -0.5966222 1.146431 0.567536 -0.5285179 1.267884 0.5746302 -0.3405216 1.267884 0.5746302 0.3405216 1.267884 0.4398404 0.5285179 1.267884 0.4398404 0.5966222 1.146431 0.4540288 0.5966222 1.146431 0.567536 0.5285179 1.267884 0.5746302 0.3405216 1.267884 0.5746302</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3RearPanel-mesh-positions-array" count="20" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3RearPanel-mesh-normals">
+          <float_array id="FordSierraMk3RearPanel-mesh-normals-array" count="60">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 1 0 -0.8722295 0.4890969 0 0 1 0 0.8722295 0.4890969 0 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 1 0 -0.8722295 0.4890969 0 0 1 0 0.8722295 0.4890969 0</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3RearPanel-mesh-normals-array" count="20" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3RearPanel-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3RearPanel-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Rubber-material" count="12">
+          <input semantic="VERTEX" source="#FordSierraMk3RearPanel-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3RearPanel-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 3 10 2 10 1 10 1 11 5 11 4 11 2 12 6 12 5 12 3 13 7 13 6 13 0 14 4 14 7 14 5 15 6 15 7 15</p>
+        </triangles>
+        <triangles material="FordSierraMk3Taillight-material" count="8">
+          <input semantic="VERTEX" source="#FordSierraMk3RearPanel-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3RearPanel-mesh-normals" offset="1"/>
+          <p>9 6 13 6 8 6 10 7 12 7 9 7 19 8 15 8 14 8 18 9 16 9 15 9 9 16 12 16 13 16 10 17 11 17 12 17 19 18 18 18 15 18 18 19 17 19 16 19</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Headlamp-mesh" name="FordSierraMk3Headlamp">
+      <mesh>
+        <source id="FordSierraMk3Headlamp-mesh-positions">
+          <float_array id="FordSierraMk3Headlamp-mesh-positions-array" count="30">-0.212826 -1.267884 0.4362933 -0.5107824 -1.267884 0.4362933 -0.5498005 -1.264763 0.461123 -0.5285179 -1.266465 0.5604418 -0.212826 -1.267884 0.5604418 0.212826 -1.267884 0.4362933 0.5107824 -1.267884 0.4362933 0.5498005 -1.264763 0.461123 0.5285179 -1.266465 0.5604418 0.212826 -1.267884 0.5604418</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Headlamp-mesh-positions-array" count="10" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Headlamp-mesh-normals">
+          <float_array id="FordSierraMk3Headlamp-mesh-normals-array" count="18">-0.07974606 -0.9968152 7.59262e-7 0.004494369 -0.9999316 0.01078659 0 -1 0 -0.004494369 -0.9999316 0.01078659 0 -1 0 0.07974606 -0.9968152 7.59262e-7</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Headlamp-mesh-normals-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Headlamp-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Headlamp-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Headlight-material" count="6">
+          <input semantic="VERTEX" source="#FordSierraMk3Headlamp-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Headlamp-mesh-normals" offset="1"/>
+          <p>3 0 2 0 1 0 6 1 8 1 9 1 1 2 0 2 4 2 4 3 3 3 1 3 9 4 5 4 6 4 6 5 7 5 8 5</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3BumperPaint-mesh" name="FordSierraMk3BumperPaint">
+      <mesh>
+        <source id="FordSierraMk3BumperPaint-mesh-positions">
+          <float_array id="FordSierraMk3BumperPaint-mesh-positions-array" count="144">-0.5576041 -1.267317 0.2447499 0.5576041 -1.267317 0.2447499 0.5576041 -1.190131 0.2447499 -0.5576041 -1.190131 0.2447499 -0.5576041 -1.267317 0.3724455 0.5576041 -1.267317 0.3724455 0.5576041 -1.190131 0.3724455 -0.5576041 -1.190131 0.3724455 -0.5632795 -1.267884 0.3298803 0.5632795 -1.267884 0.3298803 0.5632795 -1.189564 0.3298803 -0.5632795 -1.189564 0.3298803 -0.5632795 -1.267884 0.3540006 0.5632795 -1.267884 0.3540006 0.5632795 -1.189564 0.3540006 -0.5632795 -1.189564 0.3540006 -0.5576041 1.190131 0.2447499 0.5576041 1.190131 0.2447499 0.5576041 1.267317 0.2447499 -0.5576041 1.267317 0.2447499 -0.5576041 1.190131 0.3724455 0.5576041 1.190131 0.3724455 0.5576041 1.267317 0.3724455 -0.5576041 1.267317 0.3724455 -0.5632795 1.189564 0.3298803 0.5632795 1.189564 0.3298803 0.5632795 1.267884 0.3298803 -0.5632795 1.267884 0.3298803 -0.5632795 1.189564 0.3540006 0.5632795 1.189564 0.3540006 0.5632795 1.267884 0.3540006 -0.5632795 1.267884 0.3540006 -0.6001694 -0.5902416 0.390181 -0.5873998 -0.5902416 0.390181 -0.5873998 1.004546 0.390181 -0.6001694 1.004546 0.390181 -0.6001694 -0.5902416 0.4171389 -0.5873998 -0.5902416 0.4171389 -0.5873998 1.004546 0.4171389 -0.6001694 1.004546 0.4171389 0.5873998 -0.5902416 0.390181 0.6001694 -0.5902416 0.390181 0.6001694 1.004546 0.390181 0.5873998 1.004546 0.390181 0.5873998 -0.5902416 0.4171389 0.6001694 -0.5902416 0.4171389 0.6001694 1.004546 0.4171389 0.5873998 1.004546 0.4171389</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3BumperPaint-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3BumperPaint-mesh-normals">
+          <float_array id="FordSierraMk3BumperPaint-mesh-normals-array" count="216">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3BumperPaint-mesh-normals-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3BumperPaint-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3BumperPaint-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Paint-material" count="24">
+          <input semantic="VERTEX" source="#FordSierraMk3BumperPaint-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3BumperPaint-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 3 36 2 36 1 36 1 37 5 37 4 37 2 38 6 38 5 38 3 39 7 39 6 39 0 40 4 40 7 40 5 41 6 41 7 41 19 48 18 48 17 48 17 49 21 49 20 49 18 50 22 50 21 50 19 51 23 51 22 51 16 52 20 52 23 52 21 53 22 53 23 53</p>
+        </triangles>
+        <triangles material="FordSierraMk3Rubber-material" count="48">
+          <input semantic="VERTEX" source="#FordSierraMk3BumperPaint-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3BumperPaint-mesh-normals" offset="1"/>
+          <p>11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 27 18 25 18 24 18 25 19 28 19 24 19 26 20 29 20 25 20 27 21 30 21 26 21 24 22 31 22 27 22 29 23 31 23 28 23 35 24 33 24 32 24 33 25 36 25 32 25 34 26 37 26 33 26 35 27 38 27 34 27 32 28 39 28 35 28 37 29 39 29 36 29 43 30 41 30 40 30 41 31 44 31 40 31 42 32 45 32 41 32 43 33 46 33 42 33 40 34 47 34 43 34 45 35 47 35 44 35 11 42 10 42 9 42 9 43 13 43 12 43 10 44 14 44 13 44 11 45 15 45 14 45 8 46 12 46 15 46 13 47 14 47 15 47 27 54 26 54 25 54 25 55 29 55 28 55 26 56 30 56 29 56 27 57 31 57 30 57 24 58 28 58 31 58 29 59 30 59 31 59 35 60 34 60 33 60 33 61 37 61 36 61 34 62 38 62 37 62 35 63 39 63 38 63 32 64 36 64 39 64 37 65 38 65 39 65 43 66 42 66 41 66 41 67 45 67 44 67 42 68 46 68 45 68 43 69 47 69 46 69 40 70 44 70 47 70 45 71 46 71 47 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Wheel4-mesh" name="FordSierraMk3Wheel4">
+      <mesh>
+        <source id="FordSierraMk3Wheel4-mesh-positions">
+          <float_array id="FordSierraMk3Wheel4-mesh-positions-array" count="108">0.4710549 0.872309 0.2071506 0.4710549 0.8501065 0.3107259 0.4710549 0.7894482 0.3865483 0.4710549 0.7065873 0.4143013 0.4710549 0.6237264 0.3865483 0.4710549 0.5630681 0.3107259 0.4710549 0.5408656 0.2071506 0.4710549 0.5630681 0.1035753 0.4710549 0.6237264 0.02775287 0.4710549 0.7065873 0 0.4710549 0.7894482 0.02775287 0.4710549 0.8501065 0.1035753 0.6015881 0.872309 0.2071506 0.6015881 0.8501065 0.3107259 0.6015881 0.7894482 0.3865483 0.6015881 0.7065873 0.4143013 0.6015881 0.6237264 0.3865483 0.6015881 0.5630681 0.3107259 0.6015881 0.5408656 0.2071506 0.6015881 0.5630681 0.1035753 0.6015881 0.6237264 0.02775287 0.6015881 0.7065873 0 0.6015881 0.7894482 0.02775287 0.6015881 0.8501065 0.1035753 0.603007 0.8087445 0.2071506 0.603007 0.7950581 0.2709984 0.603007 0.7576659 0.3177382 0.603007 0.7065873 0.3348462 0.603007 0.6555087 0.3177382 0.603007 0.6181166 0.2709984 0.603007 0.6044301 0.2071506 0.603007 0.6181166 0.1433028 0.603007 0.6555087 0.09656298 0.603007 0.7065873 0.07945501 0.603007 0.7576659 0.09656298 0.603007 0.7950581 0.1433028</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel4-mesh-positions-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Wheel4-mesh-normals">
+          <float_array id="FordSierraMk3Wheel4-mesh-normals-array" count="162">0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175934 0.9482269 0 -0.3175932 0.9482271 0 -0.7808669 0.6246976 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808668 -0.6246977 0 -0.3175934 -0.948227 0 0.3175936 -0.9482269 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 1 0 0 -1 0 0 0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175934 0.9482269 0 -0.3175932 0.9482271 0 -0.7808669 0.6246976 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808668 -0.6246977 0 -0.3175934 -0.948227 0 0.3175936 -0.9482269 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel4-mesh-normals-array" count="54" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Wheel4-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Wheel4-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Rubber-material" count="44">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel4-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel4-mesh-normals" offset="1"/>
+          <p>1 0 12 0 0 0 2 1 13 1 1 1 3 2 14 2 2 2 4 3 15 3 3 3 5 4 16 4 4 4 6 5 17 5 5 5 7 6 18 6 6 6 8 7 19 7 7 7 9 8 20 8 8 8 10 9 21 9 9 9 11 10 22 10 10 10 0 11 23 11 11 11 2 12 1 12 4 12 23 13 20 13 22 13 1 15 13 15 12 15 2 16 14 16 13 16 3 17 15 17 14 17 4 18 16 18 15 18 5 19 17 19 16 19 6 20 18 20 17 20 7 21 19 21 18 21 8 22 20 22 19 22 9 23 21 23 20 23 10 24 22 24 21 24 11 25 23 25 22 25 0 26 12 26 23 26 0 27 11 27 7 27 11 28 10 28 8 28 10 29 9 29 8 29 8 30 7 30 11 30 7 31 6 31 0 31 6 32 5 32 0 32 5 33 4 33 1 33 0 34 5 34 1 34 4 35 3 35 2 35 23 36 12 36 19 36 12 37 13 37 18 37 19 38 12 38 18 38 13 39 14 39 16 39 14 40 15 40 16 40 16 41 17 41 13 41 17 42 18 42 13 42 19 43 20 43 23 43 20 44 21 44 22 44</p>
+        </triangles>
+        <triangles material="FordSierraMk3Silver-material" count="10">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel4-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel4-mesh-normals" offset="1"/>
+          <p>25 14 28 14 26 14 25 45 24 45 29 45 24 46 35 46 30 46 29 47 24 47 30 47 35 48 34 48 32 48 34 49 33 49 32 49 32 50 31 50 35 50 31 51 30 51 35 51 29 52 28 52 25 52 28 53 27 53 26 53</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Wheel3-mesh" name="FordSierraMk3Wheel3">
+      <mesh>
+        <source id="FordSierraMk3Wheel3-mesh-positions">
+          <float_array id="FordSierraMk3Wheel3-mesh-positions-array" count="108">-0.6015881 0.872309 0.2071506 -0.6015881 0.8501065 0.3107259 -0.6015881 0.7894482 0.3865483 -0.6015881 0.7065873 0.4143013 -0.6015881 0.6237264 0.3865483 -0.6015881 0.5630681 0.3107259 -0.6015881 0.5408656 0.2071506 -0.6015881 0.5630681 0.1035753 -0.6015881 0.6237264 0.02775287 -0.6015881 0.7065873 0 -0.6015881 0.7894482 0.02775287 -0.6015881 0.8501065 0.1035753 -0.4710549 0.872309 0.2071506 -0.4710549 0.8501065 0.3107259 -0.4710549 0.7894482 0.3865483 -0.4710549 0.7065873 0.4143013 -0.4710549 0.6237264 0.3865483 -0.4710549 0.5630681 0.3107259 -0.4710549 0.5408656 0.2071506 -0.4710549 0.5630681 0.1035753 -0.4710549 0.6237264 0.02775287 -0.4710549 0.7065873 0 -0.4710549 0.7894482 0.02775287 -0.4710549 0.8501065 0.1035753 -0.603007 0.8087445 0.2071506 -0.603007 0.7950581 0.2709984 -0.603007 0.7576659 0.3177382 -0.603007 0.7065873 0.3348462 -0.603007 0.6555087 0.3177382 -0.603007 0.6181166 0.2709984 -0.603007 0.6044301 0.2071506 -0.603007 0.6181166 0.1433028 -0.603007 0.6555087 0.09656298 -0.603007 0.7065873 0.07945501 -0.603007 0.7576659 0.09656298 -0.603007 0.7950581 0.1433028</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel3-mesh-positions-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Wheel3-mesh-normals">
+          <float_array id="FordSierraMk3Wheel3-mesh-normals-array" count="162">0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175934 0.9482269 0 -0.3175932 0.9482271 0 -0.7808669 0.6246976 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808668 -0.6246977 0 -0.3175934 -0.948227 0 0.3175936 -0.9482269 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 1 0 0 1 0 0 0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175934 0.9482269 0 -0.3175932 0.9482271 0 -0.7808669 0.6246976 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808668 -0.6246977 0 -0.3175934 -0.948227 0 0.3175936 -0.9482269 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel3-mesh-normals-array" count="54" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Wheel3-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Wheel3-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Rubber-material" count="44">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel3-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel3-mesh-normals" offset="1"/>
+          <p>1 0 12 0 0 0 2 1 13 1 1 1 3 2 14 2 2 2 4 3 15 3 3 3 5 4 16 4 4 4 6 5 17 5 5 5 7 6 18 6 6 6 8 7 19 7 7 7 9 8 20 8 8 8 10 9 21 9 9 9 11 10 22 10 10 10 0 11 23 11 11 11 2 12 1 12 4 12 23 13 20 13 22 13 1 15 13 15 12 15 2 16 14 16 13 16 3 17 15 17 14 17 4 18 16 18 15 18 5 19 17 19 16 19 6 20 18 20 17 20 7 21 19 21 18 21 8 22 20 22 19 22 9 23 21 23 20 23 10 24 22 24 21 24 11 25 23 25 22 25 0 26 12 26 23 26 0 27 11 27 7 27 11 28 10 28 8 28 10 29 9 29 8 29 8 30 7 30 11 30 7 31 6 31 0 31 6 32 5 32 0 32 5 33 4 33 1 33 0 34 5 34 1 34 4 35 3 35 2 35 23 36 12 36 19 36 12 37 13 37 18 37 19 38 12 38 18 38 13 39 14 39 16 39 14 40 15 40 16 40 16 41 17 41 13 41 17 42 18 42 13 42 19 43 20 43 23 43 20 44 21 44 22 44</p>
+        </triangles>
+        <triangles material="FordSierraMk3Silver-material" count="10">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel3-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel3-mesh-normals" offset="1"/>
+          <p>34 14 35 14 31 14 35 45 24 45 31 45 24 46 25 46 30 46 31 47 24 47 30 47 25 48 26 48 29 48 26 49 27 49 28 49 29 50 26 50 28 50 29 51 30 51 25 51 31 52 32 52 34 52 32 53 33 53 34 53</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Wheel2-mesh" name="FordSierraMk3Wheel2">
+      <mesh>
+        <source id="FordSierraMk3Wheel2-mesh-positions">
+          <float_array id="FordSierraMk3Wheel2-mesh-positions-array" count="108">0.4710549 -0.6049976 0.2071506 0.4710549 -0.6272001 0.3107259 0.4710549 -0.6878585 0.3865483 0.4710549 -0.7707194 0.4143013 0.4710549 -0.8535801 0.3865483 0.4710549 -0.9142385 0.3107259 0.4710549 -0.936441 0.2071506 0.4710549 -0.9142385 0.1035753 0.4710549 -0.8535801 0.02775287 0.4710549 -0.7707194 0 0.4710549 -0.6878585 0.02775287 0.4710549 -0.6272001 0.1035753 0.6015881 -0.6049976 0.2071506 0.6015881 -0.6272001 0.3107259 0.6015881 -0.6878585 0.3865483 0.6015881 -0.7707194 0.4143013 0.6015881 -0.8535801 0.3865483 0.6015881 -0.9142385 0.3107259 0.6015881 -0.936441 0.2071506 0.6015881 -0.9142385 0.1035753 0.6015881 -0.8535801 0.02775287 0.6015881 -0.7707194 0 0.6015881 -0.6878585 0.02775287 0.6015881 -0.6272001 0.1035753 0.603007 -0.6685621 0.2071506 0.603007 -0.6822486 0.2709984 0.603007 -0.7196407 0.3177382 0.603007 -0.7707194 0.3348462 0.603007 -0.8217979 0.3177382 0.603007 -0.8591901 0.2709984 0.603007 -0.8728765 0.2071506 0.603007 -0.8591901 0.1433028 0.603007 -0.8217979 0.09656298 0.603007 -0.7707194 0.07945501 0.603007 -0.7196407 0.09656298 0.603007 -0.6822486 0.1433028</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel2-mesh-positions-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Wheel2-mesh-normals">
+          <float_array id="FordSierraMk3Wheel2-mesh-normals-array" count="162">0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175932 0.9482271 0 -0.3175936 0.9482269 0 -0.7808666 0.624698 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808665 -0.6246981 0 -0.3175938 -0.9482268 0 0.3175934 -0.948227 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 1 0 0 1 0 0 0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175932 0.9482271 0 -0.3175936 0.9482269 0 -0.7808666 0.624698 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808665 -0.6246981 0 -0.3175938 -0.9482268 0 0.3175934 -0.948227 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel2-mesh-normals-array" count="54" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Wheel2-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Wheel2-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Rubber-material" count="44">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel2-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel2-mesh-normals" offset="1"/>
+          <p>1 0 12 0 0 0 2 1 13 1 1 1 3 2 14 2 2 2 4 3 15 3 3 3 5 4 16 4 4 4 6 5 17 5 5 5 7 6 18 6 6 6 8 7 19 7 7 7 9 8 20 8 8 8 10 9 21 9 9 9 11 10 22 10 10 10 0 11 23 11 11 11 2 12 1 12 4 12 23 13 20 13 22 13 1 15 13 15 12 15 2 16 14 16 13 16 3 17 15 17 14 17 4 18 16 18 15 18 5 19 17 19 16 19 6 20 18 20 17 20 7 21 19 21 18 21 8 22 20 22 19 22 9 23 21 23 20 23 10 24 22 24 21 24 11 25 23 25 22 25 0 26 12 26 23 26 0 27 11 27 7 27 11 28 10 28 8 28 10 29 9 29 8 29 8 30 7 30 11 30 7 31 6 31 0 31 6 32 5 32 0 32 5 33 4 33 1 33 0 34 5 34 1 34 4 35 3 35 2 35 23 36 12 36 19 36 12 37 13 37 18 37 19 38 12 38 18 38 13 39 14 39 16 39 14 40 15 40 16 40 16 41 17 41 13 41 17 42 18 42 13 42 19 43 20 43 23 43 20 44 21 44 22 44</p>
+        </triangles>
+        <triangles material="FordSierraMk3Silver-material" count="10">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel2-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel2-mesh-normals" offset="1"/>
+          <p>35 14 32 14 34 14 35 45 24 45 31 45 24 46 25 46 30 46 31 47 24 47 30 47 25 48 26 48 28 48 26 49 27 49 28 49 28 50 29 50 25 50 29 51 30 51 25 51 31 52 32 52 35 52 32 53 33 53 34 53</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Wheel1-mesh" name="FordSierraMk3Wheel1">
+      <mesh>
+        <source id="FordSierraMk3Wheel1-mesh-positions">
+          <float_array id="FordSierraMk3Wheel1-mesh-positions-array" count="108">-0.6015881 -0.6049976 0.2071506 -0.6015881 -0.6272001 0.3107259 -0.6015881 -0.6878585 0.3865483 -0.6015881 -0.7707194 0.4143013 -0.6015881 -0.8535801 0.3865483 -0.6015881 -0.9142385 0.3107259 -0.6015881 -0.936441 0.2071506 -0.6015881 -0.9142385 0.1035753 -0.6015881 -0.8535801 0.02775287 -0.6015881 -0.7707194 0 -0.6015881 -0.6878585 0.02775287 -0.6015881 -0.6272001 0.1035753 -0.4710549 -0.6049976 0.2071506 -0.4710549 -0.6272001 0.3107259 -0.4710549 -0.6878585 0.3865483 -0.4710549 -0.7707194 0.4143013 -0.4710549 -0.8535801 0.3865483 -0.4710549 -0.9142385 0.3107259 -0.4710549 -0.936441 0.2071506 -0.4710549 -0.9142385 0.1035753 -0.4710549 -0.8535801 0.02775287 -0.4710549 -0.7707194 0 -0.4710549 -0.6878585 0.02775287 -0.4710549 -0.6272001 0.1035753 -0.603007 -0.6685621 0.2071506 -0.603007 -0.6822486 0.2709984 -0.603007 -0.7196407 0.3177382 -0.603007 -0.7707194 0.3348462 -0.603007 -0.8217979 0.3177382 -0.603007 -0.8591901 0.2709984 -0.603007 -0.8728765 0.2071506 -0.603007 -0.8591901 0.1433028 -0.603007 -0.8217979 0.09656298 -0.603007 -0.7707194 0.07945501 -0.603007 -0.7196407 0.09656298 -0.603007 -0.6822486 0.1433028</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel1-mesh-positions-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Wheel1-mesh-normals">
+          <float_array id="FordSierraMk3Wheel1-mesh-normals-array" count="162">0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175932 0.9482271 0 -0.3175936 0.9482269 0 -0.7808666 0.624698 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808665 -0.6246981 0 -0.3175938 -0.9482268 0 0.3175934 -0.948227 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 1 0 0 1 0 0 0 0.9777874 0.2095993 0 0.7808669 0.6246976 0 0.3175932 0.9482271 0 -0.3175936 0.9482269 0 -0.7808666 0.624698 0 -0.9777874 0.2095993 0 -0.9777874 -0.2095993 0 -0.7808665 -0.6246981 0 -0.3175938 -0.9482268 0 0.3175934 -0.948227 0 0.7808668 -0.6246977 0 0.9777874 -0.2095993 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Wheel1-mesh-normals-array" count="54" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Wheel1-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Wheel1-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Rubber-material" count="44">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel1-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel1-mesh-normals" offset="1"/>
+          <p>1 0 12 0 0 0 2 1 13 1 1 1 3 2 14 2 2 2 4 3 15 3 3 3 5 4 16 4 4 4 6 5 17 5 5 5 7 6 18 6 6 6 8 7 19 7 7 7 9 8 20 8 8 8 10 9 21 9 9 9 11 10 22 10 10 10 0 11 23 11 11 11 2 12 1 12 4 12 23 13 20 13 22 13 1 15 13 15 12 15 2 16 14 16 13 16 3 17 15 17 14 17 4 18 16 18 15 18 5 19 17 19 16 19 6 20 18 20 17 20 7 21 19 21 18 21 8 22 20 22 19 22 9 23 21 23 20 23 10 24 22 24 21 24 11 25 23 25 22 25 0 26 12 26 23 26 0 27 11 27 7 27 11 28 10 28 8 28 10 29 9 29 8 29 8 30 7 30 11 30 7 31 6 31 0 31 6 32 5 32 0 32 5 33 4 33 1 33 0 34 5 34 1 34 4 35 3 35 2 35 23 36 12 36 19 36 12 37 13 37 18 37 19 38 12 38 18 38 13 39 14 39 16 39 14 40 15 40 16 40 16 41 17 41 13 41 17 42 18 42 13 42 19 43 20 43 23 43 20 44 21 44 22 44</p>
+        </triangles>
+        <triangles material="FordSierraMk3Silver-material" count="10">
+          <input semantic="VERTEX" source="#FordSierraMk3Wheel1-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Wheel1-mesh-normals" offset="1"/>
+          <p>35 14 32 14 34 14 35 45 24 45 31 45 24 46 25 46 30 46 31 47 24 47 30 47 25 48 26 48 28 48 26 49 27 49 28 49 28 50 29 50 25 50 29 51 30 51 25 51 31 52 32 52 35 52 32 53 33 53 34 53</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordSierraMk3Body-mesh" name="FordSierraMk3Body">
+      <mesh>
+        <source id="FordSierraMk3Body-mesh-positions">
+          <float_array id="FordSierraMk3Body-mesh-positions-array" count="852">-0.5105307 -1.256533 0.1879963 0.5105307 -1.256533 0.1879963 0.5431178 -1.256533 0.4824056 0.5241087 -1.256533 0.5459696 0.4507877 -1.256533 0.5778936 -0.4507877 -1.256533 0.5778936 -0.5241087 -1.256533 0.5459696 -0.5431178 -1.256533 0.4824056 -0.5264819 -1.20886 0.1879963 0.5264819 -1.20886 0.1879963 0.5600871 -1.20886 0.4824056 0.5404841 -1.20886 0.5533476 0.4648723 -1.20886 0.5852715 -0.4648723 -1.20886 0.5852715 -0.5404841 -1.20886 0.5533476 -0.5600871 -1.20886 0.4824056 -0.5617585 -1.078326 0.1879963 0.5617585 -1.078326 0.1879963 0.5976154 -1.078326 0.4824056 0.5766988 -1.078326 0.5696642 0.4960208 -1.078326 0.6015881 -0.4960208 -1.078326 0.6015881 -0.5766988 -1.078326 0.5696642 -0.5976154 -1.078326 0.4824056 -0.564826 -0.9557374 0.2071506 0.564826 -0.9557374 0.2071506 0.6008787 -0.9557374 0.4824056 0.579848 -0.9557374 0.5849877 0.4987294 -0.9557374 0.6169117 -0.4987294 -0.9557374 0.6169117 -0.579848 -0.9557374 0.5849877 -0.6008787 -0.9557374 0.4824056 -0.564826 -0.9353059 0.3127947 0.564826 -0.9353059 0.3127947 0.6008787 -0.9353059 0.4824056 0.579848 -0.9353059 0.5875416 0.4987294 -0.9353059 0.6194655 -0.4987294 -0.9353059 0.6194655 -0.579848 -0.9353059 0.5875416 -0.6008787 -0.9353059 0.4824056 -0.564826 -0.8899027 0.3840453 0.564826 -0.8899027 0.3840453 0.6008787 -0.8899027 0.4824056 0.579848 -0.8899027 0.593217 0.4987294 -0.8899027 0.6251409 -0.4987294 -0.8899027 0.6251409 -0.579848 -0.8899027 0.593217 -0.6008787 -0.8899027 0.4824056 -0.564826 -0.7707194 0.4384216 0.564826 -0.7707194 0.4384216 0.6008787 -0.7707194 0.4824056 0.579848 -0.7707194 0.6081148 0.4987294 -0.7707194 0.6400387 -0.4987294 -0.7707194 0.6400387 -0.579848 -0.7707194 0.6081148 -0.6008787 -0.7707194 0.4824056 -0.564826 -0.6515359 0.3840453 0.564826 -0.6515359 0.3840453 0.6008787 -0.6515359 0.4824056 0.579848 -0.6515359 0.6230127 0.4987294 -0.6515359 0.6549366 -0.4987294 -0.6515359 0.6549366 -0.579848 -0.6515359 0.6230127 -0.6008787 -0.6515359 0.4824056 -0.564826 -0.6061327 0.3127947 0.564826 -0.6061327 0.3127947 0.6008787 -0.6061327 0.4824056 0.579848 -0.6061327 0.628688 0.4987294 -0.6061327 0.6606119 -0.4987294 -0.6061327 0.6606119 -0.579848 -0.6061327 0.628688 -0.6008787 -0.6061327 0.4824056 -0.564826 -0.5857012 0.1879963 0.564826 -0.5857012 0.1879963 0.6008787 -0.5857012 0.4824056 0.579848 -0.5857012 0.6312419 0.4987294 -0.5857012 0.6631658 -0.4987294 -0.5857012 0.6631658 -0.579848 -0.5857012 0.6312419 -0.6008787 -0.5857012 0.4824056 -0.564826 -0.5561892 0.1879963 0.564826 -0.5561892 0.1879963 0.6008787 -0.5561892 0.4824056 0.579848 -0.5561892 0.6349309 0.4987294 -0.5561892 0.6668548 -0.4987294 -0.5561892 0.6668548 -0.579848 -0.5561892 0.6349309 -0.6008787 -0.5561892 0.4824056 -0.564826 -0.227016 0.1879963 0.564826 -0.227016 0.1879963 0.6008787 -0.227016 0.4824056 0.579848 -0.227016 0.6398685 0.4987294 -0.227016 0.6717923 -0.4987294 -0.227016 0.6717923 -0.579848 -0.227016 0.6398685 -0.6008787 -0.227016 0.4824056 -0.564826 0.05675399 0.1879963 0.564826 0.05675399 0.1879963 0.6008787 0.05675399 0.4824056 0.579848 0.05675399 0.644125 0.4987294 0.05675399 0.6760489 -0.4987294 0.05675399 0.6760489 -0.579848 0.05675399 0.644125 -0.6008787 0.05675399 0.4824056 -0.564826 0.4426812 0.1879963 0.564826 0.4426812 0.1879963 0.6008787 0.4426812 0.4824056 0.579848 0.4426812 0.6499139 0.4987294 0.4426812 0.6818377 -0.4987294 0.4426812 0.6818377 -0.579848 0.4426812 0.6499139 -0.6008787 0.4426812 0.4824056 -0.564826 0.5215693 0.1879963 0.564826 0.5215693 0.1879963 0.6008787 0.5215693 0.4824056 0.579848 0.5215693 0.6510972 0.4987294 0.5215693 0.6830211 -0.4987294 0.5215693 0.6830211 -0.579848 0.5215693 0.6510972 -0.6008787 0.5215693 0.4824056 -0.564826 0.5420007 0.3127947 0.564826 0.5420007 0.3127947 0.6008787 0.5420007 0.4824056 0.579848 0.5420007 0.6514036 0.4987294 0.5420007 0.6833276 -0.4987294 0.5420007 0.6833276 -0.579848 0.5420007 0.6514036 -0.6008787 0.5420007 0.4824056 -0.564826 0.5874039 0.3840453 0.564826 0.5874039 0.3840453 0.6008787 0.5874039 0.4824056 0.579848 0.5874039 0.6520847 0.4987294 0.5874039 0.6840086 -0.4987294 0.5874039 0.6840086 -0.579848 0.5874039 0.6520847 -0.6008787 0.5874039 0.4824056 -0.564826 0.7065873 0.4384216 0.564826 0.7065873 0.4384216 0.6008787 0.7065873 0.4824056 0.579848 0.7065873 0.6538724 0.4987294 0.7065873 0.6857963 -0.4987294 0.7065873 0.6857963 -0.579848 0.7065873 0.6538724 -0.6008787 0.7065873 0.4824056 -0.564826 0.8257707 0.3840453 0.564826 0.8257707 0.3840453 0.6008787 0.8257707 0.4824056 0.579848 0.8257707 0.6556602 0.4987294 0.8257707 0.6875841 -0.4987294 0.8257707 0.6875841 -0.579848 0.8257707 0.6556602 -0.6008787 0.8257707 0.4824056 -0.564826 0.8342838 0.3745061 0.564826 0.8342838 0.3745061 0.6008787 0.8342838 0.4824056 0.579848 0.8342838 0.6555041 0.4987294 0.8342838 0.6874279 -0.4987294 0.8342838 0.6874279 -0.579848 0.8342838 0.6555041 -0.6008787 0.8342838 0.4824056 -0.564826 0.8711739 0.3127947 0.564826 0.8711739 0.3127947 0.6008787 0.8711739 0.4824056 0.579848 0.8711739 0.6508929 0.4987294 0.8711739 0.6828168 -0.4987294 0.8711739 0.6828168 -0.579848 0.8711739 0.6508929 -0.6008787 0.8711739 0.4824056 -0.564826 0.8916053 0.2071506 0.564826 0.8916053 0.2071506 0.6008787 0.8916053 0.4824056 0.579848 0.8916053 0.648339 0.4987294 0.8916053 0.6802628 -0.4987294 0.8916053 0.6802628 -0.579848 0.8916053 0.648339 -0.6008787 0.8916053 0.4824056 -0.5617585 1.078326 0.1879963 0.5617585 1.078326 0.1879963 0.5976154 1.078326 0.4824056 0.5766988 1.078326 0.624999 0.4960208 1.078326 0.6569229 -0.4960208 1.078326 0.6569229 -0.5766988 1.078326 0.624999 -0.5976154 1.078326 0.4824056 -0.5264819 1.20886 0.1879963 0.5264819 1.20886 0.1879963 0.5600871 1.20886 0.4824056 0.5404841 1.20886 0.6086823 0.4648723 1.20886 0.6406063 -0.4648723 1.20886 0.6406063 -0.5404841 1.20886 0.6086823 -0.5600871 1.20886 0.4824056 -0.5105307 1.256533 0.1879963 0.5105307 1.256533 0.1879963 0.5431178 1.256533 0.4824056 0.5241087 1.256533 0.6013044 0.4507877 1.256533 0.6332283 -0.4507877 1.256533 0.6332283 -0.5241087 1.256533 0.6013044 -0.5431178 1.256533 0.4824056 -0.5604418 -0.5561892 0.6597606 0.5604418 -0.5561892 0.6597606 0.5604418 -0.5561892 0.6668548 -0.5604418 -0.5561892 0.6668548 -0.5604418 -0.227016 0.6646981 0.5604418 -0.227016 0.6646981 0.4632512 -0.227016 0.9612641 -0.4632512 -0.227016 0.9612641 -0.5604418 0.05675399 0.6689547 0.5604418 0.05675399 0.6689547 0.4682172 0.05675399 0.9924786 -0.4682172 0.05675399 0.9924786 -0.5604418 0.4426812 0.6747436 0.5604418 0.4426812 0.6747436 0.461123 0.4426812 0.9683583 -0.461123 0.4426812 0.9683583 -0.5604418 0.8342838 0.6803338 0.5604418 0.8342838 0.6803338 0.5604418 0.8342838 0.6874279 -0.5604418 0.8342838 0.6874279 -0.5937846 0.113508 0.212826 -0.5909469 0.113508 0.212826 -0.5909469 0.1186158 0.212826 -0.5937846 0.1186158 0.212826 -0.5937846 0.113508 0.646991 -0.5909469 0.113508 0.646991 -0.5909469 0.1186158 0.646991 -0.5937846 0.1186158 0.646991 -0.5937846 0.6923988 0.212826 -0.5909469 0.6923988 0.212826 -0.5909469 0.6975067 0.212826 -0.5937846 0.6975067 0.212826 -0.5937846 0.6923988 0.646991 -0.5909469 0.6923988 0.646991 -0.5909469 0.6975067 0.646991 -0.5937846 0.6975067 0.646991 -0.6022976 -0.009648144 0.5937846 -0.5909469 -0.009648144 0.5937846 -0.5909469 0.06640213 0.5937846 -0.6022976 0.06640213 0.5937846 -0.6022976 -0.009648144 0.6129389 -0.5909469 -0.009648144 0.6129389 -0.5909469 0.06640213 0.6129389 -0.6022976 0.06640213 0.6129389 -0.6022976 0.546541 0.5937846 -0.5909469 0.546541 0.5937846 -0.5909469 0.6225914 0.5937846 -0.6022976 0.6225914 0.5937846 -0.6022976 0.546541 0.6129389 -0.5909469 0.546541 0.6129389 -0.5909469 0.6225914 0.6129389 -0.6022976 0.6225914 0.6129389 0.5909469 0.113508 0.212826 0.5937846 0.113508 0.212826 0.5937846 0.1186158 0.212826 0.5909469 0.1186158 0.212826 0.5909469 0.113508 0.646991 0.5937846 0.113508 0.646991 0.5937846 0.1186158 0.646991 0.5909469 0.1186158 0.646991 0.5909469 0.6923988 0.212826 0.5937846 0.6923988 0.212826 0.5937846 0.6975067 0.212826 0.5909469 0.6975067 0.212826 0.5909469 0.6923988 0.646991 0.5937846 0.6923988 0.646991 0.5937846 0.6975067 0.646991 0.5909469 0.6975067 0.646991 0.5909469 -0.009648144 0.5937846 0.6022976 -0.009648144 0.5937846 0.6022976 0.06640213 0.5937846 0.5909469 0.06640213 0.5937846 0.5909469 -0.009648144 0.6129389 0.6022976 -0.009648144 0.6129389 0.6022976 0.06640213 0.6129389 0.5909469 0.06640213 0.6129389 0.5909469 0.546541 0.5937846 0.6022976 0.546541 0.5937846 0.6022976 0.6225914 0.5937846 0.5909469 0.6225914 0.5937846 0.5909469 0.546541 0.6129389 0.6022976 0.546541 0.6129389 0.6022976 0.6225914 0.6129389 0.5909469 0.6225914 0.6129389</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Body-mesh-positions-array" count="284" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordSierraMk3Body-mesh-normals">
+          <float_array id="FordSierraMk3Body-mesh-normals-array" count="1584">0 0 -1 0.9431426 -0.3155695 -0.1043928 0.897535 -0.349837 0.2684121 0.3863728 -0.2514832 0.8873964 0 -0.1529396 0.9882355 -0.3863728 -0.2514832 0.8873964 -0.897535 -0.349837 0.2684121 -0.9431426 -0.3155695 -0.1043928 0 0 -1 0.9595609 -0.2593191 -0.1095286 0.9230483 -0.2879682 0.2550609 0.3808125 -0.2036142 0.9019552 0 -0.1240337 0.992278 -0.3808125 -0.2036142 0.9019552 -0.9230483 -0.2879682 0.2550609 -0.9595609 -0.2593191 -0.1095286 0 0.1543759 -0.9880122 0.9926472 -0.00594902 -0.1208974 0.9721261 -0.02587783 0.2330262 0.3650651 -0.1247012 0.9225926 0 -0.1240342 0.9922779 -0.3650651 -0.1247012 0.9225926 -0.9721261 -0.02587783 0.2330262 -0.9926472 -0.00594902 -0.1208974 0 0.9818072 -0.1898806 0.8231577 0.5574827 -0.1078166 0.9796248 0 0.2008364 0.3637555 -0.115538 0.9243013 0 -0.1240322 0.9922782 -0.3637555 -0.115538 0.9243013 -0.9796248 0 0.2008364 -0.8231577 0.5574827 -0.1078166 0 0.8433297 -0.5373966 0.9299004 0.3101866 -0.1976607 0.9805744 0 0.1961476 0.3637551 -0.1155372 0.9243016 0 -0.1240342 0.992278 -0.3637551 -0.1155372 0.9243016 -0.9805744 0 0.1961476 -0.9299004 0.3101866 -0.1976607 0 0.4150802 -0.9097849 0.9275516 0.1551135 -0.3399822 0.9824625 0 0.18646 0.3637551 -0.1155369 0.9243016 0 -0.1240339 0.992278 -0.363755 -0.1155369 0.9243016 -0.9824625 0 0.18646 -0.9275516 0.1551135 -0.3399822 0 -0.41508 -0.9097849 0.7733904 0 -0.63393 0.986293 0 0.1650034 0.363755 -0.1155369 0.9243016 0 -0.1240339 0.992278 -0.3637551 -0.1155369 0.9243016 -0.986293 0 0.1650034 -0.7733904 0 -0.63393 0 -0.8433294 -0.537397 0.9389156 0 -0.3441475 0.9889985 0 0.1479254 0.363755 -0.1155371 0.9243016 0 -0.1240341 0.992278 -0.363755 -0.1155371 0.9243016 -0.9889985 0 0.1479254 -0.9389156 0 -0.3441475 0 -0.9868621 -0.1615648 0.9781467 0 -0.207916 0.9898229 0 0.1423048 0.3637551 -0.1155354 0.9243018 0 -0.1240322 0.9922782 -0.3637551 -0.1155353 0.9243018 -0.9898229 0 0.1423048 -0.9781467 0 -0.207916 0 0 -1 0.9925853 0 -0.1215497 0.9901641 0 0.1399112 0.363755 -0.1155375 0.9243016 0 -0.1240345 0.9922779 -0.363755 -0.1155374 0.9243016 -0.9901641 0 0.1399112 -0.9925853 0 -0.1215497 0 0 -1 0.9925854 0 -0.1215497 0.9906275 0 0.1365911 0.3661718 -0.0139566 0.9304426 0 -0.01499807 0.9998875 -0.3661718 -0.0139566 0.9304426 -0.9906275 0 0.1365911 -0.9925854 0 -0.1215497 0 0 -1 0.9925853 0 -0.1215497 0.9911985 0 0.1323843 0.3661712 -0.01395642 0.9304429 0 -0.01499825 0.9998876 -0.3661712 -0.01395642 0.9304429 -0.9911985 0 0.1323843 -0.9925853 0 -0.1215497 0 0 -1 0.9925854 0 -0.1215497 0.9916499 0 0.1289587 0.3661718 -0.01395648 0.9304426 0 -0.01499819 0.9998875 -0.3661718 -0.01395648 0.9304426 -0.9916499 0 0.1289587 -0.9925854 0 -0.1215497 0 0 -1 0.9925853 0 -0.1215497 0.9922106 0 0.1245724 0.3661718 -0.01395672 0.9304426 0 -0.01499843 0.9998875 -0.3661717 -0.01395672 0.9304426 -0.9922106 0 0.1245724 -0.9925853 0 -0.1215497 0 0.9868621 -0.1615648 0.7969493 0.5961104 -0.09759259 0.9923182 0 0.123712 0.3661718 -0.01395457 0.9304426 0 -0.01499903 0.9998875 -0.3661718 -0.01395457 0.9304426 -0.9923182 0 0.123712 -0.7969493 0.5961103 -0.09759259 0 0.8433297 -0.5373966 0.9299004 0.3101866 -0.1976607 0.9923457 0 0.1234911 0.3661724 -0.01395648 0.9304424 0 -0.01499819 0.9998875 -0.3661724 -0.01395648 0.9304423 -0.9923457 0 0.1234911 -0.9299004 0.3101866 -0.1976607 0 0.41508 -0.9097849 0.9275516 0.1551133 -0.3399822 0.9924064 0 0.123003 0.3661723 -0.01395684 0.9304423 0 -0.01499801 0.9998875 -0.3661724 -0.01395684 0.9304423 -0.9924064 0 0.123003 -0.9275516 0.1551133 -0.3399822 0 -0.41508 -0.9097849 0.7733904 0 -0.63393 0.9925621 0 0.1217395 0.3661718 -0.01395636 0.9304426 0 -0.01499801 0.9998875 -0.3661718 -0.01395636 0.9304426 -0.9925621 0 0.1217395 -0.7733904 0 -0.63393 0 -0.7460955 -0.6658388 0.9389156 0 -0.3441476 0.9927107 0.002208769 0.1205014 0.3661541 0.01706069 0.9303978 0 0.01833391 0.999832 -0.3661541 0.01706093 0.9303978 -0.9927107 0.002208769 0.1205014 -0.9389156 0 -0.3441476 0 -0.8583315 -0.5130957 0.9484557 0 -0.3169097 0.9925873 0.01507437 0.120595 0.3637545 0.1155362 0.924302 0 0.1240331 0.9922781 -0.3637545 0.1155363 0.924302 -0.9925873 0.01507437 0.120595 -0.9484557 0 -0.3169097 0 -0.9818072 -0.1898806 0.9781467 0 -0.207916 0.9921808 0.01548027 0.1238449 0.363755 0.115538 0.9243015 0 0.1240351 0.9922779 -0.363755 0.1155381 0.9243015 -0.9921808 0.01548022 0.1238448 -0.9781467 0 -0.207916 0 -0.1020474 -0.9947796 0.9913822 0.01732623 -0.1298505 0.9915419 0.0324316 0.12567 0.3635278 0.120738 0.923726 0 0.1240336 0.992278 -0.3635278 0.120738 0.9237261 -0.9915419 0.0324316 0.12567 -0.9913822 0.01732623 -0.1298505 0 0 -1 0.9545529 0.274432 -0.1162577 0.949587 0.28086 0.139292 0.3594714 0.2132858 0.9084544 0 0.1240337 0.992278 -0.3594714 0.2132858 0.9084544 -0.949587 0.28086 0.139292 -0.9545529 0.274432 -0.1162577 0 0 -1 0.9366968 0.333418 -0.1069188 0.9288096 0.3413543 0.144187 0.3749253 0.266214 0.8880096 0 0.1529408 0.9882353 -0.3749253 0.266214 0.8880096 -0.9288097 0.3413543 0.144187 -0.9366968 0.333418 -0.1069188 0 -1 0 0 1 0 0 0.01499807 -0.9998875 1 0 0 0 -0.6666514 0.7453697 -1 0 0 0 0.01499825 -0.9998876 0.9502611 -0.004671275 0.3114193 0 -0.1093397 0.9940045 -0.9502611 -0.004671275 0.3114193 0 0.01499831 -0.9998875 0.9611072 0.03479075 0.2739757 0 0.06237792 0.9980526 -0.9611071 0.03479075 0.2739757 0 0.0142737 -0.9998981 0.9472222 -0.0103783 0.3204097 0 0.5829051 0.8125402 -0.9472222 -0.0103783 0.3204097 0 -1 0 0 1 0 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0.9366968 -0.333418 -0.1069188 0.9117107 -0.3245242 0.251928 0.3749247 -0.2662138 0.8880099 0 -0.1529396 0.9882355 -0.3749247 -0.2662138 0.8880099 -0.9117107 -0.3245242 0.251928 -0.9366968 -0.333418 -0.1069188 0 0 -1 0.9545529 -0.274432 -0.1162577 0.9365386 -0.2692529 0.2244957 0.3594709 -0.2132856 0.9084547 0 -0.1240337 0.992278 -0.3594709 -0.2132856 0.9084547 -0.9365386 -0.2692529 0.2244957 -0.9545529 -0.274432 -0.1162577 0 0.1543759 -0.9880122 0.9911858 -0.02638524 -0.1298248 0.9783893 -0.0502063 0.2005831 0.3634065 -0.1234558 0.9234145 0 -0.1240342 0.9922779 -0.3634065 -0.1234558 0.9234145 -0.9783893 -0.0502063 0.2005831 -0.9911858 -0.02638524 -0.1298248 0 0.9818072 -0.1898806 0.9781467 0 -0.207916 0.9802798 -0.02451115 0.1960887 0.3637551 -0.1155353 0.9243018 0 -0.1240322 0.9922782 -0.3637551 -0.1155353 0.9243018 -0.9802798 -0.02451115 0.1960887 -0.9781467 0 -0.207916 0 0.8433297 -0.5373966 0.9389156 0 -0.3441475 0.9821959 -0.02330106 0.1864094 0.3637551 -0.1155372 0.9243016 0 -0.1240342 0.992278 -0.3637551 -0.1155372 0.9243016 -0.9821959 -0.02330106 0.1864094 -0.9389156 0 -0.3441475 0 0.4150802 -0.9097849 0.7733904 0 -0.6339301 0.9860833 -0.02062088 0.1649683 0.3637551 -0.1155369 0.9243016 0 -0.1240339 0.992278 -0.3637551 -0.1155369 0.9243016 -0.9860833 -0.02062088 0.1649683 -0.7733904 0 -0.6339301 0 -0.41508 -0.9097849 0.9275516 -0.1551133 -0.3399822 0.9888294 -0.01848733 0.1479001 0.363755 -0.1155369 0.9243016 0 -0.1240339 0.992278 -0.363755 -0.1155369 0.9243016 -0.9888294 -0.01848733 0.1479001 -0.9275516 -0.1551133 -0.3399822 0 -0.8433294 -0.537397 0.9299004 -0.3101862 -0.1976608 0.9896663 -0.01778519 0.1422823 0.363755 -0.1155371 0.9243016 0 -0.1240341 0.992278 -0.363755 -0.1155371 0.9243016 -0.9896663 -0.01778519 0.1422823 -0.9299004 -0.3101862 -0.1976608 0 -0.9868621 -0.1615648 0.7969493 -0.5961103 -0.09759259 0.9900127 -0.01748585 0.1398898 0.3637551 -0.1155353 0.9243018 0 -0.1240322 0.9922782 -0.3637551 -0.1155353 0.9243018 -0.9900127 -0.01748585 0.1398898 -0.7969493 -0.5961103 -0.09759259 0 0 -1 0.9925853 0 -0.1215497 0.9904831 -0.01707136 0.1365712 0.363755 -0.1155374 0.9243016 0 -0.1240345 0.9922779 -0.363755 -0.1155374 0.9243016 -0.9904831 -0.01707136 0.1365712 -0.9925853 0 -0.1215497 0 0 -1 0.9925854 0 -0.1215497 0.9911965 -0.001985728 0.1323841 0.3661712 -0.01395642 0.9304428 0 -0.01499807 0.9998875 -0.3661712 -0.01395642 0.9304428 -0.9911965 -0.001985728 0.1323841 -0.9925854 0 -0.1215497 0 0 -1 0.9925853 0 -0.1215497 0.9916482 -0.001934289 0.1289584 0.3661718 -0.0139566 0.9304426 0 -0.01499825 0.9998876 -0.3661718 -0.0139566 0.9304426 -0.9916482 -0.001934289 0.1289584 -0.9925853 0 -0.1215497 0 0 -1 0.9925854 0 -0.1215497 0.9922087 -0.001868546 0.1245722 0.3661718 -0.01395648 0.9304426 0 -0.01499819 0.9998875 -0.3661718 -0.01395648 0.9304426 -0.9922087 -0.001868546 0.1245722 -0.9925854 0 -0.1215497 0 0 -1 0.9925853 0 -0.1215497 0.9923164 -0.001855671 0.1237117 0.3661718 -0.01395672 0.9304426 0 -0.01499843 0.9998875 -0.3661718 -0.01395672 0.9304426 -0.9923164 -0.001855671 0.1237117 -0.9925853 0 -0.1215497 0 0.9868621 -0.1615648 0.9781467 0 -0.207916 0.992344 -0.001852095 0.1234909 0.3661724 -0.01395732 0.9304424 0 -0.01499903 0.9998875 -0.3661724 -0.01395732 0.9304424 -0.992344 -0.001852095 0.1234909 -0.9781467 0 -0.207916 0 0.8433297 -0.5373966 0.9389156 0 -0.3441475 0.9924046 -0.001845002 0.1230027 0.3661724 -0.01395648 0.9304424 0 -0.01499819 0.9998875 -0.3661724 -0.01395648 0.9304424 -0.9924046 -0.001845002 0.1230027 -0.9389156 0 -0.3441475 0 0.41508 -0.9097849 0.7733904 0 -0.63393 0.9925605 -0.001826107 0.1217393 0.3661718 -0.01395636 0.9304426 0 -0.01499801 0.9998875 -0.3661718 -0.01395636 0.9304426 -0.9925605 -0.001826107 0.1217393 -0.7733904 0 -0.63393 0 -0.41508 -0.9097849 0.9275516 -0.1551133 -0.3399822 0.9927115 -0.001807451 0.1205015 0.3661718 -0.01395636 0.9304426 0 -0.01499801 0.9998875 -0.3661718 -0.01395636 0.9304426 -0.9927115 -0.001807451 0.1205015 -0.9275516 -0.1551133 -0.3399822 0 -0.7460955 -0.6658388 0.8937751 -0.3346355 -0.2986391 0.9927002 0 0.1206088 0.3661536 0.0170542 0.9303982 0 0.01833391 0.999832 -0.3661536 0.0170542 0.9303982 -0.9927002 0 0.1206088 -0.8937751 -0.3346355 -0.2986391 0 -0.8583315 -0.5130957 0.9238604 -0.3285088 -0.1963769 0.9922997 0 0.1238597 0.363755 0.1155377 0.9243016 0 0.1240331 0.9922781 -0.363755 0.1155377 0.9243016 -0.9922997 0 0.1238597 -0.9238604 -0.3285088 -0.1963769 0 -0.9818072 -0.1898806 0.8231577 -0.5574827 -0.1078166 0.9920637 0 0.1257361 0.3637545 0.1155354 0.9243021 0 0.1240351 0.9922779 -0.3637545 0.1155354 0.9243021 -0.9920637 0 0.1257361 -0.8231577 -0.5574827 -0.1078166 0 -0.1020474 -0.9947795 0.9926572 0.003905773 -0.1208986 0.9892642 0.01728922 0.145112 0.3652105 0.1215288 0.9229583 0 0.1240336 0.9922779 -0.3652105 0.1215288 0.9229583 -0.9892642 0.01728922 0.145112 -0.9926572 0.003905773 -0.1208986 0 0 -1 0.9595609 0.2593191 -0.1095286 0.9505488 0.2732808 0.1475618 0.3808131 0.2036142 0.9019549 0 0.1240337 0.992278 -0.3808131 0.2036142 0.9019549 -0.9505488 0.2732808 0.1475618 -0.9595609 0.2593191 -0.1095286 0 0 -1 0.9431426 0.3155695 -0.1043928 0.9315893 0.3315999 0.1489392 0.3863726 0.2514842 0.8873961 0 0.1529408 0.9882354 -0.3863726 0.2514842 0.8873961 -0.9315893 0.3315999 0.1489392 -0.9431426 0.3155695 -0.1043928 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0.01499807 -0.9998875 0.9502695 0.002040326 0.3114221 0 -0.6666514 0.7453696 -0.9502695 0.002040326 0.3114221 0 0.01499825 -0.9998876 0.9606295 -0.04693305 0.2738395 0 -0.1093397 0.9940044 -0.9606295 -0.04693305 0.2738395 0 0.01499831 -0.9998875 0.9472623 -0.004806339 0.3204232 0 0.06237792 0.9980525 -0.9472623 -0.004806339 0.3204232 0 0.0142737 -0.9998981 1 0 0 0 0.5829051 0.8125402 -1 0 0 0 -1 0 0 1 0 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#FordSierraMk3Body-mesh-normals-array" count="528" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordSierraMk3Body-mesh-vertices">
+          <input semantic="POSITION" source="#FordSierraMk3Body-mesh-positions"/>
+        </vertices>
+        <triangles material="FordSierraMk3Paint-material" count="432">
+          <input semantic="VERTEX" source="#FordSierraMk3Body-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Body-mesh-normals" offset="1"/>
+          <p>8 0 1 0 0 0 9 1 2 1 1 1 2 2 11 2 3 2 3 3 12 3 4 3 12 4 5 4 4 4 13 5 6 5 5 5 14 6 7 6 6 6 7 7 8 7 0 7 16 8 9 8 8 8 17 9 10 9 9 9 10 10 19 10 11 10 11 11 20 11 12 11 20 12 13 12 12 12 21 13 14 13 13 13 22 14 15 14 14 14 15 15 16 15 8 15 24 16 17 16 16 16 25 17 18 17 17 17 26 18 19 18 18 18 27 19 20 19 19 19 28 20 21 20 20 20 21 21 30 21 22 21 22 22 31 22 23 22 23 23 24 23 16 23 32 24 25 24 24 24 33 25 26 25 25 25 34 26 27 26 26 26 35 27 28 27 27 27 36 28 29 28 28 28 29 29 38 29 30 29 30 30 39 30 31 30 31 31 32 31 24 31 40 32 33 32 32 32 41 33 34 33 33 33 42 34 35 34 34 34 43 35 36 35 35 35 44 36 37 36 36 36 37 37 46 37 38 37 38 38 47 38 39 38 39 39 40 39 32 39 48 40 41 40 40 40 49 41 42 41 41 41 50 42 43 42 42 42 51 43 44 43 43 43 52 44 45 44 44 44 45 45 54 45 46 45 46 46 55 46 47 46 47 47 48 47 40 47 56 48 49 48 48 48 49 49 58 49 50 49 58 50 51 50 50 50 59 51 52 51 51 51 60 52 53 52 52 52 53 53 62 53 54 53 54 54 63 54 55 54 63 55 48 55 55 55 64 56 57 56 56 56 57 57 66 57 58 57 66 58 59 58 58 58 67 59 60 59 59 59 68 60 61 60 60 60 61 61 70 61 62 61 62 62 71 62 63 62 71 63 56 63 63 63 72 64 65 64 64 64 65 65 74 65 66 65 74 66 67 66 66 66 75 67 68 67 67 67 76 68 69 68 68 68 69 69 78 69 70 69 70 70 79 70 71 70 79 71 64 71 71 71 80 72 73 72 72 72 81 73 74 73 73 73 82 74 75 74 74 74 83 75 76 75 75 75 84 76 77 76 76 76 77 77 86 77 78 77 78 78 87 78 79 78 87 79 72 79 79 79 88 80 81 80 80 80 89 81 82 81 81 81 90 82 83 82 82 82 91 83 84 83 83 83 92 84 85 84 84 84 85 85 94 85 86 85 86 86 95 86 87 86 95 87 80 87 87 87 96 88 89 88 88 88 97 89 90 89 89 89 98 90 91 90 90 90 99 91 92 91 91 91 100 92 93 92 92 92 93 93 102 93 94 93 94 94 103 94 95 94 103 95 88 95 95 95 104 96 97 96 96 96 105 97 98 97 97 97 106 98 99 98 98 98 107 99 100 99 99 99 108 100 101 100 100 100 101 101 110 101 102 101 102 102 111 102 103 102 111 103 96 103 103 103 112 104 105 104 104 104 113 105 106 105 105 105 114 106 107 106 106 106 115 107 108 107 107 107 116 108 109 108 108 108 109 109 118 109 110 109 110 110 119 110 111 110 119 111 104 111 111 111 120 112 113 112 112 112 121 113 114 113 113 113 122 114 115 114 114 114 123 115 116 115 115 115 124 116 117 116 116 116 117 117 126 117 118 117 118 118 127 118 119 118 119 119 120 119 112 119 128 120 121 120 120 120 129 121 122 121 121 121 130 122 123 122 122 122 131 123 124 123 123 123 132 124 125 124 124 124 125 125 134 125 126 125 126 126 135 126 127 126 127 127 128 127 120 127 136 128 129 128 128 128 137 129 130 129 129 129 138 130 131 130 130 130 139 131 132 131 131 131 140 132 133 132 132 132 133 133 142 133 134 133 134 134 143 134 135 134 135 135 136 135 128 135 144 136 137 136 136 136 137 137 146 137 138 137 146 138 139 138 138 138 147 139 140 139 139 139 148 140 141 140 140 140 141 141 150 141 142 141 142 142 151 142 143 142 151 143 136 143 143 143 152 144 145 144 144 144 145 145 154 145 146 145 146 146 155 146 147 146 147 147 156 147 148 147 156 148 149 148 148 148 157 149 150 149 149 149 158 150 151 150 150 150 159 151 144 151 151 151 160 152 153 152 152 152 153 153 162 153 154 153 154 154 163 154 155 154 155 155 164 155 156 155 164 156 157 156 156 156 165 157 158 157 157 157 166 158 159 158 158 158 167 159 152 159 159 159 168 160 161 160 160 160 161 161 170 161 162 161 162 162 171 162 163 162 163 163 172 163 164 163 172 164 165 164 164 164 173 165 166 165 165 165 174 166 167 166 166 166 175 167 160 167 167 167 176 168 169 168 168 168 169 169 178 169 170 169 170 170 179 170 171 170 171 171 180 171 172 171 180 172 173 172 172 172 181 173 174 173 173 173 182 174 175 174 174 174 183 175 168 175 175 175 184 176 177 176 176 176 177 177 186 177 178 177 178 178 187 178 179 178 187 179 180 179 179 179 188 180 181 180 180 180 181 181 190 181 182 181 190 182 183 182 182 182 191 183 176 183 183 183 192 184 185 184 184 184 185 185 194 185 186 185 186 186 195 186 187 186 195 187 188 187 187 187 196 188 189 188 188 188 189 189 198 189 190 189 198 190 191 190 190 190 199 191 184 191 191 191 4 192 5 192 0 192 193 193 196 193 194 193 204 194 201 194 200 194 205 195 202 195 201 195 206 196 203 196 202 196 203 197 204 197 200 197 208 198 205 198 204 198 209 199 206 199 205 199 210 200 207 200 206 200 207 201 208 201 204 201 212 202 209 202 208 202 209 203 214 203 210 203 214 204 211 204 210 204 215 205 208 205 211 205 216 206 213 206 212 206 213 207 218 207 214 207 218 208 215 208 214 208 219 209 212 209 215 209 200 210 202 210 203 210 219 211 217 211 216 211 8 260 9 260 1 260 9 261 10 261 2 261 2 262 10 262 11 262 3 263 11 263 12 263 12 264 13 264 5 264 13 265 14 265 6 265 14 266 15 266 7 266 7 267 15 267 8 267 16 268 17 268 9 268 17 269 18 269 10 269 10 270 18 270 19 270 11 271 19 271 20 271 20 272 21 272 13 272 21 273 22 273 14 273 22 274 23 274 15 274 15 275 23 275 16 275 24 276 25 276 17 276 25 277 26 277 18 277 26 278 27 278 19 278 27 279 28 279 20 279 28 280 29 280 21 280 21 281 29 281 30 281 22 282 30 282 31 282 23 283 31 283 24 283 32 284 33 284 25 284 33 285 34 285 26 285 34 286 35 286 27 286 35 287 36 287 28 287 36 288 37 288 29 288 29 289 37 289 38 289 30 290 38 290 39 290 31 291 39 291 32 291 40 292 41 292 33 292 41 293 42 293 34 293 42 294 43 294 35 294 43 295 44 295 36 295 44 296 45 296 37 296 37 297 45 297 46 297 38 298 46 298 47 298 39 299 47 299 40 299 48 300 49 300 41 300 49 301 50 301 42 301 50 302 51 302 43 302 51 303 52 303 44 303 52 304 53 304 45 304 45 305 53 305 54 305 46 306 54 306 55 306 47 307 55 307 48 307 56 308 57 308 49 308 49 309 57 309 58 309 58 310 59 310 51 310 59 311 60 311 52 311 60 312 61 312 53 312 53 313 61 313 62 313 54 314 62 314 63 314 63 315 56 315 48 315 64 316 65 316 57 316 57 317 65 317 66 317 66 318 67 318 59 318 67 319 68 319 60 319 68 320 69 320 61 320 61 321 69 321 70 321 62 322 70 322 71 322 71 323 64 323 56 323 72 324 73 324 65 324 65 325 73 325 74 325 74 326 75 326 67 326 75 327 76 327 68 327 76 328 77 328 69 328 69 329 77 329 78 329 70 330 78 330 79 330 79 331 72 331 64 331 80 332 81 332 73 332 81 333 82 333 74 333 82 334 83 334 75 334 83 335 84 335 76 335 84 336 85 336 77 336 77 337 85 337 86 337 78 338 86 338 87 338 87 339 80 339 72 339 88 340 89 340 81 340 89 341 90 341 82 341 90 342 91 342 83 342 91 343 92 343 84 343 92 344 93 344 85 344 85 345 93 345 94 345 86 346 94 346 95 346 95 347 88 347 80 347 96 348 97 348 89 348 97 349 98 349 90 349 98 350 99 350 91 350 99 351 100 351 92 351 100 352 101 352 93 352 93 353 101 353 102 353 94 354 102 354 103 354 103 355 96 355 88 355 104 356 105 356 97 356 105 357 106 357 98 357 106 358 107 358 99 358 107 359 108 359 100 359 108 360 109 360 101 360 101 361 109 361 110 361 102 362 110 362 111 362 111 363 104 363 96 363 112 364 113 364 105 364 113 365 114 365 106 365 114 366 115 366 107 366 115 367 116 367 108 367 116 368 117 368 109 368 109 369 117 369 118 369 110 370 118 370 119 370 119 371 112 371 104 371 120 372 121 372 113 372 121 373 122 373 114 373 122 374 123 374 115 374 123 375 124 375 116 375 124 376 125 376 117 376 117 377 125 377 126 377 118 378 126 378 127 378 119 379 127 379 120 379 128 380 129 380 121 380 129 381 130 381 122 381 130 382 131 382 123 382 131 383 132 383 124 383 132 384 133 384 125 384 125 385 133 385 134 385 126 386 134 386 135 386 127 387 135 387 128 387 136 388 137 388 129 388 137 389 138 389 130 389 138 390 139 390 131 390 139 391 140 391 132 391 140 392 141 392 133 392 133 393 141 393 142 393 134 394 142 394 143 394 135 395 143 395 136 395 144 396 145 396 137 396 137 397 145 397 146 397 146 398 147 398 139 398 147 399 148 399 140 399 148 400 149 400 141 400 141 401 149 401 150 401 142 402 150 402 151 402 151 403 144 403 136 403 152 404 153 404 145 404 145 405 153 405 154 405 146 406 154 406 155 406 147 407 155 407 156 407 156 408 157 408 149 408 157 409 158 409 150 409 158 410 159 410 151 410 159 411 152 411 144 411 160 412 161 412 153 412 153 413 161 413 162 413 154 414 162 414 163 414 155 415 163 415 164 415 164 416 165 416 157 416 165 417 166 417 158 417 166 418 167 418 159 418 167 419 160 419 152 419 168 420 169 420 161 420 161 421 169 421 170 421 162 422 170 422 171 422 163 423 171 423 172 423 172 424 173 424 165 424 173 425 174 425 166 425 174 426 175 426 167 426 175 427 168 427 160 427 176 428 177 428 169 428 169 429 177 429 178 429 170 430 178 430 179 430 171 431 179 431 180 431 180 432 181 432 173 432 181 433 182 433 174 433 182 434 183 434 175 434 183 435 176 435 168 435 184 436 185 436 177 436 177 437 185 437 186 437 178 438 186 438 187 438 187 439 188 439 180 439 188 440 189 440 181 440 181 441 189 441 190 441 190 442 191 442 183 442 191 443 184 443 176 443 192 444 193 444 185 444 185 445 193 445 194 445 186 446 194 446 195 446 195 447 196 447 188 447 196 448 197 448 189 448 189 449 197 449 198 449 198 450 199 450 191 450 199 451 192 451 184 451 6 452 7 452 5 452 7 453 0 453 5 453 0 454 1 454 4 454 1 455 2 455 4 455 2 456 3 456 4 456 193 457 192 457 197 457 192 458 199 458 197 458 199 459 198 459 197 459 197 460 196 460 193 460 196 461 195 461 194 461 204 462 205 462 201 462 205 463 206 463 202 463 206 464 207 464 203 464 203 465 207 465 204 465 208 466 209 466 205 466 209 467 210 467 206 467 210 468 211 468 207 468 207 469 211 469 208 469 212 470 213 470 209 470 209 471 213 471 214 471 214 472 215 472 211 472 215 473 212 473 208 473 216 474 217 474 213 474 213 475 217 475 218 475 218 476 219 476 215 476 219 477 216 477 212 477 200 478 201 478 202 478 219 479 218 479 217 479</p>
+        </triangles>
+        <triangles material="FordSierraMk3Rubber-material" count="96">
+          <input semantic="VERTEX" source="#FordSierraMk3Body-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordSierraMk3Body-mesh-normals" offset="1"/>
+          <p>223 212 221 212 220 212 221 213 224 213 220 213 222 214 225 214 221 214 223 215 226 215 222 215 220 216 227 216 223 216 225 217 227 217 224 217 231 218 229 218 228 218 229 219 232 219 228 219 230 220 233 220 229 220 231 221 234 221 230 221 228 222 235 222 231 222 233 223 235 223 232 223 239 224 237 224 236 224 237 225 240 225 236 225 238 226 241 226 237 226 239 227 242 227 238 227 236 228 243 228 239 228 241 229 243 229 240 229 247 230 245 230 244 230 245 231 248 231 244 231 246 232 249 232 245 232 247 233 250 233 246 233 244 234 251 234 247 234 249 235 251 235 248 235 255 236 253 236 252 236 253 237 256 237 252 237 254 238 257 238 253 238 255 239 258 239 254 239 252 240 259 240 255 240 257 241 259 241 256 241 263 242 261 242 260 242 261 243 264 243 260 243 262 244 265 244 261 244 263 245 266 245 262 245 260 246 267 246 263 246 265 247 267 247 264 247 271 248 269 248 268 248 269 249 272 249 268 249 270 250 273 250 269 250 271 251 274 251 270 251 268 252 275 252 271 252 273 253 275 253 272 253 279 254 277 254 276 254 277 255 280 255 276 255 278 256 281 256 277 256 279 257 282 257 278 257 276 258 283 258 279 258 281 259 283 259 280 259 223 480 222 480 221 480 221 481 225 481 224 481 222 482 226 482 225 482 223 483 227 483 226 483 220 484 224 484 227 484 225 485 226 485 227 485 231 486 230 486 229 486 229 487 233 487 232 487 230 488 234 488 233 488 231 489 235 489 234 489 228 490 232 490 235 490 233 491 234 491 235 491 239 492 238 492 237 492 237 493 241 493 240 493 238 494 242 494 241 494 239 495 243 495 242 495 236 496 240 496 243 496 241 497 242 497 243 497 247 498 246 498 245 498 245 499 249 499 248 499 246 500 250 500 249 500 247 501 251 501 250 501 244 502 248 502 251 502 249 503 250 503 251 503 255 504 254 504 253 504 253 505 257 505 256 505 254 506 258 506 257 506 255 507 259 507 258 507 252 508 256 508 259 508 257 509 258 509 259 509 263 510 262 510 261 510 261 511 265 511 264 511 262 512 266 512 265 512 263 513 267 513 266 513 260 514 264 514 267 514 265 515 266 515 267 515 271 516 270 516 269 516 269 517 273 517 272 517 270 518 274 518 273 518 271 519 275 519 274 519 268 520 272 520 275 520 273 521 274 521 275 521 279 522 278 522 277 522 277 523 281 523 280 523 278 524 282 524 281 524 279 525 283 525 282 525 276 526 280 526 283 526 281 527 282 527 283 527</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="FordSierraMk3Glazing" name="FordSierraMk3Glazing" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Windscreen-mesh" name="FordSierraMk3Glazing">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Glass-material" target="#FordSierraMk3Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Mirrors" name="FordSierraMk3Mirrors" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Mirror-mesh" name="FordSierraMk3Mirrors">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Paint-material" target="#FordSierraMk3Paint-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Plates" name="FordSierraMk3Plates" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3FrontPlate-mesh" name="FordSierraMk3Plates">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3PlateWhite-material" target="#FordSierraMk3PlateWhite-material"/>
+              <instance_material symbol="FordSierraMk3PlateYellow-material" target="#FordSierraMk3PlateYellow-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Grille" name="FordSierraMk3Grille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Grille-mesh" name="FordSierraMk3Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Paint-material" target="#FordSierraMk3Paint-material"/>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+              <instance_material symbol="FordSierraMk3Glass-material" target="#FordSierraMk3Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Taillamps" name="FordSierraMk3Taillamps" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3RearPanel-mesh" name="FordSierraMk3Taillamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+              <instance_material symbol="FordSierraMk3Taillight-material" target="#FordSierraMk3Taillight-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Headlamps" name="FordSierraMk3Headlamps" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Headlamp-mesh" name="FordSierraMk3Headlamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Headlight-material" target="#FordSierraMk3Headlight-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Bumpers" name="FordSierraMk3Bumpers" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3BumperPaint-mesh" name="FordSierraMk3Bumpers">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Paint-material" target="#FordSierraMk3Paint-material"/>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Wheel4" name="FordSierraMk3Wheel4" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Wheel4-mesh" name="FordSierraMk3Wheel4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+              <instance_material symbol="FordSierraMk3Silver-material" target="#FordSierraMk3Silver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Wheel3" name="FordSierraMk3Wheel3" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Wheel3-mesh" name="FordSierraMk3Wheel3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+              <instance_material symbol="FordSierraMk3Silver-material" target="#FordSierraMk3Silver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Wheel2" name="FordSierraMk3Wheel2" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Wheel2-mesh" name="FordSierraMk3Wheel2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+              <instance_material symbol="FordSierraMk3Silver-material" target="#FordSierraMk3Silver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Wheel1" name="FordSierraMk3Wheel1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Wheel1-mesh" name="FordSierraMk3Wheel1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+              <instance_material symbol="FordSierraMk3Silver-material" target="#FordSierraMk3Silver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordSierraMk3Body" name="FordSierraMk3Body" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordSierraMk3Body-mesh" name="FordSierraMk3Body">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordSierraMk3Paint-material" target="#FordSierraMk3Paint-material"/>
+              <instance_material symbol="FordSierraMk3Rubber-material" target="#FordSierraMk3Rubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

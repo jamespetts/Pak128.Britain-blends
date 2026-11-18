@@ -3,3 +3,12 @@
 air/closed-source-models/
 bus-lorry/bus/closed-source-models/
 */too-big
+
+# Third-party research material (reference photographs, brochure scans). Local
+# copies only; not ours to publish. See New/ai/graphics/car-batch-production.md.
+citycars/references/
+*/references/
+
+# Python bytecode
+__pycache__/
+*.pyc

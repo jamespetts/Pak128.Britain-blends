@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-15T17:35:42</created>
+    <modified>2026-11-15T17:35:42</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="FordAnglia100EPlate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.88 0.88 0.84 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100EPaint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.75 0.03 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100EBumper-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.045 0.045 0.048 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100EChrome-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.62 0.62 0.65 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.9</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100EGrille-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.035 0.035 0.04 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100ETail-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.7 0.02 0.02 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100ELamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 0.97 0.86 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100ETyre-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.012 0.012 0.012 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100EHub-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.55 0.57 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.4</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="FordAnglia100EGlass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.008 0.01 0.014 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="FordAnglia100EPlate-material" name="FordAnglia100EPlate">
+      <instance_effect url="#FordAnglia100EPlate-effect"/>
+    </material>
+    <material id="FordAnglia100EPaint-material" name="FordAnglia100EPaint">
+      <instance_effect url="#FordAnglia100EPaint-effect"/>
+    </material>
+    <material id="FordAnglia100EBumper-material" name="FordAnglia100EBumper">
+      <instance_effect url="#FordAnglia100EBumper-effect"/>
+    </material>
+    <material id="FordAnglia100EChrome-material" name="FordAnglia100EChrome">
+      <instance_effect url="#FordAnglia100EChrome-effect"/>
+    </material>
+    <material id="FordAnglia100EGrille-material" name="FordAnglia100EGrille">
+      <instance_effect url="#FordAnglia100EGrille-effect"/>
+    </material>
+    <material id="FordAnglia100ETail-material" name="FordAnglia100ETail">
+      <instance_effect url="#FordAnglia100ETail-effect"/>
+    </material>
+    <material id="FordAnglia100ELamp-material" name="FordAnglia100ELamp">
+      <instance_effect url="#FordAnglia100ELamp-effect"/>
+    </material>
+    <material id="FordAnglia100ETyre-material" name="FordAnglia100ETyre">
+      <instance_effect url="#FordAnglia100ETyre-effect"/>
+    </material>
+    <material id="FordAnglia100EHub-material" name="FordAnglia100EHub">
+      <instance_effect url="#FordAnglia100EHub-effect"/>
+    </material>
+    <material id="FordAnglia100EGlass-material" name="FordAnglia100EGlass">
+      <instance_effect url="#FordAnglia100EGlass-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="FordAnglia100E_Plate_R-mesh" name="FordAnglia100E_Plate_R">
+      <mesh>
+        <source id="FordAnglia100E_Plate_R-mesh-positions">
+          <float_array id="FordAnglia100E_Plate_R-mesh-positions-array" count="24">-0.106413 1.053354 0.4008223 0.106413 1.053354 0.4008223 0.106413 1.062435 0.4008223 -0.106413 1.062435 0.4008223 -0.106413 1.053354 0.4504817 0.106413 1.053354 0.4504817 0.106413 1.062435 0.4504817 -0.106413 1.062435 0.4504817</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Plate_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Plate_R-mesh-normals">
+          <float_array id="FordAnglia100E_Plate_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Plate_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Plate_R-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Plate_R-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EPlate-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Plate_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Plate_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Plate_F-mesh" name="FordAnglia100E_Plate_F">
+      <mesh>
+        <source id="FordAnglia100E_Plate_F-mesh-positions">
+          <float_array id="FordAnglia100E_Plate_F-mesh-positions-array" count="24">-0.106413 -1.106135 0.2589383 0.106413 -1.106135 0.2589383 0.106413 -1.097055 0.2589383 -0.106413 -1.097055 0.2589383 -0.106413 -1.106135 0.3085977 0.106413 -1.106135 0.3085977 0.106413 -1.097055 0.3085977 -0.106413 -1.097055 0.3085977</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Plate_F-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Plate_F-mesh-normals">
+          <float_array id="FordAnglia100E_Plate_F-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Plate_F-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Plate_F-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Plate_F-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EPlate-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Plate_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Plate_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Bumper_R-mesh" name="FordAnglia100E_Bumper_R">
+      <mesh>
+        <source id="FordAnglia100E_Bumper_R-mesh-positions">
+          <float_array id="FordAnglia100E_Bumper_R-mesh-positions-array" count="48">-0.51835 1.032923 0.2935225 0.51835 1.032923 0.2935225 0.51835 1.089677 0.2935225 -0.51835 1.089677 0.2935225 -0.51835 1.032923 0.3733323 0.51835 1.032923 0.3733323 0.51835 1.089677 0.3733323 -0.51835 1.089677 0.3733323 -0.5105747 1.032923 0.2552139 0.5105747 1.032923 0.2552139 0.5105747 1.089677 0.2552139 -0.5105747 1.089677 0.2552139 -0.5105747 1.032923 0.2999073 0.5105747 1.032923 0.2999073 0.5105747 1.089677 0.2999073 -0.5105747 1.089677 0.2999073</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Bumper_R-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Bumper_R-mesh-normals">
+          <float_array id="FordAnglia100E_Bumper_R-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Bumper_R-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Bumper_R-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Bumper_R-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EChrome-material" count="24">
+          <input semantic="VERTEX" source="#FordAnglia100E_Bumper_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Bumper_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Bumper_F-mesh" name="FordAnglia100E_Bumper_F">
+      <mesh>
+        <source id="FordAnglia100E_Bumper_F-mesh-positions">
+          <float_array id="FordAnglia100E_Bumper_F-mesh-positions-array" count="48">-0.5166952 -1.10046 0.2935225 0.5166952 -1.10046 0.2935225 0.5166952 -1.043706 0.2935225 -0.5166952 -1.043706 0.2935225 -0.5166952 -1.10046 0.3733323 0.5166952 -1.10046 0.3733323 0.5166952 -1.043706 0.3733323 -0.5166952 -1.043706 0.3733323 -0.5089448 -1.10046 0.2552139 0.5089448 -1.10046 0.2552139 0.5089448 -1.043706 0.2552139 -0.5089448 -1.043706 0.2552139 -0.5089448 -1.10046 0.2999073 0.5089448 -1.10046 0.2999073 0.5089448 -1.043706 0.2999073 -0.5089448 -1.043706 0.2999073</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Bumper_F-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Bumper_F-mesh-normals">
+          <float_array id="FordAnglia100E_Bumper_F-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Bumper_F-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Bumper_F-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Bumper_F-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EChrome-material" count="24">
+          <input semantic="VERTEX" source="#FordAnglia100E_Bumper_F-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Bumper_F-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 12 7 14 7 15 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 4 13 5 13 6 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 12 19 13 19 14 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Grille-mesh" name="FordAnglia100E_Grille">
+      <mesh>
+        <source id="FordAnglia100E_Grille-mesh-positions">
+          <float_array id="FordAnglia100E_Grille-mesh-positions-array" count="24">-0.2791227 -1.09819 0.4433875 0.2791227 -1.09819 0.4433875 0.2791227 -1.069813 0.4433875 -0.2791227 -1.069813 0.4433875 -0.2791227 -1.09819 0.5356121 0.2791227 -1.09819 0.5356121 0.2791227 -1.069813 0.5356121 -0.2791227 -1.069813 0.5356121</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Grille-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Grille-mesh-normals">
+          <float_array id="FordAnglia100E_Grille-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Grille-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Grille-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Grille-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EGrille-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Grille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Grille-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Taillamp_R-mesh" name="FordAnglia100E_Taillamp_R">
+      <mesh>
+        <source id="FordAnglia100E_Taillamp_R-mesh-positions">
+          <float_array id="FordAnglia100E_Taillamp_R-mesh-positions-array" count="24">-0.3830868 1.024977 0.3759925 -0.3263332 1.024977 0.3759925 -0.3263332 1.053354 0.3759925 -0.3830868 1.053354 0.3759925 -0.3830868 1.024977 0.5036882 -0.3263332 1.024977 0.5036882 -0.3263332 1.053354 0.5036882 -0.3830868 1.053354 0.5036882</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Taillamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Taillamp_R-mesh-normals">
+          <float_array id="FordAnglia100E_Taillamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Taillamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Taillamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Taillamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ETail-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Taillamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Taillamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Taillamp_L-mesh" name="FordAnglia100E_Taillamp_L">
+      <mesh>
+        <source id="FordAnglia100E_Taillamp_L-mesh-positions">
+          <float_array id="FordAnglia100E_Taillamp_L-mesh-positions-array" count="24">0.3263332 1.024977 0.3759925 0.3830868 1.024977 0.3759925 0.3830868 1.053354 0.3759925 0.3263332 1.053354 0.3759925 0.3263332 1.024977 0.5036882 0.3830868 1.024977 0.5036882 0.3830868 1.053354 0.5036882 0.3263332 1.053354 0.5036882</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Taillamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Taillamp_L-mesh-normals">
+          <float_array id="FordAnglia100E_Taillamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Taillamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Taillamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Taillamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ETail-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Taillamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Taillamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Headlamp_R-mesh" name="FordAnglia100E_Headlamp_R">
+      <mesh>
+        <source id="FordAnglia100E_Headlamp_R-mesh-positions">
+          <float_array id="FordAnglia100E_Headlamp_R-mesh-positions-array" count="24">-0.4873533 -1.097055 0.4717643 -0.3667519 -1.097055 0.4717643 -0.3667519 -1.057327 0.4717643 -0.4873533 -1.057327 0.4717643 -0.4873533 -1.097055 0.5923657 -0.3667519 -1.097055 0.5923657 -0.3667519 -1.057327 0.5923657 -0.4873533 -1.057327 0.5923657</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Headlamp_R-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Headlamp_R-mesh-normals">
+          <float_array id="FordAnglia100E_Headlamp_R-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Headlamp_R-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Headlamp_R-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Headlamp_R-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ELamp-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Headlamp_R-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Headlamp_R-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Headlamp_L-mesh" name="FordAnglia100E_Headlamp_L">
+      <mesh>
+        <source id="FordAnglia100E_Headlamp_L-mesh-positions">
+          <float_array id="FordAnglia100E_Headlamp_L-mesh-positions-array" count="24">0.3667519 -1.097055 0.4717643 0.4873533 -1.097055 0.4717643 0.4873533 -1.057327 0.4717643 0.3667519 -1.057327 0.4717643 0.3667519 -1.097055 0.5923657 0.4873533 -1.097055 0.5923657 0.4873533 -1.057327 0.5923657 0.3667519 -1.057327 0.5923657</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Headlamp_L-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Headlamp_L-mesh-normals">
+          <float_array id="FordAnglia100E_Headlamp_L-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Headlamp_L-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Headlamp_L-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Headlamp_L-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ELamp-material" count="12">
+          <input semantic="VERTEX" source="#FordAnglia100E_Headlamp_L-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Headlamp_L-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 4 1 6 1 7 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 4 7 5 7 6 7 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Wheel_RR-mesh" name="FordAnglia100E_Wheel_RR">
+      <mesh>
+        <source id="FordAnglia100E_Wheel_RR-mesh-positions">
+          <float_array id="FordAnglia100E_Wheel_RR-mesh-positions-array" count="192">-0.5132654 0.8558503 0.2021847 -0.5132654 0.8435379 0.2795574 -0.5132654 0.8084751 0.3451509 -0.5132654 0.7560001 0.388979 -0.5132654 0.6941015 0.4043694 -0.5132654 0.6322028 0.388979 -0.5132654 0.5797277 0.3451509 -0.5132654 0.5446649 0.2795574 -0.5132654 0.5323525 0.2021847 -0.5132654 0.5446649 0.124812 -0.5132654 0.5797277 0.05921852 -0.5132654 0.6322028 0.01539039 -0.5132654 0.6941015 0 -0.5132654 0.7560001 0.01539039 -0.5132654 0.8084751 0.05921852 -0.5132654 0.8435379 0.124812 -0.4033052 0.8558503 0.2021847 -0.4033052 0.8435379 0.2795574 -0.4033052 0.8084751 0.3451509 -0.4033052 0.7560001 0.388979 -0.4033052 0.6941015 0.4043694 -0.4033052 0.6322028 0.388979 -0.4033052 0.5797277 0.3451509 -0.4033052 0.5446649 0.2795574 -0.4033052 0.5323525 0.2021847 -0.4033052 0.5446649 0.124812 -0.4033052 0.5797277 0.05921852 -0.4033052 0.6322028 0.01539039 -0.4033052 0.6941015 0 -0.4033052 0.7560001 0.01539039 -0.4033052 0.8084751 0.05921852 -0.4033052 0.8435379 0.124812 -0.5132654 0.7830634 0.2021847 -0.5132654 0.7762915 0.2447397 -0.5132654 0.757007 0.2808161 -0.5132654 0.7281457 0.3049216 -0.5132654 0.6941015 0.3133863 -0.5132654 0.6600572 0.3049216 -0.5132654 0.6311959 0.2808161 -0.5132654 0.6119114 0.2447397 -0.5132654 0.6051395 0.2021847 -0.5132654 0.6119114 0.1596297 -0.5132654 0.6311959 0.1235533 -0.5132654 0.6600572 0.09944778 -0.5132654 0.6941015 0.09098309 -0.5132654 0.7281457 0.09944778 -0.5132654 0.757007 0.1235533 -0.5132654 0.7762915 0.1596297 -0.5189408 0.7830634 0.2021847 -0.5189408 0.7762915 0.2447397 -0.5189408 0.757007 0.2808161 -0.5189408 0.7281457 0.3049216 -0.5189408 0.6941015 0.3133863 -0.5189408 0.6600572 0.3049216 -0.5189408 0.6311959 0.2808161 -0.5189408 0.6119114 0.2447397 -0.5189408 0.6051395 0.2021847 -0.5189408 0.6119114 0.1596297 -0.5189408 0.6311959 0.1235533 -0.5189408 0.6600572 0.09944778 -0.5189408 0.6941015 0.09098309 -0.5189408 0.7281457 0.09944778 -0.5189408 0.757007 0.1235533 -0.5189408 0.7762915 0.1596297</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_RR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Wheel_RR-mesh-normals">
+          <float_array id="FordAnglia100E_Wheel_RR-mesh-normals-array" count="372">0 0.9875742 0.1571537 0 0.987574 0.1571546 -1 0 0 0 0.8819081 0.4714214 0 0.8819078 0.471422 -1 0 0 0 0.6410376 0.7675095 0 0.6410388 0.7675085 -1 0 0 0 0.2412918 0.9704526 0 0.2412921 0.9704525 -1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 -1 0 0 0 -0.6410376 0.7675095 0 -0.6410381 0.7675091 -1 0 0 0 -0.8819081 0.4714214 0 -0.8819078 0.471422 -1 0 0 0 -0.9875742 0.1571537 0 -0.987574 0.1571546 -1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571546 -1 0 0 0 -0.881908 -0.4714215 0 -0.8819079 -0.4714217 -1 0 0 0 -0.6410376 -0.7675095 0 -0.6410378 -0.7675093 -1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 -1 0 0 0 0.2412922 -0.9704526 0 0.2412919 -0.9704526 -1 0 0 0 0.6410376 -0.7675095 0 0.6410386 -0.7675086 -1 0 0 0 0.881908 -0.4714215 0 0.8819079 -0.4714217 -1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571546 -1 0 0 1 0 0 -1 0 0 0 0.9875742 0.1571537 0 0.987574 0.1571546 -1 0 0 0 0.8819081 0.4714214 0 0.8819078 0.471422 -1 0 0 0 0.6410376 0.7675095 0 0.6410388 0.7675085 -1 0 0 0 0.2412918 0.9704526 0 0.2412921 0.9704525 -1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 -1 0 0 0 -0.6410376 0.7675095 0 -0.6410381 0.7675091 -1 0 0 0 -0.8819081 0.4714214 0 -0.8819078 0.471422 -1 0 0 0 -0.9875742 0.1571537 0 -0.987574 0.1571546 -1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571546 -1 0 0 0 -0.881908 -0.4714215 0 -0.8819079 -0.4714217 -1 0 0 0 -0.6410376 -0.7675095 0 -0.6410378 -0.7675093 -1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 -1 0 0 0 0.2412922 -0.9704526 0 0.2412919 -0.9704526 -1 0 0 0 0.6410376 -0.7675095 0 0.6410386 -0.7675086 -1 0 0 0 0.881908 -0.4714215 0 0.8819079 -0.4714217 -1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571546 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_RR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Wheel_RR-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Wheel_RR-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ETyre-material" count="78">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_RR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="FordAnglia100EHub-material" count="46">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_RR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_RR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Wheel_RL-mesh" name="FordAnglia100E_Wheel_RL">
+      <mesh>
+        <source id="FordAnglia100E_Wheel_RL-mesh-positions">
+          <float_array id="FordAnglia100E_Wheel_RL-mesh-positions-array" count="192">0.5132654 0.8558503 0.2021847 0.5132654 0.8435379 0.2795574 0.5132654 0.8084751 0.3451509 0.5132654 0.7560001 0.388979 0.5132654 0.6941015 0.4043694 0.5132654 0.6322028 0.388979 0.5132654 0.5797277 0.3451509 0.5132654 0.5446649 0.2795574 0.5132654 0.5323525 0.2021847 0.5132654 0.5446649 0.124812 0.5132654 0.5797277 0.05921852 0.5132654 0.6322028 0.01539039 0.5132654 0.6941015 0 0.5132654 0.7560001 0.01539039 0.5132654 0.8084751 0.05921852 0.5132654 0.8435379 0.124812 0.4033052 0.8558503 0.2021847 0.4033052 0.8435379 0.2795574 0.4033052 0.8084751 0.3451509 0.4033052 0.7560001 0.388979 0.4033052 0.6941015 0.4043694 0.4033052 0.6322028 0.388979 0.4033052 0.5797277 0.3451509 0.4033052 0.5446649 0.2795574 0.4033052 0.5323525 0.2021847 0.4033052 0.5446649 0.124812 0.4033052 0.5797277 0.05921852 0.4033052 0.6322028 0.01539039 0.4033052 0.6941015 0 0.4033052 0.7560001 0.01539039 0.4033052 0.8084751 0.05921852 0.4033052 0.8435379 0.124812 0.5132654 0.7830634 0.2021847 0.5132654 0.7762915 0.2447397 0.5132654 0.757007 0.2808161 0.5132654 0.7281457 0.3049216 0.5132654 0.6941015 0.3133863 0.5132654 0.6600572 0.3049216 0.5132654 0.6311959 0.2808161 0.5132654 0.6119114 0.2447397 0.5132654 0.6051395 0.2021847 0.5132654 0.6119114 0.1596297 0.5132654 0.6311959 0.1235533 0.5132654 0.6600572 0.09944778 0.5132654 0.6941015 0.09098309 0.5132654 0.7281457 0.09944778 0.5132654 0.757007 0.1235533 0.5132654 0.7762915 0.1596297 0.5189408 0.7830634 0.2021847 0.5189408 0.7762915 0.2447397 0.5189408 0.757007 0.2808161 0.5189408 0.7281457 0.3049216 0.5189408 0.6941015 0.3133863 0.5189408 0.6600572 0.3049216 0.5189408 0.6311959 0.2808161 0.5189408 0.6119114 0.2447397 0.5189408 0.6051395 0.2021847 0.5189408 0.6119114 0.1596297 0.5189408 0.6311959 0.1235533 0.5189408 0.6600572 0.09944778 0.5189408 0.6941015 0.09098309 0.5189408 0.7281457 0.09944778 0.5189408 0.757007 0.1235533 0.5189408 0.7762915 0.1596297</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_RL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Wheel_RL-mesh-normals">
+          <float_array id="FordAnglia100E_Wheel_RL-mesh-normals-array" count="372">0 0.9875742 0.1571537 0 0.987574 0.1571546 1 0 0 0 0.8819081 0.4714214 0 0.8819078 0.471422 1 0 0 0 0.6410376 0.7675095 0 0.6410388 0.7675085 1 0 0 0 0.2412918 0.9704526 0 0.2412921 0.9704525 1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 1 0 0 0 -0.6410376 0.7675095 0 -0.6410381 0.7675091 1 0 0 0 -0.8819081 0.4714214 0 -0.8819078 0.471422 1 0 0 0 -0.9875742 0.1571537 0 -0.987574 0.1571546 1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571546 1 0 0 0 -0.881908 -0.4714215 0 -0.8819079 -0.4714217 1 0 0 0 -0.6410376 -0.7675095 0 -0.6410378 -0.7675093 1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 1 0 0 0 0.2412922 -0.9704526 0 0.2412919 -0.9704526 1 0 0 0 0.6410376 -0.7675095 0 0.6410386 -0.7675086 1 0 0 0 0.881908 -0.4714215 0 0.8819079 -0.4714217 1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571546 1 0 0 -1 0 0 1 0 0 0 0.9875742 0.1571537 0 0.987574 0.1571546 1 0 0 0 0.8819081 0.4714214 0 0.8819078 0.471422 1 0 0 0 0.6410376 0.7675095 0 0.6410388 0.7675085 1 0 0 0 0.2412918 0.9704526 0 0.2412921 0.9704525 1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 1 0 0 0 -0.6410376 0.7675095 0 -0.6410381 0.7675091 1 0 0 0 -0.8819081 0.4714214 0 -0.8819078 0.471422 1 0 0 0 -0.9875742 0.1571537 0 -0.987574 0.1571546 1 0 0 0 -0.9875742 -0.1571538 0 -0.9875741 -0.1571546 1 0 0 0 -0.881908 -0.4714215 0 -0.8819079 -0.4714217 1 0 0 0 -0.6410376 -0.7675095 0 -0.6410378 -0.7675093 1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 1 0 0 0 0.2412922 -0.9704526 0 0.2412919 -0.9704526 1 0 0 0 0.6410376 -0.7675095 0 0.6410386 -0.7675086 1 0 0 0 0.881908 -0.4714215 0 0.8819079 -0.4714217 1 0 0 0 0.9875742 -0.1571538 0 0.9875741 -0.1571546 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_RL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Wheel_RL-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Wheel_RL-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ETyre-material" count="78">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_RL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="FordAnglia100EHub-material" count="46">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_RL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_RL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Wheel_FR-mesh" name="FordAnglia100E_Wheel_FR">
+      <mesh>
+        <source id="FordAnglia100E_Wheel_FR-mesh-positions">
+          <float_array id="FordAnglia100E_Wheel_FR-mesh-positions-array" count="192">-0.5132654 -0.3984131 0.2021847 -0.5132654 -0.4107255 0.2795574 -0.5132654 -0.4457882 0.3451509 -0.5132654 -0.4982634 0.388979 -0.5132654 -0.560162 0.4043694 -0.5132654 -0.6220606 0.388979 -0.5132654 -0.6745358 0.3451509 -0.5132654 -0.7095985 0.2795574 -0.5132654 -0.7219108 0.2021847 -0.5132654 -0.7095985 0.124812 -0.5132654 -0.6745358 0.05921852 -0.5132654 -0.6220606 0.01539039 -0.5132654 -0.560162 0 -0.5132654 -0.4982634 0.01539039 -0.5132654 -0.4457882 0.05921852 -0.5132654 -0.4107255 0.124812 -0.4033052 -0.3984131 0.2021847 -0.4033052 -0.4107255 0.2795574 -0.4033052 -0.4457882 0.3451509 -0.4033052 -0.4982634 0.388979 -0.4033052 -0.560162 0.4043694 -0.4033052 -0.6220606 0.388979 -0.4033052 -0.6745358 0.3451509 -0.4033052 -0.7095985 0.2795574 -0.4033052 -0.7219108 0.2021847 -0.4033052 -0.7095985 0.124812 -0.4033052 -0.6745358 0.05921852 -0.4033052 -0.6220606 0.01539039 -0.4033052 -0.560162 0 -0.4033052 -0.4982634 0.01539039 -0.4033052 -0.4457882 0.05921852 -0.4033052 -0.4107255 0.124812 -0.5132654 -0.4712001 0.2021847 -0.5132654 -0.4779719 0.2447397 -0.5132654 -0.4972564 0.2808161 -0.5132654 -0.5261178 0.3049216 -0.5132654 -0.560162 0.3133863 -0.5132654 -0.5942062 0.3049216 -0.5132654 -0.6230676 0.2808161 -0.5132654 -0.6423521 0.2447397 -0.5132654 -0.6491239 0.2021847 -0.5132654 -0.6423521 0.1596297 -0.5132654 -0.6230676 0.1235533 -0.5132654 -0.5942062 0.09944778 -0.5132654 -0.560162 0.09098309 -0.5132654 -0.5261178 0.09944778 -0.5132654 -0.4972564 0.1235533 -0.5132654 -0.4779719 0.1596297 -0.5189408 -0.4712001 0.2021847 -0.5189408 -0.4779719 0.2447397 -0.5189408 -0.4972564 0.2808161 -0.5189408 -0.5261178 0.3049216 -0.5189408 -0.560162 0.3133863 -0.5189408 -0.5942062 0.3049216 -0.5189408 -0.6230676 0.2808161 -0.5189408 -0.6423521 0.2447397 -0.5189408 -0.6491239 0.2021847 -0.5189408 -0.6423521 0.1596297 -0.5189408 -0.6230676 0.1235533 -0.5189408 -0.5942062 0.09944778 -0.5189408 -0.560162 0.09098309 -0.5189408 -0.5261178 0.09944778 -0.5189408 -0.4972564 0.1235533 -0.5189408 -0.4779719 0.1596297</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_FR-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Wheel_FR-mesh-normals">
+          <float_array id="FordAnglia100E_Wheel_FR-mesh-normals-array" count="372">0 0.9875742 0.1571534 0 0.9875743 0.1571525 -1 0 0 0 0.8819082 0.4714211 0 0.8819078 0.471422 -1 0 0 0 0.6410374 0.7675097 0 0.6410377 0.7675094 -1 0 0 0 0.2412918 0.9704526 0 0.2412925 0.9704524 -1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 -1 0 0 0 -0.6410371 0.7675099 0 -0.6410373 0.7675097 -1 0 0 0 -0.8819084 0.4714208 0 -0.8819078 0.471422 -1 0 0 0 -0.9875743 0.157153 0 -0.9875745 0.1571518 -1 0 0 0 -0.9875743 -0.1571531 0 -0.9875744 -0.1571519 -1 0 0 0 -0.8819083 -0.4714208 0 -0.8819079 -0.4714217 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.7675099 -1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 -1 0 0 0 0.2412922 -0.9704526 0 0.2412923 -0.9704525 -1 0 0 0 0.6410374 -0.7675097 0 0.6410375 -0.7675096 -1 0 0 0 0.8819082 -0.4714212 0 0.8819079 -0.4714217 -1 0 0 0 0.9875742 -0.1571534 0 0.9875743 -0.1571526 -1 0 0 1 0 0 -1 0 0 0 0.9875742 0.1571534 0 0.9875743 0.1571525 -1 0 0 0 0.8819082 0.4714211 0 0.8819078 0.471422 -1 0 0 0 0.6410374 0.7675097 0 0.6410377 0.7675094 -1 0 0 0 0.2412918 0.9704526 0 0.2412925 0.9704524 -1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 -1 0 0 0 -0.6410371 0.7675099 0 -0.6410373 0.7675097 -1 0 0 0 -0.8819084 0.4714208 0 -0.8819078 0.471422 -1 0 0 0 -0.9875743 0.157153 0 -0.9875745 0.1571518 -1 0 0 0 -0.9875743 -0.1571531 0 -0.9875744 -0.1571519 -1 0 0 0 -0.8819083 -0.4714208 0 -0.8819079 -0.4714217 -1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.7675099 -1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 -1 0 0 0 0.2412922 -0.9704526 0 0.2412923 -0.9704525 -1 0 0 0 0.6410374 -0.7675097 0 0.6410375 -0.7675096 -1 0 0 0 0.8819082 -0.4714212 0 0.8819079 -0.4714217 -1 0 0 0 0.9875742 -0.1571534 0 0.9875743 -0.1571526 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_FR-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Wheel_FR-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Wheel_FR-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ETyre-material" count="78">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_FR-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 0 2 33 2 1 2 2 3 17 3 1 3 1 5 34 5 2 5 3 6 18 6 2 6 2 8 35 8 3 8 4 9 19 9 3 9 3 11 36 11 4 11 5 12 20 12 4 12 36 14 5 14 4 14 6 15 21 15 5 15 37 17 6 17 5 17 7 18 22 18 6 18 38 20 7 20 6 20 8 21 23 21 7 21 39 23 8 23 7 23 9 24 24 24 8 24 8 26 41 26 9 26 10 27 25 27 9 27 9 29 42 29 10 29 11 30 26 30 10 30 10 32 43 32 11 32 12 33 27 33 11 33 11 35 44 35 12 35 13 36 28 36 12 36 44 38 13 38 12 38 14 39 29 39 13 39 45 41 14 41 13 41 15 42 30 42 14 42 46 44 15 44 14 44 0 45 31 45 15 45 47 47 0 47 15 47 29 48 30 48 27 48 1 50 17 50 16 50 0 52 32 52 33 52 2 53 18 53 17 53 1 55 33 55 34 55 3 56 19 56 18 56 2 58 34 58 35 58 4 59 20 59 19 59 3 61 35 61 36 61 5 62 21 62 20 62 36 64 37 64 5 64 6 65 22 65 21 65 37 67 38 67 6 67 7 68 23 68 22 68 38 70 39 70 7 70 8 71 24 71 23 71 39 73 40 73 8 73 9 74 25 74 24 74 8 76 40 76 41 76 10 77 26 77 25 77 9 79 41 79 42 79 11 80 27 80 26 80 10 82 42 82 43 82 12 83 28 83 27 83 11 85 43 85 44 85 13 86 29 86 28 86 44 88 45 88 13 88 14 89 30 89 29 89 45 91 46 91 14 91 15 92 31 92 30 92 46 94 47 94 15 94 0 95 16 95 31 95 47 97 32 97 0 97 31 98 16 98 24 98 16 99 17 99 23 99 17 100 18 100 23 100 18 101 19 101 22 101 23 102 18 102 22 102 19 103 20 103 21 103 21 104 22 104 19 104 23 105 24 105 16 105 24 106 25 106 31 106 25 107 26 107 31 107 26 108 27 108 30 108 31 109 26 109 30 109 27 110 28 110 29 110</p>
+        </triangles>
+        <triangles material="FordAnglia100EHub-material" count="46">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_FR-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_FR-mesh-normals" offset="1"/>
+          <p>48 1 33 1 32 1 49 4 34 4 33 4 50 7 35 7 34 7 51 10 36 10 35 10 52 13 37 13 36 13 53 16 38 16 37 16 54 19 39 19 38 19 55 22 40 22 39 22 56 25 41 25 40 25 57 28 42 28 41 28 58 31 43 31 42 31 59 34 44 34 43 34 60 37 45 37 44 37 61 40 46 40 45 40 62 43 47 43 46 43 63 46 32 46 47 46 51 49 50 49 53 49 48 51 49 51 33 51 49 54 50 54 34 54 50 57 51 57 35 57 51 60 52 60 36 60 52 63 53 63 37 63 53 66 54 66 38 66 54 69 55 69 39 69 55 72 56 72 40 72 56 75 57 75 41 75 57 78 58 78 42 78 58 81 59 81 43 81 59 84 60 84 44 84 60 87 61 87 45 87 61 90 62 90 46 90 62 93 63 93 47 93 63 96 48 96 32 96 49 111 48 111 56 111 48 112 63 112 57 112 63 113 62 113 57 113 62 114 61 114 58 114 57 115 62 115 58 115 61 116 60 116 59 116 59 117 58 117 61 117 57 118 56 118 48 118 56 119 55 119 49 119 55 120 54 120 49 120 54 121 53 121 50 121 49 122 54 122 50 122 53 123 52 123 51 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Wheel_FL-mesh" name="FordAnglia100E_Wheel_FL">
+      <mesh>
+        <source id="FordAnglia100E_Wheel_FL-mesh-positions">
+          <float_array id="FordAnglia100E_Wheel_FL-mesh-positions-array" count="192">0.5132654 -0.3984131 0.2021847 0.5132654 -0.4107255 0.2795574 0.5132654 -0.4457882 0.3451509 0.5132654 -0.4982634 0.388979 0.5132654 -0.560162 0.4043694 0.5132654 -0.6220606 0.388979 0.5132654 -0.6745358 0.3451509 0.5132654 -0.7095985 0.2795574 0.5132654 -0.7219108 0.2021847 0.5132654 -0.7095985 0.124812 0.5132654 -0.6745358 0.05921852 0.5132654 -0.6220606 0.01539039 0.5132654 -0.560162 0 0.5132654 -0.4982634 0.01539039 0.5132654 -0.4457882 0.05921852 0.5132654 -0.4107255 0.124812 0.4033052 -0.3984131 0.2021847 0.4033052 -0.4107255 0.2795574 0.4033052 -0.4457882 0.3451509 0.4033052 -0.4982634 0.388979 0.4033052 -0.560162 0.4043694 0.4033052 -0.6220606 0.388979 0.4033052 -0.6745358 0.3451509 0.4033052 -0.7095985 0.2795574 0.4033052 -0.7219108 0.2021847 0.4033052 -0.7095985 0.124812 0.4033052 -0.6745358 0.05921852 0.4033052 -0.6220606 0.01539039 0.4033052 -0.560162 0 0.4033052 -0.4982634 0.01539039 0.4033052 -0.4457882 0.05921852 0.4033052 -0.4107255 0.124812 0.5132654 -0.4712001 0.2021847 0.5132654 -0.4779719 0.2447397 0.5132654 -0.4972564 0.2808161 0.5132654 -0.5261178 0.3049216 0.5132654 -0.560162 0.3133863 0.5132654 -0.5942062 0.3049216 0.5132654 -0.6230676 0.2808161 0.5132654 -0.6423521 0.2447397 0.5132654 -0.6491239 0.2021847 0.5132654 -0.6423521 0.1596297 0.5132654 -0.6230676 0.1235533 0.5132654 -0.5942062 0.09944778 0.5132654 -0.560162 0.09098309 0.5132654 -0.5261178 0.09944778 0.5132654 -0.4972564 0.1235533 0.5132654 -0.4779719 0.1596297 0.5189408 -0.4712001 0.2021847 0.5189408 -0.4779719 0.2447397 0.5189408 -0.4972564 0.2808161 0.5189408 -0.5261178 0.3049216 0.5189408 -0.560162 0.3133863 0.5189408 -0.5942062 0.3049216 0.5189408 -0.6230676 0.2808161 0.5189408 -0.6423521 0.2447397 0.5189408 -0.6491239 0.2021847 0.5189408 -0.6423521 0.1596297 0.5189408 -0.6230676 0.1235533 0.5189408 -0.5942062 0.09944778 0.5189408 -0.560162 0.09098309 0.5189408 -0.5261178 0.09944778 0.5189408 -0.4972564 0.1235533 0.5189408 -0.4779719 0.1596297</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_FL-mesh-positions-array" count="64" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Wheel_FL-mesh-normals">
+          <float_array id="FordAnglia100E_Wheel_FL-mesh-normals-array" count="372">0 0.9875742 0.1571534 0 0.9875743 0.1571525 1 0 0 0 0.8819082 0.4714211 0 0.8819078 0.471422 1 0 0 0 0.6410374 0.7675097 0 0.6410377 0.7675094 1 0 0 0 0.2412918 0.9704526 0 0.2412925 0.9704524 1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 1 0 0 0 -0.6410371 0.7675099 0 -0.6410373 0.7675097 1 0 0 0 -0.8819084 0.4714208 0 -0.8819078 0.471422 1 0 0 0 -0.9875743 0.157153 0 -0.9875745 0.1571518 1 0 0 0 -0.9875743 -0.1571531 0 -0.9875744 -0.1571519 1 0 0 0 -0.8819083 -0.4714208 0 -0.8819079 -0.4714217 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.7675099 1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 1 0 0 0 0.2412922 -0.9704526 0 0.2412923 -0.9704525 1 0 0 0 0.6410374 -0.7675097 0 0.6410375 -0.7675096 1 0 0 0 0.8819082 -0.4714212 0 0.8819079 -0.4714217 1 0 0 0 0.9875742 -0.1571534 0 0.9875743 -0.1571526 1 0 0 -1 0 0 1 0 0 0 0.9875742 0.1571534 0 0.9875743 0.1571525 1 0 0 0 0.8819082 0.4714211 0 0.8819078 0.471422 1 0 0 0 0.6410374 0.7675097 0 0.6410377 0.7675094 1 0 0 0 0.2412918 0.9704526 0 0.2412925 0.9704524 1 0 0 0 -0.2412915 0.9704527 0 -0.2412921 0.9704525 1 0 0 0 -0.6410371 0.7675099 0 -0.6410373 0.7675097 1 0 0 0 -0.8819084 0.4714208 0 -0.8819078 0.471422 1 0 0 0 -0.9875743 0.157153 0 -0.9875745 0.1571518 1 0 0 0 -0.9875743 -0.1571531 0 -0.9875744 -0.1571519 1 0 0 0 -0.8819083 -0.4714208 0 -0.8819079 -0.4714217 1 0 0 0 -0.6410372 -0.7675098 0 -0.6410371 -0.7675099 1 0 0 0 -0.2412919 -0.9704526 0 -0.2412919 -0.9704526 1 0 0 0 0.2412922 -0.9704526 0 0.2412923 -0.9704525 1 0 0 0 0.6410374 -0.7675097 0 0.6410375 -0.7675096 1 0 0 0 0.8819082 -0.4714212 0 0.8819079 -0.4714217 1 0 0 0 0.9875742 -0.1571534 0 0.9875743 -0.1571526 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Wheel_FL-mesh-normals-array" count="124" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Wheel_FL-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Wheel_FL-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100ETyre-material" count="78">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_FL-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 0 2 33 2 32 2 17 3 2 3 1 3 1 5 34 5 33 5 18 6 3 6 2 6 2 8 35 8 34 8 19 9 4 9 3 9 3 11 36 11 35 11 20 12 5 12 4 12 5 14 36 14 4 14 21 15 6 15 5 15 6 17 37 17 5 17 22 18 7 18 6 18 7 20 38 20 6 20 23 21 8 21 7 21 8 23 39 23 7 23 24 24 9 24 8 24 8 26 41 26 40 26 25 27 10 27 9 27 9 29 42 29 41 29 26 30 11 30 10 30 10 32 43 32 42 32 27 33 12 33 11 33 11 35 44 35 43 35 28 36 13 36 12 36 13 38 44 38 12 38 29 39 14 39 13 39 14 41 45 41 13 41 30 42 15 42 14 42 15 44 46 44 14 44 31 45 0 45 15 45 0 47 47 47 15 47 19 48 18 48 21 48 16 50 17 50 1 50 0 52 1 52 33 52 17 53 18 53 2 53 1 55 2 55 34 55 18 56 19 56 3 56 2 58 3 58 35 58 19 59 20 59 4 59 3 61 4 61 36 61 20 62 21 62 5 62 5 64 37 64 36 64 21 65 22 65 6 65 6 67 38 67 37 67 22 68 23 68 7 68 7 70 39 70 38 70 23 71 24 71 8 71 8 73 40 73 39 73 24 74 25 74 9 74 8 76 9 76 41 76 25 77 26 77 10 77 9 79 10 79 42 79 26 80 27 80 11 80 10 82 11 82 43 82 27 83 28 83 12 83 11 85 12 85 44 85 28 86 29 86 13 86 13 88 45 88 44 88 29 89 30 89 14 89 14 91 46 91 45 91 30 92 31 92 15 92 15 94 47 94 46 94 31 95 16 95 0 95 0 97 32 97 47 97 17 98 16 98 24 98 16 99 31 99 25 99 31 100 30 100 25 100 30 101 29 101 26 101 25 102 30 102 26 102 29 103 28 103 27 103 27 104 26 104 29 104 25 105 24 105 16 105 24 106 23 106 17 106 23 107 22 107 17 107 22 108 21 108 18 108 17 109 22 109 18 109 21 110 20 110 19 110</p>
+        </triangles>
+        <triangles material="FordAnglia100EHub-material" count="46">
+          <input semantic="VERTEX" source="#FordAnglia100E_Wheel_FL-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Wheel_FL-mesh-normals" offset="1"/>
+          <p>33 1 48 1 32 1 34 4 49 4 33 4 35 7 50 7 34 7 36 10 51 10 35 10 37 13 52 13 36 13 38 16 53 16 37 16 39 19 54 19 38 19 40 22 55 22 39 22 41 25 56 25 40 25 42 28 57 28 41 28 43 31 58 31 42 31 44 34 59 34 43 34 45 37 60 37 44 37 46 40 61 40 45 40 47 43 62 43 46 43 32 46 63 46 47 46 61 49 62 49 59 49 33 51 49 51 48 51 34 54 50 54 49 54 35 57 51 57 50 57 36 60 52 60 51 60 37 63 53 63 52 63 38 66 54 66 53 66 39 69 55 69 54 69 40 72 56 72 55 72 41 75 57 75 56 75 42 78 58 78 57 78 43 81 59 81 58 81 44 84 60 84 59 84 45 87 61 87 60 87 46 90 62 90 61 90 47 93 63 93 62 93 32 96 48 96 63 96 63 111 48 111 56 111 48 112 49 112 55 112 49 113 50 113 55 113 50 114 51 114 54 114 55 115 50 115 54 115 51 116 52 116 53 116 53 117 54 117 51 117 55 118 56 118 48 118 56 119 57 119 63 119 57 120 58 120 63 120 58 121 59 121 62 121 63 122 58 122 62 122 59 123 60 123 61 123</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Cabin-mesh" name="FordAnglia100E_Cabin">
+      <mesh>
+        <source id="FordAnglia100E_Cabin-mesh-positions">
+          <float_array id="FordAnglia100E_Cabin-mesh-positions-array" count="120">0 -0.4370058 0.6583418 0.5048251 -0.4370058 0.6583418 0.5023009 -0.4370058 0.6597606 0.5048251 -0.4370058 0.6611794 0 -0.4370058 0.6611794 -0.5048251 -0.4370058 0.6611794 -0.5023009 -0.4370058 0.6597606 -0.5048251 -0.4370058 0.6583418 0 -0.227016 0.6676215 0.5048251 -0.227016 0.6676215 0.4847204 -0.227016 0.8442384 0.4694873 -0.227016 1.020855 0 -0.227016 1.02724 -0.4694873 -0.227016 1.020855 -0.4847204 -0.227016 0.8442384 -0.5048251 -0.227016 0.6676215 0 0.1163457 0.7051395 0.5048251 0.1163457 0.7051395 0.4847204 0.1163457 0.8651257 0.4694873 0.1163457 1.025112 0 0.1163457 1.031497 -0.4694873 0.1163457 1.025112 -0.4847204 0.1163457 0.8651257 -0.5048251 0.1163457 0.7051395 0 0.4597074 0.7349111 0.5048251 0.4597074 0.7349111 0.4847204 0.4597074 0.8778833 0.4694873 0.4597074 1.020855 0 0.4597074 1.02724 -0.4694873 0.4597074 1.020855 -0.4847204 0.4597074 0.8778833 -0.5048251 0.4597074 0.7349111 0 0.539163 0.736378 0.5043877 0.539163 0.736378 0.5018658 0.539163 0.7367327 0.5043877 0.539163 0.7370874 0 0.539163 0.7370874 -0.5043877 0.539163 0.7370874 -0.5018658 0.539163 0.7367327 -0.5043877 0.539163 0.736378</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Cabin-mesh-positions-array" count="40" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Cabin-mesh-normals">
+          <float_array id="FordAnglia100E_Cabin-mesh-normals-array" count="228">0 0.0441482 -0.999025 0.4896361 -0.03849399 0.8710768 0.3813496 0.6279352 -0.678432 0 -0.863592 0.5041912 0 -0.863592 0.5041912 -0.3813515 0.6279345 -0.6784315 -0.4896362 -0.03849399 0.8710767 0 0.0441482 -0.999025 0 0.1086202 -0.9940834 0.9935076 -0.01235729 0.1130929 0.9962875 -0.005227208 0.08592927 0.01359707 -0.01239436 0.9998308 -0.01359707 -0.01239436 0.9998308 -0.9962875 -0.005227208 0.08592927 -0.9935076 -0.01235729 0.1130929 0 0.1086202 -0.9940834 0 0.08638203 -0.9962621 0.9921385 -0.01081025 0.124677 0.9954915 -0.00352174 0.09478598 0.01359707 0.01239436 0.9998308 -0.01359707 0.01239436 0.9998308 -0.9954915 -0.00352174 0.09478598 -0.9921385 -0.01081025 0.124677 0 0.08638203 -0.9962621 0 -1 0 0 0.01845836 -0.9998297 0.9896959 0.03366971 0.1391703 0.9926808 -0.05829507 0.1057662 0.003591775 0.9644845 0.2641149 -0.003591775 0.9644845 0.2641149 -0.9926808 -0.05829507 0.1057662 -0.9896959 0.03366971 0.1391703 0 0.01845836 -0.9998297 0 1 0 0 0.0441482 -0.999025 0.9934535 -0.01617491 0.1130867 0.9960923 0.02047258 0.08591246 0.006766736 -0.867393 0.4975777 -0.006766736 -0.867393 0.4975777 -0.9960923 0.02047258 0.08591246 -0.9934535 -0.01617491 0.1130867 0 0.0441482 -0.999025 0 0.1086202 -0.9940834 0.992168 -0.007584512 0.1246806 0.9954969 -0.001174986 0.09478646 0.01359707 -0.01239436 0.9998308 -0.01359707 -0.01239436 0.9998308 -0.9954969 -0.001174986 0.09478646 -0.992168 -0.007584512 0.1246806 0 0.1086202 -0.9940834 0 0.08638203 -0.9962621 0.9902441 -0.005173683 0.1392474 0.994371 0.001313328 0.1059464 0.01359707 0.01239436 0.9998308 -0.01359707 0.01239436 0.9998308 -0.994371 0.001313328 0.1059464 -0.9902441 -0.005173683 0.1392474 0 0.08638203 -0.9962621 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0.01845836 -0.9998297 0.13926 -0.01751214 0.990101 0.06796324 -0.872913 -0.4831191 0 0.9629635 0.2696316 0 0.9629635 0.2696316 -0.06796324 -0.872913 -0.4831191 -0.13926 -0.01751214 0.990101 0 0.01845836 -0.9998297 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Cabin-mesh-normals-array" count="76" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Cabin-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Cabin-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EPaint-material" count="52">
+          <input semantic="VERTEX" source="#FordAnglia100E_Cabin-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Cabin-mesh-normals" offset="1"/>
+          <p>8 0 1 0 0 0 9 1 2 1 1 1 10 2 3 2 2 2 5 5 14 5 6 5 6 6 15 6 7 6 15 7 0 7 7 7 16 8 9 8 8 8 19 11 12 11 11 11 12 12 21 12 13 12 23 15 8 15 15 15 24 16 17 16 16 16 19 19 28 19 20 19 28 20 21 20 20 20 31 23 16 23 23 23 0 24 2 24 4 24 24 25 33 25 25 25 25 26 34 26 26 26 26 27 35 27 27 27 37 30 30 30 29 30 38 31 31 31 30 31 39 32 24 32 31 32 32 33 36 33 34 33 8 34 9 34 1 34 9 35 10 35 2 35 10 36 11 36 3 36 5 39 13 39 14 39 6 40 14 40 15 40 15 41 8 41 0 41 16 42 17 42 9 42 19 45 20 45 12 45 12 46 20 46 21 46 23 49 16 49 8 49 24 50 25 50 17 50 19 53 27 53 28 53 28 54 29 54 21 54 31 57 24 57 16 57 6 58 7 58 0 58 0 59 1 59 2 59 2 60 3 60 4 60 4 61 5 61 6 61 6 62 0 62 4 62 24 63 32 63 33 63 25 64 33 64 34 64 26 65 34 65 35 65 37 68 38 68 30 68 38 69 39 69 31 69 39 70 32 70 24 70 32 71 39 71 38 71 38 72 37 72 36 72 36 73 35 73 34 73 34 74 33 74 32 74 32 75 38 75 36 75</p>
+        </triangles>
+        <triangles material="FordAnglia100EGlass-material" count="24">
+          <input semantic="VERTEX" source="#FordAnglia100E_Cabin-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Cabin-mesh-normals" offset="1"/>
+          <p>11 3 4 3 3 3 4 4 13 4 5 4 17 9 10 9 9 9 18 10 11 10 10 10 13 13 22 13 14 13 14 14 23 14 15 14 25 17 18 17 17 17 26 18 19 18 18 18 21 21 30 21 22 21 22 22 31 22 23 22 27 28 36 28 28 28 36 29 29 29 28 29 11 37 12 37 4 37 4 38 12 38 13 38 17 43 18 43 10 43 18 44 19 44 11 44 13 47 21 47 22 47 14 48 22 48 23 48 25 51 26 51 18 51 26 52 27 52 19 52 21 55 29 55 30 55 22 56 30 56 31 56 27 66 35 66 36 66 36 67 37 67 29 67</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="FordAnglia100E_Hull-mesh" name="FordAnglia100E_Hull">
+      <mesh>
+        <source id="FordAnglia100E_Hull-mesh-positions">
+          <float_array id="FordAnglia100E_Hull-mesh-positions-array" count="660">0 -1.09365 0.1667137 0.2704984 -1.09365 0.1667137 0.4918152 -1.09365 0.1809021 0.507026 -1.09365 0.2619178 0.4892801 -1.09365 0.59946 0 -1.09365 0.59946 -0.4892801 -1.09365 0.59946 -0.507026 -1.09365 0.2619178 -0.4918152 -1.09365 0.1809021 -0.2704984 -1.09365 0.1667137 0 -1.070948 0.1667137 0.2709358 -1.070948 0.1667137 0.4926106 -1.070948 0.1809021 0.507846 -1.070948 0.2619698 0.4900714 -1.070948 0.599696 0 -1.070948 0.599696 -0.4900714 -1.070948 0.599696 -0.507846 -1.070948 0.2619698 -0.4926106 -1.070948 0.1809021 -0.2709358 -1.070948 0.1667137 0 -1.014194 0.1667137 0.2748613 -1.014194 0.1667137 0.4997478 -1.014194 0.1809021 0.5152039 -1.014194 0.2625166 0.4971718 -1.014194 0.6021814 0 -1.014194 0.6021814 -0.4971718 -1.014194 0.6021814 -0.5152039 -1.014194 0.2625166 -0.4997478 -1.014194 0.1809021 -0.2748613 -1.014194 0.1667137 0 -0.7985287 0.1667137 0.2855115 -0.7985287 0.1667137 0.5191118 -0.7985287 0.1809021 0.5351669 -0.7985287 0.2682106 0.5164361 -0.7985287 0.6280634 0 -0.7985287 0.6280634 -0.5164361 -0.7985287 0.6280634 -0.5351669 -0.7985287 0.2682106 -0.5191118 -0.7985287 0.1809021 -0.2855115 -0.7985287 0.1667137 0 -0.560162 0.2376556 0.2897422 -0.560162 0.2376556 0.5268041 -0.560162 0.2518441 0.543097 -0.560162 0.3307105 0.5240886 -0.560162 0.6606319 0 -0.560162 0.6606319 -0.5240886 -0.560162 0.6606319 -0.543097 -0.560162 0.3307105 -0.5268041 -0.560162 0.2518441 -0.2897422 -0.560162 0.2376556 0 -0.5221368 0.2358503 0.290289 -0.5221368 0.2358503 0.5277982 -0.5221368 0.2500388 0.5441218 -0.5221368 0.3299883 0.5250775 -0.5221368 0.6637502 0 -0.5221368 0.6637502 -0.5250775 -0.5221368 0.6637502 -0.5441218 -0.5221368 0.3299883 -0.5277982 -0.5221368 0.2500388 -0.290289 -0.5221368 0.2358503 0 -0.4370058 0.2187181 0.2908585 -0.4370058 0.2187181 0.5288336 -0.4370058 0.2329065 0.5451893 -0.4370058 0.3173082 0.5261076 -0.4370058 0.6668548 0 -0.4370058 0.6668548 -0.5261076 -0.4370058 0.6668548 -0.5451893 -0.4370058 0.3173082 -0.5288336 -0.4370058 0.2329065 -0.2908585 -0.4370058 0.2187181 0 -0.3320109 0.1726641 0.2908585 -0.3320109 0.1726641 0.5288336 -0.3320109 0.1868525 0.5451893 -0.3320109 0.2819392 0.5261076 -0.3320109 0.6693689 0 -0.3320109 0.6693689 -0.5261076 -0.3320109 0.6693689 -0.5451893 -0.3320109 0.2819392 -0.5288336 -0.3320109 0.1868525 -0.2908585 -0.3320109 0.1726641 0 -0.3217952 0.1667137 0.2908585 -0.3217952 0.1667137 0.5288336 -0.3217952 0.1809021 0.5451893 -0.3217952 0.2774057 0.5261076 -0.3217952 0.6698592 0 -0.3217952 0.6698592 -0.5261076 -0.3217952 0.6698592 -0.5451893 -0.3217952 0.2774057 -0.5288336 -0.3217952 0.1809021 -0.2908585 -0.3217952 0.1667137 0 -0.227016 0.1667137 0.2908585 -0.227016 0.1667137 0.5288336 -0.227016 0.1809021 0.5451893 -0.227016 0.2787863 0.5261076 -0.227016 0.6761346 0 -0.227016 0.6761346 -0.5261076 -0.227016 0.6761346 -0.5451893 -0.227016 0.2787863 -0.5288336 -0.227016 0.1809021 -0.2908585 -0.227016 0.1667137 0 0.1163457 0.1667137 0.2908585 0.1163457 0.1667137 0.5288336 0.1163457 0.1809021 0.5451893 0.1163457 0.2870402 0.5261076 0.1163457 0.7136526 0 0.1163457 0.7136526 -0.5261076 0.1163457 0.7136526 -0.5451893 0.1163457 0.2870402 -0.5288336 0.1163457 0.1809021 -0.2908585 0.1163457 0.1667137 0 0.4557346 0.1667137 0.2908585 0.4557346 0.1667137 0.5288336 0.4557346 0.1809021 0.5451893 0.4557346 0.293558 0.5261076 0.4557346 0.7432784 0 0.4557346 0.7432784 -0.5261076 0.4557346 0.7432784 -0.5451893 0.4557346 0.293558 -0.5288336 0.4557346 0.1809021 -0.2908585 0.4557346 0.1667137 0 0.4597074 0.1690587 0.2908585 0.4597074 0.1690587 0.5288336 0.4597074 0.1832471 0.5451893 0.4597074 0.2954191 0.5261076 0.4597074 0.7434241 0 0.4597074 0.7434241 -0.5261076 0.4597074 0.7434241 -0.5451893 0.4597074 0.2954191 -0.5288336 0.4597074 0.1832471 -0.2908585 0.4597074 0.1690587 0 0.539163 0.2076827 0.2906167 0.539163 0.2076827 0.528394 0.539163 0.2218711 0.5447361 0.539163 0.3258686 0.5256704 0.539163 0.744891 0 0.539163 0.744891 -0.5256704 0.539163 0.744891 -0.5447361 0.539163 0.3258686 -0.528394 0.539163 0.2218711 -0.2906167 0.539163 0.2076827 0 0.6941015 0.2376556 0.2877092 0.6941015 0.2376556 0.5231076 0.6941015 0.2518441 0.5392862 0.6941015 0.3481823 0.5204111 0.6941015 0.7400492 0 0.6941015 0.7400492 -0.5204111 0.6941015 0.7400492 -0.5392862 0.6941015 0.3481823 -0.5231076 0.6941015 0.2518441 -0.2877092 0.6941015 0.2376556 0 0.766179 0.2311691 0.2861829 0.766179 0.2311691 0.5203327 0.766179 0.2453575 0.5364255 0.766179 0.3426272 0.5176506 0.766179 0.7377968 0 0.766179 0.7377968 -0.5176506 0.766179 0.7377968 -0.5364255 0.766179 0.3426272 -0.5203327 0.766179 0.2453575 -0.2861829 0.766179 0.2311691 0 0.9324682 0.1667137 0.2825509 0.9324682 0.1667137 0.513729 0.9324682 0.1809021 0.5296175 0.9324682 0.2912088 0.5110809 0.9324682 0.7326003 0 0.9324682 0.7326003 -0.5110809 0.9324682 0.7326003 -0.5296175 0.9324682 0.2912088 -0.513729 0.9324682 0.1809021 -0.2825509 0.9324682 0.1667137 0 0.993195 0.1667137 0.2768831 0.993195 0.1667137 0.5034239 0.993195 0.1809021 0.5189937 0.993195 0.2907913 0.500829 0.993195 0.7307026 0 0.993195 0.7307026 -0.500829 0.993195 0.7307026 -0.5189937 0.993195 0.2907913 -0.5034239 0.993195 0.1809021 -0.2768831 0.993195 0.1667137 0 0.9971678 0.1667137 0.2764909 0.9971678 0.1667137 0.5027108 0.9971678 0.1809021 0.5182585 0.9971678 0.2841269 0.5001195 0.9971678 0.7004104 0 0.9971678 0.7004104 -0.5001195 0.9971678 0.7004104 -0.5182585 0.9971678 0.2841269 -0.5027108 0.9971678 0.1809021 -0.2764909 0.9971678 0.1667137 0 1.036896 0.1667137 0.2729276 1.036896 0.1667137 0.496232 1.036896 0.1809021 0.5115793 1.036896 0.217484 0.4936741 1.036896 0.397488 0 1.036896 0.397488 -0.4936741 1.036896 0.397488 -0.5115793 1.036896 0.217484 -0.496232 1.036896 0.1809021 -0.2729276 1.036896 0.1667137 0 1.046544 0.1667137 0.2722314 1.046544 0.1667137 0.4949661 1.046544 0.1809021 0.5102744 1.046544 0.2012993 0.4924147 1.046544 0.3239212 0 1.046544 0.3239212 -0.4924147 1.046544 0.3239212 -0.5102744 1.046544 0.2012993 -0.4949661 1.046544 0.1809021 -0.2722314 1.046544 0.1667137 0 1.049949 0.1667137 0.272008 1.049949 0.1667137 0.4945599 1.049949 0.1809021 0.5098556 1.049949 0.195587 0.4920106 1.049949 0.2979564 0 1.049949 0.2979564 -0.4920106 1.049949 0.2979564 -0.5098556 1.049949 0.195587 -0.4945599 1.049949 0.1809021 -0.272008 1.049949 0.1667137</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Hull-mesh-positions-array" count="220" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="FordAnglia100E_Hull-mesh-normals">
+          <float_array id="FordAnglia100E_Hull-mesh-normals-array" count="1308">0 0 -1 0.06397753 -0.001232743 -0.9979506 0.9822454 -0.03441351 -0.1844174 0.9979676 -0.03616654 0.05246692 0 -0.01039665 0.9999459 0 -0.01039665 0.9999459 -0.9979676 -0.03616654 0.05246692 -0.9822454 -0.03441351 -0.1844174 -0.06397753 -0.001232743 -0.9979506 0 0 -1 0 0 -1 0.06387412 -0.004417896 -0.9979482 0.9753736 -0.1226598 -0.183306 0.9902885 -0.1288882 0.05211919 0 -0.04375141 0.9990424 0 -0.04375141 0.9990424 -0.9902885 -0.1288882 0.05211919 -0.9753736 -0.1226597 -0.183306 -0.06387412 -0.004417896 -0.9979482 0 0 -1 0 0 -1 0.06296581 -0.003109395 -0.9980108 0.978735 -0.08787798 -0.1853519 0.9942263 -0.09342372 0.05278146 0 -0.1191548 0.9928757 0 -0.1191548 0.9928757 -0.9942263 -0.09342372 0.05278146 -0.978735 -0.08787798 -0.1853519 -0.06296581 -0.003109395 -0.9980108 0 0 -1 0 0.2852517 -0.9584526 0.05813306 0.2838214 -0.9571133 0.9832698 0.02208185 -0.1808121 0.9975537 -0.0468018 0.05192399 0 -0.1353741 0.9907945 0 -0.1353741 0.9907945 -0.9975537 -0.0468018 0.05192399 -0.9832698 0.02208185 -0.1808121 -0.058133 0.2838214 -0.9571133 0 0.2852517 -0.9584526 0 -0.0474236 -0.9988749 0.05967462 -0.04819518 -0.9970537 0.9788728 -0.03022122 -0.2022243 0.9980119 -0.02580451 0.05750054 0 -0.0817328 0.9966543 0 -0.0817328 0.9966543 -0.9980119 -0.02580451 0.05750054 -0.9788728 -0.03022122 -0.2022243 -0.05967462 -0.04819518 -0.9970537 0 -0.0474236 -0.9988749 0 -0.1972902 -0.9803451 0.05845588 -0.1976365 -0.9785309 0.9789199 -0.04204505 -0.1998701 0.9982761 -0.0141564 0.05696105 0 -0.03644388 0.9993357 0 -0.03644388 0.9993357 -0.9982761 -0.0141564 0.05696105 -0.9789199 -0.04204505 -0.1998701 -0.05845588 -0.1976364 -0.9785309 0 -0.1972902 -0.9803451 0 -0.4016877 -0.9157767 0.05451858 -0.4010903 -0.9144148 0.979727 -0.06395524 -0.1898547 0.9985125 -0.001305162 0.0545085 0 -0.02393829 0.9997135 0 -0.02393829 0.9997135 -0.9985125 -0.001305162 0.0545085 -0.979727 -0.06395524 -0.1898547 -0.05451858 -0.4010903 -0.9144148 0 -0.4016877 -0.9157767 0 -0.5033203 -0.8640999 0.05145055 -0.5026537 -0.8629555 0.9827501 -0.07501572 -0.1690406 0.9987866 -0.002360939 0.04919213 0 -0.04794019 0.9988502 0 -0.04794019 0.9988502 -0.9987866 -0.002360999 0.04919213 -0.9827501 -0.07501578 -0.1690406 -0.05145055 -0.5026537 -0.8629555 0 -0.5033203 -0.8640999 0 0 -1 0.05951559 0 -0.9982274 0.98594 0 -0.1670991 0.9988198 -7.07401e-4 0.04856401 0 -0.0660656 0.9978153 0 -0.0660656 0.9978153 -0.9988198 -7.07404e-4 0.04856401 -0.98594 0 -0.1670991 -0.05951559 0 -0.9982274 0 0 -1 0 0 -1 0.05951559 0 -0.9982274 0.9863259 0 -0.1648068 0.9988482 -0.001153051 0.04796713 0 -0.1086201 0.9940834 0 -0.1086201 0.9940834 -0.9988482 -0.001153051 0.04796713 -0.9863259 0 -0.1648068 -0.05951559 0 -0.9982274 0 0 -1 0 0 -1 0.05951559 0 -0.9982274 0.9883343 0 -0.1522999 0.9990009 -8.5811e-4 0.04468363 0 -0.08696097 0.9962117 0 -0.08696097 0.9962117 -0.9990009 -8.58111e-4 0.04468357 -0.9883343 0 -0.1522999 -0.05951559 0 -0.9982274 0 0 -1 0 0.5083216 -0.8611673 0.05127638 0.5076529 -0.8600345 0.986085 0.08450442 -0.143162 0.9989041 -0.01985621 0.04238349 0 -0.0366581 0.9993278 0 -0.0366581 0.9993278 -0.9989041 -0.01985591 0.04238349 -0.986085 0.0845043 -0.143162 -0.05127638 0.5076529 -0.8600345 0 0.5083216 -0.8611673 0 0.4371902 -0.8993691 0.05354082 0.4366949 -0.898015 0.9867199 0.07539707 -0.1438722 0.9990381 -0.01060885 0.04255151 0 -0.01845836 0.9998297 0 -0.01845836 0.9998297 -0.9990381 -0.01060879 0.04255151 -0.9867199 0.07539707 -0.1438722 -0.05354082 0.4366949 -0.898015 0 0.4371902 -0.8993691 0 0.1899297 -0.9817977 0.05846232 0.1915271 -0.9797447 0.9858772 0.06360685 -0.1549202 0.9985584 0.02858042 0.04543489 0 0.03123456 0.9995121 0 0.03123456 0.9995121 -0.9985584 0.02858042 0.04543489 -0.9858772 0.06360691 -0.1549202 -0.05846232 0.1915271 -0.9797446 0 0.1899297 -0.9817977 0 -0.08963155 -0.995975 0.05993562 -0.08718085 -0.9943879 0.9858474 0.0263682 -0.1655588 0.9980534 0.03972792 0.04807323 0 0.03123438 0.9995121 0 0.03123438 0.9995121 -0.9980534 0.03972792 0.04807323 -0.9858474 0.0263682 -0.1655588 -0.05993562 -0.08718085 -0.9943879 0 -0.08963155 -0.995975 0 -0.3614107 -0.9324067 0.05645513 -0.3588845 -0.9316731 0.9865387 -0.01007926 -0.1632178 0.998037 0.04091179 0.04741775 0 0.0312342 0.9995121 0 0.0312342 0.9995121 -0.998037 0.04091179 0.04741775 -0.9865387 -0.01007926 -0.1632178 -0.05645513 -0.3588845 -0.9316731 0 -0.3614107 -0.9324067 0 0 -1 0.06125569 0.01039481 -0.998068 0.9754325 0.1696797 -0.1405007 0.9849905 0.1675786 0.0413655 0 0.03123539 0.9995121 0 0.03123539 0.9995121 -0.9849905 0.1675786 0.0413655 -0.9754325 0.1696797 -0.1405007 -0.06125569 0.01039481 -0.998068 0 0 -1 0 0 -1 0.06250423 0.01122039 -0.9979816 0.9887704 -0.05202192 -0.1400954 0.8961562 0.4421932 0.03700393 0 0.9915094 0.1300346 0 0.9915094 0.1300346 -0.8961561 0.4421933 0.03700393 -0.9887704 -0.05202192 -0.1400953 -0.06250423 0.01122051 -0.9979816 0 0 -1 0 0 -1 0.06259322 0.01020759 -0.9979869 0.985409 -0.08330643 -0.1484225 0.8957127 0.4429169 0.03902947 0 0.9915094 0.1300351 0 0.9915094 0.1300351 -0.8957127 0.4429169 0.03902947 -0.985409 -0.08330643 -0.1484225 -0.06259322 0.01020759 -0.9979869 0 0 -1 0 0 -1 0.06340825 0.008319497 -0.9979531 0.8167113 -0.4643087 -0.3426371 0.7453113 0.662582 0.07413709 0 0.9915096 0.1300337 0 0.9915096 0.1300336 -0.7453113 0.662582 0.07413709 -0.8167113 -0.4643087 -0.3426371 -0.06340825 0.008319497 -0.9979531 0 0 -1 0 0 -1 0.06357014 0.007582962 -0.9979485 0.5919713 -0.6724489 -0.4442774 0.628428 0.772464 0.09152919 0 0.9915089 0.1300383 0 0.9915089 0.1300383 -0.628428 0.7724641 0.09152919 -0.5919714 -0.6724489 -0.4442774 -0.06357014 0.007582783 -0.9979485 0 0 -1 0 -1 0 0 1 0 0 0 -1 0.06387454 -0.002237856 -0.9979555 0.9821908 -0.03505426 -0.1845872 0.9979944 -0.03532928 0.05252474 0 -0.01039665 0.999946 0 -0.01039665 0.999946 -0.9979944 -0.03532928 0.05252474 -0.9821908 -0.03505426 -0.1845872 -0.06387454 -0.002237856 -0.9979555 0 0 -1 0 0 -1 0.0629642 -0.007918119 -0.9979844 0.9748781 -0.1246095 -0.1846215 0.9906053 -0.1262359 0.05258923 0 -0.04375141 0.9990424 0 -0.04375141 0.9990424 -0.9906053 -0.1262359 0.05258923 -0.9748781 -0.1246095 -0.1846215 -0.0629642 -0.007918119 -0.9979844 0 0 -1 0 0 -1 0.06062525 -0.005443334 -0.9981458 0.9798704 -0.08594399 -0.1801871 0.9941305 -0.09501063 0.05174577 0 -0.1191548 0.9928756 0 -0.1191548 0.9928756 -0.9941305 -0.09501063 0.05174577 -0.9798704 -0.08594399 -0.1801871 -0.06062525 -0.005443334 -0.9981458 0 0 -1 0 0.2852517 -0.9584527 0.0573002 0.2830839 -0.957382 0.9791151 0.02046245 -0.2022744 0.9975503 -0.03987807 0.05747395 0 -0.1353741 0.9907946 0 -0.1353741 0.9907946 -0.9975503 -0.03987807 0.05747395 -0.9791151 0.02046245 -0.2022744 -0.0573002 0.2830839 -0.957382 0 0.2852517 -0.9584527 0 -0.0474236 -0.9988749 0.05956077 -0.04889172 -0.9970266 0.979183 -0.0350902 -0.1999238 0.9979079 -0.03062313 0.05694007 0 -0.0817328 0.9966543 0 -0.0817328 0.9966543 -0.9979079 -0.03062313 0.05694007 -0.979183 -0.0350902 -0.1999238 -0.05956077 -0.04889172 -0.9970266 0 -0.0474236 -0.9988749 0 -0.1972902 -0.9803451 0.05834537 -0.1973292 -0.9785995 0.9805008 -0.05016356 -0.1900047 0.9985037 -0.004401326 0.05450803 0 -0.03644388 0.9993357 0 -0.03644388 0.9993357 -0.9985037 -0.004401326 0.05450803 -0.9805008 -0.05016356 -0.1900047 -0.05834537 -0.1973292 -0.9785995 0 -0.1972902 -0.9803451 0 -0.4016877 -0.9157767 0.05451858 -0.4010903 -0.9144148 0.982814 -0.07415115 -0.1690515 0.9986522 0.01656883 0.04918551 0 -0.02393829 0.9997135 0 -0.02393829 0.9997135 -0.9986522 0.01656883 0.04918551 -0.982814 -0.07415115 -0.1690515 -0.05451858 -0.4010903 -0.9144148 0 -0.4016877 -0.9157767 0 -0.5033203 -0.8640999 0.05145055 -0.5026537 -0.8629555 0.9813029 -0.09687399 -0.1663132 0.9985882 0.02154642 0.04855275 0 -0.04794019 0.9988502 0 -0.04794019 0.9988502 -0.9985882 0.02154642 0.04855275 -0.9813029 -0.09687399 -0.1663132 -0.05145055 -0.5026537 -0.8629555 0 -0.5033203 -0.8640999 0 0 -1 0.05951559 0 -0.9982274 0.986323 0.002400636 -0.1648063 0.9988439 -0.003175854 0.04796695 0 -0.0660656 0.9978153 0 -0.0660656 0.9978153 -0.9988439 -0.003175854 0.04796695 -0.986323 0.002400636 -0.1648063 -0.05951559 0 -0.9982274 0 0 -1 0 0 -1 0.05951559 0 -0.9982274 0.9883276 0.003661036 -0.1522989 0.9989892 -0.004882335 0.04468309 0 -0.1086201 0.9940834 0 -0.1086201 0.9940834 -0.9989892 -0.004882335 0.04468309 -0.9883276 0.003661036 -0.1522989 -0.05951559 0 -0.9982274 0 0 -1 0 0 -1 0.05951559 0 -0.9982274 0.989621 0.002759158 -0.1436754 0.9990943 -0.003700375 0.04239159 0 -0.08696097 0.9962117 0 -0.08696097 0.9962117 -0.9990943 -0.003700375 0.04239159 -0.989621 0.002759158 -0.1436754 -0.05951559 0 -0.9982274 0 0 -1 0 0.5083216 -0.8611673 0.05127638 0.5076529 -0.8600345 0.9872837 0.06744003 -0.1439543 0.9990929 -0.001560986 0.04255384 0 -0.0366581 0.9993278 0 -0.0366581 0.9993278 -0.9990929 -0.001560986 0.04255384 -0.9872837 0.06744003 -0.1439543 -0.05127638 0.5076529 -0.8600345 0 0.5083216 -0.8611673 0 0.4371902 -0.8993691 0.05358219 0.4368022 -0.8979604 0.9857894 0.06498652 -0.1549064 0.9989556 0.004658281 0.04545295 0 -0.01845836 0.9998297 0 -0.01845836 0.9998297 -0.9989556 0.004658281 0.04545295 -0.9857894 0.06498652 -0.1549064 -0.05358219 0.4368022 -0.8979604 0 0.4371902 -0.8993691 0 0.1899297 -0.9817977 0.05906093 0.1906664 -0.9798766 0.9845048 0.05844026 -0.1653333 0.9982164 0.03538584 0.04808109 0 0.03123456 0.9995121 0 0.03123456 0.9995121 -0.9982164 0.03538584 0.04808109 -0.9845048 0.05844026 -0.1653333 -0.05906093 0.1906664 -0.9798766 0 0.1899297 -0.9817977 0 -0.08963155 -0.995975 0.06024873 -0.08820319 -0.9942787 0.9863212 0.02328675 -0.1631818 0.9979381 0.04326176 0.04741311 0 0.03123438 0.9995121 0 0.03123438 0.9995121 -0.9979381 0.04326176 0.04741311 -0.9863212 0.02328675 -0.1631818 -0.06024873 -0.08820319 -0.9942787 0 -0.08963155 -0.995975 0 -0.3614107 -0.9324067 0.05715805 -0.3597343 -0.9313024 0.989659 -0.01595228 -0.1425499 0.9976723 0.05380064 0.04189807 0 0.0312342 0.9995121 0 0.0312342 0.9995121 -0.9976723 0.05380064 0.04189807 -0.989659 -0.01595228 -0.1425499 -0.05715805 -0.3597343 -0.9313024 0 -0.3614107 -0.9324067 0 0 -1 0.06250709 0.005833923 -0.9980275 0.9764249 0.1656947 -0.1383461 0.9841787 0.172455 0.04063856 0 0.03123539 0.9995121 0 0.03123539 0.9995121 -0.9841787 0.172455 0.04063856 -0.9764249 0.1656947 -0.1383461 -0.06250709 0.005833923 -0.9980275 0 0 -1 0 0 -1 0.0625953 0.006179928 -0.9980199 0.9736254 0.1747798 -0.1466476 0.9673942 0.2497429 0.04215294 0 0.9915094 0.1300346 0 0.9915094 0.1300346 -0.9673942 0.2497429 0.04215294 -0.9736254 0.1747798 -0.1466476 -0.0625953 0.006179928 -0.9980199 0 0 -1 0 0 -1 0.06340944 0.005687415 -0.9979714 0.9118827 0.1487084 -0.3825646 0.9440226 0.3162333 0.09390318 0 0.9915094 0.1300351 0 0.9915094 0.1300351 -0.9440226 0.3162333 0.09390318 -0.9118827 0.1487084 -0.3825646 -0.06340944 0.005687415 -0.9979714 0 0 -1 0 0 -1 0.06357133 0.004587292 -0.9979667 0.7954384 0.104366 -0.5969803 0.926364 0.3516325 0.1349229 0 0.9915095 0.1300336 0 0.9915095 0.1300336 -0.926364 0.3516325 0.1349229 -0.7954384 0.104366 -0.5969803 -0.06357133 0.004587292 -0.9979667 0 0 -1 0 0 -1 0.06362342 0.004174411 -0.9979653 0.6902095 0.08233171 -0.7189106 0.9117567 0.3787333 0.1589368 0 0.991509 0.1300383 0 0.991509 0.1300383 -0.9117567 0.3787333 0.1589368 -0.6902095 0.08233171 -0.7189106 -0.06362342 0.004174411 -0.9979653 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#FordAnglia100E_Hull-mesh-normals-array" count="436" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="FordAnglia100E_Hull-mesh-vertices">
+          <input semantic="POSITION" source="#FordAnglia100E_Hull-mesh-positions"/>
+        </vertices>
+        <triangles material="FordAnglia100EPaint-material" count="310">
+          <input semantic="VERTEX" source="#FordAnglia100E_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Hull-mesh-normals" offset="1"/>
+          <p>11 1 2 1 1 1 12 2 3 2 2 2 13 3 4 3 3 3 4 4 15 4 5 4 15 5 6 5 5 5 6 6 17 6 7 6 7 7 18 7 8 7 21 11 12 11 11 11 22 12 13 12 12 12 23 13 14 13 13 13 14 14 25 14 15 14 25 15 16 15 15 15 16 16 27 16 17 16 17 17 28 17 18 17 31 21 22 21 21 21 32 22 23 22 22 22 33 23 24 23 23 23 24 24 35 24 25 24 35 25 26 25 25 25 26 26 37 26 27 26 27 27 38 27 28 27 41 31 32 31 31 31 42 32 33 32 32 32 43 33 34 33 33 33 34 34 45 34 35 34 45 35 36 35 35 35 36 36 47 36 37 36 37 37 48 37 38 37 51 41 42 41 41 41 42 42 53 42 43 42 53 43 44 43 43 43 44 44 55 44 45 44 55 45 46 45 45 45 46 46 57 46 47 46 57 47 48 47 47 47 51 51 62 51 52 51 52 52 63 52 53 52 53 53 64 53 54 53 54 54 65 54 55 54 65 55 56 55 55 55 66 56 57 56 56 56 67 57 58 57 57 57 61 61 72 61 62 61 62 62 73 62 63 62 63 63 74 63 64 63 74 64 65 64 64 64 75 65 66 65 65 65 76 66 67 66 66 66 77 67 68 67 67 67 71 71 82 71 72 71 72 72 83 72 73 72 73 73 84 73 74 73 84 74 75 74 74 74 85 75 76 75 75 75 86 76 77 76 76 76 87 77 78 77 77 77 91 81 82 81 81 81 92 82 83 82 82 82 93 83 84 83 83 83 94 84 85 84 84 84 95 85 86 85 85 85 86 86 97 86 87 86 87 87 98 87 88 87 101 91 92 91 91 91 102 92 93 92 92 92 103 93 94 93 93 93 104 94 95 94 94 94 105 95 96 95 95 95 96 96 107 96 97 96 97 97 108 97 98 97 111 101 102 101 101 101 112 102 103 102 102 102 113 103 104 103 103 103 114 104 105 104 104 104 115 105 106 105 105 105 106 106 117 106 107 106 107 107 118 107 108 107 121 111 112 111 111 111 122 112 113 112 112 112 123 113 114 113 113 113 124 114 115 114 114 114 125 115 116 115 115 115 116 116 127 116 117 116 117 117 128 117 118 117 131 121 122 121 121 121 132 122 123 122 122 122 133 123 124 123 123 123 134 124 125 124 124 124 125 125 136 125 126 125 126 126 137 126 127 126 127 127 138 127 128 127 131 131 142 131 132 131 142 132 133 132 132 132 143 133 134 133 133 133 144 134 135 134 134 134 135 135 146 135 136 135 136 136 147 136 137 136 137 137 148 137 138 137 141 141 152 141 142 141 142 142 153 142 143 142 143 143 154 143 144 143 154 144 145 144 144 144 145 145 156 145 146 145 156 146 147 146 146 146 157 147 148 147 147 147 151 151 162 151 152 151 152 152 163 152 153 152 153 153 164 153 154 153 164 154 155 154 154 154 155 155 166 155 156 155 166 156 157 156 156 156 167 157 158 157 157 157 161 161 172 161 162 161 162 162 173 162 163 162 163 163 174 163 164 163 174 164 165 164 164 164 165 165 176 165 166 165 176 166 167 166 166 166 177 167 168 167 167 167 171 171 182 171 172 171 172 172 183 172 173 172 173 173 184 173 174 173 184 174 175 174 174 174 175 175 186 175 176 175 186 176 177 176 176 176 187 177 178 177 177 177 181 181 192 181 182 181 182 182 193 182 183 182 183 183 194 183 184 183 194 184 185 184 184 184 185 185 196 185 186 185 196 186 187 186 186 186 197 187 188 187 187 187 191 191 202 191 192 191 192 192 203 192 193 192 193 193 204 193 194 193 204 194 195 194 194 194 195 195 206 195 196 195 206 196 197 196 196 196 207 197 198 197 197 197 201 201 212 201 202 201 202 202 213 202 203 202 203 203 214 203 204 203 214 204 205 204 204 204 205 205 216 205 206 205 216 206 207 206 206 206 217 207 208 207 207 207 6 210 7 210 9 210 211 211 210 211 215 211 11 213 12 213 2 213 12 214 13 214 3 214 13 215 14 215 4 215 4 216 14 216 15 216 15 217 16 217 6 217 6 218 16 218 17 218 7 219 17 219 18 219 21 223 22 223 12 223 22 224 23 224 13 224 23 225 24 225 14 225 14 226 24 226 25 226 25 227 26 227 16 227 16 228 26 228 27 228 17 229 27 229 28 229 31 233 32 233 22 233 32 234 33 234 23 234 33 235 34 235 24 235 24 236 34 236 35 236 35 237 36 237 26 237 26 238 36 238 37 238 27 239 37 239 38 239 41 243 42 243 32 243 42 244 43 244 33 244 43 245 44 245 34 245 34 246 44 246 45 246 45 247 46 247 36 247 36 248 46 248 47 248 37 249 47 249 48 249 51 253 52 253 42 253 42 254 52 254 53 254 53 255 54 255 44 255 44 256 54 256 55 256 55 257 56 257 46 257 46 258 56 258 57 258 57 259 58 259 48 259 51 263 61 263 62 263 52 264 62 264 63 264 53 265 63 265 64 265 54 266 64 266 65 266 65 267 66 267 56 267 66 268 67 268 57 268 67 269 68 269 58 269 61 273 71 273 72 273 62 274 72 274 73 274 63 275 73 275 74 275 74 276 75 276 65 276 75 277 76 277 66 277 76 278 77 278 67 278 77 279 78 279 68 279 71 283 81 283 82 283 72 284 82 284 83 284 73 285 83 285 84 285 84 286 85 286 75 286 85 287 86 287 76 287 86 288 87 288 77 288 87 289 88 289 78 289 91 293 92 293 82 293 92 294 93 294 83 294 93 295 94 295 84 295 94 296 95 296 85 296 95 297 96 297 86 297 86 298 96 298 97 298 87 299 97 299 98 299 101 303 102 303 92 303 102 304 103 304 93 304 103 305 104 305 94 305 104 306 105 306 95 306 105 307 106 307 96 307 96 308 106 308 107 308 97 309 107 309 108 309 111 313 112 313 102 313 112 314 113 314 103 314 113 315 114 315 104 315 114 316 115 316 105 316 115 317 116 317 106 317 106 318 116 318 117 318 107 319 117 319 118 319 121 323 122 323 112 323 122 324 123 324 113 324 123 325 124 325 114 325 124 326 125 326 115 326 125 327 126 327 116 327 116 328 126 328 127 328 117 329 127 329 128 329 131 333 132 333 122 333 132 334 133 334 123 334 133 335 134 335 124 335 134 336 135 336 125 336 125 337 135 337 136 337 126 338 136 338 137 338 127 339 137 339 138 339 131 343 141 343 142 343 142 344 143 344 133 344 143 345 144 345 134 345 144 346 145 346 135 346 135 347 145 347 146 347 136 348 146 348 147 348 137 349 147 349 148 349 141 353 151 353 152 353 142 354 152 354 153 354 143 355 153 355 154 355 154 356 155 356 145 356 145 357 155 357 156 357 156 358 157 358 147 358 157 359 158 359 148 359 151 363 161 363 162 363 152 364 162 364 163 364 153 365 163 365 164 365 164 366 165 366 155 366 155 367 165 367 166 367 166 368 167 368 157 368 167 369 168 369 158 369 161 373 171 373 172 373 162 374 172 374 173 374 163 375 173 375 174 375 174 376 175 376 165 376 165 377 175 377 176 377 176 378 177 378 167 378 177 379 178 379 168 379 171 383 181 383 182 383 172 384 182 384 183 384 173 385 183 385 184 385 184 386 185 386 175 386 175 387 185 387 186 387 186 388 187 388 177 388 187 389 188 389 178 389 181 393 191 393 192 393 182 394 192 394 193 394 183 395 193 395 194 395 194 396 195 396 185 396 185 397 195 397 196 397 196 398 197 398 187 398 197 399 198 399 188 399 191 403 201 403 202 403 192 404 202 404 203 404 193 405 203 405 204 405 204 406 205 406 195 406 195 407 205 407 206 407 206 408 207 408 197 408 207 409 208 409 198 409 201 413 211 413 212 413 202 414 212 414 213 414 203 415 213 415 214 415 214 416 215 416 205 416 205 417 215 417 216 417 216 418 217 418 207 418 217 419 218 419 208 419 8 422 9 422 7 422 9 423 0 423 5 423 0 424 1 424 5 424 1 425 2 425 3 425 5 426 1 426 4 426 3 427 4 427 1 427 5 428 6 428 9 428 210 429 219 429 215 429 219 430 218 430 216 430 215 431 219 431 216 431 218 432 217 432 216 432 215 433 214 433 211 433 214 434 213 434 212 434 211 435 214 435 212 435</p>
+        </triangles>
+        <triangles material="FordAnglia100EBumper-material" count="126">
+          <input semantic="VERTEX" source="#FordAnglia100E_Hull-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#FordAnglia100E_Hull-mesh-normals" offset="1"/>
+          <p>10 0 1 0 0 0 8 8 19 8 9 8 9 9 10 9 0 9 20 10 11 10 10 10 18 18 29 18 19 18 19 19 20 19 10 19 30 20 21 20 20 20 28 28 39 28 29 28 29 29 30 29 20 29 40 30 31 30 30 30 38 38 49 38 39 38 39 39 40 39 30 39 50 40 41 40 40 40 48 48 59 48 49 48 49 49 50 49 40 49 60 50 51 50 50 50 68 58 59 58 58 58 59 59 60 59 50 59 70 60 61 60 60 60 78 68 69 68 68 68 79 69 60 69 69 69 80 70 71 70 70 70 88 78 79 78 78 78 89 79 70 79 79 79 90 80 81 80 80 80 98 88 89 88 88 88 99 89 80 89 89 89 100 90 91 90 90 90 108 98 99 98 98 98 109 99 90 99 99 99 110 100 101 100 100 100 118 108 109 108 108 108 119 109 100 109 109 109 120 110 111 110 110 110 118 118 129 118 119 118 129 119 110 119 119 119 120 120 131 120 121 120 128 128 139 128 129 128 139 129 120 129 129 129 130 130 141 130 131 130 148 138 139 138 138 138 149 139 130 139 139 139 140 140 151 140 141 140 158 148 149 148 148 148 159 149 140 149 149 149 150 150 161 150 151 150 168 158 159 158 158 158 169 159 150 159 159 159 160 160 171 160 161 160 178 168 169 168 168 168 179 169 160 169 169 169 170 170 181 170 171 170 188 178 179 178 178 178 189 179 170 179 179 179 180 180 191 180 181 180 198 188 189 188 188 188 199 189 180 189 189 189 190 190 201 190 191 190 208 198 199 198 198 198 209 199 190 199 199 199 200 200 211 200 201 200 218 208 209 208 208 208 219 209 200 209 209 209 10 212 11 212 1 212 8 220 18 220 19 220 9 221 19 221 10 221 20 222 21 222 11 222 18 230 28 230 29 230 19 231 29 231 20 231 30 232 31 232 21 232 28 240 38 240 39 240 29 241 39 241 30 241 40 242 41 242 31 242 38 250 48 250 49 250 39 251 49 251 40 251 50 252 51 252 41 252 48 260 58 260 59 260 49 261 59 261 50 261 60 262 61 262 51 262 68 270 69 270 59 270 59 271 69 271 60 271 70 272 71 272 61 272 78 280 79 280 69 280 79 281 70 281 60 281 80 282 81 282 71 282 88 290 89 290 79 290 89 291 80 291 70 291 90 292 91 292 81 292 98 300 99 300 89 300 99 301 90 301 80 301 100 302 101 302 91 302 108 310 109 310 99 310 109 311 100 311 90 311 110 312 111 312 101 312 118 320 119 320 109 320 119 321 110 321 100 321 120 322 121 322 111 322 118 330 128 330 129 330 129 331 120 331 110 331 120 332 130 332 131 332 128 340 138 340 139 340 139 341 130 341 120 341 130 342 140 342 141 342 148 350 149 350 139 350 149 351 140 351 130 351 140 352 150 352 151 352 158 360 159 360 149 360 159 361 150 361 140 361 150 362 160 362 161 362 168 370 169 370 159 370 169 371 160 371 150 371 160 372 170 372 171 372 178 380 179 380 169 380 179 381 170 381 160 381 170 382 180 382 181 382 188 390 189 390 179 390 189 391 180 391 170 391 180 392 190 392 191 392 198 400 199 400 189 400 199 401 190 401 180 401 190 402 200 402 201 402 208 410 209 410 199 410 209 411 200 411 190 411 200 412 210 412 211 412 218 420 219 420 209 420 219 421 210 421 200 421</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="FordAnglia100E_Plate_R" name="FordAnglia100E_Plate_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Plate_R-mesh" name="FordAnglia100E_Plate_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EPlate-material" target="#FordAnglia100EPlate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Plate_F" name="FordAnglia100E_Plate_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Plate_F-mesh" name="FordAnglia100E_Plate_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EPlate-material" target="#FordAnglia100EPlate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Bumper_R" name="FordAnglia100E_Bumper_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Bumper_R-mesh" name="FordAnglia100E_Bumper_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EPaint-material" target="#FordAnglia100EPaint-material"/>
+              <instance_material symbol="FordAnglia100EBumper-material" target="#FordAnglia100EBumper-material"/>
+              <instance_material symbol="FordAnglia100EChrome-material" target="#FordAnglia100EChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Bumper_F" name="FordAnglia100E_Bumper_F" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Bumper_F-mesh" name="FordAnglia100E_Bumper_F">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EPaint-material" target="#FordAnglia100EPaint-material"/>
+              <instance_material symbol="FordAnglia100EBumper-material" target="#FordAnglia100EBumper-material"/>
+              <instance_material symbol="FordAnglia100EChrome-material" target="#FordAnglia100EChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Grille" name="FordAnglia100E_Grille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Grille-mesh" name="FordAnglia100E_Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EGrille-material" target="#FordAnglia100EGrille-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Taillamp_R" name="FordAnglia100E_Taillamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Taillamp_R-mesh" name="FordAnglia100E_Taillamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ETail-material" target="#FordAnglia100ETail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Taillamp_L" name="FordAnglia100E_Taillamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Taillamp_L-mesh" name="FordAnglia100E_Taillamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ETail-material" target="#FordAnglia100ETail-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Headlamp_R" name="FordAnglia100E_Headlamp_R" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Headlamp_R-mesh" name="FordAnglia100E_Headlamp_R">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ELamp-material" target="#FordAnglia100ELamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Headlamp_L" name="FordAnglia100E_Headlamp_L" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Headlamp_L-mesh" name="FordAnglia100E_Headlamp_L">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ELamp-material" target="#FordAnglia100ELamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Wheel_RR" name="FordAnglia100E_Wheel_RR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Wheel_RR-mesh" name="FordAnglia100E_Wheel_RR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ETyre-material" target="#FordAnglia100ETyre-material"/>
+              <instance_material symbol="FordAnglia100EHub-material" target="#FordAnglia100EHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Wheel_RL" name="FordAnglia100E_Wheel_RL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Wheel_RL-mesh" name="FordAnglia100E_Wheel_RL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ETyre-material" target="#FordAnglia100ETyre-material"/>
+              <instance_material symbol="FordAnglia100EHub-material" target="#FordAnglia100EHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Wheel_FR" name="FordAnglia100E_Wheel_FR" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Wheel_FR-mesh" name="FordAnglia100E_Wheel_FR">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ETyre-material" target="#FordAnglia100ETyre-material"/>
+              <instance_material symbol="FordAnglia100EHub-material" target="#FordAnglia100EHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Wheel_FL" name="FordAnglia100E_Wheel_FL" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Wheel_FL-mesh" name="FordAnglia100E_Wheel_FL">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100ETyre-material" target="#FordAnglia100ETyre-material"/>
+              <instance_material symbol="FordAnglia100EHub-material" target="#FordAnglia100EHub-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Cabin" name="FordAnglia100E_Cabin" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Cabin-mesh" name="FordAnglia100E_Cabin">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EPaint-material" target="#FordAnglia100EPaint-material"/>
+              <instance_material symbol="FordAnglia100EGlass-material" target="#FordAnglia100EGlass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="FordAnglia100E_Hull" name="FordAnglia100E_Hull" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#FordAnglia100E_Hull-mesh" name="FordAnglia100E_Hull">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="FordAnglia100EPaint-material" target="#FordAnglia100EPaint-material"/>
+              <instance_material symbol="FordAnglia100EBumper-material" target="#FordAnglia100EBumper-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

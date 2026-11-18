@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-16T07:50:34</created>
+    <modified>2026-11-16T07:50:34</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="RenaultClioIGlass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.065 0.135 0.19 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIPlastic-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.032 0.038 0.044 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIPlateWhite-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.88 0.88 0.82 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIPlateYellow-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.92 0.62 0.035 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioISilver-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.57 0.57 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioITailRed-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.58 0.026 0.027 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIAmber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.77 0.25 0.025 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIHeadlamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.84 0.86 0.79 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIRubber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.021 0.024 0.027 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="RenaultClioIPaint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.86 0.86 0.82 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="RenaultClioIGlass-material" name="RenaultClioIGlass">
+      <instance_effect url="#RenaultClioIGlass-effect"/>
+    </material>
+    <material id="RenaultClioIPlastic-material" name="RenaultClioIPlastic">
+      <instance_effect url="#RenaultClioIPlastic-effect"/>
+    </material>
+    <material id="RenaultClioIPlateWhite-material" name="RenaultClioIPlateWhite">
+      <instance_effect url="#RenaultClioIPlateWhite-effect"/>
+    </material>
+    <material id="RenaultClioIPlateYellow-material" name="RenaultClioIPlateYellow">
+      <instance_effect url="#RenaultClioIPlateYellow-effect"/>
+    </material>
+    <material id="RenaultClioISilver-material" name="RenaultClioISilver">
+      <instance_effect url="#RenaultClioISilver-effect"/>
+    </material>
+    <material id="RenaultClioITailRed-material" name="RenaultClioITailRed">
+      <instance_effect url="#RenaultClioITailRed-effect"/>
+    </material>
+    <material id="RenaultClioIAmber-material" name="RenaultClioIAmber">
+      <instance_effect url="#RenaultClioIAmber-effect"/>
+    </material>
+    <material id="RenaultClioIHeadlamp-material" name="RenaultClioIHeadlamp">
+      <instance_effect url="#RenaultClioIHeadlamp-effect"/>
+    </material>
+    <material id="RenaultClioIRubber-material" name="RenaultClioIRubber">
+      <instance_effect url="#RenaultClioIRubber-effect"/>
+    </material>
+    <material id="RenaultClioIPaint-material" name="RenaultClioIPaint">
+      <instance_effect url="#RenaultClioIPaint-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="RenaultClioIWindscreen_002-mesh" name="RenaultClioIWindscreen.002">
+      <mesh>
+        <source id="RenaultClioIWindscreen_002-mesh-positions">
+          <float_array id="RenaultClioIWindscreen_002-mesh-positions-array" count="180">-0.5022694 -0.5089564 0.664592 0.5022694 -0.5089564 0.664592 0.4306179 -0.2487439 0.9192738 -0.4306179 -0.2487439 0.9192738 -0.5022694 -0.5100061 0.6662677 0.5022694 -0.5100061 0.6662677 0.4306179 -0.2497936 0.9209495 -0.4306179 -0.2497936 0.9209495 -0.549843 -0.4619776 0.6588429 -0.549843 0.1560735 0.6588429 -0.4798339 0.1560735 0.9333885 -0.4798339 -0.1447227 0.9333885 -0.4859846 -0.2105573 0.9092682 -0.5519053 -0.4619776 0.6593688 -0.5519053 0.1560735 0.6593688 -0.4818962 0.1560735 0.9339143 -0.4818962 -0.1447227 0.9339143 -0.4880468 -0.2105573 0.909794 -0.549843 0.2031793 0.6588429 -0.5482149 0.7582334 0.6652277 -0.5379035 0.7678816 0.7056646 -0.4854419 0.5664049 0.9113965 -0.4798339 0.4835441 0.9333885 -0.4798339 0.2031793 0.9333885 -0.5519053 0.2031793 0.6593688 -0.5502771 0.7582334 0.6657536 -0.5399658 0.7678816 0.7061905 -0.4875041 0.5664049 0.9119223 -0.4818962 0.4835441 0.9339143 -0.4818962 0.2031793 0.9339143 0.549843 -0.4619776 0.6588429 0.549843 0.1560735 0.6588429 0.4798339 0.1560735 0.9333885 0.4798339 -0.1447227 0.9333885 0.4859846 -0.2105573 0.9092682 0.5519053 -0.4619776 0.6593688 0.5519053 0.1560735 0.6593688 0.4818962 0.1560735 0.9339143 0.4818962 -0.1447227 0.9339143 0.4880468 -0.2105573 0.909794 0.549843 0.2031793 0.6588429 0.5482149 0.7582334 0.6652277 0.5379035 0.7678816 0.7056646 0.4854419 0.5664049 0.9113965 0.4798339 0.4835441 0.9333885 0.4798339 0.2031793 0.9333885 0.5519053 0.2031793 0.6593688 0.5502771 0.7582334 0.6657536 0.5399658 0.7678816 0.7061905 0.4875041 0.5664049 0.9119223 0.4818962 0.4835441 0.9339143 0.4818962 0.2031793 0.9339143 -0.4717643 0.9190384 0.6885218 0.4717643 0.9190384 0.6885218 0.4306179 0.6370247 0.9197927 -0.4306179 0.6370247 0.9197927 -0.4717643 0.9199724 0.6903013 0.4717643 0.9199724 0.6903013 0.4306179 0.6379587 0.9215722 -0.4306179 0.6379587 0.9215722</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWindscreen_002-mesh-positions-array" count="60" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIWindscreen_002-mesh-normals">
+          <float_array id="RenaultClioIWindscreen_002-mesh-normals-array" count="288">0 0.6994712 -0.7146609 0 -0.699471 0.714661 0 -0.8474594 -0.5308603 0.9803109 0.1673398 0.104824 0 0.8474577 0.5308631 -0.9803107 0.1673389 0.104826 0.9689918 0 -0.2470929 -0.9689918 0 0.2470929 -0.2470996 0 -0.9689901 0 1 0 0.2470733 0 0.9689968 0.2311053 -0.3536657 0.9063723 0.1722835 -0.7167733 0.675688 0.9689918 0 -0.2470929 -0.968992 -9.79752e-7 0.247092 -0.2470822 0.01187026 -0.9689218 -0.05566114 0.9742991 -0.2182731 0.1700704 0.7253796 0.6670087 0.2382962 0.2641721 0.9345738 0.2470733 0 0.9689968 0 -1 0 -0.9689918 0 -0.2470929 0.9689919 -2.36033e-7 0.2470927 0.2470996 0 -0.9689901 0 1 0 -0.2470733 0 0.9689968 -0.2311054 -0.3536658 0.9063724 -0.1722859 -0.7167729 0.675688 -0.9689918 0 -0.2470927 0.9689918 -2.22374e-7 0.2470932 0.2470822 0.01187026 -0.9689218 0.0556612 0.974299 -0.2182731 -0.1700904 0.7253797 0.6670035 -0.2382928 0.2641723 0.9345746 -0.2470733 0 0.9689968 0 -1 0 0 -0.6341119 -0.7732413 0 0.634112 0.7732413 0 0.8854452 -0.4647438 0.9934304 -0.1013286 0.05318468 0 -0.8854452 0.4647437 -0.9934304 -0.1013286 0.05318433 0 0.6994712 -0.7146608 0 -0.699471 0.714661 0 -0.8474594 -0.5308603 0.9803109 0.1673393 0.1048244 0 0.8474577 0.5308631 -0.9803109 0.1673398 0.104824 0.9689919 2.22673e-7 -0.2470927 0.9689918 0 -0.247093 -0.9689918 0 0.247093 -0.9689919 -2.36033e-7 0.2470927 -0.2470996 0 -0.9689901 0 1 0 0.2470733 0 0.9689968 0.2311054 -0.3536658 0.9063724 0.1723042 -0.7167727 0.6756834 0.9689918 0 -0.2470929 0.9689918 0 -0.2470928 0.968992 1.02429e-6 -0.247092 -0.9689918 0 0.2470927 -0.9689918 0 0.2470929 -0.9689918 -1.87262e-7 0.2470932 -0.2470822 0.01187026 -0.9689218 -0.0556612 0.974299 -0.2182731 0.1700908 0.7253794 0.6670036 0.2382929 0.2641721 0.9345745 0.2470733 0 0.9689968 0 -1 0 -0.9689918 0 -0.247093 -0.9689919 2.18219e-7 -0.2470926 0.9689918 0 0.247093 0.9689918 0 0.2470929 0.2470996 0 -0.9689901 0 1 0 -0.2470733 0 0.9689968 -0.2311054 -0.3536658 0.9063724 -0.1723042 -0.7167727 0.6756834 -0.9689918 0 -0.2470929 -0.9689918 0 -0.2470929 -0.968992 1.02429e-6 -0.247092 0.9689918 0 0.2470929 0.9689918 0 0.2470927 0.968992 -9.79752e-7 0.247092 0.2470822 0.01187026 -0.9689218 0.0556612 0.974299 -0.2182731 -0.1700704 0.7253796 0.6670087 -0.2382962 0.2641721 0.9345738 -0.2470733 0 0.9689968 0 -1 0 0 -0.634112 -0.7732413 0 0.6341119 0.7732413 0 0.8854452 -0.4647438 0.9934304 -0.1013286 0.05318433 0 -0.8854452 0.4647437 -0.9934304 -0.1013286 0.05318433</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWindscreen_002-mesh-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIWindscreen_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIWindscreen_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIGlass-material" count="96">
+          <input semantic="VERTEX" source="#RenaultClioIWindscreen_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWindscreen_002-mesh-normals" offset="1"/>
+          <p>2 0 0 0 3 0 5 1 7 1 4 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 3 5 4 5 7 5 9 6 10 6 11 6 16 7 15 7 14 7 13 8 9 8 8 8 9 9 15 9 10 9 15 10 11 10 10 10 16 11 12 11 11 11 17 12 8 12 12 12 21 13 22 13 18 13 27 14 26 14 25 14 18 15 25 15 19 15 25 16 20 16 19 16 20 17 27 17 21 17 21 18 28 18 22 18 28 19 23 19 22 19 29 20 18 20 23 20 33 21 32 21 31 21 36 22 38 22 39 22 31 23 35 23 30 23 31 24 37 24 36 24 33 25 37 25 32 25 34 26 38 26 33 26 30 27 39 27 34 27 40 28 43 28 41 28 49 29 50 29 46 29 40 30 47 30 46 30 42 31 47 31 41 31 42 32 49 32 48 32 43 33 50 33 49 33 45 34 50 34 44 34 40 35 51 35 45 35 52 36 54 36 55 36 59 37 57 37 56 37 56 38 53 38 52 38 57 39 54 39 53 39 58 40 55 40 54 40 55 41 56 41 52 41 2 42 1 42 0 42 5 43 6 43 7 43 1 44 5 44 4 44 2 45 6 45 5 45 3 46 7 46 6 46 3 47 0 47 4 47 11 48 12 48 9 48 12 49 8 49 9 49 14 50 13 50 17 50 17 51 16 51 14 51 13 52 14 52 9 52 9 53 14 53 15 53 15 54 16 54 11 54 16 55 17 55 12 55 17 56 13 56 8 56 22 57 23 57 18 57 18 58 19 58 21 58 19 59 20 59 21 59 25 60 24 60 27 60 24 61 29 61 28 61 27 62 24 62 28 62 18 63 24 63 25 63 25 64 26 64 20 64 20 65 26 65 27 65 21 66 27 66 28 66 28 67 29 67 23 67 29 68 24 68 18 68 30 69 34 69 31 69 34 70 33 70 31 70 39 71 35 71 36 71 36 72 37 72 38 72 31 73 36 73 35 73 31 74 32 74 37 74 33 75 38 75 37 75 34 76 39 76 38 76 30 77 35 77 39 77 40 78 45 78 44 78 44 79 43 79 40 79 43 80 42 80 41 80 51 81 46 81 50 81 46 82 47 82 49 82 47 83 48 83 49 83 40 84 41 84 47 84 42 85 48 85 47 85 42 86 43 86 49 86 43 87 44 87 50 87 45 88 51 88 50 88 40 89 46 89 51 89 52 90 53 90 54 90 59 91 58 91 57 91 56 92 57 92 53 92 57 93 58 93 54 93 58 94 59 94 55 94 55 95 59 95 56 95</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIMirrorL_002-mesh" name="RenaultClioIMirrorL.002">
+      <mesh>
+        <source id="RenaultClioIMirrorL_002-mesh-positions">
+          <float_array id="RenaultClioIMirrorL_002-mesh-positions-array" count="48">-0.5732114 -0.4923409 0.6473458 -0.5192955 -0.4923409 0.6473458 -0.5192955 -0.4021021 0.6473458 -0.5732114 -0.4021021 0.6473458 -0.5732114 -0.4923409 0.7133218 -0.5192955 -0.4923409 0.7133218 -0.5192955 -0.4021021 0.7133218 -0.5732114 -0.4021021 0.7133218 0.5192955 -0.4923409 0.6473458 0.5732114 -0.4923409 0.6473458 0.5732114 -0.4021021 0.6473458 0.5192955 -0.4021021 0.6473458 0.5192955 -0.4923409 0.7133218 0.5732114 -0.4923409 0.7133218 0.5732114 -0.4021021 0.7133218 0.5192955 -0.4021021 0.7133218</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIMirrorL_002-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIMirrorL_002-mesh-normals">
+          <float_array id="RenaultClioIMirrorL_002-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIMirrorL_002-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIMirrorL_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIMirrorL_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIPlastic-material" count="24">
+          <input semantic="VERTEX" source="#RenaultClioIMirrorL_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIMirrorL_002-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 5 1 7 1 4 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 11 6 9 6 8 6 13 7 15 7 12 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 3 12 2 12 1 12 5 13 6 13 7 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17 11 18 10 18 9 18 13 19 14 19 15 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIFrontPlate_002-mesh" name="RenaultClioIFrontPlate.002">
+      <mesh>
+        <source id="RenaultClioIFrontPlate_002-mesh-positions">
+          <float_array id="RenaultClioIFrontPlate_002-mesh-positions-array" count="48">-0.1312427 -1.052503 0.2734814 0.1312427 -1.052503 0.2734814 0.1312427 -1.0508 0.2734814 -0.1312427 -1.0508 0.2734814 -0.1312427 -1.052503 0.3479705 0.1312427 -1.052503 0.3479705 0.1312427 -1.0508 0.3479705 -0.1312427 -1.0508 0.3479705 -0.1312427 1.0508 0.2770285 0.1312427 1.0508 0.2770285 0.1312427 1.052503 0.2770285 -0.1312427 1.052503 0.2770285 -0.1312427 1.0508 0.3515176 0.1312427 1.0508 0.3515176 0.1312427 1.052503 0.3515176 -0.1312427 1.052503 0.3515176</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIFrontPlate_002-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIFrontPlate_002-mesh-normals">
+          <float_array id="RenaultClioIFrontPlate_002-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIFrontPlate_002-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIFrontPlate_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIFrontPlate_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIPlateWhite-material" count="12">
+          <input semantic="VERTEX" source="#RenaultClioIFrontPlate_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIFrontPlate_002-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 5 1 7 1 4 1 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 12 2 12 1 12 5 13 6 13 7 13 1 14 5 14 4 14 2 15 6 15 5 15 3 16 7 16 6 16 0 17 4 17 7 17</p>
+        </triangles>
+        <triangles material="RenaultClioIPlateYellow-material" count="12">
+          <input semantic="VERTEX" source="#RenaultClioIFrontPlate_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIFrontPlate_002-mesh-normals" offset="1"/>
+          <p>11 6 9 6 8 6 13 7 15 7 12 7 9 8 12 8 8 8 10 9 13 9 9 9 11 10 14 10 10 10 8 11 15 11 11 11 11 18 10 18 9 18 13 19 14 19 15 19 9 20 13 20 12 20 10 21 14 21 13 21 11 22 15 22 14 22 8 23 12 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIGrilleOpening_002-mesh" name="RenaultClioIGrilleOpening.002">
+      <mesh>
+        <source id="RenaultClioIGrilleOpening_002-mesh-positions">
+          <float_array id="RenaultClioIGrilleOpening_002-mesh-positions-array" count="84">-0.2475876 -1.03349 0.4064977 -0.3050506 -1.030653 0.4355839 -0.2802209 -1.031788 0.4568665 0.2802209 -1.031788 0.4568665 0.3050506 -1.030653 0.4355839 0.2475876 -1.03349 0.4064977 -0.2475876 -1.035193 0.4064977 -0.3050506 -1.032355 0.4355839 -0.2802209 -1.03349 0.4568665 0.2802209 -1.03349 0.4568665 0.3050506 -1.032355 0.4355839 0.2475876 -1.035193 0.4064977 -0.2543271 -1.03945 0.4260067 0.2543271 -1.03945 0.4260067 0.2543271 -1.034342 0.4260067 -0.2543271 -1.034342 0.4260067 -0.2543271 -1.03945 0.4323915 0.2543271 -1.03945 0.4323915 0.2543271 -1.034342 0.4323915 -0.2543271 -1.034342 0.4323915 0 -1.036896 0.559023 0.03050506 -1.036896 0.518586 0 -1.036896 0.4781491 -0.03050506 -1.036896 0.518586 0 -1.036896 0.5434157 0.01702606 -1.036896 0.518586 0 -1.036896 0.4937563 -0.01702606 -1.036896 0.518586</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIGrilleOpening_002-mesh-positions-array" count="28" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIGrilleOpening_002-mesh-normals">
+          <float_array id="RenaultClioIGrilleOpening_002-mesh-normals-array" count="120">0 0.9994291 -0.03378462 0 -0.9994292 0.0337823 -0.4516143 0 -0.8922133 -0.6507913 0 0.7592567 0 0 1 0.6507913 0 0.7592567 0.4516143 0 -0.8922133 0 0 -1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -0.04796689 0.9988453 -0.002687752 0 0.9994292 -0.03378462 0.04796689 0.9988453 -0.002687752 -0.04796862 -0.9988452 0.002684235 0 -0.9994292 0.0337823 0.04796868 -0.9988452 0.002684235 -0.4516143 0 -0.8922133 -0.6507913 0 0.7592567 0 0 1 0.6507913 0 0.7592567 0.4516143 0 -0.8922133 0 0 -1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIGrilleOpening_002-mesh-normals-array" count="40" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIGrilleOpening_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIGrilleOpening_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIPlastic-material" count="20">
+          <input semantic="VERTEX" source="#RenaultClioIGrilleOpening_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIGrilleOpening_002-mesh-normals" offset="1"/>
+          <p>2 0 3 0 0 0 9 1 8 1 11 1 0 2 7 2 1 2 7 3 2 3 1 3 8 4 3 4 2 4 3 5 10 5 4 5 10 6 5 6 4 6 11 7 0 7 5 7 4 18 5 18 3 18 5 19 0 19 3 19 0 20 1 20 2 20 7 21 6 21 8 21 6 22 11 22 8 22 11 23 10 23 9 23 0 24 6 24 7 24 7 25 8 25 2 25 8 26 9 26 3 26 3 27 9 27 10 27 10 28 11 28 5 28 11 29 6 29 0 29</p>
+        </triangles>
+        <triangles material="RenaultClioISilver-material" count="20">
+          <input semantic="VERTEX" source="#RenaultClioIGrilleOpening_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIGrilleOpening_002-mesh-normals" offset="1"/>
+          <p>15 8 13 8 12 8 17 9 19 9 16 9 13 10 16 10 12 10 14 11 17 11 13 11 15 12 18 12 14 12 12 13 19 13 15 13 24 14 21 14 20 14 21 15 26 15 22 15 26 16 23 16 22 16 23 17 24 17 20 17 15 30 14 30 13 30 17 31 18 31 19 31 13 32 17 32 16 32 14 33 18 33 17 33 15 34 19 34 18 34 12 35 16 35 19 35 24 36 25 36 21 36 21 37 25 37 26 37 26 38 27 38 23 38 23 39 27 39 24 39</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioITailWrap_004-mesh" name="RenaultClioITailWrap.004">
+      <mesh>
+        <source id="RenaultClioITailWrap_004-mesh-positions">
+          <float_array id="RenaultClioITailWrap_004-mesh-positions-array" count="144">-0.3369745 1.022707 0.4157202 -0.4894998 1.023275 0.4157202 -0.5356121 0.9756013 0.4157202 -0.5483817 0.8791195 0.4157202 -0.5341933 0.8785519 0.4157202 -0.5207144 0.9704934 0.4157202 -0.4824056 1.011924 0.4157202 -0.3369745 1.011356 0.4157202 -0.3369745 1.022707 0.5774679 -0.4894998 1.023275 0.5774679 -0.5356121 0.9756013 0.5774679 -0.5483817 0.8791195 0.5774679 -0.5341933 0.8785519 0.5774679 -0.5207144 0.9704934 0.5774679 -0.4824056 1.011924 0.5774679 -0.3369745 1.011356 0.5774679 -0.4894998 1.024977 0.4217502 -0.3419404 1.024977 0.4217502 -0.3419404 1.030653 0.4217502 -0.4894998 1.030653 0.4217502 -0.4894998 1.024977 0.4678625 -0.3419404 1.024977 0.4678625 -0.3419404 1.030653 0.4678625 -0.4894998 1.030653 0.4678625 0.3369745 1.022707 0.4157202 0.4894998 1.023275 0.4157202 0.5356121 0.9756013 0.4157202 0.5483817 0.8791195 0.4157202 0.5341933 0.8785519 0.4157202 0.5207144 0.9704934 0.4157202 0.4824056 1.011924 0.4157202 0.3369745 1.011356 0.4157202 0.3369745 1.022707 0.5774679 0.4894998 1.023275 0.5774679 0.5356121 0.9756013 0.5774679 0.5483817 0.8791195 0.5774679 0.5341933 0.8785519 0.5774679 0.5207144 0.9704934 0.5774679 0.4824056 1.011924 0.5774679 0.3369745 1.011356 0.5774679 0.3419404 1.024977 0.4217502 0.4894998 1.024977 0.4217502 0.4894998 1.030653 0.4217502 0.3419404 1.030653 0.4217502 0.3419404 1.024977 0.4678625 0.4894998 1.024977 0.4678625 0.4894998 1.030653 0.4678625 0.3419404 1.030653 0.4678625</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioITailWrap_004-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioITailWrap_004-mesh-normals">
+          <float_array id="RenaultClioITailWrap_004-mesh-normals-array" count="240">0 0 -1 0.003720223 0.999993 0 -0.7187765 0.6952412 0 -0.9913548 0.131208 0 -0.03996938 -0.9992009 0 0.9894239 -0.1450529 0 0.7342268 -0.6789042 0 -0.003902494 -0.9999924 0 1 0 0 0 0 1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 -0.003720223 0.999993 0 0.7187765 0.6952412 0 0.9913548 0.131208 0 0.03996938 -0.9992009 0 -0.9894239 -0.1450529 0 -0.7342268 -0.6789042 0 0.003902494 -0.9999924 0 -1 0 0 0 0 1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0.003720223 0.999993 0 -0.7187765 0.6952412 0 -0.9913548 0.131208 0 -0.03996938 -0.9992009 0 0.9894239 -0.1450529 0 0.7342268 -0.6789042 0 -0.003902494 -0.9999924 0 1 0 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 -0.003720223 0.999993 0 0.7187765 0.6952412 0 0.9913548 0.131208 0 0.03996938 -0.9992009 0 -0.9894239 -0.1450529 0 -0.7342268 -0.6789042 0 0.003902494 -0.9999924 0 -1 0 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioITailWrap_004-mesh-normals-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioITailWrap_004-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioITailWrap_004-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioITailRed-material" count="56">
+          <input semantic="VERTEX" source="#RenaultClioITailWrap_004-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioITailWrap_004-mesh-normals" offset="1"/>
+          <p>5 0 2 0 1 0 1 1 8 1 0 1 2 2 9 2 1 2 3 3 10 3 2 3 4 4 11 4 3 4 5 5 12 5 4 5 6 6 13 6 5 6 7 7 14 7 6 7 0 8 15 8 7 8 13 9 14 9 9 9 29 16 30 16 25 16 32 17 25 17 24 17 33 18 26 18 25 18 34 19 27 19 26 19 35 20 28 20 27 20 36 21 29 21 28 21 37 22 30 22 29 22 38 23 31 23 30 23 39 24 24 24 31 24 37 25 34 25 33 25 0 32 7 32 6 32 5 33 4 33 3 33 1 34 0 34 6 34 5 35 3 35 2 35 1 36 6 36 5 36 1 37 9 37 8 37 2 38 10 38 9 38 3 39 11 39 10 39 4 40 12 40 11 40 5 41 13 41 12 41 6 42 14 42 13 42 7 43 15 43 14 43 0 44 8 44 15 44 15 45 8 45 14 45 8 46 9 46 14 46 10 47 11 47 13 47 11 48 12 48 13 48 10 49 13 49 9 49 30 56 31 56 24 56 26 57 27 57 29 57 27 58 28 58 29 58 30 59 24 59 25 59 26 60 29 60 25 60 32 61 33 61 25 61 33 62 34 62 26 62 34 63 35 63 27 63 35 64 36 64 28 64 36 65 37 65 29 65 37 66 38 66 30 66 38 67 39 67 31 67 39 68 32 68 24 68 33 69 32 69 38 69 32 70 39 70 38 70 36 71 35 71 37 71 35 72 34 72 37 72 33 73 38 73 37 73</p>
+        </triangles>
+        <triangles material="RenaultClioIAmber-material" count="24">
+          <input semantic="VERTEX" source="#RenaultClioITailWrap_004-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioITailWrap_004-mesh-normals" offset="1"/>
+          <p>19 10 17 10 16 10 21 11 23 11 20 11 17 12 20 12 16 12 18 13 21 13 17 13 19 14 22 14 18 14 16 15 23 15 19 15 43 26 41 26 40 26 45 27 47 27 44 27 41 28 44 28 40 28 42 29 45 29 41 29 43 30 46 30 42 30 40 31 47 31 43 31 19 50 18 50 17 50 21 51 22 51 23 51 17 52 21 52 20 52 18 53 22 53 21 53 19 54 23 54 22 54 16 55 20 55 23 55 43 74 42 74 41 74 45 75 46 75 47 75 41 76 45 76 44 76 42 77 46 77 45 77 43 78 47 78 46 78 40 79 44 79 47 79</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIHeadlamp_004-mesh" name="RenaultClioIHeadlamp.004">
+      <mesh>
+        <source id="RenaultClioIHeadlamp_004-mesh-positions">
+          <float_array id="RenaultClioIHeadlamp_004-mesh-positions-array" count="96">-0.2412028 -1.046522 0.416399 -0.4937563 -1.035739 0.4171084 -0.4781491 -1.035739 0.5533171 -0.2873151 -1.046522 0.5504794 -0.2412028 -1.048219 0.4165688 -0.4937563 -1.037436 0.4172782 -0.4781491 -1.037436 0.5534868 -0.2873151 -1.048219 0.5506491 -0.5004854 -1.033766 0.4164295 -0.5458883 -0.9809846 0.4313274 -0.5359564 -0.9770118 0.5469629 -0.4841687 -1.033766 0.5526382 -0.5019903 -1.03497 0.4164295 -0.5473932 -0.9821885 0.4313274 -0.5374613 -0.9782158 0.5469629 -0.4856736 -1.03497 0.5526382 0.2412028 -1.046522 0.416399 0.4937563 -1.035739 0.4171084 0.4781491 -1.035739 0.5533171 0.2873151 -1.046522 0.5504794 0.2412028 -1.048219 0.4165688 0.4937563 -1.037436 0.4172782 0.4781491 -1.037436 0.5534868 0.2873151 -1.048219 0.5506491 0.5004854 -1.033766 0.4164295 0.5458883 -0.9809846 0.4313274 0.5359564 -0.9770118 0.5469629 0.4841687 -1.033766 0.5526382 0.5019903 -1.03497 0.4164295 0.5473932 -0.9821885 0.4313274 0.5374613 -0.9782158 0.5469629 0.4856736 -1.03497 0.5526382</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIHeadlamp_004-mesh-positions-array" count="32" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIHeadlamp_004-mesh-normals">
+          <float_array id="RenaultClioIHeadlamp_004-mesh-normals-array" count="144">0.05631941 0.9983919 -0.006453216 -0.0426948 -0.9989802 -0.01468336 -0.00704348 -0.0995047 -0.9950121 -0.9934349 0.01138341 0.1138308 0.02041542 0.09950369 0.9948277 0.9451388 0.03250586 0.3250476 0.7402111 0.6667894 -0.08648443 -0.7425513 -0.6638563 0.08895152 -0.1307881 0.1634949 -0.9778363 -0.6244817 0.7805789 0.02681881 -0.04611551 0.05764555 0.9972715 0.6229457 -0.7786977 -0.07462352 -0.0426948 0.9989802 0.01468336 0.0426948 -0.9989802 -0.01468336 0.00704348 -0.09950464 -0.9950122 0.9934349 0.01138347 0.1138308 -0.02041542 0.09950369 0.9948277 -0.945139 0.03250008 0.3250477 -0.7425513 0.6638564 -0.08895123 0.7425513 -0.6638564 0.08895158 0.1307882 0.163495 -0.9778363 0.6244817 0.7805789 0.02681881 0.04611688 0.05764424 0.9972715 -0.6229457 -0.7786976 -0.07462352 0.0426948 0.9989802 0.01468336 -0.05631941 -0.9983919 0.006453216 -0.00704348 -0.0995047 -0.9950121 -0.9934349 0.01138544 0.1138308 0.02041381 0.09946912 0.9948313 0.945139 0.0325002 0.3250477 0.7425513 0.6638564 -0.08895123 -0.7402107 -0.6667898 0.08648443 -0.1307953 0.1634893 -0.9778364 -0.6244817 0.7805789 0.02681881 -0.04611682 0.05764436 0.9972715 0.6229308 -0.7787097 -0.07462197 -0.05631941 0.9983919 -0.006453216 0.05631941 -0.9983919 0.006453216 0.00704348 -0.0995047 -0.9950121 0.9934349 0.01138544 0.1138308 -0.02041381 0.09946912 0.9948313 -0.9451388 0.03250586 0.3250476 -0.7402111 0.6667894 -0.08648443 0.7402107 -0.6667898 0.08648443 0.1307953 0.1634893 -0.9778364 0.6244817 0.7805789 0.02681881 0.04611551 0.05764555 0.9972715 -0.6229308 -0.7787097 -0.07462197</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIHeadlamp_004-mesh-normals-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIHeadlamp_004-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIHeadlamp_004-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIHeadlamp-material" count="48">
+          <input semantic="VERTEX" source="#RenaultClioIHeadlamp_004-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIHeadlamp_004-mesh-normals" offset="1"/>
+          <p>3 0 1 0 2 0 7 1 5 1 4 1 0 2 5 2 1 2 5 3 2 3 1 3 6 4 3 4 2 4 3 5 4 5 0 5 11 6 9 6 10 6 15 7 13 7 12 7 12 8 9 8 8 8 9 9 14 9 10 9 10 10 15 10 11 10 15 11 8 11 11 11 19 12 17 12 16 12 21 13 23 13 20 13 16 14 21 14 20 14 18 15 21 15 17 15 19 16 22 16 18 16 19 17 20 17 23 17 27 18 25 18 24 18 29 19 31 19 28 19 25 20 28 20 24 20 25 21 30 21 29 21 26 22 31 22 30 22 24 23 31 23 27 23 3 24 0 24 1 24 7 25 6 25 5 25 0 26 4 26 5 26 5 27 6 27 2 27 6 28 7 28 3 28 3 29 7 29 4 29 11 30 8 30 9 30 15 31 14 31 13 31 12 32 13 32 9 32 9 33 13 33 14 33 10 34 14 34 15 34 15 35 12 35 8 35 19 36 18 36 17 36 21 37 22 37 23 37 16 38 17 38 21 38 18 39 22 39 21 39 19 40 23 40 22 40 19 41 16 41 20 41 27 42 26 42 25 42 29 43 30 43 31 43 25 44 29 44 28 44 25 45 26 45 30 45 26 46 27 46 31 46 24 47 28 47 31 47</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIBumper_004-mesh" name="RenaultClioIBumper.004">
+      <mesh>
+        <source id="RenaultClioIBumper_004-mesh-positions">
+          <float_array id="RenaultClioIBumper_004-mesh-positions-array" count="336">-0.5174793 -0.9392843 0.212826 -0.5326184 -0.983851 0.212826 -0.4748148 -1.036316 0.212826 -0.3509501 -1.044777 0.212826 0.3509501 -1.044777 0.212826 0.4748148 -1.036316 0.212826 0.5326184 -0.983851 0.212826 0.5174793 -0.9392843 0.212826 -0.5334839 -0.944954 0.283768 -0.5490911 -0.9897897 0.283768 -0.4894998 -1.042571 0.283768 -0.3618042 -1.051084 0.283768 0.3618042 -1.051084 0.283768 0.4894998 -1.042571 0.283768 0.5490911 -0.9897897 0.283768 0.5334839 -0.944954 0.283768 -0.5334839 -0.944954 0.4008223 -0.5490911 -0.9897897 0.4008223 -0.4894998 -1.042571 0.4008223 -0.3618042 -1.051084 0.4008223 0.3618042 -1.051084 0.4008223 0.4894998 -1.042571 0.4008223 0.5490911 -0.9897897 0.4008223 0.5334839 -0.944954 0.4008223 -0.5174793 0.9392843 0.212826 -0.5326184 0.983851 0.212826 -0.4748148 1.036316 0.212826 -0.3509501 1.044777 0.212826 0.3509501 1.044777 0.212826 0.4748148 1.036316 0.212826 0.5326184 0.983851 0.212826 0.5174793 0.9392843 0.212826 -0.5334839 0.944954 0.283768 -0.5490911 0.9897897 0.283768 -0.4894998 1.042571 0.283768 -0.3618042 1.051084 0.283768 0.3618042 1.051084 0.283768 0.4894998 1.042571 0.283768 0.5490911 0.9897897 0.283768 0.5334839 0.944954 0.283768 -0.5334839 0.944954 0.4008223 -0.5490911 0.9897897 0.4008223 -0.4894998 1.042571 0.4008223 -0.3618042 1.051084 0.4008223 0.3618042 1.051084 0.4008223 0.4894998 1.042571 0.4008223 0.5490911 0.9897897 0.4008223 0.5334839 0.944954 0.4008223 -0.5703737 -0.4909221 0.3330727 -0.5604419 -0.4909221 0.3330727 -0.5604419 0.6952365 0.3330727 -0.5703737 0.6952365 0.3330727 -0.5703737 -0.4909221 0.3579024 -0.5604419 -0.4909221 0.3579024 -0.5604419 0.6952365 0.3579024 -0.5703737 0.6952365 0.3579024 -0.572502 0.07094246 0.5661172 -0.5597324 0.07094246 0.5661172 -0.5597324 0.1560735 0.5661172 -0.572502 0.1560735 0.5661172 -0.572502 0.07094246 0.5930752 -0.5597324 0.07094246 0.5930752 -0.5597324 0.1560735 0.5930752 -0.572502 0.1560735 0.5930752 -0.572502 0.5476761 0.5661172 -0.5597324 0.5476761 0.5661172 -0.5597324 0.6328071 0.5661172 -0.572502 0.6328071 0.5661172 -0.572502 0.5476761 0.5930752 -0.5597324 0.5476761 0.5930752 -0.5597324 0.6328071 0.5930752 -0.572502 0.6328071 0.5930752 -0.5661172 0.1730996 0.1702608 -0.5661172 0.1787751 0.603007 -0.5661172 0.1838829 0.603007 -0.5661172 0.1782075 0.1702608 -0.5668266 0.1730996 0.1702608 -0.5668266 0.1787751 0.603007 -0.5668266 0.1838829 0.603007 -0.5668266 0.1782075 0.1702608 0.5604419 -0.4909221 0.3330727 0.5703737 -0.4909221 0.3330727 0.5703737 0.6952365 0.3330727 0.5604419 0.6952365 0.3330727 0.5604419 -0.4909221 0.3579024 0.5703737 -0.4909221 0.3579024 0.5703737 0.6952365 0.3579024 0.5604419 0.6952365 0.3579024 0.5597324 0.07094246 0.5661172 0.572502 0.07094246 0.5661172 0.572502 0.1560735 0.5661172 0.5597324 0.1560735 0.5661172 0.5597324 0.07094246 0.5930752 0.572502 0.07094246 0.5930752 0.572502 0.1560735 0.5930752 0.5597324 0.1560735 0.5930752 0.5597324 0.5476761 0.5661172 0.572502 0.5476761 0.5661172 0.572502 0.6328071 0.5661172 0.5597324 0.6328071 0.5661172 0.5597324 0.5476761 0.5930752 0.572502 0.5476761 0.5930752 0.572502 0.6328071 0.5930752 0.5597324 0.6328071 0.5930752 0.5661172 0.1730996 0.1702608 0.5661172 0.1787751 0.603007 0.5661172 0.1838829 0.603007 0.5661172 0.1782075 0.1702608 0.5668266 0.1730996 0.1702608 0.5668266 0.1787751 0.603007 0.5668266 0.1838829 0.603007 0.5668266 0.1782075 0.1702608</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIBumper_004-mesh-positions-array" count="112" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIBumper_004-mesh-normals">
+          <float_array id="RenaultClioIBumper_004-mesh-normals-array" count="552">0 0 -1 -0.9305747 0.3161108 -0.1846745 -0.648008 -0.7316169 -0.2117128 -0.06617772 -0.9926598 -0.1012276 0 -0.9960719 -0.08854776 0.06782484 -0.9928096 -0.09863489 0.6584666 -0.7254743 -0.2002719 0.9275153 0.3228667 -0.1883414 0 0.9968216 0.07966631 -0.9444169 0.3287501 0 -0.6630378 -0.7485859 0 -0.06651943 -0.9977852 0 0 -1 0 0.06651943 -0.9977852 0 0.6630378 -0.7485859 0 0.9444169 0.3287501 0 0 1 0 0 0 1 0 0 -1 -0.9305747 -0.3161107 -0.1846745 -0.6584666 0.7254743 -0.2002719 -0.06782484 0.9928096 -0.09863489 0 0.9960719 -0.08854776 0.06782484 0.9928096 -0.09863495 0.6584666 0.7254743 -0.2002719 0.9305747 -0.3161108 -0.1846745 0 -0.9968216 0.07966637 -0.9444169 -0.3287501 0 -0.6630378 0.7485859 0 -0.06651943 0.9977852 0 0 1 0 0.06651943 0.9977852 0 0.6630378 0.7485859 0 0.9444169 -0.3287501 0 0 -1 0 0 0 1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 0 0 -0.9999141 0.01311367 0 0 1 0 0.9999141 -0.01311367 0 0 -1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 -1 0 0 1 0 0 0 -0.9999141 0.01311367 0 0 1 0 0.9999141 -0.01311367 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 -0.9275153 0.3228667 -0.1883414 -0.6584666 -0.7254743 -0.2002719 -0.06782484 -0.9928096 -0.09863495 0 -0.9960719 -0.08854776 0.06617772 -0.9926598 -0.1012276 0.648008 -0.7316169 -0.2117128 0.9305747 0.3161107 -0.1846745 0 0.9968215 0.07966631 -0.9444169 0.3287501 0 -0.6630378 -0.7485859 0 -0.06651943 -0.9977852 0 0 -1 0 0.06651943 -0.9977852 0 0.6630378 -0.7485859 0 0.9444169 0.3287501 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 -0.9275153 -0.3228667 -0.1883414 -0.648008 0.7316169 -0.2117128 -0.06617772 0.9926598 -0.1012276 0 0.9960719 -0.08854776 0.06617772 0.9926598 -0.1012276 0.648008 0.7316169 -0.2117128 0.9275153 -0.3228667 -0.1883414 0 -0.9968215 0.07966631 -0.9444169 -0.3287501 0 -0.6630378 0.7485859 0 -0.06651943 0.9977852 0 0 1 0 0.06651943 0.9977852 0 0.6630378 0.7485859 0 0.9444169 -0.3287501 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 0 0 -0.9999141 0.01311367 0 0 1 0 0.9999141 -0.01311367 0 0 -1 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 -1 0 0 1 0 0 0 -0.9999141 0.01311367 0 0 1 0 0.9999141 -0.01311367 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIBumper_004-mesh-normals-array" count="184" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIBumper_004-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIBumper_004-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIPlastic-material" count="184">
+          <input semantic="VERTEX" source="#RenaultClioIBumper_004-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIBumper_004-mesh-normals" offset="1"/>
+          <p>2 0 1 0 0 0 1 1 8 1 0 1 1 2 10 2 9 2 2 3 11 3 10 3 4 4 11 4 3 4 5 5 12 5 4 5 6 6 13 6 5 6 6 7 15 7 14 7 0 8 15 8 7 8 9 9 16 9 8 9 10 10 17 10 9 10 11 11 18 11 10 11 12 12 19 12 11 12 13 13 20 13 12 13 14 14 21 14 13 14 15 15 22 15 14 15 8 16 23 16 15 16 21 17 22 17 23 17 28 18 29 18 31 18 32 19 25 19 24 19 25 20 34 20 26 20 26 21 35 21 27 21 35 22 28 22 27 22 36 23 29 23 28 23 37 24 30 24 29 24 30 25 39 25 31 25 39 26 24 26 31 26 40 27 33 27 32 27 41 28 34 28 33 28 42 29 35 29 34 29 43 30 36 30 35 30 44 31 37 31 36 31 45 32 38 32 37 32 46 33 39 33 38 33 47 34 32 34 39 34 43 35 42 35 40 35 51 36 49 36 48 36 53 37 55 37 52 37 49 38 52 38 48 38 50 39 53 39 49 39 51 40 54 40 50 40 48 41 55 41 51 41 59 42 57 42 56 42 61 43 63 43 60 43 57 44 60 44 56 44 58 45 61 45 57 45 59 46 62 46 58 46 56 47 63 47 59 47 67 48 65 48 64 48 69 49 71 49 68 49 65 50 68 50 64 50 66 51 69 51 65 51 67 52 70 52 66 52 64 53 71 53 67 53 75 54 73 54 72 54 77 55 79 55 76 55 73 56 76 56 72 56 74 57 77 57 73 57 75 58 78 58 74 58 72 59 79 59 75 59 83 60 81 60 80 60 85 61 87 61 84 61 81 62 84 62 80 62 82 63 85 63 81 63 83 64 86 64 82 64 80 65 87 65 83 65 91 66 89 66 88 66 93 67 95 67 92 67 89 68 92 68 88 68 90 69 93 69 89 69 91 70 94 70 90 70 88 71 95 71 91 71 99 72 97 72 96 72 101 73 103 73 100 73 97 74 100 74 96 74 98 75 101 75 97 75 99 76 102 76 98 76 96 77 103 77 99 77 107 78 105 78 106 78 111 79 109 79 108 79 108 80 105 80 104 80 109 81 106 81 105 81 110 82 107 82 106 82 111 83 104 83 107 83 0 84 7 84 4 84 7 85 6 85 5 85 4 86 7 86 5 86 4 87 3 87 0 87 3 88 2 88 0 88 1 89 9 89 8 89 1 90 2 90 10 90 2 91 3 91 11 91 4 92 12 92 11 92 5 93 13 93 12 93 6 94 14 94 13 94 6 95 7 95 15 95 0 96 8 96 15 96 9 97 17 97 16 97 10 98 18 98 17 98 11 99 19 99 18 99 12 100 20 100 19 100 13 101 21 101 20 101 14 102 22 102 21 102 15 103 23 103 22 103 8 104 16 104 23 104 23 105 16 105 19 105 16 106 17 106 18 106 19 107 16 107 18 107 19 108 20 108 23 108 20 109 21 109 23 109 30 110 31 110 29 110 31 111 24 111 28 111 24 112 25 112 26 112 26 113 27 113 24 113 27 114 28 114 24 114 32 115 33 115 25 115 25 116 33 116 34 116 26 117 34 117 35 117 35 118 36 118 28 118 36 119 37 119 29 119 37 120 38 120 30 120 30 121 38 121 39 121 39 122 32 122 24 122 40 123 41 123 33 123 41 124 42 124 34 124 42 125 43 125 35 125 43 126 44 126 36 126 44 127 45 127 37 127 45 128 46 128 38 128 46 129 47 129 39 129 47 130 40 130 32 130 41 131 40 131 42 131 40 132 47 132 43 132 47 133 46 133 45 133 45 134 44 134 47 134 44 135 43 135 47 135 51 136 50 136 49 136 53 137 54 137 55 137 49 138 53 138 52 138 50 139 54 139 53 139 51 140 55 140 54 140 48 141 52 141 55 141 59 142 58 142 57 142 61 143 62 143 63 143 57 144 61 144 60 144 58 145 62 145 61 145 59 146 63 146 62 146 56 147 60 147 63 147 67 148 66 148 65 148 69 149 70 149 71 149 65 150 69 150 68 150 66 151 70 151 69 151 67 152 71 152 70 152 64 153 68 153 71 153 75 154 74 154 73 154 77 155 78 155 79 155 73 156 77 156 76 156 74 157 78 157 77 157 75 158 79 158 78 158 72 159 76 159 79 159 83 160 82 160 81 160 85 161 86 161 87 161 81 162 85 162 84 162 82 163 86 163 85 163 83 164 87 164 86 164 80 165 84 165 87 165 91 166 90 166 89 166 93 167 94 167 95 167 89 168 93 168 92 168 90 169 94 169 93 169 91 170 95 170 94 170 88 171 92 171 95 171 99 172 98 172 97 172 101 173 102 173 103 173 97 174 101 174 100 174 98 175 102 175 101 175 99 176 103 176 102 176 96 177 100 177 103 177 107 178 104 178 105 178 111 179 110 179 109 179 108 180 109 180 105 180 109 181 110 181 106 181 110 182 111 182 107 182 111 183 108 183 104 183</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIWheelR1_002-mesh" name="RenaultClioIWheelR1.002">
+      <mesh>
+        <source id="RenaultClioIWheelR1_002-mesh-positions">
+          <float_array id="RenaultClioIWheelR1_002-mesh-positions-array" count="240">0.4469346 0.7409235 0.3795397 0.4469346 0.7963064 0.3657694 0.4469346 0.8432579 0.3265547 0.4469346 0.8746298 0.2678658 0.4469346 0.8856462 0.1986376 0.4469346 0.8746298 0.1294093 0.4469346 0.8432579 0.07072049 0.4469346 0.7963064 0.03150582 0.4469346 0.7409235 0.01773548 0.4469346 0.6855405 0.03150582 0.4469346 0.638589 0.07072049 0.4469346 0.6072171 0.1294093 0.4469346 0.5962008 0.1986376 0.4469346 0.6072171 0.2678658 0.4469346 0.638589 0.3265547 0.4469346 0.6855405 0.3657694 0.4540288 0.7409235 0.3972752 0.4540288 0.8017362 0.3821548 0.4540288 0.8532906 0.3390956 0.4540288 0.8877382 0.2746529 0.4540288 0.8998346 0.1986376 0.4540288 0.8877382 0.1226223 0.4540288 0.8532906 0.05817955 0.4540288 0.8017362 0.01512038 0.4540288 0.7409235 0 0.4540288 0.6801108 0.01512038 0.4540288 0.6285563 0.05817955 0.4540288 0.5941087 0.1226223 0.4540288 0.5820123 0.1986376 0.4540288 0.5941087 0.2746529 0.4540288 0.6285563 0.3390956 0.4540288 0.6801108 0.3821548 0.5576041 0.7409235 0.3972752 0.5576041 0.8017362 0.3821548 0.5576041 0.8532906 0.3390956 0.5576041 0.8877382 0.2746529 0.5576041 0.8998346 0.1986376 0.5576041 0.8877382 0.1226223 0.5576041 0.8532906 0.05817955 0.5576041 0.8017362 0.01512038 0.5576041 0.7409235 0 0.5576041 0.6801108 0.01512038 0.5576041 0.6285563 0.05817955 0.5576041 0.5941087 0.1226223 0.5576041 0.5820123 0.1986376 0.5576041 0.5941087 0.2746529 0.5576041 0.6285563 0.3390956 0.5576041 0.6801108 0.3821548 0.5646983 0.7409235 0.3774114 0.5646983 0.7956548 0.3638031 0.5646983 0.8420539 0.3250498 0.5646983 0.8730568 0.2670514 0.5646983 0.8839436 0.1986376 0.5646983 0.8730568 0.1302238 0.5646983 0.8420539 0.07222539 0.5646983 0.7956548 0.03347206 0.5646983 0.7409235 0.01986372 0.5646983 0.686192 0.03347206 0.5646983 0.639793 0.07222539 0.5646983 0.6087902 0.1302238 0.5646983 0.5979034 0.1986376 0.5646983 0.6087902 0.2670514 0.5646983 0.639793 0.3250498 0.5646983 0.686192 0.3638031 0.5661172 0.7409235 0.3256238 0.5661172 0.7798001 0.3159576 0.5661172 0.8127582 0.2884304 0.5661172 0.83478 0.2472331 0.5661172 0.8425132 0.1986376 0.5661172 0.83478 0.1500421 0.5661172 0.8127582 0.1088448 0.5661172 0.7798001 0.08131766 0.5661172 0.7409235 0.07165139 0.5661172 0.7020468 0.08131766 0.5661172 0.6690887 0.1088448 0.5661172 0.6470668 0.1500421 0.5661172 0.6393338 0.1986376 0.5661172 0.6470668 0.2472331 0.5661172 0.6690887 0.2884304 0.5661172 0.7020468 0.3159576</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelR1_002-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIWheelR1_002-mesh-normals">
+          <float_array id="RenaultClioIWheelR1_002-mesh-normals-array" count="468">-1 0 0 -0.924543 0.09195095 0.3698179 -0.9146991 0.2590661 0.3101778 -0.901299 0.3820404 0.2042184 -0.8921715 0.4460839 0.07098585 -0.8921715 0.4460839 -0.07098585 -0.901299 0.3820405 -0.2042185 -0.914699 0.2590661 -0.310178 -0.9245432 0.09195089 -0.3698173 -0.9245432 -0.09195089 -0.3698173 -0.9146991 -0.2590659 -0.3101782 -0.9012995 -0.3820395 -0.2042176 -0.8921715 -0.4460839 -0.07098585 -0.8921715 -0.4460839 0.07098585 -0.9012997 -0.3820394 0.2042175 -0.9146991 -0.2590659 0.310178 -0.9245431 -0.09195095 0.3698179 0 0.2412919 0.9704526 0 0.6410377 0.7675094 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410379 -0.7675092 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.9875742 -0.157153 0 -0.9875742 0.157153 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412919 0.9704526 0.938466 0.08333539 0.3351668 0.9302355 0.2352372 0.2816477 0.9189561 0.3477893 0.1859095 0.9112229 0.4067953 0.0647338 0.9112229 0.4067954 -0.0647338 0.9189561 0.3477893 -0.1859095 0.9302354 0.2352373 -0.2816477 0.9384661 0.08333534 -0.3351666 0.9384661 -0.08333534 -0.3351666 0.9302352 -0.2352375 -0.2816483 0.9189561 -0.3477894 -0.1859096 0.9112239 -0.406793 -0.06473308 0.911224 -0.4067929 0.06473308 0.9189561 -0.3477893 0.1859095 0.9302353 -0.2352374 0.2816483 0.938466 -0.08333534 0.3351667 0.9996018 0.006809234 0.02738612 0.9995424 0.01938992 0.02321547 0.9994586 0.02901667 0.01551079 0.9993993 0.0342254 0.005446314 0.9993993 0.0342254 -0.005446314 0.9994586 0.02901667 -0.01551079 0.9995425 0.01938992 -0.02321547 0.9996018 0.006809234 -0.02738612 0.9996018 -0.006809234 -0.02738612 0.9995424 -0.01938992 -0.02321547 0.9994586 -0.02901667 -0.01551073 0.9993993 -0.03422552 -0.005446314 0.9993993 -0.03422552 0.005446314 0.9994586 -0.02901667 0.01551073 0.9995424 -0.01938992 0.02321547 0.9996018 -0.006809234 0.02738612 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -0.924543 0.09195095 0.3698178 -0.9146991 0.2590661 0.3101778 -0.9012993 0.38204 0.2042181 -0.8921716 0.4460839 0.07098579 -0.8921716 0.4460839 -0.07098585 -0.9012992 0.3820401 -0.2042182 -0.9146993 0.2590659 -0.3101774 -0.9245432 0.09195089 -0.3698174 -0.9245432 -0.09195089 -0.3698174 -0.9146993 -0.2590657 -0.3101775 -0.9012992 -0.3820401 -0.2042182 -0.8921723 -0.4460825 -0.07098525 -0.8921723 -0.4460825 0.07098525 -0.9012993 -0.38204 0.2042181 -0.9146991 -0.2590659 0.3101779 -0.924543 -0.09195095 0.3698178 0 0.2412919 0.9704526 0 0.6410377 0.7675094 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410379 -0.7675092 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.9875742 -0.157153 0 -0.9875742 0.157153 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412919 0.9704526 0.9384662 0.08333545 0.3351661 0.9302352 0.2352375 0.2816484 0.9189553 0.3477905 0.1859107 0.9112232 0.4067946 0.06473344 0.9112232 0.4067946 -0.06473344 0.9189554 0.3477906 -0.1859108 0.9302351 0.2352375 -0.2816483 0.9384662 0.08333539 -0.3351663 0.9384661 -0.08333534 -0.3351666 0.9302351 -0.2352375 -0.2816483 0.9189563 -0.347789 -0.1859092 0.9112237 -0.4067933 -0.06473326 0.9112237 -0.4067933 0.06473326 0.9189563 -0.3477889 0.1859092 0.9302352 -0.2352375 0.2816484 0.9384661 -0.08333539 0.3351664 0.9996017 0.006809234 0.02738612 0.9995424 0.01938992 0.02321547 0.9994586 0.02901661 0.01551073 0.9993993 0.03422546 0.005446374 0.9993993 0.03422546 -0.005446374 0.9994586 0.02901661 -0.01551067 0.9995425 0.01938992 -0.02321547 0.9996017 0.006809234 -0.02738612 0.9996017 -0.006809234 -0.02738612 0.9995425 -0.01938992 -0.02321541 0.9994586 -0.02901667 -0.01551079 0.9993994 -0.03422552 -0.005446314 0.9993993 -0.03422552 0.005446314 0.9994586 -0.02901667 0.01551079 0.9995425 -0.01938992 0.02321541 0.9996018 -0.006809234 0.02738612 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelR1_002-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIWheelR1_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIWheelR1_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIRubber-material" count="142">
+          <input semantic="VERTEX" source="#RenaultClioIWheelR1_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelR1_002-mesh-normals" offset="1"/>
+          <p>12 0 13 0 4 0 0 1 17 1 1 1 1 2 18 2 2 2 2 3 19 3 3 3 3 4 20 4 4 4 20 5 5 5 4 5 21 6 6 6 5 6 22 7 7 7 6 7 23 8 8 8 7 8 8 9 25 9 9 9 9 10 26 10 10 10 10 11 27 11 11 11 11 12 28 12 12 12 28 13 13 13 12 13 29 14 14 14 13 14 30 15 15 15 14 15 31 16 0 16 15 16 32 17 17 17 16 17 33 18 18 18 17 18 34 19 19 19 18 19 35 20 20 20 19 20 36 21 21 21 20 21 37 22 22 22 21 22 38 23 23 23 22 23 39 24 24 24 23 24 40 25 25 25 24 25 41 26 26 26 25 26 42 27 27 27 26 27 43 28 28 28 27 28 44 29 29 29 28 29 45 30 30 30 29 30 46 31 31 31 30 31 47 32 16 32 31 32 48 33 33 33 32 33 49 34 34 34 33 34 50 35 35 35 34 35 51 36 36 36 35 36 36 37 53 37 37 37 37 38 54 38 38 38 38 39 55 39 39 39 39 40 56 40 40 40 56 41 41 41 40 41 57 42 42 42 41 42 58 43 43 43 42 43 59 44 44 44 43 44 44 45 61 45 45 45 45 46 62 46 46 46 46 47 63 47 47 47 47 48 48 48 32 48 64 49 49 49 48 49 65 50 50 50 49 50 66 51 51 51 50 51 67 52 52 52 51 52 52 53 69 53 53 53 53 54 70 54 54 54 54 55 71 55 55 55 55 56 72 56 56 56 72 57 57 57 56 57 73 58 58 58 57 58 74 59 59 59 58 59 75 60 60 60 59 60 60 61 77 61 61 61 61 62 78 62 62 62 62 63 79 63 63 63 63 64 64 64 48 64 14 66 15 66 2 66 15 67 0 67 1 67 2 68 15 68 1 68 2 69 3 69 14 69 3 70 4 70 13 70 14 71 3 71 13 71 4 72 5 72 12 72 5 73 6 73 11 73 12 74 5 74 11 74 6 75 7 75 9 75 7 76 8 76 9 76 9 77 10 77 6 77 10 78 11 78 6 78 0 79 16 79 17 79 1 80 17 80 18 80 2 81 18 81 19 81 3 82 19 82 20 82 20 83 21 83 5 83 21 84 22 84 6 84 22 85 23 85 7 85 23 86 24 86 8 86 8 87 24 87 25 87 9 88 25 88 26 88 10 89 26 89 27 89 11 90 27 90 28 90 28 91 29 91 13 91 29 92 30 92 14 92 30 93 31 93 15 93 31 94 16 94 0 94 32 95 33 95 17 95 33 96 34 96 18 96 34 97 35 97 19 97 35 98 36 98 20 98 36 99 37 99 21 99 37 100 38 100 22 100 38 101 39 101 23 101 39 102 40 102 24 102 40 103 41 103 25 103 41 104 42 104 26 104 42 105 43 105 27 105 43 106 44 106 28 106 44 107 45 107 29 107 45 108 46 108 30 108 46 109 47 109 31 109 47 110 32 110 16 110 48 111 49 111 33 111 49 112 50 112 34 112 50 113 51 113 35 113 51 114 52 114 36 114 36 115 52 115 53 115 37 116 53 116 54 116 38 117 54 117 55 117 39 118 55 118 56 118 56 119 57 119 41 119 57 120 58 120 42 120 58 121 59 121 43 121 59 122 60 122 44 122 44 123 60 123 61 123 45 124 61 124 62 124 46 125 62 125 63 125 47 126 63 126 48 126 64 127 65 127 49 127 65 128 66 128 50 128 66 129 67 129 51 129 67 130 68 130 52 130 52 131 68 131 69 131 53 132 69 132 70 132 54 133 70 133 71 133 55 134 71 134 72 134 72 135 73 135 57 135 73 136 74 136 58 136 74 137 75 137 59 137 75 138 76 138 60 138 60 139 76 139 77 139 61 140 77 140 78 140 62 141 78 141 79 141 63 142 79 142 64 142</p>
+        </triangles>
+        <triangles material="RenaultClioISilver-material" count="14">
+          <input semantic="VERTEX" source="#RenaultClioIWheelR1_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelR1_002-mesh-normals" offset="1"/>
+          <p>67 65 66 65 77 65 65 143 64 143 79 143 79 144 78 144 65 144 78 145 77 145 66 145 65 146 78 146 66 146 77 147 76 147 68 147 76 148 75 148 69 148 75 149 74 149 69 149 74 150 73 150 70 150 69 151 74 151 70 151 73 152 72 152 71 152 71 153 70 153 73 153 69 154 68 154 76 154 68 155 67 155 77 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIWheelR0_002-mesh" name="RenaultClioIWheelR0.002">
+      <mesh>
+        <source id="RenaultClioIWheelR0_002-mesh-positions">
+          <float_array id="RenaultClioIWheelR0_002-mesh-positions-array" count="240">0.4469346 -0.6614679 0.3795397 0.4469346 -0.6060848 0.3657694 0.4469346 -0.5591335 0.3265547 0.4469346 -0.5277615 0.2678658 0.4469346 -0.5167452 0.1986376 0.4469346 -0.5277615 0.1294093 0.4469346 -0.5591335 0.07072049 0.4469346 -0.6060848 0.03150582 0.4469346 -0.6614679 0.01773548 0.4469346 -0.7168508 0.03150582 0.4469346 -0.7638022 0.07072049 0.4469346 -0.7951743 0.1294093 0.4469346 -0.8061906 0.1986376 0.4469346 -0.7951743 0.2678658 0.4469346 -0.7638022 0.3265547 0.4469346 -0.7168508 0.3657694 0.4540288 -0.6614679 0.3972752 0.4540288 -0.6006552 0.3821548 0.4540288 -0.5491007 0.3390956 0.4540288 -0.5146531 0.2746529 0.4540288 -0.5025567 0.1986376 0.4540288 -0.5146531 0.1226223 0.4540288 -0.5491007 0.05817955 0.4540288 -0.6006552 0.01512038 0.4540288 -0.6614679 0 0.4540288 -0.7222805 0.01512038 0.4540288 -0.773835 0.05817955 0.4540288 -0.8082826 0.1226223 0.4540288 -0.8203791 0.1986376 0.4540288 -0.8082826 0.2746529 0.4540288 -0.773835 0.3390956 0.4540288 -0.7222805 0.3821548 0.5576041 -0.6614679 0.3972752 0.5576041 -0.6006552 0.3821548 0.5576041 -0.5491007 0.3390956 0.5576041 -0.5146531 0.2746529 0.5576041 -0.5025567 0.1986376 0.5576041 -0.5146531 0.1226223 0.5576041 -0.5491007 0.05817955 0.5576041 -0.6006552 0.01512038 0.5576041 -0.6614679 0 0.5576041 -0.7222805 0.01512038 0.5576041 -0.773835 0.05817955 0.5576041 -0.8082826 0.1226223 0.5576041 -0.8203791 0.1986376 0.5576041 -0.8082826 0.2746529 0.5576041 -0.773835 0.3390956 0.5576041 -0.7222805 0.3821548 0.5646983 -0.6614679 0.3774114 0.5646983 -0.6067364 0.3638031 0.5646983 -0.5603374 0.3250498 0.5646983 -0.5293346 0.2670514 0.5646983 -0.5184478 0.1986376 0.5646983 -0.5293346 0.1302238 0.5646983 -0.5603374 0.07222539 0.5646983 -0.6067364 0.03347206 0.5646983 -0.6614679 0.01986372 0.5646983 -0.7161993 0.03347206 0.5646983 -0.7625983 0.07222539 0.5646983 -0.7936012 0.1302238 0.5646983 -0.804488 0.1986376 0.5646983 -0.7936012 0.2670514 0.5646983 -0.7625983 0.3250498 0.5646983 -0.7161993 0.3638031 0.5661172 -0.6614679 0.3256238 0.5661172 -0.6225911 0.3159576 0.5661172 -0.5896332 0.2884304 0.5661172 -0.5676112 0.2472331 0.5661172 -0.5598782 0.1986376 0.5661172 -0.5676112 0.1500421 0.5661172 -0.5896332 0.1088448 0.5661172 -0.6225911 0.08131766 0.5661172 -0.6614679 0.07165139 0.5661172 -0.7003445 0.08131766 0.5661172 -0.7333025 0.1088448 0.5661172 -0.7553245 0.1500421 0.5661172 -0.7630575 0.1986376 0.5661172 -0.7553245 0.2472331 0.5661172 -0.7333025 0.2884304 0.5661172 -0.7003445 0.3159576</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelR0_002-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIWheelR0_002-mesh-normals">
+          <float_array id="RenaultClioIWheelR0_002-mesh-normals-array" count="468">-1 0 0 -0.9245428 0.09195089 0.3698185 -0.9146992 0.2590663 0.3101776 -0.901299 0.3820404 0.2042184 -0.8921715 0.4460839 0.07098585 -0.8921715 0.4460839 -0.07098585 -0.901299 0.3820405 -0.2042185 -0.9146991 0.2590663 -0.3101778 -0.924543 0.09195083 -0.3698179 -0.9245431 -0.09195107 -0.3698176 -0.914699 -0.2590661 -0.310178 -0.9012984 -0.3820414 -0.2042194 -0.8921724 -0.4460824 -0.07098519 -0.8921724 -0.4460825 0.07098519 -0.9012985 -0.3820413 0.2042193 -0.9146991 -0.2590661 0.3101778 -0.924543 -0.09195113 0.3698181 0 0.2412919 0.9704526 0 0.6410373 0.7675098 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410374 -0.7675096 0 0.2412919 -0.9704526 0 -0.2412924 -0.9704525 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.987574 -0.1571545 0 -0.987574 0.1571545 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412924 0.9704525 0.938466 0.08333539 0.3351668 0.930235 0.2352378 0.2816488 0.9189561 0.3477893 0.1859095 0.9112234 0.4067941 0.06473356 0.9112234 0.4067941 -0.06473362 0.9189561 0.3477893 -0.1859095 0.930235 0.235238 -0.2816488 0.9384661 0.08333534 -0.3351666 0.938466 -0.08333551 -0.3351666 0.930235 -0.235238 -0.2816489 0.9189561 -0.3477894 -0.1859096 0.9112228 -0.4067953 -0.0647341 0.9112229 -0.4067953 0.0647341 0.9189561 -0.3477893 0.1859095 0.930235 -0.2352378 0.2816488 0.938466 -0.08333551 0.3351668 0.9996018 0.006809234 0.02738612 0.9995424 0.01938992 0.02321547 0.9994586 0.02901667 0.01551073 0.9993993 0.03422552 0.005446314 0.9993993 0.03422552 -0.005446314 0.9994586 0.02901667 -0.01551073 0.9995425 0.01938998 -0.02321547 0.9996018 0.006809234 -0.02738612 0.9996018 -0.006809234 -0.02738612 0.9995424 -0.01938992 -0.02321541 0.9994586 -0.02901661 -0.01551079 0.9993993 -0.03422546 -0.005446314 0.9993993 -0.03422546 0.005446314 0.9994586 -0.02901661 0.01551079 0.9995424 -0.01938992 0.02321541 0.9996018 -0.006809234 0.02738612 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -0.924543 0.09195095 0.3698178 -0.9146984 0.2590669 0.3101792 -0.9012993 0.38204 0.2042181 -0.8921716 0.4460839 0.07098579 -0.8921716 0.4460839 -0.07098585 -0.9012992 0.3820401 -0.2042182 -0.9146986 0.2590667 -0.3101788 -0.9245432 0.09195089 -0.3698174 -0.9245432 -0.09195107 -0.3698174 -0.914699 -0.2590662 -0.3101782 -0.9012992 -0.3820401 -0.2042182 -0.8921709 -0.4460853 -0.07098639 -0.8921709 -0.4460852 0.07098639 -0.9012993 -0.38204 0.2042181 -0.9146988 -0.2590664 0.3101785 -0.924543 -0.09195113 0.3698178 0 0.2412919 0.9704526 0 0.6410373 0.7675098 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410374 -0.7675096 0 0.2412919 -0.9704526 0 -0.2412924 -0.9704525 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.987574 -0.1571545 0 -0.987574 0.1571545 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412924 0.9704525 0.9384661 0.08333539 0.3351666 0.9302352 0.2352377 0.2816483 0.9189558 0.3477897 0.1859099 0.9112237 0.4067933 0.06473326 0.9112237 0.4067933 -0.06473326 0.9189558 0.3477898 -0.18591 0.9302352 0.2352378 -0.2816482 0.938466 0.08333534 -0.3351668 0.938466 -0.08333545 -0.3351668 0.9302352 -0.2352378 -0.2816482 0.9189554 -0.3477906 -0.1859108 0.9112237 -0.4067933 -0.06473326 0.9112237 -0.4067933 0.06473326 0.9189553 -0.3477905 0.1859107 0.9302352 -0.2352377 0.2816483 0.938466 -0.08333551 0.3351666 0.9996018 0.006809175 0.02738612 0.9995424 0.01938998 0.02321541 0.9994586 0.02901667 0.01551079 0.9993993 0.03422546 0.005446255 0.9993993 0.03422546 -0.005446255 0.9994586 0.02901667 -0.01551079 0.9995424 0.01938998 -0.02321541 0.9996018 0.006809234 -0.02738612 0.9996018 -0.006809234 -0.02738612 0.9995425 -0.01938992 -0.02321541 0.9994586 -0.02901661 -0.01551079 0.9993993 -0.0342254 -0.005446255 0.9993993 -0.0342254 0.005446255 0.9994586 -0.02901661 0.01551079 0.9995425 -0.01938992 0.02321541 0.9996017 -0.006809234 0.02738612 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelR0_002-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIWheelR0_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIWheelR0_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIRubber-material" count="142">
+          <input semantic="VERTEX" source="#RenaultClioIWheelR0_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelR0_002-mesh-normals" offset="1"/>
+          <p>12 0 13 0 4 0 0 1 17 1 1 1 1 2 18 2 2 2 2 3 19 3 3 3 3 4 20 4 4 4 20 5 5 5 4 5 21 6 6 6 5 6 22 7 7 7 6 7 23 8 8 8 7 8 8 9 25 9 9 9 9 10 26 10 10 10 10 11 27 11 11 11 11 12 28 12 12 12 28 13 13 13 12 13 29 14 14 14 13 14 30 15 15 15 14 15 31 16 0 16 15 16 32 17 17 17 16 17 33 18 18 18 17 18 34 19 19 19 18 19 35 20 20 20 19 20 36 21 21 21 20 21 37 22 22 22 21 22 38 23 23 23 22 23 39 24 24 24 23 24 40 25 25 25 24 25 41 26 26 26 25 26 42 27 27 27 26 27 43 28 28 28 27 28 44 29 29 29 28 29 45 30 30 30 29 30 46 31 31 31 30 31 47 32 16 32 31 32 48 33 33 33 32 33 49 34 34 34 33 34 50 35 35 35 34 35 51 36 36 36 35 36 36 37 53 37 37 37 37 38 54 38 38 38 38 39 55 39 39 39 39 40 56 40 40 40 56 41 41 41 40 41 57 42 42 42 41 42 58 43 43 43 42 43 59 44 44 44 43 44 44 45 61 45 45 45 45 46 62 46 46 46 46 47 63 47 47 47 47 48 48 48 32 48 64 49 49 49 48 49 65 50 50 50 49 50 66 51 51 51 50 51 67 52 52 52 51 52 52 53 69 53 53 53 53 54 70 54 54 54 54 55 71 55 55 55 55 56 72 56 56 56 72 57 57 57 56 57 73 58 58 58 57 58 74 59 59 59 58 59 75 60 60 60 59 60 60 61 77 61 61 61 61 62 78 62 62 62 62 63 79 63 63 63 63 64 64 64 48 64 14 66 15 66 2 66 15 67 0 67 1 67 2 68 15 68 1 68 2 69 3 69 14 69 3 70 4 70 13 70 14 71 3 71 13 71 4 72 5 72 12 72 5 73 6 73 11 73 12 74 5 74 11 74 6 75 7 75 9 75 7 76 8 76 9 76 9 77 10 77 6 77 10 78 11 78 6 78 0 79 16 79 17 79 1 80 17 80 18 80 2 81 18 81 19 81 3 82 19 82 20 82 20 83 21 83 5 83 21 84 22 84 6 84 22 85 23 85 7 85 23 86 24 86 8 86 8 87 24 87 25 87 9 88 25 88 26 88 10 89 26 89 27 89 11 90 27 90 28 90 28 91 29 91 13 91 29 92 30 92 14 92 30 93 31 93 15 93 31 94 16 94 0 94 32 95 33 95 17 95 33 96 34 96 18 96 34 97 35 97 19 97 35 98 36 98 20 98 36 99 37 99 21 99 37 100 38 100 22 100 38 101 39 101 23 101 39 102 40 102 24 102 40 103 41 103 25 103 41 104 42 104 26 104 42 105 43 105 27 105 43 106 44 106 28 106 44 107 45 107 29 107 45 108 46 108 30 108 46 109 47 109 31 109 47 110 32 110 16 110 48 111 49 111 33 111 49 112 50 112 34 112 50 113 51 113 35 113 51 114 52 114 36 114 36 115 52 115 53 115 37 116 53 116 54 116 38 117 54 117 55 117 39 118 55 118 56 118 56 119 57 119 41 119 57 120 58 120 42 120 58 121 59 121 43 121 59 122 60 122 44 122 44 123 60 123 61 123 45 124 61 124 62 124 46 125 62 125 63 125 47 126 63 126 48 126 64 127 65 127 49 127 65 128 66 128 50 128 66 129 67 129 51 129 67 130 68 130 52 130 52 131 68 131 69 131 53 132 69 132 70 132 54 133 70 133 71 133 55 134 71 134 72 134 72 135 73 135 57 135 73 136 74 136 58 136 74 137 75 137 59 137 75 138 76 138 60 138 60 139 76 139 77 139 61 140 77 140 78 140 62 141 78 141 79 141 63 142 79 142 64 142</p>
+        </triangles>
+        <triangles material="RenaultClioISilver-material" count="14">
+          <input semantic="VERTEX" source="#RenaultClioIWheelR0_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelR0_002-mesh-normals" offset="1"/>
+          <p>67 65 66 65 77 65 65 143 64 143 79 143 79 144 78 144 65 144 78 145 77 145 66 145 65 146 78 146 66 146 77 147 76 147 68 147 76 148 75 148 69 148 75 149 74 149 69 149 74 150 73 150 70 150 69 151 74 151 70 151 73 152 72 152 71 152 71 153 70 153 73 153 69 154 68 154 76 154 68 155 67 155 77 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIWheelL1_002-mesh" name="RenaultClioIWheelL1.002">
+      <mesh>
+        <source id="RenaultClioIWheelL1_002-mesh-positions">
+          <float_array id="RenaultClioIWheelL1_002-mesh-positions-array" count="240">-0.4469346 0.7409235 0.3795397 -0.4469346 0.7963064 0.3657694 -0.4469346 0.8432579 0.3265547 -0.4469346 0.8746298 0.2678658 -0.4469346 0.8856462 0.1986376 -0.4469346 0.8746298 0.1294093 -0.4469346 0.8432579 0.07072049 -0.4469346 0.7963064 0.03150582 -0.4469346 0.7409235 0.01773548 -0.4469346 0.6855405 0.03150582 -0.4469346 0.638589 0.07072049 -0.4469346 0.6072171 0.1294093 -0.4469346 0.5962008 0.1986376 -0.4469346 0.6072171 0.2678658 -0.4469346 0.638589 0.3265547 -0.4469346 0.6855405 0.3657694 -0.4540288 0.7409235 0.3972752 -0.4540288 0.8017362 0.3821548 -0.4540288 0.8532906 0.3390956 -0.4540288 0.8877382 0.2746529 -0.4540288 0.8998346 0.1986376 -0.4540288 0.8877382 0.1226223 -0.4540288 0.8532906 0.05817955 -0.4540288 0.8017362 0.01512038 -0.4540288 0.7409235 0 -0.4540288 0.6801108 0.01512038 -0.4540288 0.6285563 0.05817955 -0.4540288 0.5941087 0.1226223 -0.4540288 0.5820123 0.1986376 -0.4540288 0.5941087 0.2746529 -0.4540288 0.6285563 0.3390956 -0.4540288 0.6801108 0.3821548 -0.5576041 0.7409235 0.3972752 -0.5576041 0.8017362 0.3821548 -0.5576041 0.8532906 0.3390956 -0.5576041 0.8877382 0.2746529 -0.5576041 0.8998346 0.1986376 -0.5576041 0.8877382 0.1226223 -0.5576041 0.8532906 0.05817955 -0.5576041 0.8017362 0.01512038 -0.5576041 0.7409235 0 -0.5576041 0.6801108 0.01512038 -0.5576041 0.6285563 0.05817955 -0.5576041 0.5941087 0.1226223 -0.5576041 0.5820123 0.1986376 -0.5576041 0.5941087 0.2746529 -0.5576041 0.6285563 0.3390956 -0.5576041 0.6801108 0.3821548 -0.5646983 0.7409235 0.3774114 -0.5646983 0.7956548 0.3638031 -0.5646983 0.8420539 0.3250498 -0.5646983 0.8730568 0.2670514 -0.5646983 0.8839436 0.1986376 -0.5646983 0.8730568 0.1302238 -0.5646983 0.8420539 0.07222539 -0.5646983 0.7956548 0.03347206 -0.5646983 0.7409235 0.01986372 -0.5646983 0.686192 0.03347206 -0.5646983 0.639793 0.07222539 -0.5646983 0.6087902 0.1302238 -0.5646983 0.5979034 0.1986376 -0.5646983 0.6087902 0.2670514 -0.5646983 0.639793 0.3250498 -0.5646983 0.686192 0.3638031 -0.5661172 0.7409235 0.3256238 -0.5661172 0.7798001 0.3159576 -0.5661172 0.8127582 0.2884304 -0.5661172 0.83478 0.2472331 -0.5661172 0.8425132 0.1986376 -0.5661172 0.83478 0.1500421 -0.5661172 0.8127582 0.1088448 -0.5661172 0.7798001 0.08131766 -0.5661172 0.7409235 0.07165139 -0.5661172 0.7020468 0.08131766 -0.5661172 0.6690887 0.1088448 -0.5661172 0.6470668 0.1500421 -0.5661172 0.6393338 0.1986376 -0.5661172 0.6470668 0.2472331 -0.5661172 0.6690887 0.2884304 -0.5661172 0.7020468 0.3159576</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelL1_002-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIWheelL1_002-mesh-normals">
+          <float_array id="RenaultClioIWheelL1_002-mesh-normals-array" count="468">1 0 0 0.924543 0.09195095 0.3698178 0.9146991 0.2590661 0.3101778 0.9012993 0.38204 0.2042181 0.8921716 0.4460839 0.07098579 0.8921715 0.4460839 -0.07098585 0.901299 0.3820405 -0.2042185 0.914699 0.2590661 -0.310178 0.9245432 0.09195089 -0.3698173 0.9245432 -0.09195089 -0.3698174 0.9146993 -0.2590657 -0.3101775 0.9012992 -0.3820401 -0.2042182 0.8921724 -0.4460825 -0.07098525 0.8921715 -0.4460839 0.07098585 0.9012997 -0.3820394 0.2042175 0.9146991 -0.2590659 0.3101779 0.924543 -0.09195095 0.3698179 0 0.2412919 0.9704526 0 0.6410377 0.7675094 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410379 -0.7675092 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.9875742 -0.157153 0 -0.9875742 0.157153 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412919 0.9704526 -0.938466 0.08333534 0.3351667 -0.9302355 0.2352372 0.2816476 -0.9189561 0.3477893 0.1859095 -0.9112229 0.4067954 0.0647338 -0.9112232 0.4067946 -0.06473344 -0.9189554 0.3477905 -0.1859108 -0.9302351 0.2352375 -0.2816483 -0.9384662 0.08333539 -0.3351663 -0.9384661 -0.08333534 -0.3351666 -0.9302352 -0.2352375 -0.2816483 -0.9189561 -0.3477893 -0.1859095 -0.911224 -0.406793 -0.06473308 -0.9112237 -0.4067933 0.06473326 -0.9189563 -0.347789 0.1859092 -0.9302352 -0.2352375 0.2816484 -0.9384661 -0.08333539 0.3351664 -0.9996018 0.006809234 0.02738612 -0.9995424 0.01938992 0.02321547 -0.9994586 0.02901667 0.01551079 -0.9993993 0.0342254 0.005446314 -0.9993993 0.03422546 -0.005446374 -0.9994586 0.02901661 -0.01551067 -0.9995425 0.01938992 -0.02321547 -0.9996017 0.006809234 -0.02738612 -0.9996018 -0.006809234 -0.02738612 -0.9995425 -0.01938992 -0.02321547 -0.9994586 -0.02901667 -0.01551073 -0.9993993 -0.03422552 -0.005446314 -0.9993993 -0.03422552 0.005446314 -0.9994586 -0.02901667 0.01551079 -0.9995425 -0.01938992 0.02321541 -0.9996018 -0.006809234 0.02738612 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0.9245431 0.09195095 0.3698179 0.9146991 0.2590661 0.3101778 0.901299 0.3820404 0.2042184 0.8921715 0.4460839 0.07098579 0.8921716 0.4460839 -0.07098585 0.9012992 0.3820401 -0.2042182 0.9146993 0.2590659 -0.3101774 0.9245432 0.09195089 -0.3698174 0.9245432 -0.09195089 -0.3698173 0.9146991 -0.2590659 -0.3101782 0.9012997 -0.3820395 -0.2042176 0.8921715 -0.4460839 -0.07098579 0.8921723 -0.4460825 0.07098525 0.9012993 -0.38204 0.2042181 0.9146991 -0.2590659 0.3101779 0.924543 -0.09195095 0.3698178 0 0.2412919 0.9704526 0 0.6410377 0.7675094 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410379 -0.7675092 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.9875742 -0.157153 0 -0.9875742 0.157153 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412919 0.9704526 -0.9384662 0.08333545 0.3351661 -0.9302352 0.2352375 0.2816484 -0.9189553 0.3477905 0.1859107 -0.9112232 0.4067946 0.06473344 -0.9112229 0.4067954 -0.0647338 -0.9189561 0.3477893 -0.1859095 -0.9302355 0.2352374 -0.2816478 -0.9384661 0.08333534 -0.3351666 -0.9384661 -0.08333534 -0.3351666 -0.9302351 -0.2352375 -0.2816483 -0.9189563 -0.347789 -0.1859092 -0.9112237 -0.4067933 -0.06473326 -0.911224 -0.4067929 0.06473308 -0.9189561 -0.3477893 0.1859095 -0.9302353 -0.2352374 0.2816483 -0.938466 -0.08333534 0.3351667 -0.9996017 0.006809234 0.02738612 -0.9995424 0.01938992 0.02321547 -0.9994586 0.02901661 0.01551073 -0.9993993 0.03422546 0.005446374 -0.9993993 0.0342254 -0.005446314 -0.9994586 0.02901667 -0.01551079 -0.9995425 0.01938992 -0.02321547 -0.9996018 0.006809234 -0.02738612 -0.9996017 -0.006809234 -0.02738612 -0.9995425 -0.01938992 -0.02321541 -0.9994586 -0.02901667 -0.01551079 -0.9993994 -0.03422552 -0.005446314 -0.9993993 -0.03422552 0.005446314 -0.9994586 -0.02901667 0.01551073 -0.9995424 -0.01938992 0.02321547 -0.9996018 -0.006809234 0.02738612 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelL1_002-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIWheelL1_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIWheelL1_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIRubber-material" count="142">
+          <input semantic="VERTEX" source="#RenaultClioIWheelL1_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelL1_002-mesh-normals" offset="1"/>
+          <p>2 0 1 0 15 0 0 1 17 1 16 1 1 2 18 2 17 2 2 3 19 3 18 3 3 4 20 4 19 4 5 5 20 5 4 5 6 6 21 6 5 6 7 7 22 7 6 7 8 8 23 8 7 8 8 9 25 9 24 9 9 10 26 10 25 10 10 11 27 11 26 11 11 12 28 12 27 12 13 13 28 13 12 13 14 14 29 14 13 14 15 15 30 15 14 15 0 16 31 16 15 16 17 17 32 17 16 17 18 18 33 18 17 18 19 19 34 19 18 19 20 20 35 20 19 20 21 21 36 21 20 21 22 22 37 22 21 22 23 23 38 23 22 23 24 24 39 24 23 24 25 25 40 25 24 25 26 26 41 26 25 26 27 27 42 27 26 27 28 28 43 28 27 28 29 29 44 29 28 29 30 30 45 30 29 30 31 31 46 31 30 31 16 32 47 32 31 32 33 33 48 33 32 33 34 34 49 34 33 34 35 35 50 35 34 35 36 36 51 36 35 36 36 37 53 37 52 37 37 38 54 38 53 38 38 39 55 39 54 39 39 40 56 40 55 40 41 41 56 41 40 41 42 42 57 42 41 42 43 43 58 43 42 43 44 44 59 44 43 44 44 45 61 45 60 45 45 46 62 46 61 46 46 47 63 47 62 47 47 48 48 48 63 48 49 49 64 49 48 49 50 50 65 50 49 50 51 51 66 51 50 51 52 52 67 52 51 52 52 53 69 53 68 53 53 54 70 54 69 54 54 55 71 55 70 55 55 56 72 56 71 56 57 57 72 57 56 57 58 58 73 58 57 58 59 59 74 59 58 59 60 60 75 60 59 60 60 61 77 61 76 61 61 62 78 62 77 62 62 63 79 63 78 63 63 64 64 64 79 64 0 66 15 66 1 66 15 67 14 67 2 67 14 68 13 68 2 68 13 69 12 69 3 69 2 70 13 70 3 70 12 71 11 71 5 71 11 72 10 72 6 72 10 73 9 73 6 73 9 74 8 74 7 74 6 75 9 75 7 75 6 76 5 76 11 76 5 77 4 77 12 77 4 78 3 78 12 78 0 79 1 79 17 79 1 80 2 80 18 80 2 81 3 81 19 81 3 82 4 82 20 82 5 83 21 83 20 83 6 84 22 84 21 84 7 85 23 85 22 85 8 86 24 86 23 86 8 87 9 87 25 87 9 88 10 88 26 88 10 89 11 89 27 89 11 90 12 90 28 90 13 91 29 91 28 91 14 92 30 92 29 92 15 93 31 93 30 93 0 94 16 94 31 94 17 95 33 95 32 95 18 96 34 96 33 96 19 97 35 97 34 97 20 98 36 98 35 98 21 99 37 99 36 99 22 100 38 100 37 100 23 101 39 101 38 101 24 102 40 102 39 102 25 103 41 103 40 103 26 104 42 104 41 104 27 105 43 105 42 105 28 106 44 106 43 106 29 107 45 107 44 107 30 108 46 108 45 108 31 109 47 109 46 109 16 110 32 110 47 110 33 111 49 111 48 111 34 112 50 112 49 112 35 113 51 113 50 113 36 114 52 114 51 114 36 115 37 115 53 115 37 116 38 116 54 116 38 117 39 117 55 117 39 118 40 118 56 118 41 119 57 119 56 119 42 120 58 120 57 120 43 121 59 121 58 121 44 122 60 122 59 122 44 123 45 123 61 123 45 124 46 124 62 124 46 125 47 125 63 125 47 126 32 126 48 126 49 127 65 127 64 127 50 128 66 128 65 128 51 129 67 129 66 129 52 130 68 130 67 130 52 131 53 131 69 131 53 132 54 132 70 132 54 133 55 133 71 133 55 134 56 134 72 134 57 135 73 135 72 135 58 136 74 136 73 136 59 137 75 137 74 137 60 138 76 138 75 138 60 139 61 139 77 139 61 140 62 140 78 140 62 141 63 141 79 141 63 142 48 142 64 142</p>
+        </triangles>
+        <triangles material="RenaultClioISilver-material" count="14">
+          <input semantic="VERTEX" source="#RenaultClioIWheelL1_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelL1_002-mesh-normals" offset="1"/>
+          <p>77 65 78 65 67 65 79 143 64 143 65 143 65 144 66 144 79 144 66 145 67 145 78 145 79 146 66 146 78 146 67 147 68 147 76 147 68 148 69 148 75 148 69 149 70 149 75 149 70 150 71 150 74 150 75 151 70 151 74 151 71 152 72 152 73 152 73 153 74 153 71 153 75 154 76 154 68 154 76 155 77 155 67 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioIWheelL0_002-mesh" name="RenaultClioIWheelL0.002">
+      <mesh>
+        <source id="RenaultClioIWheelL0_002-mesh-positions">
+          <float_array id="RenaultClioIWheelL0_002-mesh-positions-array" count="240">-0.4469346 -0.6614679 0.3795397 -0.4469346 -0.6060848 0.3657694 -0.4469346 -0.5591335 0.3265547 -0.4469346 -0.5277615 0.2678658 -0.4469346 -0.5167452 0.1986376 -0.4469346 -0.5277615 0.1294093 -0.4469346 -0.5591335 0.07072049 -0.4469346 -0.6060848 0.03150582 -0.4469346 -0.6614679 0.01773548 -0.4469346 -0.7168508 0.03150582 -0.4469346 -0.7638022 0.07072049 -0.4469346 -0.7951743 0.1294093 -0.4469346 -0.8061906 0.1986376 -0.4469346 -0.7951743 0.2678658 -0.4469346 -0.7638022 0.3265547 -0.4469346 -0.7168508 0.3657694 -0.4540288 -0.6614679 0.3972752 -0.4540288 -0.6006552 0.3821548 -0.4540288 -0.5491007 0.3390956 -0.4540288 -0.5146531 0.2746529 -0.4540288 -0.5025567 0.1986376 -0.4540288 -0.5146531 0.1226223 -0.4540288 -0.5491007 0.05817955 -0.4540288 -0.6006552 0.01512038 -0.4540288 -0.6614679 0 -0.4540288 -0.7222805 0.01512038 -0.4540288 -0.773835 0.05817955 -0.4540288 -0.8082826 0.1226223 -0.4540288 -0.8203791 0.1986376 -0.4540288 -0.8082826 0.2746529 -0.4540288 -0.773835 0.3390956 -0.4540288 -0.7222805 0.3821548 -0.5576041 -0.6614679 0.3972752 -0.5576041 -0.6006552 0.3821548 -0.5576041 -0.5491007 0.3390956 -0.5576041 -0.5146531 0.2746529 -0.5576041 -0.5025567 0.1986376 -0.5576041 -0.5146531 0.1226223 -0.5576041 -0.5491007 0.05817955 -0.5576041 -0.6006552 0.01512038 -0.5576041 -0.6614679 0 -0.5576041 -0.7222805 0.01512038 -0.5576041 -0.773835 0.05817955 -0.5576041 -0.8082826 0.1226223 -0.5576041 -0.8203791 0.1986376 -0.5576041 -0.8082826 0.2746529 -0.5576041 -0.773835 0.3390956 -0.5576041 -0.7222805 0.3821548 -0.5646983 -0.6614679 0.3774114 -0.5646983 -0.6067364 0.3638031 -0.5646983 -0.5603374 0.3250498 -0.5646983 -0.5293346 0.2670514 -0.5646983 -0.5184478 0.1986376 -0.5646983 -0.5293346 0.1302238 -0.5646983 -0.5603374 0.07222539 -0.5646983 -0.6067364 0.03347206 -0.5646983 -0.6614679 0.01986372 -0.5646983 -0.7161993 0.03347206 -0.5646983 -0.7625983 0.07222539 -0.5646983 -0.7936012 0.1302238 -0.5646983 -0.804488 0.1986376 -0.5646983 -0.7936012 0.2670514 -0.5646983 -0.7625983 0.3250498 -0.5646983 -0.7161993 0.3638031 -0.5661172 -0.6614679 0.3256238 -0.5661172 -0.6225911 0.3159576 -0.5661172 -0.5896332 0.2884304 -0.5661172 -0.5676112 0.2472331 -0.5661172 -0.5598782 0.1986376 -0.5661172 -0.5676112 0.1500421 -0.5661172 -0.5896332 0.1088448 -0.5661172 -0.6225911 0.08131766 -0.5661172 -0.6614679 0.07165139 -0.5661172 -0.7003445 0.08131766 -0.5661172 -0.7333025 0.1088448 -0.5661172 -0.7553245 0.1500421 -0.5661172 -0.7630575 0.1986376 -0.5661172 -0.7553245 0.2472331 -0.5661172 -0.7333025 0.2884304 -0.5661172 -0.7003445 0.3159576</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelL0_002-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioIWheelL0_002-mesh-normals">
+          <float_array id="RenaultClioIWheelL0_002-mesh-normals-array" count="468">1 0 0 0.924543 0.09195095 0.3698178 0.9146984 0.2590669 0.3101792 0.9012993 0.38204 0.2042181 0.8921716 0.4460839 0.07098579 0.8921715 0.4460839 -0.07098585 0.901299 0.3820405 -0.2042185 0.914699 0.2590664 -0.3101778 0.924543 0.09195083 -0.3698179 0.9245432 -0.09195107 -0.3698174 0.914699 -0.2590662 -0.3101782 0.9012992 -0.3820401 -0.2042182 0.8921709 -0.4460852 -0.07098639 0.8921724 -0.4460824 0.07098519 0.9012985 -0.3820413 0.2042193 0.9146991 -0.2590661 0.3101778 0.924543 -0.09195113 0.3698181 0 0.2412919 0.9704526 0 0.6410373 0.7675098 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410374 -0.7675096 0 0.2412919 -0.9704526 0 -0.2412924 -0.9704525 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.987574 -0.1571545 0 -0.987574 0.1571545 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412924 0.9704525 -0.938466 0.08333534 0.3351667 -0.930235 0.2352378 0.2816488 -0.9189561 0.3477893 0.1859095 -0.9112234 0.4067941 0.06473356 -0.9112237 0.4067933 -0.06473326 -0.9189558 0.3477897 -0.18591 -0.9302352 0.2352377 -0.2816482 -0.938466 0.08333534 -0.3351668 -0.938466 -0.08333551 -0.3351666 -0.930235 -0.235238 -0.2816488 -0.9189561 -0.3477893 -0.1859095 -0.9112229 -0.4067953 -0.0647341 -0.9112237 -0.4067933 0.06473326 -0.9189553 -0.3477905 0.1859107 -0.9302352 -0.2352377 0.2816483 -0.938466 -0.08333551 0.3351666 -0.9996018 0.006809234 0.02738612 -0.9995424 0.01938998 0.02321547 -0.9994586 0.02901667 0.01551073 -0.9993993 0.03422552 0.005446314 -0.9993993 0.03422546 -0.005446255 -0.9994586 0.02901667 -0.01551079 -0.9995424 0.01938998 -0.02321541 -0.9996018 0.006809234 -0.02738612 -0.9996018 -0.006809234 -0.02738612 -0.9995424 -0.01938992 -0.02321541 -0.9994586 -0.02901661 -0.01551079 -0.9993993 -0.03422546 -0.005446314 -0.9993993 -0.0342254 0.005446255 -0.9994586 -0.02901661 0.01551079 -0.9995425 -0.01938992 0.02321541 -0.9996017 -0.006809234 0.02738612 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0.9245428 0.09195089 0.3698185 0.9146991 0.2590663 0.3101777 0.901299 0.3820404 0.2042184 0.8921715 0.4460839 0.07098579 0.8921716 0.4460839 -0.07098585 0.9012992 0.3820401 -0.2042182 0.9146986 0.2590667 -0.3101788 0.9245432 0.09195089 -0.3698174 0.9245431 -0.09195107 -0.3698176 0.914699 -0.2590662 -0.310178 0.9012984 -0.3820413 -0.2042194 0.8921724 -0.4460824 -0.07098519 0.8921709 -0.4460852 0.07098639 0.9012993 -0.38204 0.2042181 0.9146988 -0.2590664 0.3101785 0.924543 -0.09195113 0.3698178 0 0.2412919 0.9704526 0 0.6410373 0.7675098 0 0.8819083 0.4714209 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.471421 0 0.6410374 -0.7675096 0 0.2412919 -0.9704526 0 -0.2412924 -0.9704525 0 -0.6410374 -0.7675096 0 -0.8819084 -0.471421 0 -0.987574 -0.1571545 0 -0.987574 0.1571545 0 -0.8819083 0.4714209 0 -0.6410373 0.7675098 0 -0.2412924 0.9704525 -0.9384661 0.08333539 0.3351666 -0.9302352 0.2352377 0.2816483 -0.9189558 0.3477897 0.1859099 -0.9112237 0.4067933 0.06473326 -0.9112234 0.4067941 -0.06473362 -0.9189561 0.3477893 -0.1859095 -0.930235 0.235238 -0.2816489 -0.9384661 0.08333534 -0.3351666 -0.938466 -0.08333545 -0.3351668 -0.9302352 -0.2352378 -0.2816482 -0.9189554 -0.3477906 -0.1859108 -0.9112237 -0.4067933 -0.06473326 -0.9112229 -0.4067953 0.0647341 -0.9189561 -0.3477893 0.1859095 -0.930235 -0.2352378 0.2816488 -0.938466 -0.08333551 0.3351668 -0.9996018 0.006809175 0.02738612 -0.9995424 0.01938998 0.02321541 -0.9994586 0.02901667 0.01551079 -0.9993993 0.03422546 0.005446255 -0.9993993 0.03422552 -0.005446314 -0.9994586 0.02901667 -0.01551073 -0.9995424 0.01938998 -0.02321541 -0.9996018 0.006809234 -0.02738612 -0.9996018 -0.006809234 -0.02738612 -0.9995425 -0.01938992 -0.02321541 -0.9994586 -0.02901661 -0.01551079 -0.9993993 -0.0342254 -0.005446255 -0.9993993 -0.03422546 0.005446314 -0.9994586 -0.02901661 0.01551079 -0.9995424 -0.01938992 0.02321541 -0.9996018 -0.006809234 0.02738612 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioIWheelL0_002-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioIWheelL0_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioIWheelL0_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIRubber-material" count="142">
+          <input semantic="VERTEX" source="#RenaultClioIWheelL0_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelL0_002-mesh-normals" offset="1"/>
+          <p>2 0 1 0 15 0 0 1 17 1 16 1 1 2 18 2 17 2 2 3 19 3 18 3 3 4 20 4 19 4 5 5 20 5 4 5 6 6 21 6 5 6 7 7 22 7 6 7 8 8 23 8 7 8 8 9 25 9 24 9 9 10 26 10 25 10 10 11 27 11 26 11 11 12 28 12 27 12 13 13 28 13 12 13 14 14 29 14 13 14 15 15 30 15 14 15 0 16 31 16 15 16 17 17 32 17 16 17 18 18 33 18 17 18 19 19 34 19 18 19 20 20 35 20 19 20 21 21 36 21 20 21 22 22 37 22 21 22 23 23 38 23 22 23 24 24 39 24 23 24 25 25 40 25 24 25 26 26 41 26 25 26 27 27 42 27 26 27 28 28 43 28 27 28 29 29 44 29 28 29 30 30 45 30 29 30 31 31 46 31 30 31 16 32 47 32 31 32 33 33 48 33 32 33 34 34 49 34 33 34 35 35 50 35 34 35 36 36 51 36 35 36 36 37 53 37 52 37 37 38 54 38 53 38 38 39 55 39 54 39 39 40 56 40 55 40 41 41 56 41 40 41 42 42 57 42 41 42 43 43 58 43 42 43 44 44 59 44 43 44 44 45 61 45 60 45 45 46 62 46 61 46 46 47 63 47 62 47 47 48 48 48 63 48 49 49 64 49 48 49 50 50 65 50 49 50 51 51 66 51 50 51 52 52 67 52 51 52 52 53 69 53 68 53 53 54 70 54 69 54 54 55 71 55 70 55 55 56 72 56 71 56 57 57 72 57 56 57 58 58 73 58 57 58 59 59 74 59 58 59 60 60 75 60 59 60 60 61 77 61 76 61 61 62 78 62 77 62 62 63 79 63 78 63 63 64 64 64 79 64 0 66 15 66 1 66 15 67 14 67 2 67 14 68 13 68 2 68 13 69 12 69 3 69 2 70 13 70 3 70 12 71 11 71 4 71 11 72 10 72 5 72 4 73 11 73 5 73 10 74 9 74 6 74 9 75 8 75 7 75 6 76 9 76 7 76 6 77 5 77 10 77 4 78 3 78 12 78 0 79 1 79 17 79 1 80 2 80 18 80 2 81 3 81 19 81 3 82 4 82 20 82 5 83 21 83 20 83 6 84 22 84 21 84 7 85 23 85 22 85 8 86 24 86 23 86 8 87 9 87 25 87 9 88 10 88 26 88 10 89 11 89 27 89 11 90 12 90 28 90 13 91 29 91 28 91 14 92 30 92 29 92 15 93 31 93 30 93 0 94 16 94 31 94 17 95 33 95 32 95 18 96 34 96 33 96 19 97 35 97 34 97 20 98 36 98 35 98 21 99 37 99 36 99 22 100 38 100 37 100 23 101 39 101 38 101 24 102 40 102 39 102 25 103 41 103 40 103 26 104 42 104 41 104 27 105 43 105 42 105 28 106 44 106 43 106 29 107 45 107 44 107 30 108 46 108 45 108 31 109 47 109 46 109 16 110 32 110 47 110 33 111 49 111 48 111 34 112 50 112 49 112 35 113 51 113 50 113 36 114 52 114 51 114 36 115 37 115 53 115 37 116 38 116 54 116 38 117 39 117 55 117 39 118 40 118 56 118 41 119 57 119 56 119 42 120 58 120 57 120 43 121 59 121 58 121 44 122 60 122 59 122 44 123 45 123 61 123 45 124 46 124 62 124 46 125 47 125 63 125 47 126 32 126 48 126 49 127 65 127 64 127 50 128 66 128 65 128 51 129 67 129 66 129 52 130 68 130 67 130 52 131 53 131 69 131 53 132 54 132 70 132 54 133 55 133 71 133 55 134 56 134 72 134 57 135 73 135 72 135 58 136 74 136 73 136 59 137 75 137 74 137 60 138 76 138 75 138 60 139 61 139 77 139 61 140 62 140 78 140 62 141 63 141 79 141 63 142 48 142 64 142</p>
+        </triangles>
+        <triangles material="RenaultClioISilver-material" count="14">
+          <input semantic="VERTEX" source="#RenaultClioIWheelL0_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioIWheelL0_002-mesh-normals" offset="1"/>
+          <p>77 65 78 65 67 65 79 143 64 143 65 143 65 144 66 144 79 144 66 145 67 145 78 145 79 146 66 146 78 146 67 147 68 147 76 147 68 148 69 148 75 148 69 149 70 149 75 149 70 150 71 150 74 150 75 151 70 151 74 151 71 152 72 152 73 152 73 153 74 153 71 153 75 154 76 154 68 154 76 155 77 155 67 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RenaultClioILowerBody_002-mesh" name="RenaultClioILowerBody.002">
+      <mesh>
+        <source id="RenaultClioILowerBody_002-mesh-positions">
+          <float_array id="RenaultClioILowerBody_002-mesh-positions-array" count="588">-0.4293055 -1.021572 0.1525253 0.4293055 -1.021572 0.1525253 0.4646878 -1.021572 0.2766738 0.4717643 -1.021572 0.4540288 0.4675185 -1.021572 0.4894998 0.4458173 -1.021572 0.5341933 0.3679761 -1.021572 0.5427063 -0.3679761 -1.021572 0.5427063 -0.4458173 -1.021572 0.5341933 -0.4675185 -1.021572 0.4894998 -0.4717643 -1.021572 0.4540288 -0.4646878 -1.021572 0.2766738 -0.4893437 -0.964818 0.1525253 0.4893437 -0.964818 0.1525253 0.5296743 -0.964818 0.2766738 0.5377404 -0.964818 0.4540288 0.5329008 -0.964818 0.5207144 0.5081647 -0.964818 0.5654078 0.4194375 -0.964818 0.5739208 -0.4194375 -0.964818 0.5739208 -0.5081647 -0.964818 0.5654078 -0.5329008 -0.964818 0.5207144 -0.5377404 -0.964818 0.4540288 -0.5296743 -0.964818 0.2766738 0.5675361 -0.7207758 0.4540288 0.5624282 -0.7207758 0.5576041 0.5363215 -0.7207758 0.6022976 0.4426781 -0.7207758 0.6108106 -0.4426781 -0.7207758 0.6108106 -0.5363215 -0.7207758 0.6022976 -0.5624282 -0.7207758 0.5576041 -0.5675361 -0.7207758 0.4540288 0.5732114 -0.5221368 0.4540288 0.5680525 -0.5221368 0.5817244 0.5416848 -0.5221368 0.6264179 0.4471049 -0.5221368 0.6349309 -0.4471049 -0.5221368 0.6349309 -0.5416848 -0.5221368 0.6264179 -0.5680525 -0.5221368 0.5817244 -0.5732114 -0.5221368 0.4540288 -0.5216224 -0.170262 0.1525253 0.5216224 -0.170262 0.1525253 0.5646132 -0.170262 0.2766738 0.5732114 -0.170262 0.4540288 0.5680525 -0.170262 0.589528 0.5416848 -0.170262 0.6342215 0.4471049 -0.170262 0.6427345 -0.4471049 -0.170262 0.6427345 -0.5416848 -0.170262 0.6342215 -0.5680525 -0.170262 0.589528 -0.5732114 -0.170262 0.4540288 -0.5646132 -0.170262 0.2766738 -0.5190401 0.3064716 0.1525253 0.5190401 0.3064716 0.1525253 0.5618181 0.3064716 0.2766738 0.5703737 0.3064716 0.4540288 0.5652403 0.3064716 0.5923657 0.5390031 0.3064716 0.6370592 0.4448915 0.3064716 0.6455723 -0.4448915 0.3064716 0.6455723 -0.5390031 0.3064716 0.6370592 -0.5652403 0.3064716 0.5923657 -0.5703737 0.3064716 0.4540288 -0.5618181 0.3064716 0.2766738 0.5597324 0.6923988 0.4540288 0.5546948 0.6923988 0.594494 0.5289471 0.6923988 0.6391875 0.4365913 0.6923988 0.6477005 -0.4365913 0.6923988 0.6477005 -0.5289471 0.6923988 0.6391875 -0.5546948 0.6923988 0.594494 -0.5597324 0.6923988 0.4540288 -0.4861159 0.9477918 0.1525253 0.4861159 0.9477918 0.1525253 0.5261804 0.9477918 0.2766738 0.5341933 0.9477918 0.4540288 0.5293855 0.9477918 0.5675361 0.5048127 0.9477918 0.6122295 0.4166707 0.9477918 0.6207425 -0.4166707 0.9477918 0.6207425 -0.5048127 0.9477918 0.6122295 -0.5293855 0.9477918 0.5675361 -0.5341933 0.9477918 0.4540288 -0.5261804 0.9477918 0.2766738 -0.4467359 1.015897 0.1525253 0.4467359 1.015897 0.1525253 0.4835548 1.015897 0.2766738 0.4909186 1.015897 0.4540288 0.4865004 1.015897 0.5122013 0.4639182 1.015897 0.5568947 0.3829165 1.015897 0.5654078 -0.3829165 1.015897 0.5654078 -0.4639182 1.015897 0.5568947 -0.4865004 1.015897 0.5122013 -0.4909186 1.015897 0.4540288 -0.4835548 1.015897 0.2766738 -0.5476723 -0.5363253 0.6242896 -0.4693416 -0.2224757 0.9314685 -0.4608393 -0.1390473 0.9648113 -0.4608393 0.4994352 0.9648113 -0.4693416 0.6072678 0.9314685 -0.5476723 0.9818442 0.6242896 0.5476723 -0.5363253 0.6242896 0.4693416 -0.2224757 0.9314685 0.4608393 -0.1390473 0.9648113 0.4608393 0.4994352 0.9648113 0.4693416 0.6072678 0.9314685 0.5476723 0.9818442 0.6242896 -0.5045439 -0.8280082 0.1525253 0.5045439 -0.8280082 0.1525253 0.5198141 -0.8328649 0.1986376 0.5276868 -0.8305263 0.2208418 0.5471454 -0.8195405 0.2766738 0.5389084 -0.8270247 0.2540882 0.5497007 -0.8099021 0.30576 0.5551062 -0.782664 0.3501316 0.5610095 -0.7471665 0.3841791 0.5648391 -0.7207758 0.3978432 -0.5549929 -0.782664 0.3501316 -0.5609611 -0.7471665 0.3841791 -0.5648391 -0.7207758 0.3978432 -0.5496274 -0.8099021 0.30576 -0.5471454 -0.8195405 0.2766738 -0.5224691 -0.8317744 0.2089921 -0.5385018 -0.8270247 0.2540882 -0.5189841 -0.8328649 0.1986376 0.5676641 -0.5402719 0.3501316 0.5667423 -0.5221368 0.3205893 0.5683158 -0.5757693 0.3841791 0.5656377 -0.7058287 0.4055822 0.5681725 -0.617107 0.4055822 0.5672555 -0.6614679 0.4128825 -0.5672358 -0.6614679 0.4128825 -0.5681493 -0.617107 0.4055822 -0.5667423 -0.5221368 0.3205893 -0.5676563 -0.5402719 0.3501316 -0.5682927 -0.5757693 0.3841791 -0.5656312 -0.7058287 0.4055822 -0.5216224 -0.4949275 0.1525253 0.5216224 -0.4949275 0.1525253 0.5646132 -0.5033953 0.2766738 0.5375904 -0.4900708 0.1986376 0.5567921 -0.4959111 0.2540882 0.5660234 -0.5130336 0.30576 -0.5646132 -0.5033953 0.2766738 -0.5660234 -0.5130336 0.30576 -0.5567921 -0.4959111 0.2540882 -0.5375904 -0.4900708 0.1986376 -0.5123177 0.5743831 0.1525253 0.5123177 0.5743831 0.1525253 0.5280321 0.5695264 0.1986376 0.5543117 0.5828509 0.2766738 0.5467326 0.5753666 0.2540882 0.5554269 0.5924893 0.30576 0.5567876 0.6197274 0.3501316 0.5574353 0.6552249 0.3841791 0.5573369 0.6923988 0.4034263 -0.5568177 0.6197274 0.3501316 -0.5574507 0.6552249 0.3841791 -0.5573369 0.6923988 0.4034263 -0.5554531 0.5924893 0.30576 -0.5543117 0.5828509 0.2766738 -0.5282862 0.5695264 0.1986376 -0.5468778 0.5753666 0.2540882 -0.4897857 0.9074639 0.1525253 0.4897857 0.9074639 0.1525253 0.5042248 0.9123206 0.1986376 0.5234119 0.9057657 0.2562446 0.522651 0.9064803 0.2540882 0.5309867 0.8989961 0.2766738 0.5332502 0.8893577 0.30576 0.5379379 0.8621195 0.3501316 0.5570226 0.6965627 0.4055822 0.5430035 0.826622 0.3841791 0.5481505 0.7852843 0.4055822 0.5529321 0.7409235 0.4128825 -0.5482551 0.7852843 0.4055822 -0.5380664 0.8621195 0.3501316 -0.5431544 0.826622 0.3841791 -0.5530049 0.7409235 0.4128825 -0.5570288 0.6965627 0.4055822 -0.5309867 0.8989961 0.2766738 -0.533313 0.8893577 0.30576 -0.5229609 0.9064803 0.2540882 -0.5044909 0.9123206 0.1986376 -0.495913 0.909428 0.1711742 -0.4604136 -0.1390473 0.9641018 -0.35471 -0.1390473 0.9811279 0 -0.1390473 0.9889315 0.35471 -0.1390473 0.9811279 0.4604136 -0.1390473 0.9641018 -0.4604136 0.4994352 0.9641018 -0.35471 0.4994352 0.9811279 0 0.4994352 0.9889315 0.35471 0.4994352 0.9811279 0.4604136 0.4994352 0.9641018</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioILowerBody_002-mesh-positions-array" count="196" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioILowerBody_002-mesh-normals">
+          <float_array id="RenaultClioILowerBody_002-mesh-normals-array" count="1140">0 -1 0 0 0 -1 0.6741526 -0.7131642 -0.1921335 0.6575614 -0.7529439 -0.02623671 0.6501576 -0.7558032 0.07782381 0.5679021 -0.7755323 0.2757479 0.09134733 -0.5422173 0.8352581 0 -0.4819161 0.8762174 -0.09134733 -0.5422173 0.8352581 -0.5679021 -0.7755323 0.2757479 -0.6501576 -0.7558032 0.07782381 -0.6575614 -0.7529439 -0.02623671 -0.6741526 -0.7131642 -0.1921335 0 0 -1 0.9449127 -0.1136364 -0.3069638 0.9916129 -0.1207778 -0.04600703 0.9900633 -0.120879 0.07185316 0.8612365 -0.1762564 0.4766606 0.09431439 -0.1575727 0.9829932 0 -0.1494638 0.9887672 -0.09431439 -0.1575727 0.9829932 -0.8612365 -0.1762564 0.4766606 -0.9900633 -0.120879 0.07185322 -0.991675 -0.1202268 -0.046112 -0.9458072 -0.1050845 -0.3072555 0.9984351 -0.02840077 -0.0481714 0.9983797 -0.02852469 0.0492357 0.8603274 -0.08538174 0.5025403 0.08985906 -0.1220278 0.9884507 0 -0.1205422 0.9927082 -0.08985906 -0.1220278 0.9884507 -0.8603274 -0.08538174 0.5025404 -0.9983797 -0.02852469 0.0492357 -0.9984204 -0.02852559 -0.04840427 0 0 -1 0.9449476 0 -0.3272216 0.9988269 -2.92558e-6 -0.04842293 0.9991849 0 0.04036706 0.8612266 -0.01126813 0.5080963 0.0896247 -0.02208256 0.9957308 0 -0.02217179 0.9997542 -0.08962464 -0.02208256 0.9957308 -0.8612266 -0.01126813 0.5080962 -0.9991849 0 0.04036706 -0.9988269 0 -0.048424 -0.9449476 0 -0.3272216 0 0 -1 0.9449331 0.005540251 -0.3272169 0.9988093 0.005945146 -0.04842209 0.9992583 0.005947828 0.03804504 0.8612794 0.002055943 0.5081275 0.0896452 -0.005424082 0.995959 0 -0.005952298 0.9999823 -0.0896452 -0.005424082 0.995959 -0.8612794 0.002055943 0.5081275 -0.9992583 0.005947828 0.03804504 -0.9988093 0.005945146 -0.04842209 -0.9449331 0.005540251 -0.3272169 0 0 -1 0.9464094 0.02605611 -0.3219166 0.998485 0.02749657 -0.04766291 0.9989331 0.02754402 0.0370683 0.8621958 0.0207684 0.5061492 0.09008848 -0.003144741 0.9959288 0 -0.005514502 0.9999848 -0.09008848 -0.003144741 0.9959288 -0.8621958 0.0207684 0.5061492 -0.9989331 0.02754396 0.0370683 -0.9984918 0.0274378 -0.04755175 -0.9469944 0.02572017 -0.3202188 0 0 -1 0.9481226 0.08627843 -0.3059728 0.9939352 0.09939312 -0.04705309 0.9941166 0.1022796 0.03565269 0.8587549 0.1333723 0.4947239 0.09119886 0.1130537 0.9893946 0 0.1049717 0.9944752 -0.09119886 0.1130537 0.9893946 -0.8587549 0.1333723 0.4947239 -0.9941166 0.1022796 0.03565269 -0.9940333 0.09940254 -0.04491031 -0.9475179 0.09332907 -0.3057768 0 0 -1 0.8176225 0.5117346 -0.2638584 0.8434119 0.5359145 -0.0381053 0.8325148 0.5528795 0.0352624 0.6456481 0.6761105 0.3549833 0.07265639 0.65484 0.752267 0 0.6305899 0.7761163 -0.07265639 0.65484 0.752267 -0.6456481 0.6761105 0.3549833 -0.8325149 0.5528794 0.0352624 -0.8434119 0.5359145 -0.0381053 -0.8176225 0.5117346 -0.2638584 0 1 0 -0.9689918 0 0.2470928 0.9689916 6.77889e-7 0.2470937 0 -0.6994711 0.714661 0 -0.3711165 0.9285863 0 0 1 0 0.295409 0.9553709 0 0.634112 0.7732413 0 0 -1 0 -0.9944993 0.1047434 0 0.9944992 0.104744 0 0.9944992 -0.1047447 1.1667e-5 0.9492412 -0.3145492 0 0.8522356 -0.5231582 0 0.6922133 -0.721693 8.71706e-6 0.4597889 -0.8880283 0 0.1623814 -0.9867281 0 -0.1623811 -0.9867281 0 -0.4597881 -0.8880286 0 -0.692214 -0.7216925 0 -0.8522348 -0.5231595 0 -0.9492405 -0.3145515 0 -0.9944993 -0.1047438 0 -0.9944992 0.1047446 0 0.9944992 0.104744 0 0.9944993 -0.1047438 0 0.9492401 -0.3145524 0 0.8522356 -0.5231582 0 0.6922133 -0.721693 0 0.4597881 -0.8880286 0 0.1623813 -0.9867281 0 -0.1623811 -0.9867281 0 -0.4597886 -0.8880284 0 -0.6922133 -0.721693 0 -0.8522356 -0.5231582 0 -0.9492401 -0.3145524 0 -0.9944992 -0.1047438 0 -1 0 -0.1590245 0 0.9872747 -0.02199465 0 0.9997581 0.02199465 0 0.9997581 0.1590245 0 0.9872747 0 0 -1 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -1 0.6432653 -0.7365742 -0.2089695 0.6518488 -0.7577693 -0.02964609 0.6420288 -0.7652633 0.04659479 0.5401452 -0.7866846 0.2989491 0.07998973 -0.5464019 0.8336945 0 -0.4819161 0.8762173 -0.07998973 -0.5464019 0.8336945 -0.5401452 -0.7866846 0.2989491 -0.6420288 -0.7652633 0.04659479 -0.6518488 -0.7577693 -0.02964609 -0.6432653 -0.7365742 -0.2089695 0 0 -1 0.9449143 -0.1136357 -0.3069592 0.9452008 -0.1109607 -0.3070555 0.9407648 -0.1045227 -0.3225471 0.9396641 -0.1193802 -0.3205927 0.9917206 -0.1192656 -0.04760295 0.9915364 -0.1210588 -0.04690819 0.9917799 -0.1197414 -0.04510617 0.9915576 -0.1210469 -0.0464881 0.9917206 -0.1192647 -0.04760479 0.9906669 -0.1272489 0.0488553 0.8504289 -0.1732106 0.4967583 0.08938479 -0.1589402 0.9832336 0 -0.1494638 0.9887672 -0.08938479 -0.1589402 0.9832336 -0.8504289 -0.1732106 0.4967583 -0.9906669 -0.1272489 0.0488553 -0.9918355 -0.1192785 -0.04511028 -0.9918356 -0.1192788 -0.04510873 -0.9915043 -0.1210549 -0.04759287 -0.9915043 -0.1210545 -0.04759168 -0.9915042 -0.1210557 -0.04759252 -0.9458084 -0.1050831 -0.3072524 -0.9458083 -0.1050828 -0.3072528 -0.9398844 -0.1130308 -0.3222441 -0.9398839 -0.113031 -0.3222457 0.9984325 -0.02809822 -0.04840385 0.9984435 -0.02852612 -0.04792565 0.9984436 -0.02852648 -0.04792577 0.9984326 -0.02809768 -0.04840391 0.9984434 -0.02852648 -0.04792577 0.9984435 -0.02852648 -0.04792582 0.998635 -0.03317445 0.04034483 0.8581898 -0.08465039 0.5063047 0.08897209 -0.1224312 0.9884809 0 -0.1205422 0.9927082 -0.08897209 -0.1224312 0.9884809 -0.8581898 -0.08465039 0.5063047 -0.998635 -0.03317445 0.04034483 -0.9984557 -0.02809649 -0.04792624 -0.9984205 -0.02852445 -0.04840326 -0.9984204 -0.02852618 -0.04840296 -0.9984503 -0.02822118 -0.04796451 -0.9984205 -0.02852582 -0.04840338 -0.9984204 -0.0285263 -0.04840284 0 0 -1 0.9449476 0 -0.3272218 0.9449475 0 -0.3272219 0.9449471 0 -0.3272231 0.9988269 0 -0.048424 0.9988269 0 -0.04842299 0.9988269 0 -0.04842275 0.9992757 -8.4375e-4 0.0380457 0.8612266 -0.01126813 0.5080963 0.0896247 -0.02208256 0.9957308 0 -0.02217179 0.9997542 -0.0896247 -0.02208256 0.9957308 -0.8612266 -0.01126813 0.5080963 -0.9992757 -8.4375e-4 0.0380457 -0.9988269 -2.92558e-6 -0.04842293 -0.9988269 0 -0.04842275 -0.9988269 0 -0.04842299 -0.9449471 0 -0.3272231 -0.9449475 0 -0.3272219 -0.9449476 0 -0.3272218 0 0 -1 0.9454352 0.005121111 -0.3257699 0.9988214 0.005856215 -0.04818338 0.9992961 0.005673885 0.03708177 0.8623804 0.001837372 0.5062575 0.09008753 -0.005509853 0.9959186 0 -0.005952298 0.9999823 -0.09008753 -0.005509853 0.9959186 -0.8623804 0.001837372 0.5062575 -0.9992961 0.005673885 0.03708177 -0.9988214 0.005856215 -0.04818338 -0.9454352 0.005121111 -0.3257699 0 0 -1 0.9451357 0.02566957 -0.3256679 0.9451572 0.02478057 -0.3256741 0.9470397 0.02376294 -0.3202359 0.9985139 0.02711921 -0.0472694 0.9984923 0.02753186 -0.04748827 0.9984686 0.02720934 -0.04816633 0.9984901 0.02754187 -0.04752707 0.9985139 0.02711927 -0.04727083 0.9989905 0.02710002 0.03582751 0.866326 0.01982134 0.4990856 0.09178674 -0.00351721 0.9957724 0 -0.005514502 0.9999848 -0.09178674 -0.00351721 0.9957724 -0.866326 0.01982134 0.4990856 -0.9989905 0.02710002 0.03582751 -0.9984712 0.02711814 -0.04816704 -0.9984712 0.02711808 -0.04816645 -0.9985027 0.0275321 -0.04726898 -0.9985027 0.02753192 -0.04726886 -0.9985027 0.02753221 -0.04726862 -0.9454483 0.023723 -0.3249076 -0.9451782 0.02386814 -0.3256813 -0.946994 0.02572 -0.3202201 0 0 -1 0.9481228 0.08627831 -0.3059725 0.9481228 0.08627808 -0.3059727 0.9432103 0.09290546 -0.3189405 0.9481238 0.08627665 -0.3059698 0.9941796 0.0979259 -0.04491692 0.9939358 0.09938615 -0.04705268 0.9939351 0.09939336 -0.04705202 0.9941796 0.0979259 -0.04491692 0.9941795 0.09792637 -0.0449171 0.9939352 0.09939271 -0.0470519 0.9939352 0.09939152 -0.04705417 0.9941146 0.0984025 -0.0453121 0.9941547 0.0994147 0.04210889 0.8680957 0.1364076 0.4772871 0.09553259 0.1118581 0.9891215 0 0.1049717 0.9944752 -0.09553259 0.1118581 0.9891215 -0.8680957 0.1364076 0.4772871 -0.9941547 0.0994147 0.04210889 -0.994075 0.09898436 -0.04491221 -0.9940814 0.09791624 -0.04705965 -0.994081 0.09792077 -0.04705953 -0.9940814 0.09791618 -0.04705995 -0.9939807 0.09978437 -0.04522699 -0.9940333 0.09940242 -0.04491007 -0.9940396 0.09887605 -0.0459212 -0.9940333 0.09940254 -0.04491025 -0.9475176 0.09332972 -0.305778 -0.9475176 0.0933305 -0.3057774 -0.9438073 0.08588558 -0.3191419 -0.9475173 0.09332919 -0.3057783 0 0 -1 0.8385027 0.4848439 -0.2486761 0.8471379 0.5302077 -0.03517305 0.842296 0.5352054 0.06397318 0.6540898 0.6803984 0.3304914 0.0792526 0.6519725 0.7540894 0 0.6305899 0.7761163 -0.0792526 0.6519725 0.7540894 -0.6540898 0.6803984 0.3304914 -0.842296 0.5352054 0.06397318 -0.8471379 0.5302077 -0.03517305 -0.8385027 0.4848439 -0.2486761 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -0.9689916 6.99756e-7 0.2470937 -0.9689918 0 0.2470929 -0.9689915 -9.22512e-7 0.2470938 0.9689918 0 0.2470928 0.9689915 -9.22512e-7 0.2470938 0.9689918 0 0.2470929 0 -0.699471 0.714661 0 -0.3711165 0.9285863 0 0 1 0 0.295409 0.955371 0 0.634112 0.7732413 0 0 -1 0 -0.9944993 0.1047434 0 0.9944992 0.104744 0 0.9944993 -0.1047437 0 0.9944993 -0.104743 0 0.9944991 -0.1047452 0 0.9492404 -0.3145515 -1.25318e-5 0.9492412 -0.3145491 0 0.9492405 -0.3145515 0 0.8522355 -0.5231582 0 0.6922133 -0.721693 0 0.4597881 -0.8880286 -8.93215e-6 0.4597889 -0.8880282 0 0.4597882 -0.8880286 0 0.1623813 -0.9867281 0 -0.1623811 -0.9867281 0 -0.4597881 -0.8880286 0 -0.6922138 -0.7216925 0 -0.8522348 -0.5231595 0 -0.8522351 -0.5231589 0 -0.8522351 -0.5231589 -3.2479e-6 -0.9492402 -0.314552 0 -0.9492405 -0.3145515 3.2479e-6 -0.9492402 -0.314552 0 -0.9944992 -0.1047438 0 -0.9944996 0.1047401 0 -0.9944994 0.1047428 0 0.9944992 0.104744 0 0.9944993 -0.1047438 5.22226e-6 0.9492404 -0.3145517 0 0.9492401 -0.3145524 -5.16424e-6 0.9492404 -0.3145517 0 0.8522356 -0.5231582 0 0.6922133 -0.721693 -2.75104e-5 0.4597879 -0.8880288 0 0.4597881 -0.8880287 2.64827e-5 0.4597879 -0.8880288 0 0.1623813 -0.9867281 0 -0.1623811 -0.9867281 0 -0.4597887 -0.8880284 0 -0.6922133 -0.721693 0 -0.8522356 -0.5231583 5.49776e-6 -0.9492405 -0.3145515 0 -0.9492402 -0.3145524 0 -0.9492403 -0.3145518 -1.04889e-4 -0.9492465 -0.3145331 0 -0.9944992 -0.1047438 0 -1 0 0 -1 0 -0.1590245 0 0.9872747 -0.02199465 0 0.9997581 0.02199465 0 0.9997581 0.1590245 0 0.9872747 0 0 -1 0 1 0 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioILowerBody_002-mesh-normals-array" count="380" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RenaultClioILowerBody_002-mesh-map-0">
+          <float_array id="RenaultClioILowerBody_002-mesh-map-0-array" count="2280">0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9653504 0.9385334 1 0.5556953 0.9653503 0.5614666 0.5346494 0.9323605 0.4999998 0.5624202 0.4999998 0.9378798 0.4999998 0.9378798 0.4999998 0.5624202 0.4922192 0.5611606 0.4583331 0.5553659 0.4401208 0.5522418 0.4166665 0.5513446 0.4166665 0.9486818 0.3749998 0.5494053 0.3749998 0.9506357 0.3749998 0.5494053 0.3333331 0.9527692 0.3749998 0.9506357 0.3333331 0.5472482 0.3067325 0.5458465 0.2916665 0.5455602 0.2916665 0.9544422 0.2499998 0.5449803 0.2499998 0.9550269 0.2499998 0.9550269 0.2083331 0.5446501 0.2083331 0.9553583 0.2083331 0.5446501 0.1666665 0.9554101 0.2083331 0.9553583 0.1249998 0.9551745 0.1666665 0.5445984 0.1249998 0.5448283 0.09725832 0.5451588 0.08333313 0.5454185 0.09725832 0.9548414 0.08333313 0.9545815 0.08333313 0.5454185 0.04166644 0.548755 -1.86265e-7 0.9443048 0.04166644 0.548755 -1.86265e-7 0.5556952 1 0.9322453 1 0.5676586 0.9793635 0.5707589 0.5346494 0.5648297 0.4999998 0.9408501 0.5346494 0.9351703 0.4999998 0.9408501 0.4583331 0.5523384 0.4583331 0.9476091 0.4583331 0.9476091 0.4583331 0.5523384 0.4166665 0.549239 0.4166665 0.549239 0.3749998 0.9512434 0.4166665 0.9507515 0.3749998 0.9512434 0.3333331 0.548517 0.3333331 0.9514774 0.2916665 0.5486693 0.2916665 0.9513283 0.3333331 0.9514774 0.2499998 0.94985 0.2916665 0.5486693 0.2499998 0.5501238 0.2083331 0.9481216 0.2499998 0.5501238 0.2083331 0.5518407 0.1666665 0.9462613 0.2083331 0.5518407 0.1666665 0.5536842 0.1666665 0.9462613 0.1249998 0.5555232 0.1249998 0.9444304 0.08333313 0.5572412 0.1249998 0.9444304 0.1249998 0.5555232 0.08333313 0.942736 0.08333313 0.5572412 0.04166644 0.9389051 -1.86265e-7 0.5676586 0.04166644 0.9389051 0.04166644 0.5609829 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9653504 0.9385334 1 0.9443048 1 0.5556953 0.5346494 0.9323605 0.5346495 0.5676395 0.4999998 0.5624202 0.4583331 0.5553659 0.4583331 0.9447811 0.4922192 0.5611606 0.4583331 0.9447811 0.4833151 0.9407253 0.4922192 0.5611606 0.4833151 0.9407253 0.4999998 0.9378798 0.4922192 0.5611606 0.4166665 0.5513446 0.4166665 0.9486818 0.4583331 0.5553659 0.4166665 0.9486818 0.4401208 0.9477583 0.4583331 0.9447811 0.4583331 0.5553659 0.4166665 0.9486818 0.4583331 0.9447811 0.4166665 0.9486818 0.4166665 0.5513446 0.3749998 0.5494053 0.3749998 0.5494053 0.3333331 0.5472482 0.3333331 0.9527692 0.2916665 0.5455602 0.2916665 0.9544422 0.3333331 0.5472482 0.2916665 0.9544422 0.3067325 0.9541535 0.3333331 0.9527692 0.3333331 0.5472482 0.2916665 0.9544422 0.3333331 0.9527692 0.2916665 0.9544422 0.2916665 0.5455602 0.2499998 0.5449803 0.2499998 0.9550269 0.2499998 0.5449803 0.2083331 0.5446501 0.2083331 0.5446501 0.1666665 0.5445984 0.1666665 0.9554101 0.1249998 0.9551745 0.1666665 0.9554101 0.1666665 0.5445984 0.08333313 0.5454185 0.08333313 0.9545815 0.09725832 0.9548414 0.09725832 0.9548414 0.1249998 0.9551745 0.1249998 0.5448283 0.1249998 0.5448283 0.09725832 0.5451588 0.09725832 0.9548414 0.08333313 0.5454185 0.05987882 0.5459282 0.04166644 0.548755 0.04166644 0.548755 0.04166644 0.951245 0.08333313 0.9545815 0.04166644 0.951245 0.05987882 0.9540718 0.08333313 0.9545815 -1.86265e-7 0.9443048 0.04166644 0.951245 0.04166644 0.548755 0.9793635 0.5707589 0.9653504 0.5729736 0.9653504 0.9270265 0.9653504 0.9270265 1 0.9322453 0.9793635 0.5707589 0.5346494 0.5648297 0.4999998 0.5590581 0.4999998 0.9408501 0.4999998 0.9408501 0.4999998 0.5590581 0.4583331 0.5523384 0.4401208 0.5496516 0.4166665 0.549239 0.4583331 0.5523384 0.4166665 0.549239 0.4166665 0.9507515 0.4583331 0.9476091 0.4166665 0.9507515 0.4401208 0.9503484 0.4583331 0.9476091 0.4166665 0.549239 0.3749998 0.5487458 0.3749998 0.9512434 0.3749998 0.9512434 0.3749998 0.5487458 0.3333331 0.548517 0.2958635 0.9514418 0.3333331 0.9514774 0.2916665 0.9513283 0.3333331 0.9514774 0.3333331 0.548517 0.2916665 0.5486693 0.3333331 0.548517 0.2958635 0.5485581 0.2916665 0.5486693 0.2499998 0.94985 0.2916665 0.9513283 0.2916665 0.5486693 0.2083331 0.9481216 0.2499998 0.94985 0.2499998 0.5501238 0.1666665 0.9462613 0.2083331 0.9481216 0.2083331 0.5518407 0.1666665 0.9462613 0.1666665 0.5536842 0.1249998 0.5555232 0.08333313 0.5572412 0.08333313 0.942736 0.1249998 0.9444304 0.05987882 0.558082 0.04166644 0.5609829 0.08333313 0.5572412 0.04166644 0.5609829 0.04166644 0.9389051 0.08333313 0.5572412 0.04340529 0.9391801 0.05987882 0.9419178 0.08333313 0.942736 0.04166644 0.9389051 0.04340529 0.9391801 0.08333313 0.942736 -1.86265e-7 0.5676586 -1.86265e-7 0.9322453 0.04166644 0.9389051 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</float_array>
+          <technique_common>
+            <accessor source="#RenaultClioILowerBody_002-mesh-map-0-array" count="1140" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RenaultClioILowerBody_002-mesh-vertices">
+          <input semantic="POSITION" source="#RenaultClioILowerBody_002-mesh-positions"/>
+        </vertices>
+        <triangles material="RenaultClioIPaint-material" count="380">
+          <input semantic="VERTEX" source="#RenaultClioILowerBody_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RenaultClioILowerBody_002-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#RenaultClioILowerBody_002-mesh-map-0" offset="2" set="0"/>
+          <p>10 0 0 7 0 1 9 0 2 12 1 3 1 1 4 0 1 5 13 2 6 2 2 7 1 2 8 14 3 9 3 3 10 2 3 11 15 4 12 4 4 13 3 4 14 4 5 15 17 5 16 5 5 17 5 6 18 18 6 19 6 6 20 18 7 21 7 7 22 6 7 23 19 8 24 8 8 25 7 8 26 20 9 27 9 9 28 8 9 29 9 10 30 22 10 31 10 10 32 10 11 33 23 11 34 11 11 35 11 12 36 12 12 37 0 12 38 12 13 39 109 13 40 13 13 41 111 14 42 113 14 43 14 14 44 115 15 45 116 15 46 15 15 47 24 16 48 16 16 49 15 16 50 25 17 51 17 17 52 16 17 53 17 18 54 27 18 55 18 18 56 27 19 57 19 19 58 18 19 59 28 20 60 20 20 61 19 20 62 20 21 63 30 21 64 21 21 65 21 22 66 31 22 67 22 22 68 118 23 69 121 23 70 22 23 71 123 24 72 125 24 73 23 24 74 130 25 75 128 25 76 32 25 77 32 26 78 25 26 79 24 26 80 33 27 81 26 27 82 25 27 83 26 28 84 35 28 85 27 28 86 35 29 87 28 29 88 27 29 89 36 30 90 29 30 91 28 30 92 29 31 93 38 31 94 30 31 95 30 32 96 39 32 97 31 32 98 39 33 99 133 33 100 132 33 101 40 34 102 139 34 103 138 34 104 142 35 105 141 35 106 42 35 107 32 36 108 127 36 109 143 36 110 43 37 111 33 37 112 32 37 113 44 38 114 34 38 115 33 38 116 45 39 117 35 39 118 34 39 119 46 40 120 36 40 121 35 40 122 36 41 123 48 41 124 37 41 125 37 42 126 49 42 127 38 42 128 38 43 129 50 43 130 39 43 131 51 44 132 144 44 133 145 44 134 147 45 135 146 45 136 51 45 137 52 46 138 41 46 139 40 46 140 41 47 141 54 47 142 42 47 143 42 48 144 55 48 145 43 48 146 55 49 147 44 49 148 43 49 149 56 50 150 45 50 151 44 50 152 57 51 153 46 51 154 45 51 155 58 52 156 47 52 157 46 52 158 47 53 159 60 53 160 48 53 161 48 54 162 61 54 163 49 54 164 49 55 165 62 55 166 50 55 167 62 56 168 51 56 169 50 56 170 63 57 171 40 57 172 51 57 173 52 58 174 149 58 175 53 58 176 150 59 177 152 59 178 54 59 179 154 60 180 155 60 181 55 60 182 64 61 183 56 61 184 55 61 185 65 62 186 57 62 187 56 62 188 66 63 189 58 63 190 57 63 191 67 64 192 59 64 193 58 64 194 59 65 195 69 65 196 60 65 197 60 66 198 70 66 199 61 66 200 61 67 201 71 67 202 62 67 203 62 68 204 157 68 205 160 68 206 163 69 207 162 69 208 63 69 209 72 70 210 165 70 211 164 70 212 74 71 213 168 71 214 166 71 215 75 72 216 174 72 217 173 72 218 64 73 219 76 73 220 65 73 221 65 74 222 77 74 223 66 74 224 77 75 225 67 75 226 66 75 227 78 76 228 68 76 229 67 76 230 68 77 231 80 77 232 69 77 233 80 78 234 70 78 235 69 78 236 81 79 237 71 79 238 70 79 239 82 80 240 178 80 241 176 80 242 184 81 243 183 81 244 83 81 245 84 82 246 73 82 247 72 82 248 73 83 249 86 83 250 74 83 251 74 84 252 87 84 253 75 84 254 75 85 255 88 85 256 76 85 257 76 86 258 89 86 259 77 86 260 89 87 261 78 87 262 77 87 263 90 88 264 79 88 265 78 88 266 79 89 267 92 89 268 80 89 269 92 90 270 81 90 271 80 90 272 93 91 273 82 91 274 81 91 275 94 92 276 83 92 277 82 92 278 95 93 279 72 93 280 83 93 281 84 94 282 95 94 283 91 94 284 98 95 285 99 95 286 96 95 287 107 96 288 106 96 289 105 96 290 102 97 291 97 97 292 96 97 293 103 98 294 98 98 295 97 98 296 104 99 297 99 99 298 98 99 299 105 100 300 100 100 301 99 100 302 106 101 303 101 101 304 100 101 305 107 102 306 96 102 307 101 102 308 139 103 309 147 103 310 138 103 311 109 104 312 125 104 313 110 104 314 110 105 315 125 105 316 123 105 317 124 106 318 122 106 319 121 106 320 114 107 321 118 107 322 115 107 323 118 108 324 116 108 325 115 108 326 119 109 327 120 109 328 137 109 329 129 110 330 132 110 331 131 110 332 131 111 333 133 111 334 130 111 335 133 112 336 128 112 337 130 112 338 126 113 339 136 113 340 135 113 341 134 114 342 145 114 343 127 114 344 143 115 345 145 115 346 146 115 347 141 116 348 146 116 349 147 116 350 166 117 351 184 117 352 185 117 353 148 118 354 150 118 355 149 118 356 150 119 357 163 119 358 152 119 359 152 120 360 163 120 361 160 120 362 160 121 363 154 121 364 153 121 365 154 122 366 158 122 367 155 122 368 180 123 369 172 123 370 155 123 371 175 124 372 180 124 373 179 124 374 174 125 375 179 125 376 176 125 377 173 126 378 176 126 379 178 126 380 173 127 381 177 127 382 171 127 383 182 128 384 171 128 385 177 128 386 170 129 387 182 129 388 168 129 389 184 130 390 168 130 391 183 130 392 188 131 393 187 131 394 186 131 395 187 132 396 191 132 397 186 132 398 188 133 399 192 133 400 187 133 401 189 134 402 193 134 403 188 134 404 190 135 405 194 135 406 189 135 407 186 136 408 195 136 409 190 136 410 193 137 411 194 137 412 195 137 413 10 138 414 11 138 415 7 138 416 11 139 417 0 139 418 7 139 419 0 140 420 1 140 421 6 140 422 1 141 423 2 141 424 6 141 425 2 142 426 3 142 427 6 142 428 3 143 429 4 143 430 6 143 431 4 144 432 5 144 433 6 144 434 6 145 435 7 145 436 0 145 437 7 146 438 8 146 439 9 146 440 12 147 441 13 147 442 1 147 443 13 148 444 14 148 445 2 148 446 14 149 447 15 149 448 3 149 449 15 150 450 16 150 451 4 150 452 4 151 453 16 151 454 17 151 455 5 152 456 17 152 457 18 152 458 18 153 459 19 153 460 7 153 461 19 154 462 20 154 463 8 154 464 20 155 465 21 155 466 9 155 467 9 156 468 21 156 469 22 156 470 10 157 471 22 157 472 23 157 473 11 158 474 23 158 475 12 158 476 12 159 477 108 159 478 109 159 479 113 160 480 112 160 481 14 160 482 14 161 483 13 161 484 110 161 485 13 162 486 109 162 487 110 162 488 110 163 489 111 163 490 14 163 491 116 164 492 117 164 493 24 164 494 24 165 495 15 165 496 116 165 497 15 166 498 14 166 499 114 166 500 115 167 501 15 167 502 114 167 503 14 168 504 112 168 505 114 168 506 24 169 507 25 169 508 16 169 509 25 170 510 26 170 511 17 170 512 17 171 513 26 171 514 27 171 515 27 172 516 28 172 517 19 172 518 28 173 519 29 173 520 20 173 521 20 174 522 29 174 523 30 174 524 21 175 525 30 175 526 31 175 527 121 176 528 122 176 529 23 176 530 23 177 531 22 177 532 121 177 533 22 178 534 31 178 535 119 178 536 118 179 537 22 179 538 119 179 539 31 180 540 120 180 541 119 180 542 125 181 543 108 181 544 12 181 545 12 182 546 23 182 547 125 182 548 23 183 549 122 183 550 124 183 551 23 184 552 124 184 553 123 184 554 126 185 555 127 185 556 32 185 557 24 186 558 117 186 559 129 186 560 24 187 561 129 187 562 131 187 563 128 188 564 126 188 565 32 188 566 24 189 567 131 189 568 32 189 569 131 190 570 130 190 571 32 190 572 32 191 573 33 191 574 25 191 575 33 192 576 34 192 577 26 192 578 26 193 579 34 193 580 35 193 581 35 194 582 36 194 583 28 194 584 36 195 585 37 195 586 29 195 587 29 196 588 37 196 589 38 196 590 30 197 591 38 197 592 39 197 593 137 198 594 120 198 595 31 198 596 39 199 597 134 199 598 135 199 599 39 200 600 135 200 601 136 200 602 137 201 603 31 201 604 132 201 605 31 202 606 39 202 607 132 202 608 39 203 609 136 203 610 133 203 611 40 204 612 41 204 613 139 204 614 141 205 615 139 205 616 41 205 617 41 206 618 42 206 619 141 206 620 42 207 621 140 207 622 142 207 623 143 208 624 140 208 625 42 208 626 42 209 627 43 209 628 143 209 629 43 210 630 32 210 631 143 210 632 43 211 633 44 211 634 33 211 635 44 212 636 45 212 637 34 212 638 45 213 639 46 213 640 35 213 641 46 214 642 47 214 643 36 214 644 36 215 645 47 215 646 48 215 647 37 216 648 48 216 649 49 216 650 38 217 651 49 217 652 50 217 653 145 218 654 134 218 655 39 218 656 39 219 657 50 219 658 145 219 659 50 220 660 51 220 661 145 220 662 146 221 663 144 221 664 51 221 665 51 222 666 40 222 667 147 222 668 40 223 669 138 223 670 147 223 671 52 224 672 53 224 673 41 224 674 41 225 675 53 225 676 54 225 677 42 226 678 54 226 679 55 226 680 55 227 681 56 227 682 44 227 683 56 228 684 57 228 685 45 228 686 57 229 687 58 229 688 46 229 689 58 230 690 59 230 691 47 230 692 47 231 693 59 231 694 60 231 695 48 232 696 60 232 697 61 232 698 49 233 699 61 233 700 62 233 701 62 234 702 63 234 703 51 234 704 63 235 705 52 235 706 40 235 707 52 236 708 148 236 709 149 236 710 152 237 711 151 237 712 54 237 713 54 238 714 53 238 715 150 238 716 53 239 717 149 239 718 150 239 719 155 240 720 156 240 721 64 240 722 64 241 723 55 241 724 155 241 725 55 242 726 54 242 727 153 242 728 154 243 729 55 243 730 153 243 731 54 244 732 151 244 733 153 244 734 64 245 735 65 245 736 56 245 737 65 246 738 66 246 739 57 246 740 66 247 741 67 247 742 58 247 743 67 248 744 68 248 745 59 248 746 59 249 747 68 249 748 69 249 749 60 250 750 69 250 751 70 250 752 61 251 753 70 251 754 71 251 755 161 252 756 63 252 757 160 252 758 63 253 759 62 253 760 160 253 761 62 254 762 71 254 763 158 254 764 71 255 765 159 255 766 158 255 767 62 256 768 158 256 769 157 256 770 162 257 771 148 257 772 52 257 773 52 258 774 63 258 775 162 258 776 63 259 777 161 259 778 163 259 779 72 260 780 73 260 781 165 260 782 165 261 783 73 261 784 166 261 785 73 262 786 74 262 787 166 262 788 74 263 789 169 263 790 167 263 791 74 264 792 167 264 793 168 264 794 170 265 795 169 265 796 74 265 797 64 266 798 156 266 799 172 266 800 64 267 801 172 267 802 175 267 803 170 268 804 74 268 805 75 268 806 171 269 807 170 269 808 75 269 809 75 270 810 64 270 811 174 270 812 64 271 813 175 271 814 174 271 815 173 272 816 171 272 817 75 272 818 64 273 819 75 273 820 76 273 821 65 274 822 76 274 823 77 274 824 77 275 825 78 275 826 67 275 827 78 276 828 79 276 829 68 276 830 68 277 831 79 277 832 80 277 833 80 278 834 81 278 835 70 278 836 81 279 837 82 279 838 71 279 839 82 280 840 83 280 841 182 280 842 83 281 843 181 281 844 182 281 845 180 282 846 159 282 847 71 282 848 179 283 849 180 283 850 71 283 851 82 284 852 182 284 853 177 284 854 82 285 855 177 285 856 178 285 857 179 286 858 71 286 859 176 286 860 71 287 861 82 287 862 176 287 863 183 288 864 181 288 865 83 288 866 83 289 867 72 289 868 184 289 869 72 290 870 164 290 871 185 290 872 184 291 873 72 291 874 185 291 875 84 292 876 85 292 877 73 292 878 73 293 879 85 293 880 86 293 881 74 294 882 86 294 883 87 294 884 75 295 885 87 295 886 88 295 887 76 296 888 88 296 889 89 296 890 89 297 891 90 297 892 78 297 893 90 298 894 91 298 895 79 298 896 79 299 897 91 299 898 92 299 899 92 300 900 93 300 901 81 300 902 93 301 903 94 301 904 82 301 905 94 302 906 95 302 907 83 302 908 95 303 909 84 303 910 72 303 911 95 304 912 94 304 913 91 304 914 94 305 915 93 305 916 91 305 917 93 306 918 92 306 919 91 306 920 91 307 921 90 307 922 85 307 923 90 308 924 89 308 925 88 308 926 87 309 927 90 309 928 88 309 929 87 310 930 86 310 931 90 310 932 86 311 933 85 311 934 90 311 935 85 312 936 84 312 937 91 312 938 100 313 939 101 313 940 99 313 941 101 314 942 96 314 943 99 314 944 96 315 945 97 315 946 98 315 947 105 316 948 104 316 949 102 316 950 104 317 951 103 317 952 102 317 953 102 318 954 107 318 955 105 318 956 102 319 957 103 319 958 97 319 959 103 320 960 104 320 961 98 320 962 104 321 963 105 321 964 99 321 965 105 322 966 106 322 967 100 322 968 106 323 969 107 323 970 101 323 971 107 324 972 102 324 973 96 324 974 139 325 975 141 325 976 147 325 977 109 326 978 108 326 979 125 326 980 124 327 981 113 327 982 123 327 983 113 328 984 111 328 985 123 328 986 111 329 987 110 329 988 123 329 989 121 330 990 114 330 991 124 330 992 114 331 993 112 331 994 113 331 995 124 332 996 114 332 997 113 332 998 114 333 999 121 333 1000 118 333 1001 118 334 1002 119 334 1003 116 334 1004 137 335 1005 129 335 1006 119 335 1007 129 336 1008 117 336 1009 116 336 1010 119 337 1011 129 337 1012 116 337 1013 129 338 1014 137 338 1015 132 338 1016 131 339 1017 132 339 1018 133 339 1019 133 340 1020 136 340 1021 128 340 1022 126 341 1023 128 341 1024 136 341 1025 145 342 1026 143 342 1027 127 342 1028 127 343 1029 126 343 1030 135 343 1031 135 344 1032 134 344 1033 127 344 1034 145 345 1035 144 345 1036 146 345 1037 146 346 1038 142 346 1039 143 346 1040 142 347 1041 140 347 1042 143 347 1043 141 348 1044 142 348 1045 146 348 1046 185 349 1047 164 349 1048 165 349 1049 165 350 1050 166 350 1051 185 350 1052 148 351 1053 162 351 1054 150 351 1055 150 352 1056 162 352 1057 163 352 1058 161 353 1059 160 353 1060 163 353 1061 160 354 1062 153 354 1063 152 354 1064 153 355 1065 151 355 1066 152 355 1067 160 356 1068 157 356 1069 154 356 1070 154 357 1071 157 357 1072 158 357 1073 156 358 1074 155 358 1075 172 358 1076 155 359 1077 158 359 1078 180 359 1079 158 360 1080 159 360 1081 180 360 1082 175 361 1083 172 361 1084 180 361 1085 174 362 1086 175 362 1087 179 362 1088 173 363 1089 174 363 1090 176 363 1091 173 364 1092 178 364 1093 177 364 1094 182 365 1095 170 365 1096 171 365 1097 181 366 1098 183 366 1099 182 366 1100 183 367 1101 168 367 1102 182 367 1103 167 368 1104 169 368 1105 170 368 1106 168 369 1107 167 369 1108 170 369 1109 184 370 1110 166 370 1111 168 370 1112 186 371 1113 190 371 1114 188 371 1115 190 372 1116 189 372 1117 188 372 1118 187 373 1119 192 373 1120 191 373 1121 188 374 1122 193 374 1123 192 374 1124 189 375 1125 194 375 1126 193 375 1127 190 376 1128 195 376 1129 194 376 1130 186 377 1131 191 377 1132 195 377 1133 195 378 1134 191 378 1135 193 378 1136 191 379 1137 192 379 1138 193 379 1139</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="RenaultClioIGlazing" name="RenaultClioIGlazing" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIWindscreen_002-mesh" name="RenaultClioIGlazing">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIGlass-material" target="#RenaultClioIGlass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIMirrors" name="RenaultClioIMirrors" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIMirrorL_002-mesh" name="RenaultClioIMirrors">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIPlastic-material" target="#RenaultClioIPlastic-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIPlates" name="RenaultClioIPlates" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIFrontPlate_002-mesh" name="RenaultClioIPlates">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIPlateWhite-material" target="#RenaultClioIPlateWhite-material"/>
+              <instance_material symbol="RenaultClioIPlateYellow-material" target="#RenaultClioIPlateYellow-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIGrille" name="RenaultClioIGrille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIGrilleOpening_002-mesh" name="RenaultClioIGrille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIPlastic-material" target="#RenaultClioIPlastic-material"/>
+              <instance_material symbol="RenaultClioISilver-material" target="#RenaultClioISilver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioITaillamps" name="RenaultClioITaillamps" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioITailWrap_004-mesh" name="RenaultClioITaillamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioITailRed-material" target="#RenaultClioITailRed-material"/>
+              <instance_material symbol="RenaultClioIAmber-material" target="#RenaultClioIAmber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIHeadlamps" name="RenaultClioIHeadlamps" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIHeadlamp_004-mesh" name="RenaultClioIHeadlamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIHeadlamp-material" target="#RenaultClioIHeadlamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIBumpers" name="RenaultClioIBumpers" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIBumper_004-mesh" name="RenaultClioIBumpers">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIPlastic-material" target="#RenaultClioIPlastic-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIWheelR1" name="RenaultClioIWheelR1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIWheelR1_002-mesh" name="RenaultClioIWheelR1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIRubber-material" target="#RenaultClioIRubber-material"/>
+              <instance_material symbol="RenaultClioISilver-material" target="#RenaultClioISilver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIWheelR0" name="RenaultClioIWheelR0" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIWheelR0_002-mesh" name="RenaultClioIWheelR0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIRubber-material" target="#RenaultClioIRubber-material"/>
+              <instance_material symbol="RenaultClioISilver-material" target="#RenaultClioISilver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIWheelL1" name="RenaultClioIWheelL1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIWheelL1_002-mesh" name="RenaultClioIWheelL1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIRubber-material" target="#RenaultClioIRubber-material"/>
+              <instance_material symbol="RenaultClioISilver-material" target="#RenaultClioISilver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIWheelL0" name="RenaultClioIWheelL0" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioIWheelL0_002-mesh" name="RenaultClioIWheelL0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIRubber-material" target="#RenaultClioIRubber-material"/>
+              <instance_material symbol="RenaultClioISilver-material" target="#RenaultClioISilver-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RenaultClioIBody" name="RenaultClioIBody" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RenaultClioILowerBody_002-mesh" name="RenaultClioIBody">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="RenaultClioIPaint-material" target="#RenaultClioIPaint-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

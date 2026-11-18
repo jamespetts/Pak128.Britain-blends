@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-16T07:25:41</created>
+    <modified>2026-11-16T07:25:41</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="SkodaEstelleGlass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.065 0.13 0.18 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstelleRubber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.025 0.029 0.033 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstellePlate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.92 0.9 0.74 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstelleChrome-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.53 0.56 0.57 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstelleTailRed-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.57 0.025 0.02 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstelleAmber-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.84 0.24 0.018 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstelleLamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.8 0.85 0.76 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="SkodaEstellePaint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.86 0.86 0.82 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="SkodaEstelleGlass-material" name="SkodaEstelleGlass">
+      <instance_effect url="#SkodaEstelleGlass-effect"/>
+    </material>
+    <material id="SkodaEstelleRubber-material" name="SkodaEstelleRubber">
+      <instance_effect url="#SkodaEstelleRubber-effect"/>
+    </material>
+    <material id="SkodaEstellePlate-material" name="SkodaEstellePlate">
+      <instance_effect url="#SkodaEstellePlate-effect"/>
+    </material>
+    <material id="SkodaEstelleChrome-material" name="SkodaEstelleChrome">
+      <instance_effect url="#SkodaEstelleChrome-effect"/>
+    </material>
+    <material id="SkodaEstelleTailRed-material" name="SkodaEstelleTailRed">
+      <instance_effect url="#SkodaEstelleTailRed-effect"/>
+    </material>
+    <material id="SkodaEstelleAmber-material" name="SkodaEstelleAmber">
+      <instance_effect url="#SkodaEstelleAmber-effect"/>
+    </material>
+    <material id="SkodaEstelleLamp-material" name="SkodaEstelleLamp">
+      <instance_effect url="#SkodaEstelleLamp-effect"/>
+    </material>
+    <material id="SkodaEstellePaint-material" name="SkodaEstellePaint">
+      <instance_effect url="#SkodaEstellePaint-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="SkodaEstelleGlazing_001-mesh" name="SkodaEstelleGlazing.001">
+      <mesh>
+        <source id="SkodaEstelleGlazing_001-mesh-positions">
+          <float_array id="SkodaEstelleGlazing_001-mesh-positions-array" count="72">-0.4923375 -0.4770779 0.6743794 0.4923375 -0.4770779 0.6743794 0.4291991 -0.258575 0.9475061 -0.4291991 -0.258575 0.9475061 0.4930469 0.7621096 0.6742176 -0.4930469 0.7621096 0.6742176 -0.4291991 0.5526874 0.9473443 0.4291991 0.5526874 0.9473443 -0.5508611 -0.4370058 0.6695365 -0.5508611 0.1390473 0.6695365 -0.4797344 0.1390473 0.9426633 -0.4797344 -0.2071521 0.9426633 -0.5508611 0.1901259 0.6695365 -0.5508611 0.7065873 0.6695365 -0.4797344 0.5079483 0.9426633 -0.4797344 0.1901259 0.9426633 0.5508611 -0.4370058 0.6695365 0.5508611 0.1390473 0.6695365 0.4797344 0.1390473 0.9426633 0.4797344 -0.2071521 0.9426633 0.5508611 0.1901259 0.6695365 0.5508611 0.7065873 0.6695365 0.4797344 0.5079483 0.9426633 0.4797344 0.1901259 0.9426633</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleGlazing_001-mesh-positions-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleGlazing_001-mesh-normals">
+          <float_array id="SkodaEstelleGlazing_001-mesh-normals-array" count="36">0 -0.7808668 0.6246976 0 -0.7935711 -0.6084775 0.9677243 0 -0.2520115 -0.9677242 0 0.2520115 -0.9677243 0 -0.2520115 0.9677242 0 0.2520115 0 -0.7808668 0.6246976 0 -0.7935711 -0.6084775 0.9677242 0 -0.2520115 -0.9677242 0 0.2520115 -0.9677242 0 -0.2520115 0.9677242 0 0.2520115</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleGlazing_001-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleGlazing_001-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleGlazing_001-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleGlass-material" count="12">
+          <input semantic="VERTEX" source="#SkodaEstelleGlazing_001-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleGlazing_001-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 7 1 5 1 4 1 9 2 11 2 8 2 12 3 14 3 13 3 19 4 17 4 16 4 20 5 22 5 23 5 1 6 2 6 3 6 7 7 6 7 5 7 9 8 10 8 11 8 12 9 15 9 14 9 19 10 18 10 17 10 20 11 21 11 22 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleMirrors-mesh" name="SkodaEstelleMirrors">
+      <mesh>
+        <source id="SkodaEstelleMirrors-mesh-positions">
+          <float_array id="SkodaEstelleMirrors-mesh-positions-array" count="96">-0.5693095 -0.4767336 0.6526664 -0.4948204 -0.4767336 0.6526664 -0.4948204 -0.3859272 0.6526664 -0.5693095 -0.3859272 0.6526664 -0.5693095 -0.4767336 0.7236084 -0.4948204 -0.4767336 0.7236084 -0.4948204 -0.3859272 0.7236084 -0.5693095 -0.3859272 0.7236084 0.4948204 -0.4767336 0.6526664 0.5693095 -0.4767336 0.6526664 0.5693095 -0.3859272 0.6526664 0.4948204 -0.3859272 0.6526664 0.4948204 -0.4767336 0.7236084 0.5693095 -0.4767336 0.7236084 0.5693095 -0.3859272 0.7236084 0.4948204 -0.3859272 0.7236084 -0.532065 -0.4426812 0.6257085 -0.4753113 -0.4426812 0.6257085 -0.4753113 -0.4086288 0.6257085 -0.532065 -0.4086288 0.6257085 -0.532065 -0.4426812 0.682462 -0.4753113 -0.4426812 0.682462 -0.4753113 -0.4086288 0.682462 -0.532065 -0.4086288 0.682462 0.4753113 -0.4426812 0.6257085 0.532065 -0.4426812 0.6257085 0.532065 -0.4086288 0.6257085 0.4753113 -0.4086288 0.6257085 0.4753113 -0.4426812 0.682462 0.532065 -0.4426812 0.682462 0.532065 -0.4086288 0.682462 0.4753113 -0.4086288 0.682462</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleMirrors-mesh-positions-array" count="32" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleMirrors-mesh-normals">
+          <float_array id="SkodaEstelleMirrors-mesh-normals-array" count="144">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleMirrors-mesh-normals-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleMirrors-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleMirrors-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="48">
+          <input semantic="VERTEX" source="#SkodaEstelleMirrors-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleMirrors-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 27 18 25 18 24 18 25 19 28 19 24 19 26 20 29 20 25 20 27 21 30 21 26 21 24 22 31 22 27 22 29 23 31 23 28 23 3 24 2 24 1 24 1 25 5 25 4 25 2 26 6 26 5 26 3 27 7 27 6 27 0 28 4 28 7 28 5 29 6 29 7 29 11 30 10 30 9 30 9 31 13 31 12 31 10 32 14 32 13 32 11 33 15 33 14 33 8 34 12 34 15 34 13 35 14 35 15 35 19 36 18 36 17 36 17 37 21 37 20 37 18 38 22 38 21 38 19 39 23 39 22 39 16 40 20 40 23 40 21 41 22 41 23 41 27 42 26 42 25 42 25 43 29 43 28 43 26 44 30 44 29 44 27 45 31 45 30 45 24 46 28 46 31 46 29 47 30 47 31 47</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstellePlates-mesh" name="SkodaEstellePlates">
+      <mesh>
+        <source id="SkodaEstellePlates-mesh-positions">
+          <float_array id="SkodaEstellePlates-mesh-positions-array" count="48">-0.141884 -1.191266 0.2465234 0.141884 -1.191266 0.2465234 0.141884 -1.181051 0.2465234 -0.141884 -1.181051 0.2465234 -0.141884 -1.191266 0.3210125 0.141884 -1.191266 0.3210125 0.141884 -1.181051 0.3210125 -0.141884 -1.181051 0.3210125 -0.141884 1.181051 0.2465234 0.141884 1.181051 0.2465234 0.141884 1.191266 0.2465234 -0.141884 1.191266 0.2465234 -0.141884 1.181051 0.3210125 0.141884 1.181051 0.3210125 0.141884 1.191266 0.3210125 -0.141884 1.191266 0.3210125</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstellePlates-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstellePlates-mesh-normals">
+          <float_array id="SkodaEstellePlates-mesh-normals-array" count="72">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstellePlates-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstellePlates-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstellePlates-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstellePlate-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstellePlates-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstellePlates-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 3 12 2 12 1 12 1 13 5 13 4 13 2 14 6 14 5 14 3 15 7 15 6 15 0 16 4 16 7 16 5 17 6 17 7 17 11 18 10 18 9 18 9 19 13 19 12 19 10 20 14 20 13 20 11 21 15 21 14 21 8 22 12 22 15 22 13 23 14 23 15 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleGrille-mesh" name="SkodaEstelleGrille">
+      <mesh>
+        <source id="SkodaEstelleGrille-mesh-positions">
+          <float_array id="SkodaEstelleGrille-mesh-positions-array" count="312">-0.2341086 -1.164308 0.4114636 0.2341086 -1.164308 0.4114636 0.2341086 -1.144444 0.4114636 -0.2341086 -1.144444 0.4114636 -0.2341086 -1.164308 0.5462534 0.2341086 -1.164308 0.5462534 0.2341086 -1.144444 0.5462534 -0.2341086 -1.144444 0.5462534 -0.2447499 -1.171686 0.4057883 0.2447499 -1.171686 0.4057883 0.2447499 -1.163173 0.4057883 -0.2447499 -1.163173 0.4057883 -0.2447499 -1.171686 0.4171389 0.2447499 -1.171686 0.4171389 0.2447499 -1.163173 0.4171389 -0.2447499 -1.163173 0.4171389 -0.2447499 -1.171686 0.5405781 0.2447499 -1.171686 0.5405781 0.2447499 -1.163173 0.5405781 -0.2447499 -1.163173 0.5405781 -0.2447499 -1.171686 0.5519288 0.2447499 -1.171686 0.5519288 0.2447499 -1.163173 0.5519288 -0.2447499 -1.163173 0.5519288 -0.2465234 -1.171686 0.4079165 -0.2358821 -1.171686 0.4079165 -0.2358821 -1.163173 0.4079165 -0.2465234 -1.163173 0.4079165 -0.2465234 -1.171686 0.5498005 -0.2358821 -1.171686 0.5498005 -0.2358821 -1.163173 0.5498005 -0.2465234 -1.163173 0.5498005 0.2358821 -1.171686 0.4079165 0.2465234 -1.171686 0.4079165 0.2465234 -1.163173 0.4079165 0.2358821 -1.163173 0.4079165 0.2358821 -1.171686 0.5498005 0.2465234 -1.171686 0.5498005 0.2465234 -1.163173 0.5498005 0.2358821 -1.163173 0.5498005 -0.2305614 -1.172254 0.4398404 0.2305614 -1.172254 0.4398404 0.2305614 -1.163741 0.4398404 -0.2305614 -1.163741 0.4398404 -0.2305614 -1.172254 0.4469346 0.2305614 -1.172254 0.4469346 0.2305614 -1.163741 0.4469346 -0.2305614 -1.163741 0.4469346 -0.2305614 -1.172254 0.4753114 0.2305614 -1.172254 0.4753114 0.2305614 -1.163741 0.4753114 -0.2305614 -1.163741 0.4753114 -0.2305614 -1.172254 0.4824056 0.2305614 -1.172254 0.4824056 0.2305614 -1.163741 0.4824056 -0.2305614 -1.163741 0.4824056 -0.2305614 -1.172254 0.5107824 0.2305614 -1.172254 0.5107824 0.2305614 -1.163741 0.5107824 -0.2305614 -1.163741 0.5107824 -0.2305614 -1.172254 0.5178766 0.2305614 -1.172254 0.5178766 0.2305614 -1.163741 0.5178766 -0.2305614 -1.163741 0.5178766 -0.3511629 0.8839436 0.6238285 0.3511629 0.8839436 0.6238285 0.3511629 0.898132 0.6238285 -0.3511629 0.898132 0.6238285 -0.3511629 0.8839436 0.6323415 0.3511629 0.8839436 0.6323415 0.3511629 0.898132 0.6323415 -0.3511629 0.898132 0.6323415 -0.3511629 0.9236714 0.6220904 0.3511629 0.9236714 0.6220904 0.3511629 0.9378599 0.6220904 -0.3511629 0.9378599 0.6220904 -0.3511629 0.9236714 0.6306034 0.3511629 0.9236714 0.6306034 0.3511629 0.9378599 0.6306034 -0.3511629 0.9378599 0.6306034 -0.3511629 0.9633992 0.6203523 0.3511629 0.9633992 0.6203523 0.3511629 0.9775876 0.6203523 -0.3511629 0.9775876 0.6203523 -0.3511629 0.9633992 0.6288654 0.3511629 0.9633992 0.6288654 0.3511629 0.9775876 0.6288654 -0.3511629 0.9775876 0.6288654 -0.3511629 1.003127 0.6186142 0.3511629 1.003127 0.6186142 0.3511629 1.017315 0.6186142 -0.3511629 1.017315 0.6186142 -0.3511629 1.003127 0.6271273 0.3511629 1.003127 0.6271273 0.3511629 1.017315 0.6271273 -0.3511629 1.017315 0.6271273 -0.3511629 1.042855 0.6168761 0.3511629 1.042855 0.6168761 0.3511629 1.057043 0.6168761 -0.3511629 1.057043 0.6168761 -0.3511629 1.042855 0.6253892 0.3511629 1.042855 0.6253892 0.3511629 1.057043 0.6253892 -0.3511629 1.057043 0.6253892</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleGrille-mesh-positions-array" count="104" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleGrille-mesh-normals">
+          <float_array id="SkodaEstelleGrille-mesh-normals-array" count="468">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleGrille-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleGrille-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleGrille-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="72">
+          <input semantic="VERTEX" source="#SkodaEstelleGrille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleGrille-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 67 48 65 48 64 48 65 49 68 49 64 49 66 50 69 50 65 50 67 51 70 51 66 51 64 52 71 52 67 52 69 53 71 53 68 53 75 54 73 54 72 54 73 55 76 55 72 55 74 56 77 56 73 56 75 57 78 57 74 57 72 58 79 58 75 58 77 59 79 59 76 59 83 60 81 60 80 60 81 61 84 61 80 61 82 62 85 62 81 62 83 63 86 63 82 63 80 64 87 64 83 64 85 65 87 65 84 65 91 66 89 66 88 66 89 67 92 67 88 67 90 68 93 68 89 68 91 69 94 69 90 69 88 70 95 70 91 70 93 71 95 71 92 71 99 72 97 72 96 72 97 73 100 73 96 73 98 74 101 74 97 74 99 75 102 75 98 75 96 76 103 76 99 76 101 77 103 77 100 77 3 78 2 78 1 78 1 79 5 79 4 79 2 80 6 80 5 80 3 81 7 81 6 81 0 82 4 82 7 82 5 83 6 83 7 83 67 126 66 126 65 126 65 127 69 127 68 127 66 128 70 128 69 128 67 129 71 129 70 129 64 130 68 130 71 130 69 131 70 131 71 131 75 132 74 132 73 132 73 133 77 133 76 133 74 134 78 134 77 134 75 135 79 135 78 135 72 136 76 136 79 136 77 137 78 137 79 137 83 138 82 138 81 138 81 139 85 139 84 139 82 140 86 140 85 140 83 141 87 141 86 141 80 142 84 142 87 142 85 143 86 143 87 143 91 144 90 144 89 144 89 145 93 145 92 145 90 146 94 146 93 146 91 147 95 147 94 147 88 148 92 148 95 148 93 149 94 149 95 149 99 150 98 150 97 150 97 151 101 151 100 151 98 152 102 152 101 152 99 153 103 153 102 153 96 154 100 154 103 154 101 155 102 155 103 155</p>
+        </triangles>
+        <triangles material="SkodaEstelleChrome-material" count="84">
+          <input semantic="VERTEX" source="#SkodaEstelleGrille-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleGrille-mesh-normals" offset="1"/>
+          <p>11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 27 18 25 18 24 18 25 19 28 19 24 19 26 20 29 20 25 20 27 21 30 21 26 21 24 22 31 22 27 22 29 23 31 23 28 23 35 24 33 24 32 24 33 25 36 25 32 25 34 26 37 26 33 26 35 27 38 27 34 27 32 28 39 28 35 28 37 29 39 29 36 29 43 30 41 30 40 30 41 31 44 31 40 31 42 32 45 32 41 32 43 33 46 33 42 33 40 34 47 34 43 34 45 35 47 35 44 35 51 36 49 36 48 36 49 37 52 37 48 37 50 38 53 38 49 38 51 39 54 39 50 39 48 40 55 40 51 40 53 41 55 41 52 41 59 42 57 42 56 42 57 43 60 43 56 43 58 44 61 44 57 44 59 45 62 45 58 45 56 46 63 46 59 46 61 47 63 47 60 47 11 84 10 84 9 84 9 85 13 85 12 85 10 86 14 86 13 86 11 87 15 87 14 87 8 88 12 88 15 88 13 89 14 89 15 89 19 90 18 90 17 90 17 91 21 91 20 91 18 92 22 92 21 92 19 93 23 93 22 93 16 94 20 94 23 94 21 95 22 95 23 95 27 96 26 96 25 96 25 97 29 97 28 97 26 98 30 98 29 98 27 99 31 99 30 99 24 100 28 100 31 100 29 101 30 101 31 101 35 102 34 102 33 102 33 103 37 103 36 103 34 104 38 104 37 104 35 105 39 105 38 105 32 106 36 106 39 106 37 107 38 107 39 107 43 108 42 108 41 108 41 109 45 109 44 109 42 110 46 110 45 110 43 111 47 111 46 111 40 112 44 112 47 112 45 113 46 113 47 113 51 114 50 114 49 114 49 115 53 115 52 115 50 116 54 116 53 116 51 117 55 117 54 117 48 118 52 118 55 118 53 119 54 119 55 119 59 120 58 120 57 120 57 121 61 121 60 121 58 122 62 122 61 122 59 123 63 123 62 123 56 124 60 124 63 124 61 125 62 125 63 125</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleTaillamps-mesh" name="SkodaEstelleTaillamps">
+      <mesh>
+        <source id="SkodaEstelleTaillamps-mesh-positions">
+          <float_array id="SkodaEstelleTaillamps-mesh-positions-array" count="96">-0.5178766 1.145863 0.4221049 -0.2766738 1.145863 0.4221049 -0.2766738 1.164025 0.4221049 -0.5178766 1.164025 0.4221049 -0.5178766 1.145863 0.5568947 -0.2766738 1.145863 0.5568947 -0.2766738 1.164025 0.5568947 -0.5178766 1.164025 0.5568947 0.2766738 1.145863 0.4221049 0.5178766 1.145863 0.4221049 0.5178766 1.164025 0.4221049 0.2766738 1.164025 0.4221049 0.2766738 1.145863 0.5568947 0.5178766 1.145863 0.5568947 0.5178766 1.164025 0.5568947 0.2766738 1.164025 0.5568947 -0.5356121 1.160052 0.4433875 -0.4859527 1.160052 0.4433875 -0.4859527 1.170267 0.4433875 -0.5356121 1.170267 0.4433875 -0.5356121 1.160052 0.5498005 -0.4859527 1.160052 0.5498005 -0.4859527 1.170267 0.5498005 -0.5356121 1.170267 0.5498005 0.4859527 1.160052 0.4433875 0.5356121 1.160052 0.4433875 0.5356121 1.170267 0.4433875 0.4859527 1.170267 0.4433875 0.4859527 1.160052 0.5498005 0.5356121 1.160052 0.5498005 0.5356121 1.170267 0.5498005 0.4859527 1.170267 0.5498005</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleTaillamps-mesh-positions-array" count="32" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleTaillamps-mesh-normals">
+          <float_array id="SkodaEstelleTaillamps-mesh-normals-array" count="144">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleTaillamps-mesh-normals-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleTaillamps-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleTaillamps-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleTailRed-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleTaillamps-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleTaillamps-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 3 24 2 24 1 24 1 25 5 25 4 25 2 26 6 26 5 26 3 27 7 27 6 27 0 28 4 28 7 28 5 29 6 29 7 29 11 30 10 30 9 30 9 31 13 31 12 31 10 32 14 32 13 32 11 33 15 33 14 33 8 34 12 34 15 34 13 35 14 35 15 35</p>
+        </triangles>
+        <triangles material="SkodaEstelleAmber-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleTaillamps-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleTaillamps-mesh-normals" offset="1"/>
+          <p>19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 27 18 25 18 24 18 25 19 28 19 24 19 26 20 29 20 25 20 27 21 30 21 26 21 24 22 31 22 27 22 29 23 31 23 28 23 19 36 18 36 17 36 17 37 21 37 20 37 18 38 22 38 21 38 19 39 23 39 22 39 16 40 20 40 23 40 21 41 22 41 23 41 27 42 26 42 25 42 25 43 29 43 28 43 26 44 30 44 29 44 27 45 31 45 30 45 24 46 28 46 31 46 29 47 30 47 31 47</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleHeadlampsFinished-mesh" name="SkodaEstelleHeadlampsFinished">
+      <mesh>
+        <source id="SkodaEstelleHeadlampsFinished-mesh-positions">
+          <float_array id="SkodaEstelleHeadlampsFinished-mesh-positions-array" count="144">-0.4824056 -1.162322 0.4107542 -0.2412028 -1.162322 0.4107542 -0.2412028 -1.144161 0.4107542 -0.4824056 -1.144161 0.4107542 -0.4824056 -1.162322 0.545544 -0.2412028 -1.162322 0.545544 -0.2412028 -1.144161 0.545544 -0.4824056 -1.144161 0.545544 0.2412028 -1.162322 0.4107542 0.4824056 -1.162322 0.4107542 0.4824056 -1.144161 0.4107542 0.2412028 -1.144161 0.4107542 0.2412028 -1.162322 0.545544 0.4824056 -1.162322 0.545544 0.4824056 -1.144161 0.545544 0.2412028 -1.144161 0.545544 -0.5522835 -1.162606 0.4107542 -0.4848886 -1.162606 0.4107542 -0.4848886 -1.143877 0.4107542 -0.5522835 -1.143877 0.4107542 -0.5522835 -1.162606 0.545544 -0.4848886 -1.162606 0.545544 -0.4848886 -1.143877 0.545544 -0.5522835 -1.143877 0.545544 0.4848886 -1.162606 0.4107542 0.5522835 -1.162606 0.4107542 0.5522835 -1.143877 0.4107542 0.4848886 -1.143877 0.4107542 0.4848886 -1.162606 0.545544 0.5522835 -1.162606 0.545544 0.5522835 -1.143877 0.545544 0.4848886 -1.143877 0.545544 -0.496594 -1.157214 0.398694 -0.2270144 -1.157214 0.398694 -0.2270144 -1.143593 0.398694 -0.496594 -1.143593 0.398694 -0.496594 -1.157214 0.5576041 -0.2270144 -1.157214 0.5576041 -0.2270144 -1.143593 0.5576041 -0.496594 -1.143593 0.5576041 0.2270144 -1.157214 0.398694 0.496594 -1.157214 0.398694 0.496594 -1.143593 0.398694 0.2270144 -1.143593 0.398694 0.2270144 -1.157214 0.5576041 0.496594 -1.157214 0.5576041 0.496594 -1.143593 0.5576041 0.2270144 -1.143593 0.5576041</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleHeadlampsFinished-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleHeadlampsFinished-mesh-normals">
+          <float_array id="SkodaEstelleHeadlampsFinished-mesh-normals-array" count="216">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleHeadlampsFinished-mesh-normals-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleHeadlampsFinished-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleHeadlampsFinished-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleLamp-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleHeadlampsFinished-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleHeadlampsFinished-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 3 36 2 36 1 36 1 37 5 37 4 37 2 38 6 38 5 38 3 39 7 39 6 39 0 40 4 40 7 40 5 41 6 41 7 41 11 42 10 42 9 42 9 43 13 43 12 43 10 44 14 44 13 44 11 45 15 45 14 45 8 46 12 46 15 46 13 47 14 47 15 47</p>
+        </triangles>
+        <triangles material="SkodaEstelleAmber-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleHeadlampsFinished-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleHeadlampsFinished-mesh-normals" offset="1"/>
+          <p>19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 27 18 25 18 24 18 25 19 28 19 24 19 26 20 29 20 25 20 27 21 30 21 26 21 24 22 31 22 27 22 29 23 31 23 28 23 19 48 18 48 17 48 17 49 21 49 20 49 18 50 22 50 21 50 19 51 23 51 22 51 16 52 20 52 23 52 21 53 22 53 23 53 27 54 26 54 25 54 25 55 29 55 28 55 26 56 30 56 29 56 27 57 31 57 30 57 24 58 28 58 31 58 29 59 30 59 31 59</p>
+        </triangles>
+        <triangles material="SkodaEstelleRubber-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleHeadlampsFinished-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleHeadlampsFinished-mesh-normals" offset="1"/>
+          <p>35 24 33 24 32 24 33 25 36 25 32 25 34 26 37 26 33 26 35 27 38 27 34 27 32 28 39 28 35 28 37 29 39 29 36 29 43 30 41 30 40 30 41 31 44 31 40 31 42 32 45 32 41 32 43 33 46 33 42 33 40 34 47 34 43 34 45 35 47 35 44 35 35 60 34 60 33 60 33 61 37 61 36 61 34 62 38 62 37 62 35 63 39 63 38 63 32 64 36 64 39 64 37 65 38 65 39 65 43 66 42 66 41 66 41 67 45 67 44 67 42 68 46 68 45 68 43 69 47 69 46 69 40 70 44 70 47 70 45 71 46 71 47 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleBumpers-mesh" name="SkodaEstelleBumpers">
+      <mesh>
+        <source id="SkodaEstelleBumpers-mesh-positions">
+          <float_array id="SkodaEstelleBumpers-mesh-positions-array" count="96">-0.5710831 -1.174808 0.2341086 0.5710831 -1.174808 0.2341086 0.5710831 -1.084001 0.2341086 -0.5710831 -1.084001 0.2341086 -0.5710831 -1.174808 0.3334274 0.5710831 -1.174808 0.3334274 0.5710831 -1.084001 0.3334274 -0.5710831 -1.084001 0.3334274 -0.5710831 1.084001 0.2341086 0.5710831 1.084001 0.2341086 0.5710831 1.174808 0.2341086 -0.5710831 1.174808 0.2341086 -0.5710831 1.084001 0.3334274 0.5710831 1.084001 0.3334274 0.5710831 1.174808 0.3334274 -0.5710831 1.174808 0.3334274 -0.5568947 -1.18474 0.3107259 0.5568947 -1.18474 0.3107259 0.5568947 -1.170551 0.3107259 -0.5568947 -1.170551 0.3107259 -0.5568947 -1.18474 0.3277521 0.5568947 -1.18474 0.3277521 0.5568947 -1.170551 0.3277521 -0.5568947 -1.170551 0.3277521 -0.5568947 1.170551 0.3107259 0.5568947 1.170551 0.3107259 0.5568947 1.18474 0.3107259 -0.5568947 1.18474 0.3107259 -0.5568947 1.170551 0.3277521 0.5568947 1.170551 0.3277521 0.5568947 1.18474 0.3277521 -0.5568947 1.18474 0.3277521</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleBumpers-mesh-positions-array" count="32" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleBumpers-mesh-normals">
+          <float_array id="SkodaEstelleBumpers-mesh-normals-array" count="144">0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleBumpers-mesh-normals-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleBumpers-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleBumpers-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleBumpers-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleBumpers-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 1 4 1 0 1 2 2 5 2 1 2 3 3 6 3 2 3 0 4 7 4 3 4 5 5 7 5 4 5 11 6 9 6 8 6 9 7 12 7 8 7 10 8 13 8 9 8 11 9 14 9 10 9 8 10 15 10 11 10 13 11 15 11 12 11 3 24 2 24 1 24 1 25 5 25 4 25 2 26 6 26 5 26 3 27 7 27 6 27 0 28 4 28 7 28 5 29 6 29 7 29 11 30 10 30 9 30 9 31 13 31 12 31 10 32 14 32 13 32 11 33 15 33 14 33 8 34 12 34 15 34 13 35 14 35 15 35</p>
+        </triangles>
+        <triangles material="SkodaEstelleChrome-material" count="24">
+          <input semantic="VERTEX" source="#SkodaEstelleBumpers-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleBumpers-mesh-normals" offset="1"/>
+          <p>19 12 17 12 16 12 17 13 20 13 16 13 18 14 21 14 17 14 19 15 22 15 18 15 16 16 23 16 19 16 21 17 23 17 20 17 27 18 25 18 24 18 25 19 28 19 24 19 26 20 29 20 25 20 27 21 30 21 26 21 24 22 31 22 27 22 29 23 31 23 28 23 19 36 18 36 17 36 17 37 21 37 20 37 18 38 22 38 21 38 19 39 23 39 22 39 16 40 20 40 23 40 21 41 22 41 23 41 27 42 26 42 25 42 25 43 29 43 28 43 26 44 30 44 29 44 27 45 31 45 30 45 24 46 28 46 31 46 29 47 30 47 31 47</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleWheel1_1-mesh" name="SkodaEstelleWheel1_1">
+      <mesh>
+        <source id="SkodaEstelleWheel1_1-mesh-positions">
+          <float_array id="SkodaEstelleWheel1_1-mesh-positions-array" count="240">0.4079165 0.6782103 0.3759925 0.4079165 0.7314214 0.3627623 0.4079165 0.7765316 0.3250855 0.4079165 0.8066732 0.2686981 0.4079165 0.8172577 0.2021847 0.4079165 0.8066732 0.1356713 0.4079165 0.7765316 0.07928395 0.4079165 0.7314214 0.04160714 0.4079165 0.6782103 0.02837675 0.4079165 0.6249992 0.04160714 0.4079165 0.579889 0.07928395 0.4079165 0.5497474 0.1356713 0.4079165 0.539163 0.2021847 0.4079165 0.5497474 0.2686981 0.4079165 0.579889 0.3250855 0.4079165 0.6249992 0.3627623 0.4185578 0.6782103 0.4043694 0.4185578 0.7401089 0.388979 0.4185578 0.792584 0.3451509 0.4185578 0.8276469 0.2795574 0.4185578 0.8399592 0.2021847 0.4185578 0.8276469 0.124812 0.4185578 0.792584 0.05921852 0.4185578 0.7401089 0.01539039 0.4185578 0.6782103 0 0.4185578 0.6163117 0.01539039 0.4185578 0.5638365 0.05921852 0.4185578 0.5287738 0.124812 0.4185578 0.5164614 0.2021847 0.4185578 0.5287738 0.2795574 0.4185578 0.5638365 0.3451509 0.4185578 0.6163117 0.388979 0.5356121 0.6782103 0.4043694 0.5356121 0.7401089 0.388979 0.5356121 0.792584 0.3451509 0.5356121 0.8276469 0.2795574 0.5356121 0.8399592 0.2021847 0.5356121 0.8276469 0.124812 0.5356121 0.792584 0.05921852 0.5356121 0.7401089 0.01539039 0.5356121 0.6782103 0 0.5356121 0.6163117 0.01539039 0.5356121 0.5638365 0.05921852 0.5356121 0.5287738 0.124812 0.5356121 0.5164614 0.2021847 0.5356121 0.5287738 0.2795574 0.5356121 0.5638365 0.3451509 0.5356121 0.6163117 0.388979 0.5498005 0.6782103 0.3759925 0.5498005 0.7314214 0.3627623 0.5498005 0.7765316 0.3250855 0.5498005 0.8066732 0.2686981 0.5498005 0.8172577 0.2021847 0.5498005 0.8066732 0.1356713 0.5498005 0.7765316 0.07928395 0.5498005 0.7314214 0.04160714 0.5498005 0.6782103 0.02837675 0.5498005 0.6249992 0.04160714 0.5498005 0.579889 0.07928395 0.5498005 0.5497474 0.1356713 0.5498005 0.539163 0.2021847 0.5498005 0.5497474 0.2686981 0.5498005 0.579889 0.3250855 0.5498005 0.6249992 0.3627623 0.5519288 0.6782103 0.3156919 0.5519288 0.7129604 0.3070517 0.5519288 0.7424201 0.2824464 0.5519288 0.7621045 0.245622 0.5519288 0.7690167 0.2021847 0.5519288 0.7621045 0.1587473 0.5519288 0.7424201 0.121923 0.5519288 0.7129604 0.09731769 0.5519288 0.6782103 0.08867746 0.5519288 0.6434602 0.09731769 0.5519288 0.6140005 0.121923 0.5519288 0.5943161 0.1587473 0.5519288 0.5874039 0.2021847 0.5519288 0.5943161 0.245622 0.5519288 0.6140005 0.2824464 0.5519288 0.6434602 0.3070517</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel1_1-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleWheel1_1-mesh-normals">
+          <float_array id="SkodaEstelleWheel1_1-mesh-normals-array" count="468">-0.9327812 0.08697181 0.3497933 -0.9238807 0.2453126 0.293711 -0.9117184 0.3623017 0.193667 -0.9034016 0.4234675 0.06738722 -0.9034015 0.4234675 -0.06738722 -0.9117184 0.3623018 -0.1936671 -0.9238807 0.2453126 -0.293711 -0.9327811 0.08697211 -0.3497932 -0.9327811 -0.08697205 -0.3497932 -0.9238809 -0.2453123 -0.2937106 -0.9117181 -0.3623024 -0.1936674 -0.9034015 -0.4234675 -0.06738686 -0.9034016 -0.4234675 0.06738686 -0.9117181 -0.3623024 0.1936674 -0.9238809 -0.2453123 0.2937106 -0.9327811 -0.08697175 0.3497933 0 0.2412918 0.9704526 0 0.6410376 0.7675095 0 0.8819078 0.471422 0 0.9875742 0.157153 0 0.9875742 -0.1571531 0 0.8819077 -0.4714221 0 0.6410376 -0.7675095 0 0.2412922 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410372 -0.7675098 0 -0.8819084 -0.4714209 0 -0.9875742 -0.1571531 0 -0.9875742 0.157153 0 -0.8819085 0.4714208 0 -0.6410371 0.7675099 0 -0.2412915 0.9704527 0.8889492 0.110513 0.4444727 0.8753727 0.3099088 0.3710514 0.8571929 0.4541784 0.2427802 0.8450017 0.5281187 0.08403968 0.8450017 0.5281188 -0.08403974 0.8571929 0.4541784 -0.2427802 0.8753727 0.3099088 -0.3710514 0.8889491 0.1105132 -0.444473 0.8889491 -0.1105131 -0.444473 0.8753728 -0.3099086 -0.3710516 0.8571933 -0.4541783 -0.2427793 0.8450011 -0.5281198 -0.08403986 0.8450011 -0.5281198 0.08403986 0.8571933 -0.4541782 0.2427792 0.8753727 -0.3099085 0.3710516 0.8889493 -0.1105129 0.4444727 0.9993392 0.00876981 0.03527152 0.9992409 0.02497196 0.02989876 0.9991019 0.03736799 0.01997488 0.9990036 0.04407429 0.007013618 0.9990036 0.04407429 -0.007013618 0.9991019 0.03736799 -0.01997494 0.9992409 0.02497196 -0.02989876 0.9993392 0.00876981 -0.03527146 0.9993392 -0.00876981 -0.03527146 0.9992409 -0.02497196 -0.02989876 0.9991019 -0.03736799 -0.01997494 0.9990036 -0.04407423 -0.007013559 0.9990036 -0.04407423 0.007013559 0.9991019 -0.03736799 0.01997488 0.9992409 -0.02497196 0.02989876 0.9993392 -0.00876981 0.03527152 -1 0 0 1 0 0 -0.9327812 0.08697193 0.3497929 -0.9238807 0.2453126 0.293711 -0.9117179 0.3623026 0.1936681 -0.9034024 0.4234657 0.06738626 -0.9034024 0.4234658 -0.06738626 -0.9117178 0.3623026 -0.1936681 -0.9238807 0.2453126 -0.293711 -0.9327811 0.08697211 -0.3497931 -0.9327811 -0.08697205 -0.3497931 -0.9238808 -0.2453124 -0.293711 -0.9117181 -0.3623024 -0.1936674 -0.9034019 -0.4234667 -0.06738638 -0.903402 -0.4234666 0.06738638 -0.9117181 -0.3623024 0.1936674 -0.9238807 -0.2453123 0.293711 -0.9327812 -0.08697187 0.3497929 0 0.2412918 0.9704526 0 0.6410376 0.7675095 0 0.8819078 0.471422 0 0.9875742 0.157153 0 0.9875742 -0.1571531 0 0.8819077 -0.4714221 0 0.6410376 -0.7675095 0 0.2412922 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410372 -0.7675098 0 -0.8819084 -0.4714209 0 -0.9875742 -0.1571531 0 -0.9875742 0.157153 0 -0.8819085 0.4714208 0 -0.6410371 0.7675099 0 -0.2412915 0.9704527 0.8889492 0.1105129 0.4444732 0.8753727 0.3099088 0.3710515 0.8571938 0.4541774 0.2427788 0.8450005 0.5281206 0.08404088 0.8450005 0.5281206 -0.08404088 0.8571938 0.4541775 -0.2427789 0.8753727 0.3099088 -0.3710515 0.8889491 0.1105132 -0.4444731 0.8889491 -0.1105131 -0.4444731 0.875373 -0.3099085 -0.3710511 0.8571933 -0.4541782 -0.2427793 0.8450005 -0.5281206 -0.0840404 0.8450005 -0.5281206 0.0840404 0.8571933 -0.4541782 0.2427792 0.8753731 -0.3099084 0.3710511 0.8889491 -0.1105127 0.4444732 0.9993394 0.00876981 0.03527146 0.999241 0.02497202 0.02989876 0.9991019 0.03736799 0.019975 0.9990037 0.04407417 0.007013499 0.9990037 0.04407417 -0.007013499 0.9991019 0.03736799 -0.019975 0.999241 0.02497202 -0.02989876 0.9993394 0.00876981 -0.03527146 0.9993394 -0.00876981 -0.03527146 0.9992409 -0.02497196 -0.02989876 0.9991019 -0.03736799 -0.01997494 0.9990037 -0.04407423 -0.007013559 0.9990037 -0.04407423 0.007013559 0.9991019 -0.03736799 0.01997494 0.9992409 -0.02497196 0.02989876 0.9993394 -0.00876981 0.03527146 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel1_1-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleWheel1_1-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleWheel1_1-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="110">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel1_1-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel1_1-mesh-normals" offset="1"/>
+          <p>0 0 17 0 1 0 1 1 18 1 2 1 2 2 19 2 3 2 3 3 20 3 4 3 20 4 5 4 4 4 21 5 6 5 5 5 22 6 7 6 6 6 23 7 8 7 7 7 8 8 25 8 9 8 9 9 26 9 10 9 10 10 27 10 11 10 11 11 28 11 12 11 28 12 13 12 12 12 29 13 14 13 13 13 30 14 15 14 14 14 31 15 0 15 15 15 32 16 17 16 16 16 33 17 18 17 17 17 34 18 19 18 18 18 35 19 20 19 19 19 36 20 21 20 20 20 37 21 22 21 21 21 38 22 23 22 22 22 39 23 24 23 23 23 40 24 25 24 24 24 41 25 26 25 25 25 42 26 27 26 26 26 43 27 28 27 27 27 44 28 29 28 28 28 45 29 30 29 29 29 46 30 31 30 30 30 47 31 16 31 31 31 48 32 33 32 32 32 49 33 34 33 33 33 50 34 35 34 34 34 51 35 36 35 35 35 36 36 53 36 37 36 37 37 54 37 38 37 38 38 55 38 39 38 39 39 56 39 40 39 56 40 41 40 40 40 57 41 42 41 41 41 58 42 43 42 42 42 59 43 44 43 43 43 44 44 61 44 45 44 45 45 62 45 46 45 46 46 63 46 47 46 47 47 48 47 32 47 12 64 13 64 4 64 0 66 16 66 17 66 1 67 17 67 18 67 2 68 18 68 19 68 3 69 19 69 20 69 20 70 21 70 5 70 21 71 22 71 6 71 22 72 23 72 7 72 23 73 24 73 8 73 8 74 24 74 25 74 9 75 25 75 26 75 10 76 26 76 27 76 11 77 27 77 28 77 28 78 29 78 13 78 29 79 30 79 14 79 30 80 31 80 15 80 31 81 16 81 0 81 32 82 33 82 17 82 33 83 34 83 18 83 34 84 35 84 19 84 35 85 36 85 20 85 36 86 37 86 21 86 37 87 38 87 22 87 38 88 39 88 23 88 39 89 40 89 24 89 40 90 41 90 25 90 41 91 42 91 26 91 42 92 43 92 27 92 43 93 44 93 28 93 44 94 45 94 29 94 45 95 46 95 30 95 46 96 47 96 31 96 47 97 32 97 16 97 48 98 49 98 33 98 49 99 50 99 34 99 50 100 51 100 35 100 51 101 52 101 36 101 36 102 52 102 53 102 37 103 53 103 54 103 38 104 54 104 55 104 39 105 55 105 56 105 56 106 57 106 41 106 57 107 58 107 42 107 58 108 59 108 43 108 59 109 60 109 44 109 44 110 60 110 61 110 45 111 61 111 62 111 46 112 62 112 63 112 47 113 63 113 48 113 14 130 15 130 1 130 15 131 0 131 1 131 1 132 2 132 14 132 2 133 3 133 14 133 3 134 4 134 13 134 14 135 3 135 13 135 4 136 5 136 12 136 5 137 6 137 11 137 12 138 5 138 11 138 6 139 7 139 9 139 7 140 8 140 9 140 9 141 10 141 6 141 10 142 11 142 6 142</p>
+        </triangles>
+        <triangles material="SkodaEstelleChrome-material" count="46">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel1_1-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel1_1-mesh-normals" offset="1"/>
+          <p>64 48 49 48 48 48 65 49 50 49 49 49 66 50 51 50 50 50 67 51 52 51 51 51 52 52 69 52 53 52 53 53 70 53 54 53 54 54 71 54 55 54 55 55 72 55 56 55 72 56 57 56 56 56 73 57 58 57 57 57 74 58 59 58 58 58 75 59 60 59 59 59 60 60 77 60 61 60 61 61 78 61 62 61 62 62 79 62 63 62 63 63 64 63 48 63 67 65 66 65 77 65 64 114 65 114 49 114 65 115 66 115 50 115 66 116 67 116 51 116 67 117 68 117 52 117 52 118 68 118 69 118 53 119 69 119 70 119 54 120 70 120 71 120 55 121 71 121 72 121 72 122 73 122 57 122 73 123 74 123 58 123 74 124 75 124 59 124 75 125 76 125 60 125 60 126 76 126 77 126 61 127 77 127 78 127 62 128 78 128 79 128 63 129 79 129 64 129 65 143 64 143 79 143 79 144 78 144 65 144 78 145 77 145 66 145 65 146 78 146 66 146 77 147 76 147 68 147 76 148 75 148 69 148 75 149 74 149 69 149 74 150 73 150 70 150 69 151 74 151 70 151 73 152 72 152 71 152 71 153 70 153 73 153 69 154 68 154 76 154 68 155 67 155 77 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleWheel1_0-mesh" name="SkodaEstelleWheel1_0">
+      <mesh>
+        <source id="SkodaEstelleWheel1_0-mesh-positions">
+          <float_array id="SkodaEstelleWheel1_0-mesh-positions-array" count="240">0.4079165 -0.7207758 0.3759925 0.4079165 -0.6675647 0.3627623 0.4079165 -0.6224545 0.3250855 0.4079165 -0.5923129 0.2686981 0.4079165 -0.5817285 0.2021847 0.4079165 -0.5923129 0.1356713 0.4079165 -0.6224545 0.07928395 0.4079165 -0.6675647 0.04160714 0.4079165 -0.7207758 0.02837675 0.4079165 -0.7739869 0.04160714 0.4079165 -0.8190971 0.07928395 0.4079165 -0.8492388 0.1356713 0.4079165 -0.8598231 0.2021847 0.4079165 -0.8492388 0.2686981 0.4079165 -0.8190971 0.3250855 0.4079165 -0.7739869 0.3627623 0.4185578 -0.7207758 0.4043694 0.4185578 -0.6588771 0.388979 0.4185578 -0.606402 0.3451509 0.4185578 -0.5713393 0.2795574 0.4185578 -0.5590269 0.2021847 0.4185578 -0.5713393 0.124812 0.4185578 -0.606402 0.05921852 0.4185578 -0.6588771 0.01539039 0.4185578 -0.7207758 0 0.4185578 -0.7826744 0.01539039 0.4185578 -0.8351495 0.05921852 0.4185578 -0.8702123 0.124812 0.4185578 -0.8825247 0.2021847 0.4185578 -0.8702123 0.2795574 0.4185578 -0.8351495 0.3451509 0.4185578 -0.7826744 0.388979 0.5356121 -0.7207758 0.4043694 0.5356121 -0.6588771 0.388979 0.5356121 -0.606402 0.3451509 0.5356121 -0.5713393 0.2795574 0.5356121 -0.5590269 0.2021847 0.5356121 -0.5713393 0.124812 0.5356121 -0.606402 0.05921852 0.5356121 -0.6588771 0.01539039 0.5356121 -0.7207758 0 0.5356121 -0.7826744 0.01539039 0.5356121 -0.8351495 0.05921852 0.5356121 -0.8702123 0.124812 0.5356121 -0.8825247 0.2021847 0.5356121 -0.8702123 0.2795574 0.5356121 -0.8351495 0.3451509 0.5356121 -0.7826744 0.388979 0.5498005 -0.7207758 0.3759925 0.5498005 -0.6675647 0.3627623 0.5498005 -0.6224545 0.3250855 0.5498005 -0.5923129 0.2686981 0.5498005 -0.5817285 0.2021847 0.5498005 -0.5923129 0.1356713 0.5498005 -0.6224545 0.07928395 0.5498005 -0.6675647 0.04160714 0.5498005 -0.7207758 0.02837675 0.5498005 -0.7739869 0.04160714 0.5498005 -0.8190971 0.07928395 0.5498005 -0.8492388 0.1356713 0.5498005 -0.8598231 0.2021847 0.5498005 -0.8492388 0.2686981 0.5498005 -0.8190971 0.3250855 0.5498005 -0.7739869 0.3627623 0.5519288 -0.7207758 0.3156919 0.5519288 -0.6860257 0.3070517 0.5519288 -0.656566 0.2824464 0.5519288 -0.6368817 0.245622 0.5519288 -0.6299694 0.2021847 0.5519288 -0.6368817 0.1587473 0.5519288 -0.656566 0.121923 0.5519288 -0.6860257 0.09731769 0.5519288 -0.7207758 0.08867746 0.5519288 -0.7555259 0.09731769 0.5519288 -0.7849857 0.121923 0.5519288 -0.80467 0.1587473 0.5519288 -0.8115822 0.2021847 0.5519288 -0.80467 0.245622 0.5519288 -0.7849857 0.2824464 0.5519288 -0.7555259 0.3070517</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel1_0-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleWheel1_0-mesh-normals">
+          <float_array id="SkodaEstelleWheel1_0-mesh-normals-array" count="468">-0.9327812 0.08697181 0.3497931 -0.9238809 0.2453123 0.2937106 -0.9117181 0.3623024 0.1936674 -0.9034016 0.4234675 0.06738722 -0.9034015 0.4234675 -0.06738722 -0.9117181 0.3623024 -0.1936674 -0.9238809 0.2453123 -0.2937106 -0.9327811 0.08697205 -0.349793 -0.9327811 -0.08697205 -0.3497932 -0.9238809 -0.2453125 -0.2937105 -0.9117177 -0.3623029 -0.1936681 -0.9034015 -0.4234675 -0.06738686 -0.9034016 -0.4234675 0.06738686 -0.9117178 -0.3623029 0.193668 -0.9238809 -0.2453125 0.2937104 -0.9327811 -0.08697175 0.3497933 0 0.2412915 0.9704527 0 0.6410376 0.7675095 0 0.8819085 0.4714208 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.4714209 0 0.6410376 -0.7675095 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410376 -0.7675095 0 -0.8819084 -0.4714209 0 -0.9875741 -0.1571538 0 -0.9875741 0.1571538 0 -0.8819085 0.4714208 0 -0.6410376 0.7675095 0 -0.2412915 0.9704527 0.8889493 0.1105129 0.4444727 0.8753731 0.3099084 0.371051 0.8571934 0.4541782 0.2427792 0.8450012 0.5281196 0.08404022 0.8450012 0.5281196 -0.08404028 0.8571933 0.4541782 -0.2427793 0.8753731 0.3099085 -0.3710511 0.8889491 0.1105131 -0.444473 0.8889491 -0.1105131 -0.444473 0.8753727 -0.3099088 -0.3710514 0.8571933 -0.4541783 -0.2427793 0.8450005 -0.5281206 -0.0840404 0.8450005 -0.5281206 0.0840404 0.8571933 -0.4541782 0.2427792 0.8753727 -0.3099088 0.3710515 0.8889493 -0.1105129 0.4444727 0.9993392 0.00876981 0.03527152 0.9992409 0.02497196 0.02989876 0.9991019 0.03736799 0.01997488 0.9990036 0.04407423 0.007013618 0.9990036 0.04407423 -0.007013618 0.9991019 0.03736799 -0.01997494 0.9992409 0.02497196 -0.02989876 0.9993392 0.00876981 -0.03527146 0.9993392 -0.00876981 -0.03527146 0.9992409 -0.02497202 -0.02989876 0.9991019 -0.03736805 -0.019975 0.9990036 -0.04407423 -0.007013559 0.9990036 -0.04407423 0.007013559 0.9991019 -0.03736805 0.019975 0.9992409 -0.02497202 0.02989876 0.9993392 -0.00876981 0.03527152 -1 0 0 1 0 0 -0.9327812 0.08697187 0.3497929 -0.9238809 0.2453123 0.2937106 -0.9117181 0.3623024 0.1936674 -0.903402 0.4234665 0.06738668 -0.903402 0.4234665 -0.06738668 -0.9117181 0.3623024 -0.1936674 -0.9238809 0.2453123 -0.2937106 -0.9327811 0.08697205 -0.3497931 -0.9327811 -0.08697205 -0.3497931 -0.9238807 -0.2453126 -0.293711 -0.9117181 -0.3623024 -0.1936674 -0.9034016 -0.4234674 -0.06738686 -0.9034016 -0.4234675 0.0673868 -0.9117181 -0.3623024 0.1936674 -0.9238807 -0.2453126 0.293711 -0.9327812 -0.08697187 0.3497929 0 0.2412915 0.9704527 0 0.6410376 0.7675095 0 0.8819085 0.4714208 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.4714209 0 0.6410376 -0.7675095 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410376 -0.7675095 0 -0.8819084 -0.4714209 0 -0.9875741 -0.1571538 0 -0.9875741 0.1571538 0 -0.8819085 0.4714208 0 -0.6410376 0.7675095 0 -0.2412915 0.9704527 0.8889492 0.1105128 0.444473 0.8753731 0.3099084 0.3710511 0.8571933 0.4541782 0.2427792 0.8450005 0.5281206 0.08404088 0.8450005 0.5281206 -0.08404088 0.8571933 0.4541782 -0.2427793 0.875373 0.3099085 -0.3710511 0.8889492 0.1105132 -0.4444729 0.8889491 -0.1105131 -0.4444731 0.875373 -0.3099088 -0.3710509 0.8571928 -0.4541788 -0.24278 0.8450005 -0.5281206 -0.0840404 0.8450005 -0.5281206 0.0840404 0.8571929 -0.4541788 0.24278 0.875373 -0.3099087 0.3710508 0.8889491 -0.1105127 0.4444732 0.9993394 0.00876981 0.03527146 0.999241 0.02497202 0.02989876 0.9991019 0.03736799 0.01997494 0.9990037 0.04407417 0.007013559 0.9990037 0.04407417 -0.007013559 0.9991019 0.03736799 -0.01997494 0.999241 0.02497202 -0.02989876 0.9993394 0.00876981 -0.03527146 0.9993394 -0.00876981 -0.03527146 0.999241 -0.02497196 -0.02989882 0.9991019 -0.03736805 -0.01997488 0.9990037 -0.04407417 -0.007013499 0.9990037 -0.04407417 0.007013499 0.9991019 -0.03736805 0.01997488 0.9992409 -0.02497196 0.02989882 0.9993394 -0.00876981 0.03527146 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel1_0-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleWheel1_0-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleWheel1_0-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="110">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel1_0-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel1_0-mesh-normals" offset="1"/>
+          <p>0 0 17 0 1 0 1 1 18 1 2 1 2 2 19 2 3 2 3 3 20 3 4 3 20 4 5 4 4 4 21 5 6 5 5 5 22 6 7 6 6 6 23 7 8 7 7 7 8 8 25 8 9 8 9 9 26 9 10 9 10 10 27 10 11 10 11 11 28 11 12 11 28 12 13 12 12 12 29 13 14 13 13 13 30 14 15 14 14 14 31 15 0 15 15 15 32 16 17 16 16 16 33 17 18 17 17 17 34 18 19 18 18 18 35 19 20 19 19 19 36 20 21 20 20 20 37 21 22 21 21 21 38 22 23 22 22 22 39 23 24 23 23 23 40 24 25 24 24 24 41 25 26 25 25 25 42 26 27 26 26 26 43 27 28 27 27 27 44 28 29 28 28 28 45 29 30 29 29 29 46 30 31 30 30 30 47 31 16 31 31 31 48 32 33 32 32 32 49 33 34 33 33 33 50 34 35 34 34 34 51 35 36 35 35 35 36 36 53 36 37 36 37 37 54 37 38 37 38 38 55 38 39 38 39 39 56 39 40 39 56 40 41 40 40 40 57 41 42 41 41 41 58 42 43 42 42 42 59 43 44 43 43 43 44 44 61 44 45 44 45 45 62 45 46 45 46 46 63 46 47 46 47 47 48 47 32 47 12 64 13 64 4 64 0 66 16 66 17 66 1 67 17 67 18 67 2 68 18 68 19 68 3 69 19 69 20 69 20 70 21 70 5 70 21 71 22 71 6 71 22 72 23 72 7 72 23 73 24 73 8 73 8 74 24 74 25 74 9 75 25 75 26 75 10 76 26 76 27 76 11 77 27 77 28 77 28 78 29 78 13 78 29 79 30 79 14 79 30 80 31 80 15 80 31 81 16 81 0 81 32 82 33 82 17 82 33 83 34 83 18 83 34 84 35 84 19 84 35 85 36 85 20 85 36 86 37 86 21 86 37 87 38 87 22 87 38 88 39 88 23 88 39 89 40 89 24 89 40 90 41 90 25 90 41 91 42 91 26 91 42 92 43 92 27 92 43 93 44 93 28 93 44 94 45 94 29 94 45 95 46 95 30 95 46 96 47 96 31 96 47 97 32 97 16 97 48 98 49 98 33 98 49 99 50 99 34 99 50 100 51 100 35 100 51 101 52 101 36 101 36 102 52 102 53 102 37 103 53 103 54 103 38 104 54 104 55 104 39 105 55 105 56 105 56 106 57 106 41 106 57 107 58 107 42 107 58 108 59 108 43 108 59 109 60 109 44 109 44 110 60 110 61 110 45 111 61 111 62 111 46 112 62 112 63 112 47 113 63 113 48 113 14 130 15 130 1 130 15 131 0 131 1 131 1 132 2 132 14 132 2 133 3 133 14 133 3 134 4 134 13 134 14 135 3 135 13 135 4 136 5 136 12 136 5 137 6 137 11 137 12 138 5 138 11 138 6 139 7 139 10 139 7 140 8 140 9 140 10 141 7 141 9 141 10 142 11 142 6 142</p>
+        </triangles>
+        <triangles material="SkodaEstelleChrome-material" count="46">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel1_0-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel1_0-mesh-normals" offset="1"/>
+          <p>64 48 49 48 48 48 65 49 50 49 49 49 66 50 51 50 50 50 67 51 52 51 51 51 52 52 69 52 53 52 53 53 70 53 54 53 54 54 71 54 55 54 55 55 72 55 56 55 72 56 57 56 56 56 73 57 58 57 57 57 74 58 59 58 58 58 75 59 60 59 59 59 60 60 77 60 61 60 61 61 78 61 62 61 62 62 79 62 63 62 63 63 64 63 48 63 67 65 66 65 77 65 64 114 65 114 49 114 65 115 66 115 50 115 66 116 67 116 51 116 67 117 68 117 52 117 52 118 68 118 69 118 53 119 69 119 70 119 54 120 70 120 71 120 55 121 71 121 72 121 72 122 73 122 57 122 73 123 74 123 58 123 74 124 75 124 59 124 75 125 76 125 60 125 60 126 76 126 77 126 61 127 77 127 78 127 62 128 78 128 79 128 63 129 79 129 64 129 65 143 64 143 79 143 79 144 78 144 65 144 78 145 77 145 66 145 65 146 78 146 66 146 77 147 76 147 68 147 76 148 75 148 69 148 75 149 74 149 69 149 74 150 73 150 70 150 69 151 74 151 70 151 73 152 72 152 71 152 71 153 70 153 73 153 69 154 68 154 76 154 68 155 67 155 77 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleWheel-1_1-mesh" name="SkodaEstelleWheel-1_1">
+      <mesh>
+        <source id="SkodaEstelleWheel-1_1-mesh-positions">
+          <float_array id="SkodaEstelleWheel-1_1-mesh-positions-array" count="240">-0.4079165 0.6782103 0.3759925 -0.4079165 0.7314214 0.3627623 -0.4079165 0.7765316 0.3250855 -0.4079165 0.8066732 0.2686981 -0.4079165 0.8172577 0.2021847 -0.4079165 0.8066732 0.1356713 -0.4079165 0.7765316 0.07928395 -0.4079165 0.7314214 0.04160714 -0.4079165 0.6782103 0.02837675 -0.4079165 0.6249992 0.04160714 -0.4079165 0.579889 0.07928395 -0.4079165 0.5497474 0.1356713 -0.4079165 0.539163 0.2021847 -0.4079165 0.5497474 0.2686981 -0.4079165 0.579889 0.3250855 -0.4079165 0.6249992 0.3627623 -0.4185578 0.6782103 0.4043694 -0.4185578 0.7401089 0.388979 -0.4185578 0.792584 0.3451509 -0.4185578 0.8276469 0.2795574 -0.4185578 0.8399592 0.2021847 -0.4185578 0.8276469 0.124812 -0.4185578 0.792584 0.05921852 -0.4185578 0.7401089 0.01539039 -0.4185578 0.6782103 0 -0.4185578 0.6163117 0.01539039 -0.4185578 0.5638365 0.05921852 -0.4185578 0.5287738 0.124812 -0.4185578 0.5164614 0.2021847 -0.4185578 0.5287738 0.2795574 -0.4185578 0.5638365 0.3451509 -0.4185578 0.6163117 0.388979 -0.5356121 0.6782103 0.4043694 -0.5356121 0.7401089 0.388979 -0.5356121 0.792584 0.3451509 -0.5356121 0.8276469 0.2795574 -0.5356121 0.8399592 0.2021847 -0.5356121 0.8276469 0.124812 -0.5356121 0.792584 0.05921852 -0.5356121 0.7401089 0.01539039 -0.5356121 0.6782103 0 -0.5356121 0.6163117 0.01539039 -0.5356121 0.5638365 0.05921852 -0.5356121 0.5287738 0.124812 -0.5356121 0.5164614 0.2021847 -0.5356121 0.5287738 0.2795574 -0.5356121 0.5638365 0.3451509 -0.5356121 0.6163117 0.388979 -0.5498005 0.6782103 0.3759925 -0.5498005 0.7314214 0.3627623 -0.5498005 0.7765316 0.3250855 -0.5498005 0.8066732 0.2686981 -0.5498005 0.8172577 0.2021847 -0.5498005 0.8066732 0.1356713 -0.5498005 0.7765316 0.07928395 -0.5498005 0.7314214 0.04160714 -0.5498005 0.6782103 0.02837675 -0.5498005 0.6249992 0.04160714 -0.5498005 0.579889 0.07928395 -0.5498005 0.5497474 0.1356713 -0.5498005 0.539163 0.2021847 -0.5498005 0.5497474 0.2686981 -0.5498005 0.579889 0.3250855 -0.5498005 0.6249992 0.3627623 -0.5519288 0.6782103 0.3156919 -0.5519288 0.7129604 0.3070517 -0.5519288 0.7424201 0.2824464 -0.5519288 0.7621045 0.245622 -0.5519288 0.7690167 0.2021847 -0.5519288 0.7621045 0.1587473 -0.5519288 0.7424201 0.121923 -0.5519288 0.7129604 0.09731769 -0.5519288 0.6782103 0.08867746 -0.5519288 0.6434602 0.09731769 -0.5519288 0.6140005 0.121923 -0.5519288 0.5943161 0.1587473 -0.5519288 0.5874039 0.2021847 -0.5519288 0.5943161 0.245622 -0.5519288 0.6140005 0.2824464 -0.5519288 0.6434602 0.3070517</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel-1_1-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleWheel-1_1-mesh-normals">
+          <float_array id="SkodaEstelleWheel-1_1-mesh-normals-array" count="468">0.9327812 0.08697193 0.3497929 0.9238807 0.2453126 0.293711 0.9117178 0.3623026 0.1936681 0.9034024 0.4234657 0.06738626 0.9034015 0.4234675 -0.06738722 0.9117184 0.3623017 -0.1936671 0.9238808 0.2453126 -0.293711 0.9327811 0.08697211 -0.3497932 0.9327811 -0.08697205 -0.3497931 0.9238808 -0.2453124 -0.293711 0.9117181 -0.3623024 -0.1936674 0.9034019 -0.4234667 -0.06738638 0.9034016 -0.4234675 0.06738686 0.9117181 -0.3623024 0.1936674 0.9238809 -0.2453123 0.2937106 0.9327811 -0.08697175 0.3497933 0 0.2412918 0.9704526 0 0.6410376 0.7675095 0 0.8819078 0.471422 0 0.9875742 0.157153 0 0.9875742 -0.1571531 0 0.8819077 -0.4714221 0 0.6410376 -0.7675095 0 0.2412922 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410372 -0.7675098 0 -0.8819084 -0.4714209 0 -0.9875742 -0.1571531 0 -0.9875742 0.157153 0 -0.8819085 0.4714208 0 -0.6410371 0.7675099 0 -0.2412915 0.9704527 -0.8889492 0.110513 0.4444727 -0.8753727 0.3099088 0.3710515 -0.857193 0.4541784 0.2427802 -0.8450017 0.5281187 0.08403968 -0.8450005 0.5281206 -0.08404088 -0.8571938 0.4541775 -0.2427789 -0.8753727 0.3099088 -0.3710515 -0.8889491 0.1105132 -0.4444731 -0.8889491 -0.1105131 -0.444473 -0.8753728 -0.3099086 -0.3710516 -0.8571933 -0.4541782 -0.2427793 -0.8450011 -0.5281198 -0.08403986 -0.8450005 -0.5281206 0.0840404 -0.8571933 -0.4541782 0.2427792 -0.875373 -0.3099085 0.3710511 -0.8889491 -0.1105127 0.4444732 -0.9993392 0.00876981 0.03527152 -0.9992409 0.02497196 0.02989876 -0.9991019 0.03736799 0.01997488 -0.9990036 0.04407429 0.007013618 -0.9990037 0.04407417 -0.007013499 -0.9991019 0.03736799 -0.019975 -0.9992409 0.02497202 -0.02989876 -0.9993394 0.00876981 -0.03527146 -0.9993392 -0.00876981 -0.03527146 -0.9992409 -0.02497196 -0.02989876 -0.9991019 -0.03736799 -0.01997494 -0.9990036 -0.04407423 -0.007013559 -0.9990037 -0.04407423 0.007013559 -0.9991019 -0.03736799 0.01997494 -0.9992409 -0.02497196 0.02989876 -0.9993394 -0.00876981 0.03527146 1 0 0 -1 0 0 0.9327811 0.08697181 0.3497933 0.9238807 0.2453126 0.293711 0.9117184 0.3623017 0.193667 0.9034016 0.4234675 0.06738722 0.9034024 0.4234658 -0.06738626 0.9117178 0.3623026 -0.1936681 0.9238807 0.2453126 -0.293711 0.9327811 0.08697211 -0.3497931 0.9327811 -0.08697205 -0.3497933 0.9238809 -0.2453123 -0.2937106 0.9117181 -0.3623024 -0.1936674 0.9034015 -0.4234675 -0.06738686 0.903402 -0.4234666 0.06738638 0.9117181 -0.3623024 0.1936674 0.9238807 -0.2453123 0.293711 0.9327812 -0.08697187 0.3497929 0 0.2412918 0.9704526 0 0.6410376 0.7675095 0 0.8819078 0.471422 0 0.9875742 0.157153 0 0.9875742 -0.1571531 0 0.8819077 -0.4714221 0 0.6410376 -0.7675095 0 0.2412922 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410372 -0.7675098 0 -0.8819084 -0.4714209 0 -0.9875742 -0.1571531 0 -0.9875742 0.157153 0 -0.8819085 0.4714208 0 -0.6410371 0.7675099 0 -0.2412915 0.9704527 -0.8889492 0.1105129 0.4444732 -0.8753727 0.3099088 0.3710515 -0.8571938 0.4541774 0.2427788 -0.8450005 0.5281206 0.08404088 -0.8450017 0.5281188 -0.08403974 -0.8571929 0.4541783 -0.2427802 -0.8753727 0.3099088 -0.3710514 -0.8889491 0.1105132 -0.444473 -0.8889491 -0.1105131 -0.4444731 -0.875373 -0.3099085 -0.3710511 -0.8571933 -0.4541782 -0.2427793 -0.8450005 -0.5281206 -0.0840404 -0.8450012 -0.5281198 0.08403986 -0.8571933 -0.4541782 0.2427792 -0.8753727 -0.3099085 0.3710516 -0.8889493 -0.1105129 0.4444727 -0.9993394 0.00876981 0.03527146 -0.999241 0.02497202 0.02989876 -0.9991019 0.03736799 0.019975 -0.9990037 0.04407417 0.007013499 -0.9990036 0.04407429 -0.007013618 -0.9991019 0.03736799 -0.01997494 -0.9992409 0.02497196 -0.02989876 -0.9993392 0.00876981 -0.03527146 -0.9993394 -0.00876981 -0.03527146 -0.9992409 -0.02497196 -0.02989876 -0.9991019 -0.03736799 -0.01997494 -0.9990037 -0.04407423 -0.007013559 -0.9990036 -0.04407423 0.007013559 -0.9991019 -0.03736799 0.01997488 -0.9992409 -0.02497196 0.02989876 -0.9993392 -0.00876981 0.03527152 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel-1_1-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleWheel-1_1-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleWheel-1_1-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="110">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel-1_1-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel-1_1-mesh-normals" offset="1"/>
+          <p>0 0 17 0 16 0 1 1 18 1 17 1 2 2 19 2 18 2 3 3 20 3 19 3 5 4 20 4 4 4 6 5 21 5 5 5 7 6 22 6 6 6 8 7 23 7 7 7 8 8 25 8 24 8 9 9 26 9 25 9 10 10 27 10 26 10 11 11 28 11 27 11 13 12 28 12 12 12 14 13 29 13 13 13 15 14 30 14 14 14 0 15 31 15 15 15 17 16 32 16 16 16 18 17 33 17 17 17 19 18 34 18 18 18 20 19 35 19 19 19 21 20 36 20 20 20 22 21 37 21 21 21 23 22 38 22 22 22 24 23 39 23 23 23 25 24 40 24 24 24 26 25 41 25 25 25 27 26 42 26 26 26 28 27 43 27 27 27 29 28 44 28 28 28 30 29 45 29 29 29 31 30 46 30 30 30 16 31 47 31 31 31 33 32 48 32 32 32 34 33 49 33 33 33 35 34 50 34 34 34 36 35 51 35 35 35 36 36 53 36 52 36 37 37 54 37 53 37 38 38 55 38 54 38 39 39 56 39 55 39 41 40 56 40 40 40 42 41 57 41 41 41 43 42 58 42 42 42 44 43 59 43 43 43 44 44 61 44 60 44 45 45 62 45 61 45 46 46 63 46 62 46 47 47 48 47 63 47 2 64 1 64 15 64 0 66 1 66 17 66 1 67 2 67 18 67 2 68 3 68 19 68 3 69 4 69 20 69 5 70 21 70 20 70 6 71 22 71 21 71 7 72 23 72 22 72 8 73 24 73 23 73 8 74 9 74 25 74 9 75 10 75 26 75 10 76 11 76 27 76 11 77 12 77 28 77 13 78 29 78 28 78 14 79 30 79 29 79 15 80 31 80 30 80 0 81 16 81 31 81 17 82 33 82 32 82 18 83 34 83 33 83 19 84 35 84 34 84 20 85 36 85 35 85 21 86 37 86 36 86 22 87 38 87 37 87 23 88 39 88 38 88 24 89 40 89 39 89 25 90 41 90 40 90 26 91 42 91 41 91 27 92 43 92 42 92 28 93 44 93 43 93 29 94 45 94 44 94 30 95 46 95 45 95 31 96 47 96 46 96 16 97 32 97 47 97 33 98 49 98 48 98 34 99 50 99 49 99 35 100 51 100 50 100 36 101 52 101 51 101 36 102 37 102 53 102 37 103 38 103 54 103 38 104 39 104 55 104 39 105 40 105 56 105 41 106 57 106 56 106 42 107 58 107 57 107 43 108 59 108 58 108 44 109 60 109 59 109 44 110 45 110 61 110 45 111 46 111 62 111 46 112 47 112 63 112 47 113 32 113 48 113 0 130 15 130 1 130 15 131 14 131 2 131 14 132 13 132 2 132 13 133 12 133 3 133 2 134 13 134 3 134 12 135 11 135 5 135 11 136 10 136 6 136 10 137 9 137 7 137 9 138 8 138 7 138 7 139 6 139 10 139 6 140 5 140 11 140 5 141 4 141 12 141 4 142 3 142 12 142</p>
+        </triangles>
+        <triangles material="SkodaEstelleChrome-material" count="46">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel-1_1-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel-1_1-mesh-normals" offset="1"/>
+          <p>49 48 64 48 48 48 50 49 65 49 49 49 51 50 66 50 50 50 52 51 67 51 51 51 52 52 69 52 68 52 53 53 70 53 69 53 54 54 71 54 70 54 55 55 72 55 71 55 57 56 72 56 56 56 58 57 73 57 57 57 59 58 74 58 58 58 60 59 75 59 59 59 60 60 77 60 76 60 61 61 78 61 77 61 62 62 79 62 78 62 63 63 64 63 79 63 77 65 78 65 67 65 49 114 65 114 64 114 50 115 66 115 65 115 51 116 67 116 66 116 52 117 68 117 67 117 52 118 53 118 69 118 53 119 54 119 70 119 54 120 55 120 71 120 55 121 56 121 72 121 57 122 73 122 72 122 58 123 74 123 73 123 59 124 75 124 74 124 60 125 76 125 75 125 60 126 61 126 77 126 61 127 62 127 78 127 62 128 63 128 79 128 63 129 48 129 64 129 79 143 64 143 65 143 65 144 66 144 79 144 66 145 67 145 78 145 79 146 66 146 78 146 67 147 68 147 76 147 68 148 69 148 75 148 69 149 70 149 75 149 70 150 71 150 74 150 75 151 70 151 74 151 71 152 72 152 73 152 73 153 74 153 71 153 75 154 76 154 68 154 76 155 77 155 67 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleWheel-1_0-mesh" name="SkodaEstelleWheel-1_0">
+      <mesh>
+        <source id="SkodaEstelleWheel-1_0-mesh-positions">
+          <float_array id="SkodaEstelleWheel-1_0-mesh-positions-array" count="240">-0.4079165 -0.7207758 0.3759925 -0.4079165 -0.6675647 0.3627623 -0.4079165 -0.6224545 0.3250855 -0.4079165 -0.5923129 0.2686981 -0.4079165 -0.5817285 0.2021847 -0.4079165 -0.5923129 0.1356713 -0.4079165 -0.6224545 0.07928395 -0.4079165 -0.6675647 0.04160714 -0.4079165 -0.7207758 0.02837675 -0.4079165 -0.7739869 0.04160714 -0.4079165 -0.8190971 0.07928395 -0.4079165 -0.8492388 0.1356713 -0.4079165 -0.8598231 0.2021847 -0.4079165 -0.8492388 0.2686981 -0.4079165 -0.8190971 0.3250855 -0.4079165 -0.7739869 0.3627623 -0.4185578 -0.7207758 0.4043694 -0.4185578 -0.6588771 0.388979 -0.4185578 -0.606402 0.3451509 -0.4185578 -0.5713393 0.2795574 -0.4185578 -0.5590269 0.2021847 -0.4185578 -0.5713393 0.124812 -0.4185578 -0.606402 0.05921852 -0.4185578 -0.6588771 0.01539039 -0.4185578 -0.7207758 0 -0.4185578 -0.7826744 0.01539039 -0.4185578 -0.8351495 0.05921852 -0.4185578 -0.8702123 0.124812 -0.4185578 -0.8825247 0.2021847 -0.4185578 -0.8702123 0.2795574 -0.4185578 -0.8351495 0.3451509 -0.4185578 -0.7826744 0.388979 -0.5356121 -0.7207758 0.4043694 -0.5356121 -0.6588771 0.388979 -0.5356121 -0.606402 0.3451509 -0.5356121 -0.5713393 0.2795574 -0.5356121 -0.5590269 0.2021847 -0.5356121 -0.5713393 0.124812 -0.5356121 -0.606402 0.05921852 -0.5356121 -0.6588771 0.01539039 -0.5356121 -0.7207758 0 -0.5356121 -0.7826744 0.01539039 -0.5356121 -0.8351495 0.05921852 -0.5356121 -0.8702123 0.124812 -0.5356121 -0.8825247 0.2021847 -0.5356121 -0.8702123 0.2795574 -0.5356121 -0.8351495 0.3451509 -0.5356121 -0.7826744 0.388979 -0.5498005 -0.7207758 0.3759925 -0.5498005 -0.6675647 0.3627623 -0.5498005 -0.6224545 0.3250855 -0.5498005 -0.5923129 0.2686981 -0.5498005 -0.5817285 0.2021847 -0.5498005 -0.5923129 0.1356713 -0.5498005 -0.6224545 0.07928395 -0.5498005 -0.6675647 0.04160714 -0.5498005 -0.7207758 0.02837675 -0.5498005 -0.7739869 0.04160714 -0.5498005 -0.8190971 0.07928395 -0.5498005 -0.8492388 0.1356713 -0.5498005 -0.8598231 0.2021847 -0.5498005 -0.8492388 0.2686981 -0.5498005 -0.8190971 0.3250855 -0.5498005 -0.7739869 0.3627623 -0.5519288 -0.7207758 0.3156919 -0.5519288 -0.6860257 0.3070517 -0.5519288 -0.656566 0.2824464 -0.5519288 -0.6368817 0.245622 -0.5519288 -0.6299694 0.2021847 -0.5519288 -0.6368817 0.1587473 -0.5519288 -0.656566 0.121923 -0.5519288 -0.6860257 0.09731769 -0.5519288 -0.7207758 0.08867746 -0.5519288 -0.7555259 0.09731769 -0.5519288 -0.7849857 0.121923 -0.5519288 -0.80467 0.1587473 -0.5519288 -0.8115822 0.2021847 -0.5519288 -0.80467 0.245622 -0.5519288 -0.7849857 0.2824464 -0.5519288 -0.7555259 0.3070517</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel-1_0-mesh-positions-array" count="80" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleWheel-1_0-mesh-normals">
+          <float_array id="SkodaEstelleWheel-1_0-mesh-normals-array" count="468">0.9327812 0.08697187 0.3497929 0.9238809 0.2453123 0.2937106 0.9117181 0.3623024 0.1936673 0.903402 0.4234665 0.06738668 0.9034015 0.4234675 -0.06738722 0.9117181 0.3623024 -0.1936674 0.9238809 0.2453123 -0.2937106 0.9327811 0.08697205 -0.349793 0.9327811 -0.08697205 -0.3497931 0.9238807 -0.2453126 -0.293711 0.9117181 -0.3623024 -0.1936674 0.9034015 -0.4234675 -0.06738686 0.9034016 -0.4234675 0.06738686 0.9117178 -0.3623029 0.193668 0.9238809 -0.2453125 0.2937104 0.9327811 -0.08697175 0.3497933 0 0.2412915 0.9704527 0 0.6410376 0.7675095 0 0.8819085 0.4714208 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.4714209 0 0.6410376 -0.7675095 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410376 -0.7675095 0 -0.8819084 -0.4714209 0 -0.9875741 -0.1571538 0 -0.9875741 0.1571538 0 -0.8819085 0.4714208 0 -0.6410376 0.7675095 0 -0.2412915 0.9704527 -0.8889493 0.1105129 0.4444727 -0.8753731 0.3099084 0.3710511 -0.8571933 0.4541782 0.2427792 -0.8450012 0.5281196 0.08404022 -0.8450005 0.5281206 -0.08404088 -0.8571933 0.4541782 -0.2427793 -0.875373 0.3099085 -0.3710511 -0.8889492 0.1105132 -0.4444729 -0.8889491 -0.1105131 -0.444473 -0.8753727 -0.3099088 -0.3710514 -0.8571933 -0.4541782 -0.2427793 -0.8450005 -0.5281206 -0.0840404 -0.8450005 -0.5281206 0.0840404 -0.8571929 -0.4541788 0.24278 -0.875373 -0.3099086 0.3710508 -0.8889491 -0.1105127 0.4444732 -0.9993392 0.00876981 0.03527152 -0.9992409 0.02497196 0.02989876 -0.9991019 0.03736799 0.01997488 -0.9990036 0.04407423 0.007013618 -0.9990037 0.04407417 -0.007013559 -0.9991019 0.03736799 -0.01997494 -0.9992409 0.02497202 -0.02989876 -0.9993394 0.00876981 -0.03527146 -0.9993392 -0.00876981 -0.03527146 -0.9992409 -0.02497202 -0.02989876 -0.9991019 -0.03736805 -0.019975 -0.9990036 -0.04407423 -0.007013559 -0.9990037 -0.04407417 0.007013499 -0.9991019 -0.03736805 0.01997488 -0.9992409 -0.02497196 0.02989882 -0.9993394 -0.00876981 0.03527146 1 0 0 -1 0 0 0.9327812 0.08697181 0.3497931 0.9238809 0.2453123 0.2937106 0.9117181 0.3623024 0.1936674 0.9034016 0.4234675 0.06738722 0.903402 0.4234665 -0.06738668 0.9117181 0.3623024 -0.1936674 0.9238809 0.2453123 -0.2937106 0.9327811 0.08697205 -0.3497931 0.9327811 -0.08697205 -0.3497933 0.9238809 -0.2453125 -0.2937105 0.9117177 -0.3623029 -0.1936681 0.9034015 -0.4234675 -0.06738686 0.9034016 -0.4234675 0.0673868 0.9117181 -0.3623024 0.1936674 0.9238807 -0.2453126 0.293711 0.9327812 -0.08697187 0.3497929 0 0.2412915 0.9704527 0 0.6410376 0.7675095 0 0.8819085 0.4714208 0 0.9875741 0.1571538 0 0.9875741 -0.1571538 0 0.8819084 -0.4714209 0 0.6410376 -0.7675095 0 0.2412919 -0.9704526 0 -0.2412919 -0.9704526 0 -0.6410376 -0.7675095 0 -0.8819084 -0.4714209 0 -0.9875741 -0.1571538 0 -0.9875741 0.1571538 0 -0.8819085 0.4714208 0 -0.6410376 0.7675095 0 -0.2412915 0.9704527 -0.8889492 0.1105128 0.444473 -0.8753731 0.3099084 0.3710511 -0.8571933 0.4541782 0.2427792 -0.8450005 0.5281206 0.08404088 -0.8450012 0.5281196 -0.08404028 -0.8571934 0.4541782 -0.2427793 -0.8753731 0.3099085 -0.371051 -0.8889491 0.1105131 -0.444473 -0.8889491 -0.1105131 -0.4444731 -0.875373 -0.3099088 -0.3710509 -0.8571928 -0.4541788 -0.24278 -0.8450005 -0.5281206 -0.0840404 -0.8450005 -0.5281206 0.0840404 -0.8571933 -0.4541782 0.2427792 -0.8753727 -0.3099088 0.3710515 -0.8889493 -0.1105129 0.4444727 -0.9993394 0.00876981 0.03527146 -0.999241 0.02497202 0.02989876 -0.9991019 0.03736799 0.01997494 -0.9990037 0.04407417 0.007013559 -0.9990036 0.04407423 -0.007013618 -0.9991019 0.03736799 -0.01997494 -0.9992409 0.02497196 -0.02989876 -0.9993392 0.00876981 -0.03527146 -0.9993394 -0.00876981 -0.03527146 -0.999241 -0.02497196 -0.02989882 -0.9991019 -0.03736805 -0.01997488 -0.9990037 -0.04407417 -0.007013499 -0.9990036 -0.04407423 0.007013559 -0.9991019 -0.03736805 0.019975 -0.9992409 -0.02497202 0.02989876 -0.9993392 -0.00876981 0.03527152 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleWheel-1_0-mesh-normals-array" count="156" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleWheel-1_0-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleWheel-1_0-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstelleRubber-material" count="110">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel-1_0-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel-1_0-mesh-normals" offset="1"/>
+          <p>0 0 17 0 16 0 1 1 18 1 17 1 2 2 19 2 18 2 3 3 20 3 19 3 5 4 20 4 4 4 6 5 21 5 5 5 7 6 22 6 6 6 8 7 23 7 7 7 8 8 25 8 24 8 9 9 26 9 25 9 10 10 27 10 26 10 11 11 28 11 27 11 13 12 28 12 12 12 14 13 29 13 13 13 15 14 30 14 14 14 0 15 31 15 15 15 17 16 32 16 16 16 18 17 33 17 17 17 19 18 34 18 18 18 20 19 35 19 19 19 21 20 36 20 20 20 22 21 37 21 21 21 23 22 38 22 22 22 24 23 39 23 23 23 25 24 40 24 24 24 26 25 41 25 25 25 27 26 42 26 26 26 28 27 43 27 27 27 29 28 44 28 28 28 30 29 45 29 29 29 31 30 46 30 30 30 16 31 47 31 31 31 33 32 48 32 32 32 34 33 49 33 33 33 35 34 50 34 34 34 36 35 51 35 35 35 36 36 53 36 52 36 37 37 54 37 53 37 38 38 55 38 54 38 39 39 56 39 55 39 41 40 56 40 40 40 42 41 57 41 41 41 43 42 58 42 42 42 44 43 59 43 43 43 44 44 61 44 60 44 45 45 62 45 61 45 46 46 63 46 62 46 47 47 48 47 63 47 2 64 1 64 14 64 0 66 1 66 17 66 1 67 2 67 18 67 2 68 3 68 19 68 3 69 4 69 20 69 5 70 21 70 20 70 6 71 22 71 21 71 7 72 23 72 22 72 8 73 24 73 23 73 8 74 9 74 25 74 9 75 10 75 26 75 10 76 11 76 27 76 11 77 12 77 28 77 13 78 29 78 28 78 14 79 30 79 29 79 15 80 31 80 30 80 0 81 16 81 31 81 17 82 33 82 32 82 18 83 34 83 33 83 19 84 35 84 34 84 20 85 36 85 35 85 21 86 37 86 36 86 22 87 38 87 37 87 23 88 39 88 38 88 24 89 40 89 39 89 25 90 41 90 40 90 26 91 42 91 41 91 27 92 43 92 42 92 28 93 44 93 43 93 29 94 45 94 44 94 30 95 46 95 45 95 31 96 47 96 46 96 16 97 32 97 47 97 33 98 49 98 48 98 34 99 50 99 49 99 35 100 51 100 50 100 36 101 52 101 51 101 36 102 37 102 53 102 37 103 38 103 54 103 38 104 39 104 55 104 39 105 40 105 56 105 41 106 57 106 56 106 42 107 58 107 57 107 43 108 59 108 58 108 44 109 60 109 59 109 44 110 45 110 61 110 45 111 46 111 62 111 46 112 47 112 63 112 47 113 32 113 48 113 0 130 15 130 1 130 15 131 14 131 1 131 14 132 13 132 3 132 13 133 12 133 4 133 12 134 11 134 5 134 11 135 10 135 6 135 10 136 9 136 7 136 9 137 8 137 7 137 7 138 6 138 10 138 6 139 5 139 11 139 5 140 4 140 12 140 4 141 3 141 13 141 3 142 2 142 14 142</p>
+        </triangles>
+        <triangles material="SkodaEstelleChrome-material" count="46">
+          <input semantic="VERTEX" source="#SkodaEstelleWheel-1_0-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleWheel-1_0-mesh-normals" offset="1"/>
+          <p>49 48 64 48 48 48 50 49 65 49 49 49 51 50 66 50 50 50 52 51 67 51 51 51 52 52 69 52 68 52 53 53 70 53 69 53 54 54 71 54 70 54 55 55 72 55 71 55 57 56 72 56 56 56 58 57 73 57 57 57 59 58 74 58 58 58 60 59 75 59 59 59 60 60 77 60 76 60 61 61 78 61 77 61 62 62 79 62 78 62 63 63 64 63 79 63 77 65 78 65 67 65 49 114 65 114 64 114 50 115 66 115 65 115 51 116 67 116 66 116 52 117 68 117 67 117 52 118 53 118 69 118 53 119 54 119 70 119 54 120 55 120 71 120 55 121 56 121 72 121 57 122 73 122 72 122 58 123 74 123 73 123 59 124 75 124 74 124 60 125 76 125 75 125 60 126 61 126 77 126 61 127 62 127 78 127 62 128 63 128 79 128 63 129 48 129 64 129 79 143 64 143 65 143 65 144 66 144 79 144 66 145 67 145 78 145 79 146 66 146 78 146 67 147 68 147 76 147 68 148 69 148 75 148 69 149 70 149 75 149 70 150 71 150 74 150 75 151 70 151 74 151 71 152 72 152 73 152 73 153 74 153 71 153 75 154 76 154 68 154 76 155 77 155 67 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="SkodaEstelleBodyFinished-mesh" name="SkodaEstelleBodyFinished">
+      <mesh>
+        <source id="SkodaEstelleBodyFinished-mesh-positions">
+          <float_array id="SkodaEstelleBodyFinished-mesh-positions-array" count="510">-0.5333065 -1.146431 0.1560724 0.5333065 -1.146431 0.1560724 0.5498005 -1.146431 0.4753114 0.5388045 -1.146431 0.5604418 -0.5388045 -1.146431 0.5604418 -0.5498005 -1.146431 0.4753114 -0.5333065 -1.0613 0.1560724 0.5333065 -1.0613 0.1560724 0.5498005 -1.0613 0.4753114 0.5388045 -1.0613 0.5697762 -0.5388045 -1.0613 0.5697762 -0.5498005 -1.0613 0.4753114 -0.5539506 -0.9137394 0.1560724 0.5539506 -0.9137394 0.1560724 0.5710831 -0.9137394 0.4753114 0.5596615 -0.9137394 0.585956 -0.5596615 -0.9137394 0.585956 -0.5710831 -0.9137394 0.4753114 -0.5539506 -0.9023886 0.242472 0.5539506 -0.9023886 0.242472 0.5710831 -0.9023886 0.4753114 0.5596615 -0.9023886 0.5872006 -0.5596615 -0.9023886 0.5872006 -0.5710831 -0.9023886 0.4753114 -0.5539506 -0.8740116 0.3305191 0.5539506 -0.8740116 0.3305191 0.5710831 -0.8740116 0.4753114 0.5596615 -0.8740116 0.5903121 -0.5596615 -0.8740116 0.5903121 -0.5710831 -0.8740116 0.4753114 -0.5539506 -0.8286084 0.3892417 0.5539506 -0.8286084 0.3892417 0.5710831 -0.8286084 0.4753114 0.5596615 -0.8286084 0.5952906 -0.5596615 -0.8286084 0.5952906 -0.5710831 -0.8286084 0.4753114 -0.5539506 -0.7207758 0.4327462 0.5539506 -0.7207758 0.4327462 0.5710831 -0.7207758 0.4753114 0.5596615 -0.7207758 0.6071142 -0.5596615 -0.7207758 0.6071142 -0.5710831 -0.7207758 0.4753114 -0.5539506 -0.6129432 0.3892417 0.5539506 -0.6129432 0.3892417 0.5710831 -0.6129432 0.4753114 0.5596615 -0.6129432 0.6189379 -0.5596615 -0.6129432 0.6189379 -0.5710831 -0.6129432 0.4753114 -0.5539506 -0.56754 0.3305191 0.5539506 -0.56754 0.3305191 0.5710831 -0.56754 0.4753114 0.5596615 -0.56754 0.6239162 -0.5596615 -0.56754 0.6239162 -0.5710831 -0.56754 0.4753114 -0.5539506 -0.539163 0.242472 0.5539506 -0.539163 0.242472 0.5710831 -0.539163 0.4753114 0.5596615 -0.539163 0.6270277 -0.5596615 -0.539163 0.6270277 -0.5710831 -0.539163 0.4753114 -0.5539506 -0.5278122 0.2021847 0.5539506 -0.5278122 0.2021847 0.5710831 -0.5278122 0.4753114 0.5596615 -0.5278122 0.6282723 -0.5596615 -0.5278122 0.6282723 -0.5710831 -0.5278122 0.4753114 -0.5539506 -0.4994352 0.1560724 0.5539506 -0.4994352 0.1560724 0.5710831 -0.4994352 0.4753114 0.5596615 -0.4994352 0.6313838 -0.5596615 -0.4994352 0.6313838 -0.5710831 -0.4994352 0.4753114 -0.5539506 0 0.1560724 0.5539506 0 0.1560724 0.5710831 0 0.4753114 0.5596615 0 0.6313838 -0.5596615 0 0.6313838 -0.5710831 0 0.4753114 -0.5539506 0.4852467 0.1560724 0.5539506 0.4852467 0.1560724 0.5710831 0.4852467 0.4753114 0.5596615 0.4852467 0.6313838 -0.5596615 0.4852467 0.6313838 -0.5710831 0.4852467 0.4753114 -0.5539506 0.4965975 0.242472 0.5539506 0.4965975 0.242472 0.5710831 0.4965975 0.4753114 0.5596615 0.4965975 0.6313838 -0.5596615 0.4965975 0.6313838 -0.5710831 0.4965975 0.4753114 -0.5539506 0.5249745 0.3305191 0.5539506 0.5249745 0.3305191 0.5710831 0.5249745 0.4753114 0.5596615 0.5249745 0.6313838 -0.5596615 0.5249745 0.6313838 -0.5710831 0.5249745 0.4753114 -0.5539506 0.5703777 0.3892417 0.5539506 0.5703777 0.3892417 0.5710831 0.5703777 0.4753114 0.5596615 0.5703777 0.6313838 -0.5596615 0.5703777 0.6313838 -0.5710831 0.5703777 0.4753114 -0.5539506 0.6782103 0.4327462 0.5539506 0.6782103 0.4327462 0.5710831 0.6782103 0.4753114 0.5596615 0.6782103 0.6313838 -0.5596615 0.6782103 0.6313838 -0.5710831 0.6782103 0.4753114 -0.5539506 0.7832052 0.3917472 0.5539506 0.7832052 0.3917472 0.5710831 0.7832052 0.4753114 0.5596615 0.7832052 0.6313838 -0.5596615 0.7832052 0.6313838 -0.5710831 0.7832052 0.4753114 -0.5539506 0.7860429 0.3892417 0.5539506 0.7860429 0.3892417 0.5710831 0.7860429 0.4753114 0.5596615 0.7860429 0.6312596 -0.5596615 0.7860429 0.6312596 -0.5710831 0.7860429 0.4753114 -0.5539506 0.8314461 0.3305191 0.5539506 0.8314461 0.3305191 0.5710831 0.8314461 0.4753114 0.5596615 0.8314461 0.6292733 -0.5596615 0.8314461 0.6292733 -0.5710831 0.8314461 0.4753114 -0.5539506 0.8598231 0.242472 0.5539506 0.8598231 0.242472 0.5710831 0.8598231 0.4753114 0.5596615 0.8598231 0.6280318 -0.5596615 0.8598231 0.6280318 -0.5710831 0.8598231 0.4753114 -0.5539506 0.8711739 0.2021847 0.5539506 0.8711739 0.2021847 0.5710831 0.8711739 0.4753114 0.5596615 0.8711739 0.6275352 -0.5596615 0.8711739 0.6275352 -0.5710831 0.8711739 0.4753114 -0.5539506 1.049949 0.1560724 0.5539506 1.049949 0.1560724 0.5710831 1.049949 0.4753114 0.5596615 1.049949 0.6197139 -0.5596615 1.049949 0.6197139 -0.5710831 1.049949 0.4753114 -0.5333065 1.146431 0.1560724 0.5333065 1.146431 0.1560724 0.5498005 1.146431 0.4753114 0.5388045 1.146431 0.6154928 -0.5388045 1.146431 0.6154928 -0.5498005 1.146431 0.4753114 -0.5498005 -0.4994352 0.6313838 0.5498005 -0.4994352 0.6313838 0.461123 -0.227016 0.9719054 -0.461123 -0.227016 0.9719054 -0.5498005 0.7832052 0.6313838 0.5498005 0.7832052 0.6313838 0.461123 0.5221368 0.9719054 -0.461123 0.5221368 0.9719054 -0.4327462 -0.1929636 0.993188 0.4327462 -0.1929636 0.993188 0.4327462 0.4880844 0.993188 -0.4327462 0.4880844 0.993188 -0.4362933 -1.038598 0.2057318 0.4362933 -1.038598 0.2057318 0.4362933 1.038598 0.2057318 -0.4362933 1.038598 0.2057318 -0.4362933 -1.038598 0.4043694 0.4362933 -1.038598 0.4043694 0.4362933 1.038598 0.4043694 -0.4362933 1.038598 0.4043694</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleBodyFinished-mesh-positions-array" count="170" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="SkodaEstelleBodyFinished-mesh-normals">
+          <float_array id="SkodaEstelleBodyFinished-mesh-normals-array" count="978">0 0 -1 0.998668 0 -0.05159771 0.9917611 0 0.1281015 0 -0.1089949 0.9940423 -0.9917611 0 0.1281015 -0.998668 0 -0.05159771 0 0 -1 0.989061 -0.1383724 -0.05110132 0.9832543 -0.141815 0.114453 0 -0.1089954 0.9940423 -0.9832543 -0.141815 0.114453 -0.989061 -0.1383724 -0.05110132 0 0.9914804 -0.1302557 0.924598 0.3776988 -0.04962015 0.9947142 0 0.1026828 0 -0.1089911 0.9940428 -0.9947142 0 0.1026828 -0.924598 0.3776987 -0.04962015 0 0.9517883 -0.3067557 0.9724164 0.2220061 -0.0715512 0.9948303 0 0.1015526 0 -0.1089966 0.9940422 -0.9948303 0 0.1015526 -0.9724164 0.2220061 -0.0715512 0 0.7911112 -0.6116724 0.9817988 0.1502509 -0.1161711 0.9951041 0 0.09883207 0 -0.1089958 0.9940422 -0.9951041 0 0.09883207 -0.9817988 0.1502509 -0.1161711 0 0.374143 -0.927371 0.9777307 0.07851892 -0.1946212 0.9954993 0 0.09476876 0 -0.108995 0.9940423 -0.9954993 0 0.09476876 -0.9777307 0.07851892 -0.1946212 0 -0.3741432 -0.927371 0.9276746 0 -0.3733896 0.9962663 0 0.08633375 0 -0.108995 0.9940423 -0.9962663 0 0.08633375 -0.9276746 0 -0.3733896 0 -0.7911108 -0.6116729 0.9807587 0 -0.1952239 0.9968529 0 0.07927322 0 -0.1089944 0.9940423 -0.9968529 0 0.07927322 -0.9807587 0 -0.1952239 0 -0.9517885 -0.3067551 0.9930722 0 -0.1175051 0.9970594 0 0.07663339 0 -0.1089947 0.9940423 -0.9970594 0 0.07663339 -0.9930722 0 -0.1175051 0 -0.9625263 -0.2711883 0.9973039 0 -0.07338243 0.9971782 0 0.07507067 0 -0.1089957 0.9940422 -0.9971782 0 0.07507067 -0.9973039 0 -0.07338243 0 -0.8516567 -0.5241001 0.9980384 0 -0.0626043 0.9972238 0 0.07446324 0 -0.1089947 0.9940423 -0.9972238 0 0.07446324 -0.9980384 0 -0.0626043 0 0 -1 0.9985631 0 -0.05358958 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9985631 0 -0.05358958 0 0 -1 0.9985631 0 -0.05358958 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9985631 0 -0.05358958 0 0.9914804 -0.1302561 0.9245983 0.3776979 -0.04962015 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9245985 0.377698 -0.04962015 0 0.9517884 -0.3067554 0.9724164 0.2220063 -0.0715512 0.9973328 0 0.07298672 0 0 1 -0.9973328 0 0.07298672 -0.9724164 0.2220063 -0.0715512 0 0.7911112 -0.6116724 0.9817988 0.1502509 -0.1161711 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9817988 0.1502509 -0.1161711 0 0.374143 -0.927371 0.9777307 0.07851892 -0.1946212 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9777307 0.07851892 -0.1946212 0 -0.3637377 -0.9315015 0.9276746 0 -0.3733897 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9276746 0 -0.3733897 0 -0.6618778 -0.7496117 0.9796231 0 -0.2008446 0.9973278 0.003193378 0.07298636 0 0.0437113 0.9990442 -0.9973278 0.003193318 0.07298636 -0.9796231 0 -0.2008446 0 -0.7911108 -0.6116729 0.9807587 0 -0.1952239 0.9973236 0.003195524 0.07304418 0 0.04370671 0.9990444 -0.9973236 0.003195524 0.07304418 -0.9807587 0 -0.1952239 0 -0.9517885 -0.3067551 0.9930722 0 -0.1175051 0.9972544 0.003236711 0.0739814 0 0.04370856 0.9990444 -0.9972544 0.003236711 0.0739814 -0.9930722 0 -0.1175051 0 -0.9625267 -0.271187 0.9973039 0 -0.07338243 0.9972097 0.003262639 0.07457947 0 0.04370564 0.9990445 -0.9972097 0.003262639 0.07457947 -0.9973039 0 -0.07338243 0 -0.24976 -0.9683077 0.9980384 0 -0.0626043 0.9971916 0.003273367 0.07482141 0 0.04370796 0.9990443 -0.9971916 0.003273367 0.07482141 -0.9980384 0 -0.0626043 0 0 -1 0.9751857 0.2151139 -0.05233502 0.9738174 0.2138847 0.07702523 0 0.0437076 0.9990444 -0.9738174 0.2138847 0.07702523 -0.9751857 0.2151139 -0.05233502 0 -1 0 0 1 0 0 -0.7808668 0.6246976 0.9677243 0 0.2520114 0 0.7936043 0.6084342 -0.9677243 0 0.2520114 0 -0.5299954 0.8480005 0.5999993 0 0.8000005 0 0.5299954 0.8480005 -0.5999993 0 0.8000005 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1 0 0 -1 0.998668 0 -0.05159771 0.9932135 -0.01267665 0.1156123 0 -0.1089949 0.9940423 -0.9932135 -0.01267665 0.1156123 -0.998668 0 -0.05159771 0 0 -1 0.988365 -0.1425521 -0.05304229 0.9834395 -0.1501356 0.101519 0 -0.1089954 0.9940422 -0.9834395 -0.1501356 0.101519 -0.988365 -0.1425521 -0.05304229 0 0.9914804 -0.1302557 0.9973039 0 -0.07338243 0.9947685 -0.01113396 0.1015462 0 -0.1089911 0.9940428 -0.9947685 -0.01113396 0.1015462 -0.9973039 0 -0.07338243 0 0.9517883 -0.3067557 0.9930723 0 -0.1175051 0.9950457 -0.01083624 0.09882628 0 -0.1089966 0.9940422 -0.9950457 -0.01083624 0.09882628 -0.9930723 0 -0.1175051 0 0.7911112 -0.6116724 0.9807587 0 -0.1952239 0.9954456 -0.01039069 0.09476363 0 -0.1089958 0.9940422 -0.9954456 -0.01039069 0.09476363 -0.9807587 0 -0.1952239 0 0.374143 -0.927371 0.9276746 0 -0.3733897 0.9962217 -0.009465873 0.08632987 0 -0.108995 0.9940423 -0.9962217 -0.009465873 0.08632987 -0.9276746 0 -0.3733897 0 -0.3741432 -0.927371 0.9777307 -0.07851892 -0.1946212 0.9968153 -0.008691847 0.07927024 0 -0.108995 0.9940423 -0.9968153 -0.008691847 0.07927024 -0.9777307 -0.07851892 -0.1946212 0 -0.7911108 -0.6116729 0.9817988 -0.1502507 -0.1161712 0.9970241 -0.008402347 0.07663071 0 -0.1089944 0.9940423 -0.9970241 -0.008402347 0.07663071 -0.9817988 -0.1502507 -0.1161712 0 -0.9517885 -0.3067551 0.9724163 -0.2220065 -0.0715512 0.9971445 -0.008231043 0.07506817 0 -0.1089947 0.9940423 -0.9971445 -0.008231043 0.07506817 -0.9724163 -0.2220065 -0.0715512 0 -0.9625263 -0.2711883 0.9742766 -0.2169107 -0.06111377 0.9971905 -0.008164525 0.0744608 0 -0.1089957 0.9940422 -0.9971905 -0.008164525 0.0744608 -0.9742766 -0.2169107 -0.06111377 0 -0.8516567 -0.5241001 0.9947982 -0.0867542 -0.05338758 0.9973011 -0.008002579 0.07298439 0 -0.1089947 0.9940423 -0.9973011 -0.008002579 0.07298439 -0.9947982 -0.0867542 -0.05338758 0 0 -1 0.9985631 0 -0.05358958 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9985631 0 -0.05358958 0 0 -1 0.9985631 0 -0.05358958 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9985631 0 -0.05358958 0 0.9914804 -0.1302561 0.9973039 0 -0.07338243 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9973039 0 -0.07338243 0 0.9517884 -0.3067554 0.9930722 0 -0.1175051 0.9973328 0 0.07298672 0 0 1 -0.9973328 0 0.07298672 -0.9930722 0 -0.1175051 0 0.7911112 -0.6116724 0.9807587 0 -0.1952239 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9807587 0 -0.1952239 0 0.374143 -0.927371 0.9276746 0 -0.3733897 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9276746 0 -0.3733897 0 -0.3637377 -0.9315015 0.9766242 -0.07818675 -0.2002298 0.9973329 0 0.07298672 0 0 1 -0.9973329 0 0.07298672 -0.9766242 -0.07818675 -0.2002298 0 -0.6618778 -0.7496117 0.9665049 -0.1698698 -0.1923866 0.9973286 0 0.07304453 0 0.0437113 0.9990442 -0.9973286 0 0.07304453 -0.9665049 -0.1698698 -0.1923866 0 -0.7911108 -0.6116729 0.9817988 -0.1502507 -0.1161712 0.9972596 0 0.07398182 0 0.04370671 0.9990444 -0.9972596 0 0.07398182 -0.9817988 -0.1502507 -0.1161712 0 -0.9517885 -0.3067551 0.9724163 -0.2220065 -0.0715512 0.997215 0 0.07457989 0 0.04370856 0.9990444 -0.997215 0 0.07457989 -0.9724163 -0.2220065 -0.0715512 0 -0.9625267 -0.271187 0.9742763 -0.2169117 -0.06111377 0.997197 0 0.07482182 0 0.04370564 0.9990445 -0.997197 0 0.07482182 -0.9742763 -0.2169117 -0.06111377 0 -0.24976 -0.9683077 0.9984676 -0.01382124 -0.05358451 0.9968865 0 0.07884991 0 0.04370796 0.9990443 -0.9968865 0 0.07884991 -0.9984676 -0.01382124 -0.05358451 0 0 -1 0.97662 0.2089668 -0.05045855 0.9736716 0.21478 0.07637542 0 0.0437076 0.9990443 -0.9736716 0.21478 0.07637542 -0.97662 0.2089668 -0.05045855 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 -0.7808667 0.6246977 0.9677243 0 0.2520114 0 0.7936044 0.6084342 -0.9677243 0 0.2520114 0 -0.5299954 0.8480005 0.5999993 0 0.8000005 0 0.5299954 0.8480005 -0.5999993 0 0.8000005 0 0 1 0 0 -1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#SkodaEstelleBodyFinished-mesh-normals-array" count="326" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="SkodaEstelleBodyFinished-mesh-vertices">
+          <input semantic="POSITION" source="#SkodaEstelleBodyFinished-mesh-positions"/>
+        </vertices>
+        <triangles material="SkodaEstellePaint-material" count="314">
+          <input semantic="VERTEX" source="#SkodaEstelleBodyFinished-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleBodyFinished-mesh-normals" offset="1"/>
+          <p>6 0 1 0 0 0 7 1 2 1 1 1 8 2 3 2 2 2 9 3 4 3 3 3 4 4 11 4 5 4 11 5 0 5 5 5 12 6 7 6 6 6 13 7 8 7 7 7 14 8 9 8 8 8 15 9 10 9 9 9 10 10 17 10 11 10 11 11 12 11 6 11 18 12 13 12 12 12 19 13 14 13 13 13 20 14 15 14 14 14 21 15 16 15 15 15 16 16 23 16 17 16 17 17 18 17 12 17 24 18 19 18 18 18 25 19 20 19 19 19 26 20 21 20 20 20 27 21 22 21 21 21 22 22 29 22 23 22 23 23 24 23 18 23 30 24 25 24 24 24 31 25 26 25 25 25 32 26 27 26 26 26 33 27 28 27 27 27 28 28 35 28 29 28 29 29 30 29 24 29 36 30 31 30 30 30 37 31 32 31 31 31 38 32 33 32 32 32 39 33 34 33 33 33 34 34 41 34 35 34 35 35 36 35 30 35 42 36 37 36 36 36 37 37 44 37 38 37 44 38 39 38 38 38 45 39 40 39 39 39 40 40 47 40 41 40 47 41 36 41 41 41 48 42 43 42 42 42 43 43 50 43 44 43 50 44 45 44 44 44 51 45 46 45 45 45 46 46 53 46 47 46 53 47 42 47 47 47 54 48 49 48 48 48 49 49 56 49 50 49 56 50 51 50 50 50 57 51 52 51 51 51 52 52 59 52 53 52 59 53 48 53 53 53 60 54 55 54 54 54 55 55 62 55 56 55 62 56 57 56 56 56 63 57 58 57 57 57 58 58 65 58 59 58 65 59 54 59 59 59 66 60 61 60 60 60 61 61 68 61 62 61 68 62 63 62 62 62 69 63 64 63 63 63 64 64 71 64 65 64 71 65 60 65 65 65 72 66 67 66 66 66 73 67 68 67 67 67 74 68 69 68 68 68 75 69 70 69 69 69 76 70 71 70 70 70 77 71 66 71 71 71 78 72 73 72 72 72 79 73 74 73 73 73 80 74 75 74 74 74 81 75 76 75 75 75 82 76 77 76 76 76 83 77 72 77 77 77 84 78 79 78 78 78 85 79 80 79 79 79 86 80 81 80 80 80 87 81 82 81 81 81 88 82 83 82 82 82 83 83 84 83 78 83 90 84 85 84 84 84 91 85 86 85 85 85 92 86 87 86 86 86 93 87 88 87 87 87 94 88 89 88 88 88 89 89 90 89 84 89 96 90 91 90 90 90 97 91 92 91 91 91 98 92 93 92 92 92 99 93 94 93 93 93 100 94 95 94 94 94 95 95 96 95 90 95 102 96 97 96 96 96 103 97 98 97 97 97 104 98 99 98 98 98 105 99 100 99 99 99 106 100 101 100 100 100 101 101 102 101 96 101 108 102 103 102 102 102 103 103 110 103 104 103 110 104 105 104 104 104 111 105 106 105 105 105 112 106 107 106 106 106 113 107 102 107 107 107 114 108 109 108 108 108 109 109 116 109 110 109 110 110 117 110 111 110 117 111 112 111 111 111 118 112 113 112 112 112 119 113 108 113 113 113 120 114 115 114 114 114 115 115 122 115 116 115 116 116 123 116 117 116 123 117 118 117 117 117 124 118 119 118 118 118 125 119 114 119 119 119 126 120 121 120 120 120 121 121 128 121 122 121 122 122 129 122 123 122 129 123 124 123 123 123 130 124 125 124 124 124 131 125 120 125 125 125 132 126 127 126 126 126 127 127 134 127 128 127 128 128 135 128 129 128 135 129 130 129 129 129 136 130 131 130 130 130 137 131 126 131 131 131 138 132 133 132 132 132 133 133 140 133 134 133 134 134 141 134 135 134 141 135 136 135 135 135 142 136 137 136 136 136 143 137 132 137 137 137 144 138 139 138 138 138 139 139 146 139 140 139 140 140 147 140 141 140 147 141 142 141 141 141 148 142 143 142 142 142 149 143 138 143 143 143 2 144 3 144 4 144 146 145 145 145 149 145 151 146 153 146 150 146 155 147 152 147 151 147 154 148 156 148 155 148 154 149 153 149 157 149 152 150 158 150 153 150 156 151 159 151 152 151 157 152 160 152 156 152 153 153 161 153 157 153 159 154 161 154 158 154 6 161 7 161 1 161 7 162 8 162 2 162 8 163 9 163 3 163 9 164 10 164 4 164 4 165 10 165 11 165 11 166 6 166 0 166 12 167 13 167 7 167 13 168 14 168 8 168 14 169 15 169 9 169 15 170 16 170 10 170 10 171 16 171 17 171 11 172 17 172 12 172 18 173 19 173 13 173 19 174 20 174 14 174 20 175 21 175 15 175 21 176 22 176 16 176 16 177 22 177 23 177 17 178 23 178 18 178 24 179 25 179 19 179 25 180 26 180 20 180 26 181 27 181 21 181 27 182 28 182 22 182 22 183 28 183 29 183 23 184 29 184 24 184 30 185 31 185 25 185 31 186 32 186 26 186 32 187 33 187 27 187 33 188 34 188 28 188 28 189 34 189 35 189 29 190 35 190 30 190 36 191 37 191 31 191 37 192 38 192 32 192 38 193 39 193 33 193 39 194 40 194 34 194 34 195 40 195 41 195 35 196 41 196 36 196 42 197 43 197 37 197 37 198 43 198 44 198 44 199 45 199 39 199 45 200 46 200 40 200 40 201 46 201 47 201 47 202 42 202 36 202 48 203 49 203 43 203 43 204 49 204 50 204 50 205 51 205 45 205 51 206 52 206 46 206 46 207 52 207 53 207 53 208 48 208 42 208 54 209 55 209 49 209 49 210 55 210 56 210 56 211 57 211 51 211 57 212 58 212 52 212 52 213 58 213 59 213 59 214 54 214 48 214 60 215 61 215 55 215 55 216 61 216 62 216 62 217 63 217 57 217 63 218 64 218 58 218 58 219 64 219 65 219 65 220 60 220 54 220 66 221 67 221 61 221 61 222 67 222 68 222 68 223 69 223 63 223 69 224 70 224 64 224 64 225 70 225 71 225 71 226 66 226 60 226 72 227 73 227 67 227 73 228 74 228 68 228 74 229 75 229 69 229 75 230 76 230 70 230 76 231 77 231 71 231 77 232 72 232 66 232 78 233 79 233 73 233 79 234 80 234 74 234 80 235 81 235 75 235 81 236 82 236 76 236 82 237 83 237 77 237 83 238 78 238 72 238 84 239 85 239 79 239 85 240 86 240 80 240 86 241 87 241 81 241 87 242 88 242 82 242 88 243 89 243 83 243 83 244 89 244 84 244 90 245 91 245 85 245 91 246 92 246 86 246 92 247 93 247 87 247 93 248 94 248 88 248 94 249 95 249 89 249 89 250 95 250 90 250 96 251 97 251 91 251 97 252 98 252 92 252 98 253 99 253 93 253 99 254 100 254 94 254 100 255 101 255 95 255 95 256 101 256 96 256 102 257 103 257 97 257 103 258 104 258 98 258 104 259 105 259 99 259 105 260 106 260 100 260 106 261 107 261 101 261 101 262 107 262 102 262 108 263 109 263 103 263 103 264 109 264 110 264 110 265 111 265 105 265 111 266 112 266 106 266 112 267 113 267 107 267 113 268 108 268 102 268 114 269 115 269 109 269 109 270 115 270 116 270 110 271 116 271 117 271 117 272 118 272 112 272 118 273 119 273 113 273 119 274 114 274 108 274 120 275 121 275 115 275 115 276 121 276 122 276 116 277 122 277 123 277 123 278 124 278 118 278 124 279 125 279 119 279 125 280 120 280 114 280 126 281 127 281 121 281 121 282 127 282 128 282 122 283 128 283 129 283 129 284 130 284 124 284 130 285 131 285 125 285 131 286 126 286 120 286 132 287 133 287 127 287 127 288 133 288 134 288 128 289 134 289 135 289 135 290 136 290 130 290 136 291 137 291 131 291 137 292 132 292 126 292 138 293 139 293 133 293 133 294 139 294 140 294 134 295 140 295 141 295 141 296 142 296 136 296 142 297 143 297 137 297 143 298 138 298 132 298 144 299 145 299 139 299 139 300 145 300 146 300 140 301 146 301 147 301 147 302 148 302 142 302 148 303 149 303 143 303 149 304 144 304 138 304 4 305 5 305 2 305 5 306 0 306 2 306 0 307 1 307 2 307 145 308 144 308 149 308 149 309 148 309 147 309 147 310 146 310 149 310 151 311 152 311 153 311 155 312 156 312 152 312 154 313 157 313 156 313 154 314 150 314 153 314 152 315 159 315 158 315 156 316 160 316 159 316 157 317 161 317 160 317 153 318 158 318 161 318 159 319 160 319 161 319</p>
+        </triangles>
+        <triangles material="SkodaEstelleRubber-material" count="12">
+          <input semantic="VERTEX" source="#SkodaEstelleBodyFinished-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#SkodaEstelleBodyFinished-mesh-normals" offset="1"/>
+          <p>165 155 163 155 162 155 163 156 166 156 162 156 164 157 167 157 163 157 165 158 168 158 164 158 162 159 169 159 165 159 167 160 169 160 166 160 165 320 164 320 163 320 163 321 167 321 166 321 164 322 168 322 167 322 165 323 169 323 168 323 162 324 166 324 169 324 167 325 168 325 169 325</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="SkodaEstelleGlazing" name="SkodaEstelleGlazing" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleGlazing_001-mesh" name="SkodaEstelleGlazing">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleGlass-material" target="#SkodaEstelleGlass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleMirrors" name="SkodaEstelleMirrors" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleMirrors-mesh" name="SkodaEstelleMirrors">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstellePlates" name="SkodaEstellePlates" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstellePlates-mesh" name="SkodaEstellePlates">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstellePlate-material" target="#SkodaEstellePlate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleGrille" name="SkodaEstelleGrille" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleGrille-mesh" name="SkodaEstelleGrille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+              <instance_material symbol="SkodaEstelleChrome-material" target="#SkodaEstelleChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleTaillamps" name="SkodaEstelleTaillamps" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleTaillamps-mesh" name="SkodaEstelleTaillamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleTailRed-material" target="#SkodaEstelleTailRed-material"/>
+              <instance_material symbol="SkodaEstelleAmber-material" target="#SkodaEstelleAmber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleHeadlamps" name="SkodaEstelleHeadlamps" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleHeadlampsFinished-mesh" name="SkodaEstelleHeadlamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleLamp-material" target="#SkodaEstelleLamp-material"/>
+              <instance_material symbol="SkodaEstelleAmber-material" target="#SkodaEstelleAmber-material"/>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleBumpers" name="SkodaEstelleBumpers" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleBumpers-mesh" name="SkodaEstelleBumpers">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+              <instance_material symbol="SkodaEstelleChrome-material" target="#SkodaEstelleChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleWheel1_1" name="SkodaEstelleWheel1_1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleWheel1_1-mesh" name="SkodaEstelleWheel1_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+              <instance_material symbol="SkodaEstelleChrome-material" target="#SkodaEstelleChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleWheel1_0" name="SkodaEstelleWheel1_0" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleWheel1_0-mesh" name="SkodaEstelleWheel1_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+              <instance_material symbol="SkodaEstelleChrome-material" target="#SkodaEstelleChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleWheel-1_1" name="SkodaEstelleWheel-1_1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleWheel-1_1-mesh" name="SkodaEstelleWheel-1_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+              <instance_material symbol="SkodaEstelleChrome-material" target="#SkodaEstelleChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleWheel-1_0" name="SkodaEstelleWheel-1_0" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleWheel-1_0-mesh" name="SkodaEstelleWheel-1_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+              <instance_material symbol="SkodaEstelleChrome-material" target="#SkodaEstelleChrome-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="SkodaEstelleBody" name="SkodaEstelleBody" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#SkodaEstelleBodyFinished-mesh" name="SkodaEstelleBody">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="SkodaEstellePaint-material" target="#SkodaEstellePaint-material"/>
+              <instance_material symbol="SkodaEstelleRubber-material" target="#SkodaEstelleRubber-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

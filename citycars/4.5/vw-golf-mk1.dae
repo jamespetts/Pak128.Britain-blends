@@ -1,0 +1,727 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.16 LTS commit date:2026-11-09, commit time:14:39, hash:3f6797307da5</authoring_tool>
+    </contributor>
+    <created>2026-11-16T02:15:02</created>
+    <modified>2026-11-16T02:15:02</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="VWGolfMk1Black-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.025 0.028 0.03 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1Plate-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.85 0.83 0.71 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1TailLamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.025 0.018 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1Headlamp-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.85 0.86 0.74 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1Tyres-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.018 0.019 0.022 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1WheelMetal-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.42 0.44 0.44 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1Glass-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.075 0.12 0.15 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VWGolfMk1Paint-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.55 0.08 0.08 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="VWGolfMk1Black-material" name="VWGolfMk1Black">
+      <instance_effect url="#VWGolfMk1Black-effect"/>
+    </material>
+    <material id="VWGolfMk1Plate-material" name="VWGolfMk1Plate">
+      <instance_effect url="#VWGolfMk1Plate-effect"/>
+    </material>
+    <material id="VWGolfMk1TailLamp-material" name="VWGolfMk1TailLamp">
+      <instance_effect url="#VWGolfMk1TailLamp-effect"/>
+    </material>
+    <material id="VWGolfMk1Headlamp-material" name="VWGolfMk1Headlamp">
+      <instance_effect url="#VWGolfMk1Headlamp-effect"/>
+    </material>
+    <material id="VWGolfMk1Tyres-material" name="VWGolfMk1Tyres">
+      <instance_effect url="#VWGolfMk1Tyres-effect"/>
+    </material>
+    <material id="VWGolfMk1WheelMetal-material" name="VWGolfMk1WheelMetal">
+      <instance_effect url="#VWGolfMk1WheelMetal-effect"/>
+    </material>
+    <material id="VWGolfMk1Glass-material" name="VWGolfMk1Glass">
+      <instance_effect url="#VWGolfMk1Glass-effect"/>
+    </material>
+    <material id="VWGolfMk1Paint-material" name="VWGolfMk1Paint">
+      <instance_effect url="#VWGolfMk1Paint-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="VWGolfMk1MirrorsMesh-mesh" name="VWGolfMk1MirrorsMesh">
+      <mesh>
+        <source id="VWGolfMk1MirrorsMesh-mesh-positions">
+          <float_array id="VWGolfMk1MirrorsMesh-mesh-positions-array" count="48">-0.805 -0.62 0.9825 -0.805 -0.62 1.0875 -0.805 -0.45 0.9825 -0.805 -0.45 1.0875 -0.715 -0.62 0.9825 -0.715 -0.62 1.0875 -0.715 -0.45 0.9825 -0.715 -0.45 1.0875 0.715 -0.62 0.9825 0.715 -0.62 1.0875 0.715 -0.45 0.9825 0.715 -0.45 1.0875 0.805 -0.62 0.9825 0.805 -0.62 1.0875 0.805 -0.45 0.9825 0.805 -0.45 1.0875</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1MirrorsMesh-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1MirrorsMesh-mesh-normals">
+          <float_array id="VWGolfMk1MirrorsMesh-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1MirrorsMesh-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1MirrorsMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1MirrorsMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Black-material" count="24">
+          <input semantic="VERTEX" source="#VWGolfMk1MirrorsMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1MirrorsMesh-mesh-normals" offset="1"/>
+          <p>2 0 4 0 0 0 5 1 3 1 1 1 4 2 1 2 0 2 3 3 6 3 2 3 1 4 2 4 0 4 6 5 5 5 4 5 10 6 12 6 8 6 13 7 11 7 9 7 12 8 9 8 8 8 11 9 14 9 10 9 9 10 10 10 8 10 14 11 13 11 12 11 2 12 6 12 4 12 5 13 7 13 3 13 4 14 5 14 1 14 3 15 7 15 6 15 1 16 3 16 2 16 6 17 7 17 5 17 10 18 14 18 12 18 13 19 15 19 11 19 12 20 13 20 9 20 11 21 15 21 14 21 9 22 11 22 10 22 14 23 15 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1PlatesMesh-mesh" name="VWGolfMk1PlatesMesh">
+      <mesh>
+        <source id="VWGolfMk1PlatesMesh-mesh-positions">
+          <float_array id="VWGolfMk1PlatesMesh-mesh-positions-array" count="48">-0.215 -1.835 0.304 -0.215 -1.835 0.414 -0.215 -1.803 0.304 -0.215 -1.803 0.414 0.215 -1.835 0.304 0.215 -1.835 0.414 0.215 -1.803 0.304 0.215 -1.803 0.414 -0.215 1.786 0.605 -0.215 1.786 0.715 -0.215 1.814 0.605 -0.215 1.814 0.715 0.215 1.786 0.605 0.215 1.786 0.715 0.215 1.814 0.605 0.215 1.814 0.715</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1PlatesMesh-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1PlatesMesh-mesh-normals">
+          <float_array id="VWGolfMk1PlatesMesh-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1PlatesMesh-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1PlatesMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1PlatesMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Plate-material" count="24">
+          <input semantic="VERTEX" source="#VWGolfMk1PlatesMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1PlatesMesh-mesh-normals" offset="1"/>
+          <p>2 0 4 0 0 0 5 1 3 1 1 1 4 2 1 2 0 2 3 3 6 3 2 3 1 4 2 4 0 4 6 5 5 5 4 5 10 6 12 6 8 6 13 7 11 7 9 7 12 8 9 8 8 8 11 9 14 9 10 9 9 10 10 10 8 10 14 11 13 11 12 11 2 12 6 12 4 12 5 13 7 13 3 13 4 14 5 14 1 14 3 15 7 15 6 15 1 16 3 16 2 16 6 17 7 17 5 17 10 18 14 18 12 18 13 19 15 19 11 19 12 20 13 20 9 20 11 21 15 21 14 21 9 22 11 22 10 22 14 23 15 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1TailLampsMesh-mesh" name="VWGolfMk1TailLampsMesh">
+      <mesh>
+        <source id="VWGolfMk1TailLampsMesh-mesh-positions">
+          <float_array id="VWGolfMk1TailLampsMesh-mesh-positions-array" count="48">-0.6975 1.7715 0.615 -0.6975 1.7715 0.775 -0.6975 1.7965 0.615 -0.6975 1.7965 0.775 -0.4125 1.7715 0.615 -0.4125 1.7715 0.775 -0.4125 1.7965 0.615 -0.4125 1.7965 0.775 0.4125 1.7715 0.615 0.4125 1.7715 0.775 0.4125 1.7965 0.615 0.4125 1.7965 0.775 0.6975 1.7715 0.615 0.6975 1.7715 0.775 0.6975 1.7965 0.615 0.6975 1.7965 0.775</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1TailLampsMesh-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1TailLampsMesh-mesh-normals">
+          <float_array id="VWGolfMk1TailLampsMesh-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1TailLampsMesh-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1TailLampsMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1TailLampsMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1TailLamp-material" count="24">
+          <input semantic="VERTEX" source="#VWGolfMk1TailLampsMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1TailLampsMesh-mesh-normals" offset="1"/>
+          <p>2 0 4 0 0 0 5 1 3 1 1 1 4 2 1 2 0 2 3 3 6 3 2 3 1 4 2 4 0 4 6 5 5 5 4 5 10 6 12 6 8 6 13 7 11 7 9 7 12 8 9 8 8 8 11 9 14 9 10 9 9 10 10 10 8 10 14 11 13 11 12 11 2 12 6 12 4 12 5 13 7 13 3 13 4 14 5 14 1 14 3 15 7 15 6 15 1 16 3 16 2 16 6 17 7 17 5 17 10 18 14 18 12 18 13 19 15 19 11 19 12 20 13 20 9 20 11 21 15 21 14 21 9 22 11 22 10 22 14 23 15 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1HeadlampsMesh-mesh" name="VWGolfMk1HeadlampsMesh">
+      <mesh>
+        <source id="VWGolfMk1HeadlampsMesh-mesh-positions">
+          <float_array id="VWGolfMk1HeadlampsMesh-mesh-positions-array" count="48">-0.677 -1.8285 0.6145 -0.677 -1.8285 0.7995 -0.677 -1.8015 0.6145 -0.677 -1.8015 0.7995 -0.377 -1.8285 0.6145 -0.377 -1.8285 0.7995 -0.377 -1.8015 0.6145 -0.377 -1.8015 0.7995 0.377 -1.8285 0.6145 0.377 -1.8285 0.7995 0.377 -1.8015 0.6145 0.377 -1.8015 0.7995 0.677 -1.8285 0.6145 0.677 -1.8285 0.7995 0.677 -1.8015 0.6145 0.677 -1.8015 0.7995</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1HeadlampsMesh-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1HeadlampsMesh-mesh-normals">
+          <float_array id="VWGolfMk1HeadlampsMesh-mesh-normals-array" count="72">0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1HeadlampsMesh-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1HeadlampsMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1HeadlampsMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Headlamp-material" count="24">
+          <input semantic="VERTEX" source="#VWGolfMk1HeadlampsMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1HeadlampsMesh-mesh-normals" offset="1"/>
+          <p>2 0 4 0 0 0 5 1 3 1 1 1 4 2 1 2 0 2 3 3 6 3 2 3 1 4 2 4 0 4 6 5 5 5 4 5 10 6 12 6 8 6 13 7 11 7 9 7 12 8 9 8 8 8 11 9 14 9 10 9 9 10 10 10 8 10 14 11 13 11 12 11 2 12 6 12 4 12 5 13 7 13 3 13 4 14 5 14 1 14 3 15 7 15 6 15 1 16 3 16 2 16 6 17 7 17 5 17 10 18 14 18 12 18 13 19 15 19 11 19 12 20 13 20 9 20 11 21 15 21 14 21 9 22 11 22 10 22 14 23 15 23 13 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1GrilleMesh-mesh" name="VWGolfMk1GrilleMesh">
+      <mesh>
+        <source id="VWGolfMk1GrilleMesh-mesh-positions">
+          <float_array id="VWGolfMk1GrilleMesh-mesh-positions-array" count="24">-0.695 -1.8075 0.5915 -0.695 -1.8075 0.8165 -0.695 -1.7825 0.5915 -0.695 -1.7825 0.8165 0.695 -1.8075 0.5915 0.695 -1.8075 0.8165 0.695 -1.7825 0.5915 0.695 -1.7825 0.8165</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1GrilleMesh-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1GrilleMesh-mesh-normals">
+          <float_array id="VWGolfMk1GrilleMesh-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1GrilleMesh-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1GrilleMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1GrilleMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Black-material" count="12">
+          <input semantic="VERTEX" source="#VWGolfMk1GrilleMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1GrilleMesh-mesh-normals" offset="1"/>
+          <p>2 0 4 0 0 0 5 1 3 1 1 1 4 2 1 2 0 2 3 3 6 3 2 3 1 4 2 4 0 4 6 5 5 5 4 5 2 6 6 6 4 6 5 7 7 7 3 7 4 8 5 8 1 8 3 9 7 9 6 9 1 10 3 10 2 10 6 11 7 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1BumpersMesh-mesh" name="VWGolfMk1BumpersMesh">
+      <mesh>
+        <source id="VWGolfMk1BumpersMesh-mesh-positions">
+          <float_array id="VWGolfMk1BumpersMesh-mesh-positions-array" count="144">-0.795 -1.8525 0.3925 -0.795 -1.8525 0.5275 -0.795 -1.7725 0.3925 -0.795 -1.7725 0.5275 0.795 -1.8525 0.3925 0.795 -1.8525 0.5275 0.795 -1.7725 0.3925 0.795 -1.7725 0.5275 -0.785 1.7725 0.3925 -0.785 1.7725 0.5275 -0.785 1.8525 0.3925 -0.785 1.8525 0.5275 0.785 1.7725 0.3925 0.785 1.7725 0.5275 0.785 1.8525 0.3925 0.785 1.8525 0.5275 -0.7995 -1.81 0.3925 -0.7995 -1.81 0.5275 -0.7995 -1.51 0.3925 -0.7995 -1.51 0.5275 -0.7245 -1.81 0.3925 -0.7245 -1.81 0.5275 -0.7245 -1.51 0.3925 -0.7245 -1.51 0.5275 -0.7995 1.51 0.3925 -0.7995 1.51 0.5275 -0.7995 1.81 0.3925 -0.7995 1.81 0.5275 -0.7245 1.51 0.3925 -0.7245 1.51 0.5275 -0.7245 1.81 0.3925 -0.7245 1.81 0.5275 0.7245 -1.81 0.3925 0.7245 -1.81 0.5275 0.7245 -1.51 0.3925 0.7245 -1.51 0.5275 0.7995 -1.81 0.3925 0.7995 -1.81 0.5275 0.7995 -1.51 0.3925 0.7995 -1.51 0.5275 0.7245 1.51 0.3925 0.7245 1.51 0.5275 0.7245 1.81 0.3925 0.7245 1.81 0.5275 0.7995 1.51 0.3925 0.7995 1.51 0.5275 0.7995 1.81 0.3925 0.7995 1.81 0.5275</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1BumpersMesh-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1BumpersMesh-mesh-normals">
+          <float_array id="VWGolfMk1BumpersMesh-mesh-normals-array" count="216">0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1BumpersMesh-mesh-normals-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1BumpersMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1BumpersMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Black-material" count="72">
+          <input semantic="VERTEX" source="#VWGolfMk1BumpersMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1BumpersMesh-mesh-normals" offset="1"/>
+          <p>2 0 4 0 0 0 5 1 3 1 1 1 4 2 1 2 0 2 3 3 6 3 2 3 1 4 2 4 0 4 6 5 5 5 4 5 10 6 12 6 8 6 13 7 11 7 9 7 12 8 9 8 8 8 11 9 14 9 10 9 9 10 10 10 8 10 14 11 13 11 12 11 18 12 20 12 16 12 21 13 19 13 17 13 20 14 17 14 16 14 19 15 22 15 18 15 17 16 18 16 16 16 22 17 21 17 20 17 26 18 28 18 24 18 29 19 27 19 25 19 28 20 25 20 24 20 27 21 30 21 26 21 25 22 26 22 24 22 30 23 29 23 28 23 34 24 36 24 32 24 37 25 35 25 33 25 36 26 33 26 32 26 35 27 38 27 34 27 33 28 34 28 32 28 38 29 37 29 36 29 42 30 44 30 40 30 45 31 43 31 41 31 44 32 41 32 40 32 43 33 46 33 42 33 41 34 42 34 40 34 46 35 45 35 44 35 2 36 6 36 4 36 5 37 7 37 3 37 4 38 5 38 1 38 3 39 7 39 6 39 1 40 3 40 2 40 6 41 7 41 5 41 10 42 14 42 12 42 13 43 15 43 11 43 12 44 13 44 9 44 11 45 15 45 14 45 9 46 11 46 10 46 14 47 15 47 13 47 18 48 22 48 20 48 21 49 23 49 19 49 20 50 21 50 17 50 19 51 23 51 22 51 17 52 19 52 18 52 22 53 23 53 21 53 26 54 30 54 28 54 29 55 31 55 27 55 28 56 29 56 25 56 27 57 31 57 30 57 25 58 27 58 26 58 30 59 31 59 29 59 34 60 38 60 36 60 37 61 39 61 35 61 36 62 37 62 33 62 35 63 39 63 38 63 33 64 35 64 34 64 38 65 39 65 37 65 42 66 46 66 44 66 45 67 47 67 43 67 44 68 45 68 41 68 43 69 47 69 46 69 41 70 43 70 42 70 46 71 47 71 45 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1Wheel4Mesh-mesh" name="VWGolfMk1Wheel4Mesh">
+      <mesh>
+        <source id="VWGolfMk1Wheel4Mesh-mesh-positions">
+          <float_array id="VWGolfMk1Wheel4Mesh-mesh-positions-array" count="144">0.66 1.27 0.55 0.66 1.375238 0.5290669 0.66 1.464454 0.4694544 0.66 1.524067 0.3802379 0.66 1.545 0.275 0.66 1.524067 0.169762 0.66 1.464454 0.0805456 0.66 1.375238 0.02093309 0.66 1.27 0 0.66 1.164762 0.02093309 0.66 1.075546 0.0805456 0.66 1.015933 0.169762 0.66 0.995 0.275 0.66 1.015933 0.3802379 0.66 1.075546 0.4694544 0.66 1.164762 0.5290669 0.797 1.27 0.55 0.797 1.375238 0.5290669 0.797 1.464454 0.4694544 0.797 1.524067 0.3802379 0.797 1.545 0.275 0.797 1.524067 0.169762 0.797 1.464454 0.0805456 0.797 1.375238 0.02093309 0.797 1.27 0 0.797 1.164762 0.02093309 0.797 1.075546 0.0805456 0.797 1.015933 0.169762 0.797 0.995 0.275 0.797 1.015933 0.3802379 0.797 1.075546 0.4694544 0.797 1.164762 0.5290669 0.799 1.27 0.423 0.799 1.326637 0.4117342 0.799 1.374652 0.3796518 0.799 1.406734 0.3316372 0.799 1.418 0.275 0.799 1.406734 0.2183628 0.799 1.374652 0.1703482 0.799 1.326637 0.1382658 0.799 1.27 0.127 0.799 1.213363 0.1382658 0.799 1.165348 0.1703482 0.799 1.133266 0.2183628 0.799 1.122 0.275 0.799 1.133266 0.3316372 0.799 1.165348 0.3796518 0.799 1.213363 0.4117342</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel4Mesh-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1Wheel4Mesh-mesh-normals">
+          <float_array id="VWGolfMk1Wheel4Mesh-mesh-normals-array" count="222">0 0.1950905 0.9807853 0 0.5555699 0.8314699 0 0.8314697 0.5555702 0 0.9807854 0.1950895 0 0.9807854 -0.1950894 0 0.8314696 -0.5555703 0 0.55557 -0.8314697 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 -1 0 0 1 0 0 -1 0 0 0 0.1950905 0.9807853 0 0.5555699 0.8314699 0 0.8314697 0.5555702 0 0.9807854 0.1950895 0 0.9807854 -0.1950894 0 0.8314696 -0.5555703 0 0.55557 -0.8314697 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel4Mesh-mesh-normals-array" count="74" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1Wheel4Mesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1Wheel4Mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Tyres-material" count="60">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel4Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel4Mesh-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 17 1 2 1 1 1 18 2 3 2 2 2 19 3 4 3 3 3 20 4 5 4 4 4 21 5 6 5 5 5 22 6 7 6 6 6 23 7 8 7 7 7 24 8 9 8 8 8 25 9 10 9 9 9 26 10 11 10 10 10 27 11 12 11 11 11 28 12 13 12 12 12 29 13 14 13 13 13 30 14 15 14 14 14 31 15 0 15 15 15 6 16 10 16 14 16 17 17 29 17 25 17 16 19 17 19 1 19 17 20 18 20 2 20 18 21 19 21 3 21 19 22 20 22 4 22 20 23 21 23 5 23 21 24 22 24 6 24 22 25 23 25 7 25 23 26 24 26 8 26 24 27 25 27 9 27 25 28 26 28 10 28 26 29 27 29 11 29 27 30 28 30 12 30 28 31 29 31 13 31 29 32 30 32 14 32 30 33 31 33 15 33 31 34 16 34 0 34 14 35 15 35 0 35 0 36 1 36 14 36 1 37 2 37 14 37 2 38 3 38 4 38 4 39 5 39 6 39 6 40 7 40 8 40 8 41 9 41 10 41 10 42 11 42 14 42 11 43 12 43 14 43 12 44 13 44 14 44 2 45 4 45 14 45 4 46 6 46 14 46 6 47 8 47 10 47 17 48 16 48 31 48 31 49 30 49 17 49 30 50 29 50 17 50 29 51 28 51 27 51 27 52 26 52 25 52 25 53 24 53 23 53 23 54 22 54 21 54 21 55 20 55 17 55 20 56 19 56 17 56 19 57 18 57 17 57 29 58 27 58 25 58 25 59 23 59 17 59 23 60 21 60 17 60</p>
+        </triangles>
+        <triangles material="VWGolfMk1WheelMetal-material" count="14">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel4Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel4Mesh-mesh-normals" offset="1"/>
+          <p>39 18 43 18 47 18 47 61 32 61 33 61 33 62 34 62 35 62 35 63 36 63 39 63 36 64 37 64 39 64 37 65 38 65 39 65 39 66 40 66 43 66 40 67 41 67 43 67 41 68 42 68 43 68 43 69 44 69 45 69 45 70 46 70 47 70 47 71 33 71 39 71 33 72 35 72 39 72 43 73 45 73 47 73</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1Wheel3Mesh-mesh" name="VWGolfMk1Wheel3Mesh">
+      <mesh>
+        <source id="VWGolfMk1Wheel3Mesh-mesh-positions">
+          <float_array id="VWGolfMk1Wheel3Mesh-mesh-positions-array" count="144">-0.66 1.27 0.55 -0.66 1.375238 0.5290669 -0.66 1.464454 0.4694544 -0.66 1.524067 0.3802379 -0.66 1.545 0.275 -0.66 1.524067 0.169762 -0.66 1.464454 0.0805456 -0.66 1.375238 0.02093309 -0.66 1.27 0 -0.66 1.164762 0.02093309 -0.66 1.075546 0.0805456 -0.66 1.015933 0.169762 -0.66 0.995 0.275 -0.66 1.015933 0.3802379 -0.66 1.075546 0.4694544 -0.66 1.164762 0.5290669 -0.797 1.27 0.55 -0.797 1.375238 0.5290669 -0.797 1.464454 0.4694544 -0.797 1.524067 0.3802379 -0.797 1.545 0.275 -0.797 1.524067 0.169762 -0.797 1.464454 0.0805456 -0.797 1.375238 0.02093309 -0.797 1.27 0 -0.797 1.164762 0.02093309 -0.797 1.075546 0.0805456 -0.797 1.015933 0.169762 -0.797 0.995 0.275 -0.797 1.015933 0.3802379 -0.797 1.075546 0.4694544 -0.797 1.164762 0.5290669 -0.799 1.27 0.423 -0.799 1.326637 0.4117342 -0.799 1.374652 0.3796518 -0.799 1.406734 0.3316372 -0.799 1.418 0.275 -0.799 1.406734 0.2183628 -0.799 1.374652 0.1703482 -0.799 1.326637 0.1382658 -0.799 1.27 0.127 -0.799 1.213363 0.1382658 -0.799 1.165348 0.1703482 -0.799 1.133266 0.2183628 -0.799 1.122 0.275 -0.799 1.133266 0.3316372 -0.799 1.165348 0.3796518 -0.799 1.213363 0.4117342</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel3Mesh-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1Wheel3Mesh-mesh-normals">
+          <float_array id="VWGolfMk1Wheel3Mesh-mesh-normals-array" count="222">0 0.1950905 0.9807853 0 0.5555699 0.8314699 0 0.8314697 0.5555702 0 0.9807854 0.1950895 0 0.9807854 -0.1950894 0 0.8314696 -0.5555703 0 0.55557 -0.8314697 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 1 0 0 -1 0 0 1 0 0 0 0.1950905 0.9807853 0 0.5555699 0.8314699 0 0.8314697 0.5555702 0 0.9807854 0.1950895 0 0.9807854 -0.1950894 0 0.8314696 -0.5555703 0 0.55557 -0.8314697 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel3Mesh-mesh-normals-array" count="74" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1Wheel3Mesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1Wheel3Mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Tyres-material" count="60">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel3Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel3Mesh-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 2 1 17 1 1 1 3 2 18 2 2 2 4 3 19 3 3 3 5 4 20 4 4 4 6 5 21 5 5 5 7 6 22 6 6 6 8 7 23 7 7 7 9 8 24 8 8 8 10 9 25 9 9 9 11 10 26 10 10 10 12 11 27 11 11 11 13 12 28 12 12 12 14 13 29 13 13 13 15 14 30 14 14 14 0 15 31 15 15 15 8 16 4 16 0 16 23 17 27 17 31 17 1 19 17 19 16 19 2 20 18 20 17 20 3 21 19 21 18 21 4 22 20 22 19 22 5 23 21 23 20 23 6 24 22 24 21 24 7 25 23 25 22 25 8 26 24 26 23 26 9 27 25 27 24 27 10 28 26 28 25 28 11 29 27 29 26 29 12 30 28 30 27 30 13 31 29 31 28 31 14 32 30 32 29 32 15 33 31 33 30 33 0 34 16 34 31 34 0 35 15 35 14 35 14 36 13 36 0 36 13 37 12 37 0 37 12 38 11 38 10 38 10 39 9 39 8 39 8 40 7 40 4 40 7 41 6 41 4 41 6 42 5 42 4 42 4 43 3 43 2 43 2 44 1 44 4 44 1 45 0 45 4 45 12 46 10 46 8 46 0 47 12 47 8 47 31 48 16 48 17 48 17 49 18 49 19 49 19 50 20 50 23 50 20 51 21 51 23 51 21 52 22 52 23 52 23 53 24 53 25 53 25 54 26 54 23 54 26 55 27 55 23 55 27 56 28 56 29 56 29 57 30 57 27 57 30 58 31 58 27 58 31 59 17 59 23 59 17 60 19 60 23 60</p>
+        </triangles>
+        <triangles material="VWGolfMk1WheelMetal-material" count="14">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel3Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel3Mesh-mesh-normals" offset="1"/>
+          <p>33 18 45 18 41 18 33 61 32 61 47 61 47 62 46 62 45 62 45 63 44 63 43 63 43 64 42 64 41 64 41 65 40 65 39 65 39 66 38 66 37 66 37 67 36 67 33 67 36 68 35 68 33 68 35 69 34 69 33 69 33 70 47 70 45 70 45 71 43 71 41 71 41 72 39 72 33 72 39 73 37 73 33 73</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1Wheel2Mesh-mesh" name="VWGolfMk1Wheel2Mesh">
+      <mesh>
+        <source id="VWGolfMk1Wheel2Mesh-mesh-positions">
+          <float_array id="VWGolfMk1Wheel2Mesh-mesh-positions-array" count="144">0.66 -1.13 0.55 0.66 -1.024762 0.5290669 0.66 -0.9355456 0.4694544 0.66 -0.8759331 0.3802379 0.66 -0.855 0.275 0.66 -0.8759331 0.169762 0.66 -0.9355456 0.0805456 0.66 -1.024762 0.02093309 0.66 -1.13 0 0.66 -1.235238 0.02093309 0.66 -1.324454 0.0805456 0.66 -1.384067 0.169762 0.66 -1.405 0.275 0.66 -1.384067 0.3802379 0.66 -1.324454 0.4694544 0.66 -1.235238 0.5290669 0.797 -1.13 0.55 0.797 -1.024762 0.5290669 0.797 -0.9355456 0.4694544 0.797 -0.8759331 0.3802379 0.797 -0.855 0.275 0.797 -0.8759331 0.169762 0.797 -0.9355456 0.0805456 0.797 -1.024762 0.02093309 0.797 -1.13 0 0.797 -1.235238 0.02093309 0.797 -1.324454 0.0805456 0.797 -1.384067 0.169762 0.797 -1.405 0.275 0.797 -1.384067 0.3802379 0.797 -1.324454 0.4694544 0.797 -1.235238 0.5290669 0.799 -1.13 0.423 0.799 -1.073363 0.4117342 0.799 -1.025348 0.3796518 0.799 -0.9932658 0.3316372 0.799 -0.982 0.275 0.799 -0.9932658 0.2183628 0.799 -1.025348 0.1703482 0.799 -1.073363 0.1382658 0.799 -1.13 0.127 0.799 -1.186637 0.1382658 0.799 -1.234652 0.1703482 0.799 -1.266734 0.2183628 0.799 -1.278 0.275 0.799 -1.266734 0.3316372 0.799 -1.234652 0.3796518 0.799 -1.186637 0.4117342</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel2Mesh-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1Wheel2Mesh-mesh-normals">
+          <float_array id="VWGolfMk1Wheel2Mesh-mesh-normals-array" count="222">0 0.1950905 0.9807853 0 0.5555701 0.8314697 0 0.8314697 0.5555702 0 0.9807853 0.19509 0 0.9807854 -0.1950899 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 -1 0 0 1 0 0 -1 0 0 0 0.1950905 0.9807853 0 0.5555701 0.8314697 0 0.8314697 0.5555702 0 0.9807853 0.19509 0 0.9807854 -0.1950899 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel2Mesh-mesh-normals-array" count="74" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1Wheel2Mesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1Wheel2Mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Tyres-material" count="60">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel2Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel2Mesh-mesh-normals" offset="1"/>
+          <p>16 0 1 0 0 0 17 1 2 1 1 1 18 2 3 2 2 2 19 3 4 3 3 3 20 4 5 4 4 4 21 5 6 5 5 5 22 6 7 6 6 6 23 7 8 7 7 7 24 8 9 8 8 8 25 9 10 9 9 9 26 10 11 10 10 10 27 11 12 11 11 11 28 12 13 12 12 12 29 13 14 13 13 13 30 14 15 14 14 14 31 15 0 15 15 15 6 16 10 16 14 16 29 17 25 17 21 17 16 19 17 19 1 19 17 20 18 20 2 20 18 21 19 21 3 21 19 22 20 22 4 22 20 23 21 23 5 23 21 24 22 24 6 24 22 25 23 25 7 25 23 26 24 26 8 26 24 27 25 27 9 27 25 28 26 28 10 28 26 29 27 29 11 29 27 30 28 30 12 30 28 31 29 31 13 31 29 32 30 32 14 32 30 33 31 33 15 33 31 34 16 34 0 34 14 35 15 35 0 35 0 36 1 36 14 36 1 37 2 37 14 37 2 38 3 38 4 38 4 39 5 39 6 39 6 40 7 40 8 40 8 41 9 41 10 41 10 42 11 42 12 42 12 43 13 43 10 43 13 44 14 44 10 44 2 45 4 45 14 45 4 46 6 46 14 46 6 47 8 47 10 47 17 48 16 48 31 48 31 49 30 49 17 49 30 50 29 50 17 50 29 51 28 51 27 51 27 52 26 52 25 52 25 53 24 53 23 53 23 54 22 54 21 54 21 55 20 55 17 55 20 56 19 56 17 56 19 57 18 57 17 57 29 58 27 58 25 58 25 59 23 59 21 59 17 60 29 60 21 60</p>
+        </triangles>
+        <triangles material="VWGolfMk1WheelMetal-material" count="14">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel2Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel2Mesh-mesh-normals" offset="1"/>
+          <p>35 18 39 18 43 18 47 61 32 61 33 61 33 62 34 62 35 62 35 63 36 63 37 63 37 64 38 64 35 64 38 65 39 65 35 65 39 66 40 66 43 66 40 67 41 67 43 67 41 68 42 68 43 68 43 69 44 69 45 69 45 70 46 70 47 70 47 71 33 71 35 71 43 72 45 72 47 72 47 73 35 73 43 73</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1Wheel1Mesh-mesh" name="VWGolfMk1Wheel1Mesh">
+      <mesh>
+        <source id="VWGolfMk1Wheel1Mesh-mesh-positions">
+          <float_array id="VWGolfMk1Wheel1Mesh-mesh-positions-array" count="144">-0.66 -1.13 0.55 -0.66 -1.024762 0.5290669 -0.66 -0.9355456 0.4694544 -0.66 -0.8759331 0.3802379 -0.66 -0.855 0.275 -0.66 -0.8759331 0.169762 -0.66 -0.9355456 0.0805456 -0.66 -1.024762 0.02093309 -0.66 -1.13 0 -0.66 -1.235238 0.02093309 -0.66 -1.324454 0.0805456 -0.66 -1.384067 0.169762 -0.66 -1.405 0.275 -0.66 -1.384067 0.3802379 -0.66 -1.324454 0.4694544 -0.66 -1.235238 0.5290669 -0.797 -1.13 0.55 -0.797 -1.024762 0.5290669 -0.797 -0.9355456 0.4694544 -0.797 -0.8759331 0.3802379 -0.797 -0.855 0.275 -0.797 -0.8759331 0.169762 -0.797 -0.9355456 0.0805456 -0.797 -1.024762 0.02093309 -0.797 -1.13 0 -0.797 -1.235238 0.02093309 -0.797 -1.324454 0.0805456 -0.797 -1.384067 0.169762 -0.797 -1.405 0.275 -0.797 -1.384067 0.3802379 -0.797 -1.324454 0.4694544 -0.797 -1.235238 0.5290669 -0.799 -1.13 0.423 -0.799 -1.073363 0.4117342 -0.799 -1.025348 0.3796518 -0.799 -0.9932658 0.3316372 -0.799 -0.982 0.275 -0.799 -0.9932658 0.2183628 -0.799 -1.025348 0.1703482 -0.799 -1.073363 0.1382658 -0.799 -1.13 0.127 -0.799 -1.186637 0.1382658 -0.799 -1.234652 0.1703482 -0.799 -1.266734 0.2183628 -0.799 -1.278 0.275 -0.799 -1.266734 0.3316372 -0.799 -1.234652 0.3796518 -0.799 -1.186637 0.4117342</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel1Mesh-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1Wheel1Mesh-mesh-normals">
+          <float_array id="VWGolfMk1Wheel1Mesh-mesh-normals-array" count="222">0 0.1950905 0.9807853 0 0.5555701 0.8314697 0 0.8314697 0.5555702 0 0.9807853 0.19509 0 0.9807854 -0.1950899 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 1 0 0 -1 0 0 -1 0 0 0 0.1950905 0.9807853 0 0.5555701 0.8314697 0 0.8314697 0.5555702 0 0.9807853 0.19509 0 0.9807854 -0.1950899 0 0.8314696 -0.5555703 0 0.5555703 -0.8314696 0 0.1950902 -0.9807853 0 -0.1950902 -0.9807853 0 -0.5555705 -0.8314694 0 -0.8314696 -0.5555703 0 -0.9807853 -0.1950905 0 -0.9807853 0.1950905 0 -0.8314697 0.5555702 0 -0.5555704 0.8314695 0 -0.1950905 0.9807853 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1Wheel1Mesh-mesh-normals-array" count="74" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1Wheel1Mesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1Wheel1Mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Tyres-material" count="60">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel1Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel1Mesh-mesh-normals" offset="1"/>
+          <p>1 0 16 0 0 0 2 1 17 1 1 1 3 2 18 2 2 2 4 3 19 3 3 3 5 4 20 4 4 4 6 5 21 5 5 5 7 6 22 6 6 6 8 7 23 7 7 7 9 8 24 8 8 8 10 9 25 9 9 9 11 10 26 10 10 10 12 11 27 11 11 11 13 12 28 12 12 12 14 13 29 13 13 13 15 14 30 14 14 14 0 15 31 15 15 15 8 16 4 16 0 16 23 17 27 17 31 17 1 19 17 19 16 19 2 20 18 20 17 20 3 21 19 21 18 21 4 22 20 22 19 22 5 23 21 23 20 23 6 24 22 24 21 24 7 25 23 25 22 25 8 26 24 26 23 26 9 27 25 27 24 27 10 28 26 28 25 28 11 29 27 29 26 29 12 30 28 30 27 30 13 31 29 31 28 31 14 32 30 32 29 32 15 33 31 33 30 33 0 34 16 34 31 34 0 35 15 35 14 35 14 36 13 36 0 36 13 37 12 37 0 37 12 38 11 38 10 38 10 39 9 39 8 39 8 40 7 40 4 40 7 41 6 41 4 41 6 42 5 42 4 42 4 43 3 43 2 43 2 44 1 44 4 44 1 45 0 45 4 45 12 46 10 46 8 46 0 47 12 47 8 47 31 48 16 48 17 48 17 49 18 49 19 49 19 50 20 50 23 50 20 51 21 51 23 51 21 52 22 52 23 52 23 53 24 53 25 53 25 54 26 54 23 54 26 55 27 55 23 55 27 56 28 56 29 56 29 57 30 57 27 57 30 58 31 58 27 58 31 59 17 59 19 59 31 60 19 60 23 60</p>
+        </triangles>
+        <triangles material="VWGolfMk1WheelMetal-material" count="14">
+          <input semantic="VERTEX" source="#VWGolfMk1Wheel1Mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1Wheel1Mesh-mesh-normals" offset="1"/>
+          <p>35 18 39 18 43 18 47 61 32 61 33 61 33 62 34 62 35 62 35 63 36 63 37 63 37 64 38 64 35 64 38 65 39 65 35 65 39 66 40 66 43 66 40 67 41 67 43 67 41 68 42 68 43 68 43 69 44 69 45 69 45 70 46 70 47 70 47 71 33 71 35 71 43 72 45 72 47 72 47 73 35 73 43 73</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1GlazingMesh-mesh" name="VWGolfMk1GlazingMesh">
+      <mesh>
+        <source id="VWGolfMk1GlazingMesh-mesh-positions">
+          <float_array id="VWGolfMk1GlazingMesh-mesh-positions-array" count="72">-0.703 -0.686 0.976 0.703 -0.686 0.976 0.608 -0.292 1.335 -0.608 -0.292 1.335 -0.598 1.055 1.361 0.598 1.055 1.361 0.706 1.653 0.961 -0.706 1.653 0.961 -0.763 -0.644 0.977 -0.659 -0.209 1.326 -0.657 0.49 1.344 -0.769 0.49 0.977 -0.768 0.565 0.977 -0.655 0.565 1.344 -0.648 0.938 1.353 -0.743 1.565 0.977 0.763 -0.644 0.977 0.659 -0.209 1.326 0.657 0.49 1.344 0.769 0.49 0.977 0.768 0.565 0.977 0.655 0.565 1.344 0.648 0.938 1.353 0.743 1.565 0.977</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1GlazingMesh-mesh-positions-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1GlazingMesh-mesh-normals">
+          <float_array id="VWGolfMk1GlazingMesh-mesh-normals-array" count="36">0 0.6735129 -0.7391756 0 0.5559824 0.831194 -0.9565973 -0.005061328 0.2913691 -0.9590299 0.02397572 0.2822889 0.9565973 -0.005061328 0.2913692 0.9556666 0.01083469 0.2942516 0 0.6735128 -0.7391755 0 0.5559825 0.8311941 -0.9564418 -0.004779756 0.2918841 -0.9556666 0.01083469 0.2942516 0.9564418 -0.004779756 0.2918841 0.9590299 0.02397572 0.2822889</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1GlazingMesh-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1GlazingMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1GlazingMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Glass-material" count="12">
+          <input semantic="VERTEX" source="#VWGolfMk1GlazingMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1GlazingMesh-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 5 1 7 1 4 1 9 2 11 2 8 2 12 3 14 3 15 3 19 4 17 4 16 4 20 5 22 5 21 5 3 6 2 6 1 6 5 7 6 7 7 7 9 8 10 8 11 8 12 9 13 9 14 9 19 10 18 10 17 10 20 11 23 11 22 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="VWGolfMk1BodyMesh-mesh" name="VWGolfMk1BodyMesh">
+      <mesh>
+        <source id="VWGolfMk1BodyMesh-mesh-positions">
+          <float_array id="VWGolfMk1BodyMesh-mesh-positions-array" count="357">-0.72 -1.79 0.34 0.63 -0.828 0.275 0.72 -1.79 0.34 -0.63 -0.828 0.275 0.735 -1.79 0.82 -0.735 -1.79 0.82 -0.77 -1.62 0.27 0.77 -1.62 0.27 0.785 -1.62 0.855 -0.785 -1.62 0.855 -0.77 -0.73 0.255 0.77 -0.73 0.255 0.795 -0.73 0.93 -0.795 -0.73 0.93 -0.765 0.55 0.255 0.765 0.55 0.255 0.63 0.968 0.275 0.795 0.55 0.93 -0.795 0.55 0.93 -0.63 0.968 0.275 0.63 0.9909884 0.3905704 0.63 -1.432 0.275 0.63 1.056454 0.4885463 -0.63 0.9909884 0.3905704 0.63 -1.409012 0.3905704 0.63 1.15443 0.5540116 -0.63 -1.432 0.275 -0.63 1.056454 0.4885463 0.63 1.27 0.577 -0.63 1.15443 0.5540116 0.78 1.48 0.925 0.63 1.38557 0.5540116 0.63 -1.343546 0.4885463 -0.63 1.27 0.577 0.63 1.483546 0.4885463 -0.63 -1.409012 0.3905704 -0.78 1.48 0.925 0.63 1.549012 0.3905704 0.63 -1.24557 0.5540116 -0.63 1.38557 0.5540116 -0.7 1.78 0.35 -0.63 1.483546 0.4885463 0.63 -1.13 0.577 0.7 1.78 0.35 -0.63 -1.343546 0.4885463 -0.63 1.549012 0.3905704 0.63 -1.01443 0.5540116 0.745 1.78 0.88 -0.745 1.78 0.88 0.63 -0.9164538 0.4885463 -0.63 -1.24557 0.5540116 -0.775 -0.73 0.93 0.775 -0.73 0.93 0.63 -0.8509884 0.3905704 -0.63 -1.13 0.577 -0.65 -0.25 1.365 0.65 -0.25 1.365 -0.63 -1.01443 0.5540116 -0.64 0.98 1.395 0.64 0.98 1.395 -0.63 -0.9164538 0.4885463 -0.758 1.73 0.91 0.758 1.73 0.91 -0.63 -0.8509884 0.3905704 -0.63 -1.43037 0.266804 -0.77 -1.43037 0.266804 -0.63 -0.8316375 0.256713 -0.77 -0.8316375 0.256713 -0.7702094 -1.432 0.275 -0.7731827 -1.409012 0.3905704 -0.7757232 -1.343546 0.4885463 -0.7774442 -1.24557 0.5540116 -0.7704704 -0.828 0.275 -0.77868 -1.13 0.577 -0.7771368 -0.9164538 0.4885463 -0.7740393 -0.8509884 0.3905704 -0.7787664 -1.01443 0.5540116 0.63 -1.43037 0.266804 0.63 -0.8316375 0.256713 0.77 -0.8316375 0.256713 0.77 -1.43037 0.266804 0.7703025 -1.432 0.275 0.7745973 -1.409012 0.3905704 0.7785335 -0.9164538 0.4885463 0.780897 -1.01443 0.5540116 0.7706795 -0.828 0.275 0.7749456 -0.8509884 0.3905704 0.7816762 -1.13 0.577 0.7781126 -1.343546 0.4885463 0.7806804 -1.24557 0.5540116 -0.63 0.9697339 0.2662832 -0.7559735 0.9697339 0.2662832 -0.63 1.48 0.28 -0.765025 1.15443 0.5540116 -0.7613644 1.38557 0.5540116 -0.7564451 1.48 0.4909158 -0.7644421 1.27 0.577 -0.7564002 0.968 0.275 -0.7638833 1.056454 0.4885463 -0.7610149 0.9909884 0.3905704 -0.7319546 1.566969 0.3002927 -0.63 1.566969 0.3002927 -0.7557396 1.483546 0.4885463 -0.7397744 1.549012 0.3905704 0.63 1.48 0.28 0.63 0.9697339 0.2662832 0.7559735 0.9697339 0.2662832 0.7564863 0.968 0.275 0.7660428 1.056454 0.4885463 0.7622296 0.9909884 0.3905704 0.7659387 1.27 0.577 0.7564451 1.48 0.4909158 0.7620373 1.38557 0.5540116 0.7673453 1.15443 0.5540116 0.63 1.566969 0.3002927 0.7319546 1.566969 0.3002927 0.745 1.54116 0.4023206 0.7426691 1.549012 0.3905704 0.7559316 1.483546 0.4885463</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1BodyMesh-mesh-positions-array" count="119" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1BodyMesh-mesh-normals">
+          <float_array id="VWGolfMk1BodyMesh-mesh-normals-array" count="690">0 -0.3807499 -0.9246782 0.9605892 -0.2763461 -0.03001838 0 -0.2016531 0.979457 -0.9605892 -0.2763461 -0.03001838 0 -0.0168516 -0.999858 0.9993147 -6.23881e-4 -0.03701156 0 -0.08397197 0.9964681 -0.9992819 -0.008108973 -0.03701055 0 0 -1 0.9993148 0 -0.03701168 0 0 1 -0.9993148 0 -0.03701168 0 0.02687197 -0.9996388 0.9988055 0.01726454 -0.0457102 0 0.005376219 0.9999856 -0.9986748 0.02003759 -0.04740548 0 0.2272295 -0.9738412 0.9824506 0.1668312 -0.08341616 0 0.1483405 0.9889364 -0.9856148 0.1603215 -0.05348318 0 -1 0 0 1 0 0 -0.6715194 0.740987 0 -0.02438294 0.9997027 0 0.5430191 0.8397203 -0.9684383 0.008717596 0.249101 0.9614293 0.001107931 0.2750502 0 -0.008129775 -0.9999669 0 -0.9807855 0.1950893 0 0.980785 0.195092 0 0.9807854 -0.1950898 0 0.8314697 -0.55557 0 0.55557 -0.8314697 0 0.1950907 -0.9807853 0 -0.1950907 -0.9807853 0 -0.5555703 -0.8314696 -1 0 0 0 -0.8314695 -0.5555704 0 -0.9807853 -0.1950902 0 -0.9807854 0.1950893 0 0.980785 0.195092 0 0.9807854 -0.1950898 0 0.8314698 -0.55557 0 0.55557 -0.8314698 0 0.1950907 -0.9807852 0 -0.1950907 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314695 -0.5555703 0 -0.9807853 -0.1950903 1 0 0 0 0.9807851 0.1950913 0 0.9807853 -0.1950903 0 0.8314698 -0.5555701 0 0.55557 -0.8314698 0 0.1950907 -0.9807853 0 -0.1950907 -0.9807851 0 -0.5555701 -0.8314698 -1 0 0 0 -0.8314698 -0.55557 0 -0.9807853 -0.1950902 0 0.9807851 0.1950913 0 0.9807853 -0.1950903 0 0.8314698 -0.55557 0 0.55557 -0.8314697 0 0.1950907 -0.9807853 0 -0.1950907 -0.9807853 0 -0.5555707 -0.8314693 0 -0.8314704 -0.5555691 0 -0.9807853 -0.1950902 1 0 0 0 -0.3807498 -0.9246781 0.9562989 -0.2913609 -0.02452051 0 -0.2016531 0.979457 -0.9562989 -0.2913609 -0.02452051 0 -0.01685166 -0.9998581 0 -0.01685166 -0.999858 0 -0.01685166 -0.9998581 0 -0.01685166 -0.999858 0 -0.0168516 -0.999858 0 -0.01685148 -0.999858 0 -0.0168516 -0.999858 0 -0.01685148 -0.999858 0 -0.0168516 -0.9998581 0.9993147 -6.23785e-4 -0.03701084 0.999646 -0.007134079 -0.02563202 0.9993146 -6.23824e-4 -0.03701341 0.9993147 -6.23867e-4 -0.0370118 0.9993146 -6.2404e-4 -0.0370121 0.9993146 -6.23581e-4 -0.03701168 0.9995403 -0.01200395 -0.02784198 0.9993146 -6.24121e-4 -0.03701156 0.9993146 -6.23674e-4 -0.03701174 0.9995782 -0.008901834 -0.02764135 0.9996303 -0.009071886 -0.02563172 0.9997875 -0.004618287 -0.02009367 0 -0.08397203 0.9964682 -0.9996713 -4.32013e-4 -0.02563267 -0.9996714 -4.32005e-4 -0.02563202 -0.9995126 -0.001564323 -0.03117674 -0.9996713 -4.3202e-4 -0.02563238 -0.9996713 -4.31873e-4 -0.02563261 -0.999282 -0.008108854 -0.03701049 -0.999282 -0.008109211 -0.03701037 -0.9996713 -4.32219e-4 -0.02563279 -0.9996713 -4.32154e-4 -0.02563273 -0.999282 -0.008108973 -0.03701049 -0.999516 -0.004566669 -0.03077226 -0.999282 -0.008109092 -0.03701037 0 0 -1 0.9990062 0.003902316 -0.04440027 0 0 1 -0.9990062 0.003902316 -0.04440027 0 0.02687197 -0.9996389 0 0.02687197 -0.9996389 0 0.02687197 -0.9996389 0 0.02687203 -0.9996389 0 0.02687203 -0.9996389 0.9982686 0.0229243 -0.05416953 0.9987227 0.01585048 -0.04797726 0.9988156 0.01992183 -0.04439181 0.9987068 0.01467508 -0.04867452 0.9982684 0.0229243 -0.05417114 0.9982686 0.02292424 -0.05416929 0.9982686 0.02292394 -0.05416941 0.9982685 0.02292448 -0.05416971 0 0.005376219 0.9999855 -0.9987571 0.02267181 -0.04438847 -0.9987571 0.02267181 -0.04438924 -0.9984061 0.01581209 -0.05417698 -0.9984062 0.01581186 -0.05417698 -0.9984061 0.01581192 -0.05417698 -0.998757 0.02267187 -0.04438942 -0.998757 0.02267187 -0.04438918 -0.9984062 0.01581245 -0.05417734 0 0.2272295 -0.9738412 0 0.2272295 -0.9738412 0 0.2272295 -0.9738412 0 0.2272298 -0.9738412 0 0.2272298 -0.9738412 0.9824506 0.1668312 -0.08341592 0.9856132 0.1468452 -0.08368414 0.9927189 0.1077368 -0.05386835 0.9827499 0.1849372 -0.001021146 0.9927192 0.1077356 -0.05386739 0 0.1483405 0.9889364 -0.9865258 0.1423122 -0.08070951 -0.9927189 0.1077368 -0.05386835 -0.9857054 0.1462206 -0.08369201 -0.9856148 0.1603215 -0.05348312 0 -1 0 0 1 0 0 -0.6715194 0.740987 0 -0.02438294 0.9997027 0 0.5430191 0.8397204 -0.9614293 0.001107931 0.2750502 0.9684383 0.008717596 0.249101 0 -0.008129775 -0.9999669 0 -0.9807855 0.1950893 0 0.980785 0.195092 0 0.9807854 -0.1950898 0 0.8314697 -0.55557 0 0.55557 -0.8314697 0 0.1950907 -0.9807852 0 -0.1950907 -0.9807853 0 -0.5555703 -0.8314696 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -0.8314695 -0.5555704 0 -0.9807853 -0.1950903 0 -0.9807855 0.1950893 0 0.980785 0.195092 0 0.9807854 -0.1950898 0 0.8314698 -0.55557 0 0.55557 -0.8314698 0 0.1950907 -0.9807853 0 -0.1950907 -0.9807853 0 -0.5555703 -0.8314696 0 -0.8314695 -0.5555703 0 -0.9807853 -0.1950902 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 0.9807851 0.1950913 0 0.9807853 -0.1950903 0 0.8314698 -0.55557 0 0.55557 -0.8314698 0 0.1950907 -0.9807851 0 -0.1950907 -0.9807852 0 -0.55557 -0.8314698 0 -0.5555706 -0.8314693 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -0.8314698 -0.55557 0 -0.9807854 -0.1950902 0 0.980785 0.1950913 0 0.9807853 -0.1950903 0 0.8314697 -0.55557 0 0.55557 -0.8314698 0 0.1950907 -0.9807853 0 -0.1950907 -0.9807852 0 -0.55557 -0.8314698 0 -0.55557 -0.8314698 0 -0.8314697 -0.5555701 1.37455e-7 -0.8314698 -0.55557 0 -0.9807854 -0.1950902 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1BodyMesh-mesh-normals-array" count="230" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="VWGolfMk1BodyMesh-mesh-map-0">
+          <float_array id="VWGolfMk1BodyMesh-mesh-map-0-array" count="1380">0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0.9901105 0.825 0.9901105 1 0.5044324 0.8250001 0.5 1 0.5044324 1 0.4375 1 0.5 0.8247382 0.4375 0.8210216 0.375 1 0.4375 0.8210216 0.375 0.817846 0.3125 1 0.375 0.817846 0.3125 0.8156945 0.25 1 0.3125 0.8156945 0.25 0.81415 0.1875 1 0.25 0.81415 0.1875 0.814042 0.125 0.816079 0.1875 1 0.1875 0.814042 0.02826887 0.341844 0.4197056 0.4197056 0.2645326 0.4871093 0.0625 0.8199508 0.125 1 0.125 0.816079 0 0.8244119 0.0625 1 0.0625 0.8199508 1 0.5 0.9901105 0.6750001 1 0.6758495 0.5 0.5 0.5044324 0.6750001 0.5044324 0.5 0.4375 0.5 0.5 0.6753783 0.5 0.5 0.375 0.5 0.4375 0.6807466 0.4375 0.5 0.3125 0.5 0.375 0.6851407 0.375 0.5 0.25 0.5 0.3125 0.6883507 0.3125 0.5 0.25 0.5 0.1875 0.6886212 0.25 0.6895952 0.1875 0.5 0.125 0.6856668 0.1875 0.6886212 0.125 0.5 0.0625 0.681182 0.125 0.6856668 0.0625 0.5 0 0.6758495 0.0625 0.681182 0.9717311 0.341844 0.99 0.25 0.7354673 0.4871093 0.5047141 0.8425332 0.5 1 0.504714 1 0.4375 1 0.5 0.8419995 0.4375 0.8362314 0.375 1 0.4375 0.8362314 0.375 0.8326459 0.3125 1 0.375 0.8326459 0.3125 0.8312188 0.25 0.8319476 0.3125 1 0.3125 0.8312188 0.1875 0.8357946 0.25 1 0.25 0.8319476 0.1875 1 0.1272622 0.8419435 0.125 1 0.341844 0.4717311 0.2701004 0.4860018 0.07841128 0.4168874 0.0625 0.862782 0.125 1 0.125 0.8428254 0.01367819 0.8725568 0.0625 1 0.0625 0.862782 0.5 0.5 0.5047141 0.657467 0.504714 0.5 0.4375 0.5 0.5 0.6581079 0.5 0.5 0.375 0.5 0.4375 0.6652871 0.4375 0.5 0.3125 0.5 0.375 0.6700535 0.375 0.5 0.3125 0.5 0.25 0.6699231 0.3125 0.6716816 0.25 0.5 0.1875 0.6650468 0.25 0.6699231 0.125 0.5 0.125 0.6574147 0.1272622 0.6580561 0.0625 0.5 0.0625 0.6408364 0.06999558 0.64375 0.0625 0.5 0.01367819 0.6274433 0.0625 0.6408364 0.7569273 0.01137793 0.9215887 0.4168874 0.841844 0.02826887 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0.8244119 0.9901105 0.825 0.5044324 0.8250001 0.5 0.8247382 0.5 1 0.4375 1 0.5 1 0.5 0.8247382 0.375 1 0.4375 1 0.4375 0.8210216 0.3125 1 0.375 1 0.375 0.817846 0.25 1 0.3125 1 0.3125 0.8156945 0.1875 1 0.25 1 0.25 0.81415 0.125 0.816079 0.125 1 0.1875 1 0.25 0.49 0.2645326 0.4871093 0.341844 0.4717311 0.2645326 0.4871093 0.2434865 0.01129561 0.02826887 0.1581559 0.341844 0.4717311 0.2645326 0.4871093 0.4197056 0.4197056 0.2434865 0.01129561 0.25 0.00999999 0.1581559 0.02826887 0.1581559 0.02826887 0.08029437 0.08029437 0.2434865 0.01129561 0.08029437 0.08029437 0.02826887 0.1581559 0.2434865 0.01129561 0.02826887 0.1581559 0.00999999 0.25 0.2645326 0.4871093 0.00999999 0.25 0.02826887 0.341844 0.2645326 0.4871093 0.0625 0.8199508 0.0625 1 0.125 1 0 0.8244119 0 1 0.0625 1 1 0.5 0.9901105 0.5 0.9901105 0.6750001 0.5 0.5 0.5 0.6753783 0.5044324 0.6750001 0.4375 0.5 0.4375 0.6807466 0.5 0.6753783 0.375 0.5 0.375 0.6851407 0.4375 0.6807466 0.3125 0.5 0.3125 0.6883507 0.375 0.6851407 0.25 0.5 0.25 0.6895952 0.3125 0.6883507 0.25 0.5 0.1875 0.5 0.1875 0.6886212 0.1875 0.5 0.125 0.5 0.125 0.6856668 0.125 0.5 0.0625 0.5 0.0625 0.681182 0.0625 0.5 0 0.5 0 0.6758495 0.99 0.25 0.9717311 0.1581559 0.7354673 0.4871093 0.9717311 0.1581559 0.9197056 0.08029437 0.7565135 0.01129561 0.7354673 0.4871093 0.9717311 0.1581559 0.7565135 0.01129561 0.9197056 0.08029437 0.841844 0.02826887 0.7565135 0.01129561 0.841844 0.02826887 0.75 0.00999999 0.7565135 0.01129561 0.7354673 0.4871093 0.75 0.49 0.658156 0.4717311 0.658156 0.4717311 0.9197056 0.4197056 0.7354673 0.4871093 0.9197056 0.4197056 0.9717311 0.341844 0.7354673 0.4871093 0.5047141 0.8425332 0.5 0.8419995 0.5 1 0.4375 1 0.5 1 0.5 0.8419995 0.375 1 0.4375 1 0.4375 0.8362314 0.3125 1 0.375 1 0.375 0.8326459 0.25 0.8319476 0.25 1 0.3125 1 0.1875 0.8357946 0.1875 1 0.25 1 0.1875 0.8357946 0.1272622 0.8419435 0.1875 1 0.1272622 0.8419435 0.125 0.8428254 0.125 1 0.07841128 0.4168874 0.2430726 0.01137793 0.1581559 0.02826887 0.2430726 0.01137793 0.25 0.00999999 0.1581559 0.02826887 0.1581559 0.02826887 0.08029437 0.08029437 0.07841128 0.4168874 0.08029437 0.08029437 0.02826887 0.1581559 0.07841128 0.4168874 0.02826887 0.1581559 0.00999999 0.25 0.07841128 0.4168874 0.00999999 0.25 0.02826887 0.341844 0.07841128 0.4168874 0.02826887 0.341844 0.4197056 0.4197056 0.07841128 0.4168874 0.4197056 0.4197056 0.341844 0.4717311 0.07841128 0.4168874 0.0625 0.862782 0.0625 1 0.125 1 0.01367819 0.8725568 0.01367819 1 0.0625 1 0.5 0.5 0.5 0.6581079 0.5047141 0.657467 0.4375 0.5 0.4375 0.6652871 0.5 0.6581079 0.375 0.5 0.375 0.6700535 0.4375 0.6652871 0.3125 0.5 0.3125 0.6716816 0.375 0.6700535 0.3125 0.5 0.25 0.5 0.25 0.6699231 0.25 0.5 0.1875 0.5 0.1875 0.6650468 0.1272622 0.6580561 0.1875 0.6650468 0.1875 0.5 0.1875 0.5 0.125 0.5 0.1272622 0.6580561 0.125 0.6574147 0.125 0.5 0.06999558 0.64375 0.125 0.5 0.0625 0.5 0.06999558 0.64375 0.0625 0.5 0.01367819 0.5 0.01367819 0.6274433 0.9215887 0.4168874 0.7298997 0.4860018 0.658156 0.4717311 0.658156 0.4717311 0.9197056 0.4197056 0.9215887 0.4168874 0.9197056 0.4197056 0.9717311 0.341844 0.9215887 0.4168874 0.9717311 0.341844 0.99 0.25 0.9215887 0.4168874 0.99 0.25 0.9717311 0.1581559 0.9215887 0.4168874 0.9717311 0.1581559 0.9197056 0.08029437 0.9215887 0.4168874 0.9197056 0.08029437 0.841844 0.02826887 0.9215887 0.4168874 0.841844 0.02826887 0.75 0.00999999 0.7569273 0.01137793</float_array>
+          <technique_common>
+            <accessor source="#VWGolfMk1BodyMesh-mesh-map-0-array" count="690" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="VWGolfMk1BodyMesh-mesh-vertices">
+          <input semantic="POSITION" source="#VWGolfMk1BodyMesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VWGolfMk1Paint-material" count="230">
+          <input semantic="VERTEX" source="#VWGolfMk1BodyMesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#VWGolfMk1BodyMesh-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#VWGolfMk1BodyMesh-mesh-map-0" offset="2" set="0"/>
+          <p>6 0 0 2 0 1 0 0 2 2 1 3 8 1 4 4 1 5 8 2 6 5 2 7 4 2 8 9 3 9 0 3 10 5 3 11 77 4 12 6 4 13 64 4 14 87 5 15 84 5 16 12 5 17 12 6 18 9 6 19 8 6 20 9 7 21 13 7 22 73 7 23 14 8 24 11 8 25 10 8 26 11 9 27 17 9 28 12 9 29 17 10 30 13 10 31 12 10 32 18 11 33 10 11 34 13 11 35 14 12 36 90 12 37 105 12 38 108 13 39 113 13 40 17 13 41 30 14 42 18 14 43 17 14 44 93 15 45 98 15 46 18 15 47 101 16 48 40 16 49 114 16 50 116 17 51 117 17 52 43 17 53 47 18 54 36 18 55 30 18 56 40 19 57 100 19 58 103 19 59 0 20 60 4 20 61 5 20 62 48 21 63 43 21 64 40 21 65 52 22 66 55 22 67 51 22 68 56 23 69 58 23 70 55 23 71 59 24 72 61 24 73 58 24 74 51 25 75 58 25 76 61 25 77 52 26 78 59 26 79 56 26 80 61 27 81 52 27 82 51 27 83 3 28 84 67 28 85 66 28 86 65 29 87 26 29 88 64 29 89 35 30 90 68 30 91 69 30 92 44 31 93 69 31 94 70 31 95 50 32 96 70 32 97 71 32 98 54 33 99 71 33 100 73 33 101 57 34 102 73 34 103 76 34 104 74 35 105 57 35 106 76 35 107 57 36 108 60 36 109 66 36 110 75 37 111 60 37 112 74 37 113 72 38 114 63 38 115 75 38 116 1 39 117 79 39 118 85 39 119 21 40 120 80 40 121 77 40 122 24 41 123 81 41 124 21 41 125 32 42 126 82 42 127 24 42 128 38 43 129 88 43 130 32 43 131 42 44 132 89 44 133 38 44 134 42 45 135 84 45 136 87 45 137 46 46 138 83 46 139 84 46 140 49 47 141 86 47 142 83 47 143 53 48 144 85 48 145 86 48 146 46 49 147 42 49 148 78 49 149 91 50 150 19 50 151 90 50 152 23 51 153 97 51 154 99 51 155 27 52 156 99 52 157 98 52 158 29 53 159 98 53 160 93 53 161 96 54 162 29 54 163 93 54 164 94 55 165 33 55 166 96 55 167 39 56 168 95 56 169 41 56 170 45 57 171 101 57 172 92 57 173 103 58 174 41 58 175 102 58 176 100 59 177 45 59 178 103 59 179 16 60 180 106 60 181 105 60 182 20 61 183 107 61 184 16 61 185 22 62 186 109 62 187 20 62 188 25 63 189 108 63 190 22 63 191 25 64 192 110 64 193 113 64 194 28 65 195 112 65 196 110 65 197 34 66 198 118 66 199 111 66 200 37 67 201 117 67 202 116 67 203 37 68 204 115 68 205 117 68 206 105 69 207 104 69 208 20 69 209 6 70 210 7 70 211 2 70 212 2 71 213 7 71 214 8 71 215 8 72 216 9 72 217 5 72 218 9 73 219 6 73 220 0 73 221 66 74 222 67 74 223 10 74 224 10 75 225 11 75 226 78 75 227 11 76 228 79 76 229 78 76 230 66 77 231 10 77 232 78 77 233 77 78 234 80 78 235 7 78 236 66 79 237 78 79 238 77 79 239 6 80 240 65 80 241 64 80 242 64 81 243 66 81 244 77 81 245 77 82 246 7 82 247 6 82 248 85 83 249 79 83 250 11 83 251 8 84 252 7 84 253 82 84 254 7 85 255 80 85 256 81 85 257 7 86 258 81 86 259 82 86 260 85 87 261 11 87 262 86 87 263 11 88 264 12 88 265 86 88 266 8 89 267 82 89 268 88 89 269 83 90 270 86 90 271 12 90 272 84 91 273 83 91 274 12 91 275 12 92 276 8 92 277 87 92 278 8 93 279 88 93 280 89 93 281 8 94 282 89 94 283 87 94 284 12 95 285 13 95 286 9 95 287 68 96 288 65 96 289 6 96 290 10 97 291 67 97 292 72 97 293 10 98 294 72 98 295 75 98 296 68 99 297 6 99 298 69 99 299 6 100 300 9 100 301 69 100 302 13 101 303 10 101 304 75 101 305 13 102 306 75 102 307 74 102 308 70 103 309 69 103 310 9 103 311 71 104 312 70 104 313 9 104 314 13 105 315 74 105 316 76 105 317 73 106 318 71 106 319 9 106 320 13 107 321 76 107 322 73 107 323 14 108 324 15 108 325 11 108 326 11 109 327 15 109 328 17 109 329 17 110 330 18 110 331 13 110 332 18 111 333 14 111 334 10 111 335 106 112 336 15 112 337 105 112 338 15 113 339 14 113 340 105 113 341 14 114 342 91 114 343 90 114 344 90 115 345 92 115 346 104 115 347 90 116 348 104 116 349 105 116 350 112 117 351 111 117 352 30 117 353 30 118 354 17 118 355 113 118 356 17 119 357 15 119 358 109 119 359 108 120 360 17 120 361 109 120 362 15 121 363 106 121 364 107 121 365 15 122 366 107 122 367 109 122 368 110 123 369 112 123 370 30 123 371 113 124 372 110 124 373 30 124 374 30 125 375 36 125 376 18 125 377 97 126 378 91 126 379 14 126 380 14 127 381 18 127 382 99 127 383 18 128 384 36 128 385 93 128 386 36 129 387 95 129 388 94 129 389 36 130 390 94 130 391 96 130 392 99 131 393 97 131 394 14 131 395 98 132 396 99 132 397 18 132 398 36 133 399 96 133 400 93 133 401 101 134 402 100 134 403 40 134 404 40 135 405 43 135 406 114 135 407 43 136 408 115 136 409 114 136 410 114 137 411 104 137 412 92 137 413 114 138 414 92 138 415 101 138 416 117 139 417 115 139 418 43 139 419 43 140 420 47 140 421 118 140 422 47 141 423 30 141 424 111 141 425 43 142 426 118 142 427 116 142 428 111 143 429 118 143 430 47 143 431 47 144 432 48 144 433 36 144 434 102 145 435 95 145 436 48 145 437 95 146 438 36 146 439 48 146 440 48 147 441 40 147 442 102 147 443 102 148 444 40 148 445 103 148 446 0 149 447 2 149 448 4 149 449 48 150 450 47 150 451 43 150 452 52 151 453 56 151 454 55 151 455 56 152 456 59 152 457 58 152 458 59 153 459 62 153 460 61 153 461 51 154 462 55 154 463 58 154 464 52 155 465 62 155 466 59 155 467 61 156 468 62 156 469 52 156 470 3 157 471 72 157 472 67 157 473 65 158 474 68 158 475 26 158 476 35 159 477 26 159 478 68 159 479 44 160 480 35 160 481 69 160 482 50 161 483 44 161 484 70 161 485 54 162 486 50 162 487 71 162 488 57 163 489 54 163 490 73 163 491 74 164 492 60 164 493 57 164 494 3 165 495 66 165 496 63 165 497 66 166 498 64 166 499 50 166 500 63 167 501 66 167 502 60 167 503 64 168 504 26 168 505 35 168 506 35 169 507 44 169 508 64 169 509 44 170 510 50 170 511 64 170 512 50 171 513 54 171 514 66 171 515 54 172 516 57 172 517 66 172 518 75 173 519 63 173 520 60 173 521 72 174 522 3 174 523 63 174 524 1 175 525 78 175 526 79 175 527 21 176 528 81 176 529 80 176 530 24 177 531 82 177 532 81 177 533 32 178 534 88 178 535 82 178 536 38 179 537 89 179 538 88 179 539 42 180 540 87 180 541 89 180 542 42 181 543 46 181 544 84 181 545 46 182 546 49 182 547 83 182 548 49 183 549 53 183 550 86 183 551 53 184 552 1 184 553 85 184 554 42 185 555 38 185 556 78 185 557 38 186 558 32 186 559 77 186 560 78 187 561 38 187 562 77 187 563 32 188 564 24 188 565 77 188 566 24 189 567 21 189 568 77 189 569 78 190 570 1 190 571 53 190 572 53 191 573 49 191 574 78 191 575 49 192 576 46 192 577 78 192 578 91 193 579 97 193 580 19 193 581 23 194 582 19 194 583 97 194 584 27 195 585 23 195 586 99 195 587 29 196 588 27 196 589 98 196 590 96 197 591 33 197 592 29 197 593 94 198 594 39 198 595 33 198 596 94 199 597 95 199 598 39 199 599 95 200 600 102 200 601 41 200 602 92 201 603 90 201 604 23 201 605 90 202 606 19 202 607 23 202 608 23 203 609 27 203 610 92 203 611 27 204 612 29 204 613 92 204 614 29 205 615 33 205 616 92 205 617 33 206 618 39 206 619 92 206 620 39 207 621 41 207 622 92 207 623 41 208 624 45 208 625 92 208 626 103 209 627 45 209 628 41 209 629 100 210 630 101 210 631 45 210 632 16 211 633 107 211 634 106 211 635 20 212 636 109 212 637 107 212 638 22 213 639 108 213 640 109 213 641 25 214 642 113 214 643 108 214 644 25 215 645 28 215 646 110 215 647 28 216 648 31 216 649 112 216 650 111 217 651 112 217 652 31 217 653 31 218 654 34 218 655 111 218 656 118 219 657 34 219 658 116 219 659 34 220 660 37 220 661 116 220 662 37 221 663 114 221 664 115 221 665 104 222 666 114 222 667 37 222 668 37 223 669 34 223 670 104 223 671 34 224 672 31 224 673 104 224 674 31 225 675 28 225 676 104 225 677 28 226 678 25 226 679 104 226 680 25 227 681 22 227 682 104 227 683 22 228 684 20 228 685 104 228 686 20 229 687 16 229 688 105 229 689</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="VWGolfMk1Mirrors" name="VWGolfMk1Mirrors" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1MirrorsMesh-mesh" name="VWGolfMk1Mirrors">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Black-material" target="#VWGolfMk1Black-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Plates" name="VWGolfMk1Plates" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1PlatesMesh-mesh" name="VWGolfMk1Plates">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Plate-material" target="#VWGolfMk1Plate-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1TailLamps" name="VWGolfMk1TailLamps" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1TailLampsMesh-mesh" name="VWGolfMk1TailLamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1TailLamp-material" target="#VWGolfMk1TailLamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Headlamps" name="VWGolfMk1Headlamps" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1HeadlampsMesh-mesh" name="VWGolfMk1Headlamps">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Headlamp-material" target="#VWGolfMk1Headlamp-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Grille" name="VWGolfMk1Grille" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1GrilleMesh-mesh" name="VWGolfMk1Grille">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Black-material" target="#VWGolfMk1Black-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Bumpers" name="VWGolfMk1Bumpers" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1BumpersMesh-mesh" name="VWGolfMk1Bumpers">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Black-material" target="#VWGolfMk1Black-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Wheel4" name="VWGolfMk1Wheel4" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1Wheel4Mesh-mesh" name="VWGolfMk1Wheel4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Tyres-material" target="#VWGolfMk1Tyres-material"/>
+              <instance_material symbol="VWGolfMk1WheelMetal-material" target="#VWGolfMk1WheelMetal-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Wheel3" name="VWGolfMk1Wheel3" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1Wheel3Mesh-mesh" name="VWGolfMk1Wheel3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Tyres-material" target="#VWGolfMk1Tyres-material"/>
+              <instance_material symbol="VWGolfMk1WheelMetal-material" target="#VWGolfMk1WheelMetal-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Wheel2" name="VWGolfMk1Wheel2" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1Wheel2Mesh-mesh" name="VWGolfMk1Wheel2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Tyres-material" target="#VWGolfMk1Tyres-material"/>
+              <instance_material symbol="VWGolfMk1WheelMetal-material" target="#VWGolfMk1WheelMetal-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Wheel1" name="VWGolfMk1Wheel1" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1Wheel1Mesh-mesh" name="VWGolfMk1Wheel1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Tyres-material" target="#VWGolfMk1Tyres-material"/>
+              <instance_material symbol="VWGolfMk1WheelMetal-material" target="#VWGolfMk1WheelMetal-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Glazing" name="VWGolfMk1Glazing" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1GlazingMesh-mesh" name="VWGolfMk1Glazing">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Glass-material" target="#VWGolfMk1Glass-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="VWGolfMk1Body" name="VWGolfMk1Body" type="NODE">
+        <matrix sid="transform">0.70942 0 0 0 0 0.56754 0 0 0 0 0.70942 0 0 0 0 1</matrix>
+        <instance_geometry url="#VWGolfMk1BodyMesh-mesh" name="VWGolfMk1Body">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VWGolfMk1Paint-material" target="#VWGolfMk1Paint-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>
