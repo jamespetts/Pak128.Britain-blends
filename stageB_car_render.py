@@ -44,7 +44,15 @@ for mat in bpy.data.materials:
     name = mat.name.lower()
     if "glass" in name or "glaz" in name:
         mat.diffuse_color = (0.0, 0.0, 0.0)
-        print("GLAZING_BLACK %s" % mat.name)
+        mat.specular_color = (0.0, 0.0, 0.0)
+        mat.specular_intensity = 0.0
+        mat.roughness = 1.0
+        mat.ambient = 0.0
+        mat.emit = 0.0
+        mat.use_shadeless = True
+        print("GLAZING_BLACK %s diffuse=%s spec=%s shadeless=%s"
+              % (mat.name, tuple(mat.diffuse_color),
+                 mat.specular_intensity, mat.use_shadeless))
 
 for colour, rgb in COLOURS:
     paint.diffuse_color = (rgb[0], rgb[1], rgb[2])
