@@ -1,0 +1,2824 @@
+﻿
+<!DOCTYPE html>
+<html lang="en" class="lazy-load-no-js">
+<head>
+    
+
+
+
+
+
+
+<script defer>
+    var inventoryLayer;
+    
+        //Data layer for Price guide detail pages
+        function dateDiffInDays(endDate, startDate) {
+            var diffTime = Math.abs(endDate - startDate);
+            var diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            return diffDays;
+        }
+
+        var createdDate = "Tue Mar 20 14:12:25 UTC 2012" ? new Date("Mar 20, 2012") : NaN;
+        var saleDate = "Wed Sep 07 13:06:56 UTC 2011" ? new Date("Sep 07, 2011") : NaN;
+        var now = new Date();
+
+        var itemCreatedAgeDays = dateDiffInDays(createdDate, now);
+        var itemSoldAgeDays = dateDiffInDays(saleDate, now);
+
+        inventoryLayer = {
+            "ItemCreatedAgeDays": isNaN(itemCreatedAgeDays) ? undefined : itemCreatedAgeDays,
+            "ItemSoldAgeDays": isNaN(itemSoldAgeDays) ? undefined : itemSoldAgeDays,
+            "ItemDataSource": "Online Marketplace".length ? "Online Marketplace" : undefined,
+            "ItemCategory": "Toys, Dolls, Games &amp; Puzzles"
+        };
+    
+
+    var dataLayer = window.dataLayer = window.dataLayer || [];
+    var usrLayer = {
+        'UserType': 'Anonymous',
+        'UserLevel': '',
+        'CountryCode': 'GB',
+        'UserID': '',
+        'Platform': 'Grails'
+    };
+    if (!usrLayer.UserLevel) {
+        delete usrLayer.UserLevel;
+    }
+    if(inventoryLayer) {
+        usrLayer = {...usrLayer, ...inventoryLayer};
+    }
+    dataLayer.push(usrLayer);
+    var email = '';
+    email
+        ? dataLayer.push({ 'event': 'start_pw', 'pw_user_email': email })
+        : dataLayer.push({ 'event': 'start_pw' });
+</script>
+
+
+
+<!-- Google Tag Manager -->
+<script type="text/javascript" defer>(function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+        'gtm.start':
+            new Date().getTime(), event: 'gtm.js'
+    });
+    var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+    j.defer = true;
+    j.src =
+        '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+    f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-D5BQ');</script>
+<!-- End Google Tag Manager -->
+
+<script type="text/javascript" defer>
+    function determineListNameAndProductArray(annualPrices, monthlyPrices) {
+        var productsDisplayed = $('.row.membership-wrapper').children();
+        var pathname = window.location.pathname;
+        var productArray = [];
+        [].forEach.call(productsDisplayed, function (product) {
+            switch (product.id) {
+                case "div_usd-monthly":
+                    productArray.push(
+                        {
+                            'name': 'Worthopedia®',       // Name or ID is required.
+                            'price': monthlyPrices[0],
+                            'variant': 'Monthly',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_usd-annual":
+                    productArray.push(
+                        {
+                            'name': 'Worthopedia®',
+                            'price': annualPrices[0],
+                            'variant': 'Annual',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_LIBMarks-usd-monthly":
+                    productArray.push(
+                        {
+                            'name': 'Marks & Library',
+                            'price': monthlyPrices[1],
+                            'variant': 'Monthly',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_LIBMarks-usd-annual":
+                    productArray.push(
+                        {
+                            'name': 'Marks & Library',
+                            'price': annualPrices[1],
+                            'variant': 'Annual',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_MAPS-usd-monthly":
+                    productArray.push(
+                        {
+                            'name': 'Marks',
+                            'price': monthlyPrices[0],
+                            'variant': 'Monthly',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_MAPS-usd-annual":
+                    productArray.push(
+                        {
+                            'name': 'Marks',
+                            'price': annualPrices[0],
+                            'variant': 'Annual',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_LIB-usd-monthly":
+                    productArray.push(
+                        {
+                            'name': 'Library',
+                            'price': monthlyPrices[0],
+                            'variant': 'Monthly',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_LIB-usd-annual":
+                    productArray.push(
+                        {
+                            'name': 'Library',
+                            'price': annualPrices[0],
+                            'variant': 'Annual',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_All-usd-monthly":
+                    productArray.push(
+                        {
+                            'name': 'Worthopedia® + Marks & Library',
+                            'price': monthlyPrices[2],
+                            'variant': 'Monthly',
+                            'list': pathname
+                        }
+                    );
+                    break;
+                case "div_All-usd-annual":
+                    productArray.push(
+                        {
+                            'name': 'Worthopedia® + Marks & Library',
+                            'price': annualPrices[2],
+                            'variant': 'Annual',
+                            'list': pathname
+                        }
+                    );
+                    break;
+            }
+        });
+        return {'listName': pathname, 'productArray': productArray}
+    }
+
+    function determineProductDetails(description) {
+        var rawName = description.slice(0, description.lastIndexOf(" ")); // Input examples: "Annual all (EUR)", "Monthly (USD)"
+        var productName = "";                                             // Desired output: "Annual all"      , "Monthly"
+        var productVariant = "";
+        switch (rawName) {
+            case "Monthly":
+                productName = "Worthopedia®";
+                productVariant = "Monthly";
+                break;
+            case "Annual":
+                productName = "Worthopedia®";
+                productVariant = "Annual";
+                break;
+            case "Monthly lib":
+                if (window.location.pathname.indexOf("library") > -1) {
+                    productName = "Library";
+                } else {
+                    productName = "Marks & Library";
+                }
+                productVariant = "Monthly";
+                break;
+            case "Annual lib":
+                if (window.location.pathname.indexOf("library") > -1) {
+                    productName = "Library";
+                } else {
+                    productName = "Marks & Library";
+                }
+                productVariant = "Annual";
+                break;
+            case "Monthly Marks":
+                productName = "Marks";
+                productVariant = "Monthly";
+                break;
+            case "Annual Marks":
+                productName = "Marks";
+                productVariant = "Annual";
+                break;
+            case "Monthly all":
+                productName = "Worthopedia® + Marks & Library";
+                productVariant = "Monthly";
+                break;
+            case "Annual all":
+                productName = "Worthopedia® + Marks & Library";
+                productVariant = "Annual";
+                break;
+        }
+        return {name: productName, variant: productVariant};
+    }
+</script>
+    
+    
+    <!-- PerimeterX -->
+    <script type="text/javascript" defer>
+        (function(){
+            window._pxAppId = 'PXlIUjcOwl';
+            window._pxParam1 = 'Anonymous';
+            var p = document.getElementsByTagName('script')[0],
+                s = document.createElement('script');
+            s.defer = true;
+            s.src = '/lIUjcOwl/init.js';
+            p.parentNode.insertBefore(s,p);
+        }());
+    </script>
+    <!-- End PerimeterX -->
+
+    <link rel="preload" href="https://static.worthpoint.com/assets/vendor/fontawesome-pro-6.3.0-web/webfonts/fa-solid-900-a9150b5d907095c64bc2a8ea88a1a189.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://static.worthpoint.com/assets/vendor/fontawesome-pro-6.3.0-web/webfonts/fa-regular-400-6a852e1d814b130fa4ac9b8321b45c52.woff2" as="font" type="font/woff2" crossorigin>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+    <title>SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 | #248606811</title>
+
+    <!-- Standard -->
+
+<link rel="icon" type="image/png" sizes="32x32" href="https://static.worthpoint.com/assets/images/favicon/favicon-32x32-f7bdff1439cc256935204c1c6c01119e.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="https://static.worthpoint.com/assets/images/favicon/favicon-16x16-dc9e4fb54d37213c0c763f96f55f519e.png"/>
+
+<!-- iOS -->
+<link rel="apple-touch-icon" sizes="180x180" href="https://static.worthpoint.com/assets/images/favicon/apple-touch-icon-91a7ea7ce743516c7ab4a7216ab86d98.png"/>
+
+<!-- macOS Safari -->
+<link rel="mask-icon" color="#e4a024" href="https://static.worthpoint.com/assets/images/favicon/safari-pinned-tab-c7630cf4db4fdea5747629d02d7e43a8.svg"/>
+
+<!-- Android -->
+<link rel="shortcut icon" href="https://static.worthpoint.com/assets/images/favicon/favicon-3549c35e47aac654dbc8adb1515efe49.ico"/>
+<meta name="theme-color" content="#ffffff"/>
+
+<!-- Windows Metro -->
+<meta name="msapplication-TileColor" content="#e4a024"/>
+<meta name="msapplication-config" content="https://static.worthpoint.com/images/favicon/browserconfig.xml"/>
+
+    <meta name="apple-itunes-app" content="app-id=480248429">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+    
+
+<link rel="stylesheet" href="https://static.worthpoint.com/assets/css/header-ae71d65713e19e172f73b65739eb0460.css" type="text/css"/>
+<link
+    rel="stylesheet"
+    href="https://static.worthpoint.com/assets/css/itemDetail-0c2ba1f9daad66d54f06bec2239757be.css"
+    media="print"
+    onload="this.media='all'">
+<link
+    rel="stylesheet"
+    href="https://static.worthpoint.com/assets/stylesheets/jquery-ui-autocomplete.min-7bf03867811446c492066869baf87df7.css"
+    media="print"
+    onload="this.media='all'">
+<link
+    rel="stylesheet"
+    href="https://static.worthpoint.com/assets/stylesheets/overrides-7db0bb953429e99204dcae3d2e03c14b.css"
+    media="print"
+    onload="this.media='all'">
+<link
+    rel="stylesheet"
+    href="https://static.worthpoint.com/assets/stylesheets/lightbox-598ec4684fbb6c8cb8819f1d59519ba3.css"
+    media="print"
+    onload="this.media='all'">
+
+
+<style>
+/* Slider - vendor/slick-carousel/slick.css */
+.slick-slider
+{
+    position: relative;
+
+    display: block;
+    box-sizing: border-box;
+
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -ms-touch-action: pan-y;
+    touch-action: pan-y;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.slick-list
+{
+    position: relative;
+
+    display: block;
+    overflow: hidden;
+
+    margin: 0;
+    padding: 0;
+}
+.slick-list:focus
+{
+    outline: none;
+}
+.slick-list.dragging
+{
+    cursor: pointer;
+    cursor: hand;
+}
+
+.slick-slider .slick-track,
+.slick-slider .slick-list
+{
+    -webkit-transform: translate3d(0, 0, 0);
+    -moz-transform: translate3d(0, 0, 0);
+    -ms-transform: translate3d(0, 0, 0);
+    -o-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+
+.slick-track
+{
+    position: relative;
+    top: 0;
+    left: 0;
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.slick-track:before,
+.slick-track:after
+{
+    display: table;
+
+    content: '';
+}
+.slick-track:after
+{
+    clear: both;
+}
+.slick-loading .slick-track
+{
+    visibility: hidden;
+}
+
+.slick-slide
+{
+    display: none;
+    float: left;
+
+    height: 100%;
+    min-height: 1px;
+}
+[dir='rtl'] .slick-slide
+{
+    float: right;
+}
+.slick-slide img
+{
+    display: block;
+}
+.slick-slide.slick-loading img
+{
+    display: none;
+}
+.slick-slide.dragging img
+{
+    pointer-events: none;
+}
+.slick-initialized .slick-slide
+{
+    display: block;
+}
+.slick-loading .slick-slide
+{
+    visibility: hidden;
+}
+.slick-vertical .slick-slide
+{
+    display: block;
+
+    height: auto;
+
+    border: 1px solid transparent;
+}
+.slick-arrow.slick-hidden {
+    display: none;
+}
+
+/* Slider - vendor/slick-carousel/slick-theme.css */
+@charset 'UTF-8';
+/* Slider */
+.slick-loading .slick-list
+{
+    background: #fff url('./ajax-loader.gif') center center no-repeat;
+}
+
+/* Icons */
+@font-face
+{
+    font-family: 'slick';
+    font-weight: normal;
+    font-style: normal;
+
+    src: url('./fonts/slick.eot');
+    src: url('./fonts/slick.eot?#iefix') format('embedded-opentype'), url('./fonts/slick.woff') format('woff'), url('./fonts/slick.ttf') format('truetype'), url('./fonts/slick.svg#slick') format('svg');
+}
+/* Arrows */
+.slick-prev,
+.slick-next
+{
+    font-size: 0;
+    line-height: 0;
+
+    position: absolute;
+    top: 50%;
+
+    display: block;
+
+    /*width: 20px;*/
+    /*height: 20px;*/
+    padding: 0;
+    -webkit-transform: translate(0, -50%);
+    -ms-transform: translate(0, -50%);
+    transform: translate(0, -50%);
+
+    cursor: pointer;
+
+    color: transparent;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+.slick-prev:hover,
+.slick-prev:focus,
+.slick-next:hover,
+.slick-next:focus
+{
+    color: transparent;
+    outline: none;
+    background: transparent;
+}
+.slick-prev:hover:before,
+.slick-prev:focus:before,
+.slick-next:hover:before,
+.slick-next:focus:before
+{
+    opacity: 1;
+}
+.slick-prev.slick-disabled:before,
+.slick-next.slick-disabled:before
+{
+    opacity: .25;
+}
+
+.slick-prev:before,
+.slick-next:before
+{
+    font-family: 'slick';
+    font-size: 20px;
+    line-height: 1;
+
+    opacity: .75;
+    color: white;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.slick-prev
+{
+    left: -25px;
+}
+[dir='rtl'] .slick-prev
+{
+    right: -25px;
+    left: auto;
+}
+.slick-prev:before
+{
+    content: '←';
+}
+[dir='rtl'] .slick-prev:before
+{
+    content: '→';
+}
+
+.slick-next
+{
+    right: -5px;
+}
+[dir='rtl'] .slick-next
+{
+    right: auto;
+    left: -25px;
+}
+.slick-next:before
+{
+    content: '→';
+}
+[dir='rtl'] .slick-next:before
+{
+    content: '←';
+}
+
+/* Dots */
+.slick-dotted.slick-slider
+{
+    margin-bottom: 30px;
+}
+
+.slick-dots
+{
+    position: absolute;
+    bottom: -25px;
+
+    display: block;
+
+    width: 100%;
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+
+    text-align: center;
+}
+.slick-dots li
+{
+    position: relative;
+
+    display: inline-block;
+
+    width: 20px;
+    height: 20px;
+    margin: 0 5px;
+    padding: 0;
+
+    cursor: pointer;
+}
+.slick-dots li button
+{
+    font-size: 0;
+    line-height: 0;
+
+    display: block;
+
+    width: 20px;
+    height: 20px;
+    padding: 5px;
+
+    cursor: pointer;
+
+    color: transparent;
+    border: 0;
+    outline: none;
+    background: transparent;
+}
+.slick-dots li button:hover,
+.slick-dots li button:focus
+{
+    outline: none;
+}
+.slick-dots li button:hover:before,
+.slick-dots li button:focus:before
+{
+    opacity: 1;
+}
+.slick-dots li button:before
+{
+    font-family: 'slick';
+    font-size: 6px;
+    line-height: 20px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 20px;
+    height: 20px;
+
+    content: '•';
+    text-align: center;
+
+    opacity: .25;
+    color: black;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.slick-dots li.slick-active button:before
+{
+    opacity: .75;
+    color: black;
+}
+
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta name="layout" content="worthpointDetailPage"/>
+
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="Worthpoint"/>
+    
+        <meta property="og:image" content="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn"/>
+        <link rel="preload" href="https://thumbs.worthpoint.com/zoom/images1/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg" as="image">
+    
+    
+
+    
+
+
+    
+    
+    <meta name="description" content="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER CLASS S69 4-6-0 LOCO This auction is for a superb boxed OO gauge brasskit built LNER Holden Class B12 Ex" />
+    
+        <meta property="og:description" content="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER CLASS S69 4-6-0 LOCO This auction is for a superb boxed OO gauge brasskit built LNER Holden Class B12 Ex GER Class S69 4-6-0 loco, running number 85"/>
+    
+
+    <link rel="canonical" href="https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811"/>
+
+    
+    
+    
+
+    
+    
+    
+        
+            <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+
+            <script>
+                
+            window.googletag = window.googletag || {cmd: []};
+
+            googletag.cmd.push(function () {
+                
+                    googletag.defineSlot('/2427636/worthpoint_atf_300x250', [[300, 250], [336, 280]], 'div-gpt-ad-1717365980222-0').addService(googletag.pubads());
+                    googletag.defineSlot('/2427636/worthpoint_btf_leaderboard', [[970,250], [970,90], [728,90], [468,60]], 'div-gpt-ad-1717365980222-2').addService(googletag.pubads());
+                    googletag.defineSlot('/2427636/worthpoint_BTF_mobile', [[300,50], [300,100], [320,100], [320,50]], 'div-gpt-ad-1786662208007-0').addService(googletag.pubads());
+                    googletag.defineSlot('/2427636/worthpoint_incontent_mobile', [[320,100], [300,100], [300,50], [320,50]], 'div-gpt-ad-1786662245868-0').addService(googletag.pubads());
+                    googletag.pubads().setTargeting("Category", "toys-dolls-games-puzzles");
+                    
+                    googletag.pubads().setTargeting("Keywords", [ 'superb', 'kit', 'built']);
+                    
+                    googletag.pubads().setTargeting("Datasource", "Online Marketplace");
+                    
+                
+                googletag.pubads().setTargeting('NSFW', "no");
+                googletag.pubads().setTargeting('Section',  "Worthopedia®");
+                googletag.pubads().setTargeting("member", 'no');
+                googletag.pubads().set("page_url", "https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811");
+                
+                googletag.pubads().collapseEmptyDivs();
+                googletag.pubads().enableSingleRequest();
+                googletag.enableServices();
+            });
+            
+            </script>
+        
+    
+    
+
+    
+
+
+
+
+    <script type="text/javascript" defer>
+        //TODO WORT-21846: find a way to do this without inline js
+        function imgError(image) {
+            image.onerror = null;
+            image.src = "https://static.worthpoint.com/assets/images/image_unavailable-3cdd270b50ebd16be2a6428fdddfaebd.png"
+        }
+    </script>
+    <script defer="true">
+        window.ImageHandlerScriptData = {
+            imageUnavailableSrc: "url(https://static.worthpoint.com/assets/images/image_unavailable-3cdd270b50ebd16be2a6428fdddfaebd.png)"
+        }
+    </script>
+    <script type="text/javascript" defer>
+        window.FavoriteItemsScriptsData = Object.freeze({
+            searchType: "INVENTORY",
+            itemId: '248606811',
+            favoriteId: '',
+            title: 'SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69',
+        })
+    </script>
+
+</head>
+
+
+<script defer>
+    /**
+     * If browser back button was used or user is redirected to the previous page, flush cache
+     * This ensures that user will always see an accurate, up-to-date view based on their state
+     * https://stackoverflow.com/questions/8788802/prevent-safari-loading-from-cache-when-back-button-is-clicked
+     * https://gomakethings.com/fixing-safaris-back-button-browser-cache-issue-with-vanilla-js/
+     */
+    const userAgent = navigator && navigator.userAgent;
+
+    if (userAgent) {
+        const isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+        const safariVersion = isSafari && userAgent.split('Safari')[0].split('Version/')[1];
+        const isSafari13 = !!(safariVersion && safariVersion.indexOf('13'));
+
+        if (isSafari13) {
+            window.onpageshow = function (event) {
+                if (event && event.persisted) {
+                    window.location.reload();
+                }
+            };
+        }
+    }
+</script>
+
+
+<body class="item-detail-body item-detail">
+
+
+
+
+
+
+
+
+<!-- Google Tag Manager -->
+<noscript>
+    <iframe
+        src="//www.googletagmanager.com/ns.html?id=GTM-D5BQ&UserType=Anonymous&UserLevel=&CountryCode=GB&UserID=&Platform=Grails"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+    >
+    </iframe>
+</noscript>
+<!-- End Google Tag Manager -->
+<!--Common navigation -->
+<!-- Navigation includes :
+   
+   1. Logo
+   2. Navigation
+   3. Login modal
+   4. Banner top
+
+-->
+<div class="header-container navigation2">
+    <header class="header-wrapper">
+        <div class="container">
+            <div class="logo-wrapper col-xs-7 col-md-4 col-lg-2">
+                <a href="/">
+                    <img class="logo" src="https://static.worthpoint.com/assets/img/WP-logo-2021-cf46a0cfc631d5ee06a11654feefb74f.svg" alt="WorthPoint Logo">
+                </a>
+            </div>
+
+            
+
+            
+               
+    <div class="search-wrapper">
+       
+
+
+
+<div class="top-search2">
+    <div class="filter-caret hide-filter" id="filter-caret_d"></div>
+    
+    <form action="/inventory/search" method="get" name="searchBarForm_d" accept-charset="UTF-8" onsubmit="return TopSearchBar.canSubmit(event)" data-role="search-form" id="searchBarForm_d" >
+
+        
+        
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+        
+
+        <div class="top-search-select-form">
+            
+            
+                
+            
+
+            <!-- Do not preserve the previous categories selection when on a Dictionary Page -->
+            
+            
+
+            <div class="input-container autocomplete-append">
+                <span class="input-wrapper " id="inputWrapper_d">
+                    <input type="text" maxlength="100" class="form-control text-input search-input header-search-input search-query-text" data-role="search-term" placeholder="Search for Item" name="query" value="" id="queryText_d" autocomplete="off" aria-label="Search" />
+                    <span class="clear-keyword hidden" id="wpClearKeywordBtn_d"></span>
+                </span>
+                
+                    <select name="categories" class="form-control" id="search-selecthead-results_d" data-role="search-category" aria-label="Categories" >
+<option value="" selected="selected">All Categories</option>
+<option value="advertising" >Advertising</option>
+<option value="alcohol-smoking" >Alcohol &amp; Smoking</option>
+<option value="antiquities" >Antiquities</option>
+<option value="books-paper-magazines" >Books, Paper &amp; Magazines</option>
+<option value="ceramics" >Ceramics</option>
+<option value="coins-currency" >Coins &amp; Currency</option>
+<option value="entertainment" >Entertainment</option>
+<option value="ethnic-folk-native-american-art" >Ethnic, Folk &amp; Native American Art</option>
+<option value="fine-art" >Fine Art</option>
+<option value="firearms-and-accessories" >Firearms and Accessories</option>
+<option value="fraternal-political-organizations" >Fraternal, Political, Organizations</option>
+<option value="furniture-furnishings" >Furniture &amp; Furnishings</option>
+<option value="glass" >Glass</option>
+<option value="jewelry" >Jewelry</option>
+<option value="metals" >Metals</option>
+<option value="militaria-weapons" >Militaria &amp; Weapons</option>
+<option value="natural-history" >Natural History</option>
+<option value="sports" >Sports</option>
+<option value="stamps" >Stamps</option>
+<option value="textiles-clothing-accessories" >Textiles, Clothing &amp; Accessories</option>
+<option value="tools" >Tools</option>
+<option value="toys-dolls-games-puzzles" >Toys, Dolls, Games &amp; Puzzles</option>
+<option value="transportation-and-vehicles" >Transportation and Vehicles</option>
+<option value="uncategorized" >Uncategorized</option>
+</select>
+
+                
+                <button class="wpButton yellowBtn" form="searchBarForm_d" type="submit"><i class="fas fa-search" aria-label="Search"></i></button>
+            </div>
+        </div>
+    </form>
+
+</div>
+
+<script type="text/javascript" defer>
+
+        
+            window.SUGGESTER_DATA = {
+                searchType: 'INVENTORY',
+            }
+        
+</script>
+
+<script defer>
+    window.TOP_SEARCHBAR = {
+        searchType: 'INVENTORY',
+        isLoggedIn: false,
+    }
+
+    
+
+    window.SEARCH_TYPE = {
+        inventory: 'INVENTORY',
+        marks: 'MARKS',
+        library: 'LIBRARY',
+        dictionary: 'DICTIONARY',
+    }
+</script>
+
+
+    </div>
+
+
+<div class="loggin-buttons">
+    
+
+    
+        
+            
+        
+
+        
+            <a href="/app/login/auth?parentUrl=%2Fworthopedia%2Fsuperb-kit-built-brass-lner-holden-248606811" rel="nofollow" tabIndex="-1">
+                <button class="sign-in-button wpButton" id="wpSignInBtn_d">
+                    Log In
+                </button>
+            </a>
+        
+
+        <span class="loggin-buttons__separator"></span>
+
+        
+            <a href="/product/index" tabIndex="-1">
+                <button class="try-for-free-button wpButton primaryBtn" id="wpTryForFreeBtn_d">
+                    Try for free
+                </button>
+            </a>
+        
+    
+</div>
+
+
+                <div class="mobile-options col-xs-5 col-md-8 ">
+                    
+                        <div
+                            class="search-trigger mobileDisplay">
+                            <i class="far fa-search"></i>
+                            
+
+
+
+<div class="top-search2">
+    <div class="filter-caret hide-filter" id="filter-caret_m"></div>
+    
+    <form action="/inventory/search" method="get" name="searchBarForm_m" accept-charset="UTF-8" onsubmit="return TopSearchBar.canSubmit(event)" data-role="search-form" id="searchBarForm_m" >
+
+        
+        
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+                
+            
+        
+
+        <div class="top-search-select-form">
+            
+            
+                
+            
+
+            <!-- Do not preserve the previous categories selection when on a Dictionary Page -->
+            
+            
+
+            <div class="input-container autocomplete-append">
+                <span class="input-wrapper " id="inputWrapper_m">
+                    <input type="text" maxlength="100" class="form-control text-input search-input header-search-input search-query-text" data-role="search-term" placeholder="Search for Item" name="query" value="" id="queryText_m" autocomplete="off" aria-label="Search" />
+                    <span class="clear-keyword hidden" id="wpClearKeywordBtn_m"></span>
+                </span>
+                
+                    <select name="categories" class="form-control" id="search-selecthead-results_m" data-role="search-category" aria-label="Categories" >
+<option value="" selected="selected">All Categories</option>
+<option value="advertising" >Advertising</option>
+<option value="alcohol-smoking" >Alcohol &amp; Smoking</option>
+<option value="antiquities" >Antiquities</option>
+<option value="books-paper-magazines" >Books, Paper &amp; Magazines</option>
+<option value="ceramics" >Ceramics</option>
+<option value="coins-currency" >Coins &amp; Currency</option>
+<option value="entertainment" >Entertainment</option>
+<option value="ethnic-folk-native-american-art" >Ethnic, Folk &amp; Native American Art</option>
+<option value="fine-art" >Fine Art</option>
+<option value="firearms-and-accessories" >Firearms and Accessories</option>
+<option value="fraternal-political-organizations" >Fraternal, Political, Organizations</option>
+<option value="furniture-furnishings" >Furniture &amp; Furnishings</option>
+<option value="glass" >Glass</option>
+<option value="jewelry" >Jewelry</option>
+<option value="metals" >Metals</option>
+<option value="militaria-weapons" >Militaria &amp; Weapons</option>
+<option value="natural-history" >Natural History</option>
+<option value="sports" >Sports</option>
+<option value="stamps" >Stamps</option>
+<option value="textiles-clothing-accessories" >Textiles, Clothing &amp; Accessories</option>
+<option value="tools" >Tools</option>
+<option value="toys-dolls-games-puzzles" >Toys, Dolls, Games &amp; Puzzles</option>
+<option value="transportation-and-vehicles" >Transportation and Vehicles</option>
+<option value="uncategorized" >Uncategorized</option>
+</select>
+
+                
+                <button class="wpButton yellowBtn" form="searchBarForm_m" type="submit"><i class="fas fa-search" aria-label="Search"></i></button>
+            </div>
+        </div>
+    </form>
+
+</div>
+
+<script type="text/javascript" defer>
+
+        
+            window.SUGGESTER_DATA = {
+                searchType: 'INVENTORY',
+            }
+        
+</script>
+
+<script defer>
+    window.TOP_SEARCHBAR = {
+        searchType: 'INVENTORY',
+        isLoggedIn: false,
+    }
+
+    
+
+    window.SEARCH_TYPE = {
+        inventory: 'INVENTORY',
+        marks: 'MARKS',
+        library: 'LIBRARY',
+        dictionary: 'DICTIONARY',
+    }
+</script>
+
+
+                        </div>
+                    
+
+                    
+
+
+                    
+                        <div class="account-trigger" id="wpMyWorthPointBtn_m">
+                            <i class="far fa-user"></i>
+                            
+<ul class="dropdown-menu">
+
+    
+        
+            
+        
+
+        <a href="/app/login/auth?parentUrl=%2Fworthopedia%2Fsuperb-kit-built-brass-lner-holden-248606811" rel="nofollow">
+            <button class="sign-in-button wpButton" id="wpSignInBtn_m">
+                Log In
+            </button>
+        </a>
+        
+            <a href="/product/index">
+                <button class="try-for-free-button  wpButton primaryBtn" id="wpTryForFreeBtn_m">
+                    Try for free
+                </button>
+            </a>
+        
+    
+
+    
+</ul>
+                        </div>
+                    
+
+                    
+                        <div
+                            class="nav-trigger visible-xs-inline-block visible-sm-inline-block">
+                            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                                    data-target="#header-menu" id="navbarMenuButton" aria-label="Navbar Toggle">
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <i class="fal fa-times" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    
+                </div>
+            
+        </div>
+    </header>
+
+    
+        <div class="nav-search-container container">
+            
+
+    <ul class="nav-menu">
+        <li id="wpPriceGuideListBtn_d" class="links">
+            <a href="/worthopedia" class="nav-link">Price Guide</a>
+        </li>
+
+        <li id="wpMarksListBtn_d" class="links">
+            <a href="/marks" class="nav-link">Marks</a>
+        </li>
+
+        <li id="wpLibraryListBtn_d" class="links">
+            <a href="/library" class="nav-link">Library</a>
+        </li>
+
+        <li id="wpDictionaryListBtn_d" class="links">
+            <a href="/dictionary" class="nav-link">Dictionary</a>
+        </li>
+
+        <li id="wpVaultListBtn_d" class="links">
+            <a href="/vault" class="nav-link">Vault</a>
+        </li>
+
+        <li id="wpAuctionsListBtn_d" class="links dropdown">
+        <a href="/live-auctions/events" class="nav-link dropdown-toggle auctions-toggle" data-toggle="dropdown">Live Partner Auctions</a>
+            <ul class="dropdown-menu">
+                <li><a href="/live-auctions/events" id="wpAuctionEventsBtn_d">Live Auction Events</a></li>
+                <li><a href="/live-auctions/items" id="wpAuctionItemsBtn_d">Live Auction Items</a></li>
+                <li><a href="/data-partners" id="wpIndustryPartnersBtn_d">Our Industry Partners</a></li>
+            </ul>
+        </li>
+
+        <li id="wpBlogListBtn_d" class="links dropdown">
+            <a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown">Blog</a>
+            <ul class="dropdown-menu">
+                <li><a href="/articles/searchResults" id="wpArticleListBtn_d">Articles</a></li>
+                <li><a href="/articles/searchResults?categories=media" id="wpVideoAndPodcastListBtn_d">WorthPoint Media</a></li>
+                <li><a href="/newsletter-landing-page" id="wpWorthpointInsiderBtn_d">Newsletter Signup</a></li>
+                <li><a href="/indices" id="wpIndicesBtn_d">WorthPoint Indices</a></li>
+            </ul>
+        </li>
+    </ul>
+
+
+        </div>
+    
+</div>
+
+
+
+
+<div class="mobile-navigation">
+    
+
+    <ul class="nav-menu">
+        <li id="wpPriceGuideListBtn_m" class="links">
+            <a href="/worthopedia" class="nav-link">Price Guide</a>
+        </li>
+
+        <li id="wpMarksListBtn_m" class="links">
+            <a href="/marks" class="nav-link">Marks</a>
+        </li>
+
+        <li id="wpLibraryListBtn_m" class="links">
+            <a href="/library" class="nav-link">Library</a>
+        </li>
+
+        <li id="wpDictionaryListBtn_m" class="links">
+            <a href="/dictionary" class="nav-link">Dictionary</a>
+        </li>
+
+        <li id="wpVaultListBtn_m" class="links">
+            <a href="/vault" class="nav-link">Vault</a>
+        </li>
+
+        <li id="wpAuctionsListBtn_m" class="links dropdown">
+        <a href="/live-auctions/events" class="nav-link dropdown-toggle auctions-toggle" data-toggle="dropdown">Live Partner Auctions</a>
+            <ul class="dropdown-menu">
+                <li><a href="/live-auctions/events" id="wpAuctionEventsBtn_m">Live Auction Events</a></li>
+                <li><a href="/live-auctions/items" id="wpAuctionItemsBtn_m">Live Auction Items</a></li>
+                <li><a href="/data-partners" id="wpIndustryPartnersBtn_m">Our Industry Partners</a></li>
+            </ul>
+        </li>
+
+        <li id="wpBlogListBtn_m" class="links dropdown">
+            <a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown">Blog</a>
+            <ul class="dropdown-menu">
+                <li><a href="/articles/searchResults" id="wpArticleListBtn_m">Articles</a></li>
+                <li><a href="/articles/searchResults?categories=media" id="wpVideoAndPodcastListBtn_m">WorthPoint Media</a></li>
+                <li><a href="/newsletter-landing-page" id="wpWorthpointInsiderBtn_m">Newsletter Signup</a></li>
+                <li><a href="/indices" id="wpIndicesBtn_m">WorthPoint Indices</a></li>
+            </ul>
+        </li>
+    </ul>
+
+
+    <div class="social-icons-wrapper">
+    <div class="socialIcons">
+        <a target="_blank" rel="noopener" href="https://www.facebook.com/WorthPoint" title="WorthPoint Facebook Page" class="wpIconButton fab fa-facebook-f"></a>
+        <a target="_blank" rel="noopener" href="https://X.com/WorthPoint" title="WorthPoint X Page" class="wpIconButton fa-brands fa-x-twitter"></a>
+        <a target="_blank" rel="noopener" href="https://www.pinterest.com/WorthPoint/" title="WorthPoint Pinterest Page" class="wpIconButton fab fa-pinterest-p"></a>
+        <a target="_blank" rel="noopener" href="https://www.youtube.com/user/WorthPoint" title="WorthPoint Youtube Page" class="wpIconButton fab fa-youtube"></a>
+        <a target="_blank" rel="noopener" href="https://www.linkedin.com/company/worthpoint" title="WorthPoint LinkedIn Page" class="wpIconButton fab fa-linkedin-in"></a>
+        <a target="_blank" rel="noopener" href="https://www.instagram.com/worthpoint/" title="Go To Instagram WorthPoint" class="wpIconButton fab fa-instagram"></a>
+    </div>
+</div>
+    <div class="mobile-buttons-wrapper">
+    <a title="Appstore" href="https://apps.apple.com/app/id1472512649" rel="noopener" target="_blank">
+        <img src="https://static.worthpoint.com/assets/images/appstore-fd6ba71eae6d1ae009f221d741da0b09.png" alt="appstore"/>
+    </a>
+    <a
+            title="GooglePlay"
+            href="https://play.google.com/store/apps/details?id=com.worthpoint.priceguide&hl=en"
+            rel="noopener"
+            target="_blank">
+        <img src="https://static.worthpoint.com/assets/images/googleplay-e9eeb5e7902bf21406a19723e28b410c.png" alt="google play"/>
+    </a>
+</div>
+</div>
+
+<script type="text/javascript" defer>
+    window.DYNAMIC_HEADER_EFFECT_DATA = {
+        logoMobile: "https://static.worthpoint.com/assets/img/WP-logo-2019-mobile-42236c97ca52498b0e72248cce717183.svg",
+        logoDesktop: "https://static.worthpoint.com/assets/img/WP-logo-2021-cf46a0cfc631d5ee06a11654feefb74f.svg"
+    }
+</script>
+
+<div class="button-go-up">
+    <i class="fa fa-angle-up"></i>
+</div>
+
+
+
+
+<script type="text/javascript" defer>
+
+    function addPostMessageListener(f) {
+        var eventMethod = window.addEventListener ? "addEventListener" : "attachEvent";
+        var eventer = window[eventMethod];
+        var messageEvent = eventMethod == "attachEvent" ? "onmessage" : "message";
+        eventer(messageEvent, f, false);
+    }
+
+
+    //iframe height listener
+    addPostMessageListener(function (e) {
+        if (e.origin == "https://www.worthpoint.com") {
+            if (e.data && e.data.id && e.data.height) {
+                $("#" + e.data.id).css("height", e.data.height);
+            }
+        }
+    });
+
+</script>
+
+
+<div class="site-container">
+    
+    <!--Content box begins -->
+    
+
+
+<div id="errorFavoriteModal" class="generic-modal generic-modal--hidden">
+    <div class="generic-modal__icon">
+        <span class="fa-stack fa-2x">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <span class="fas fa-stack-1x fa-inverse fa-exclamation-triangle"></span>
+        </span>
+    </div>
+
+    <div class="generic-modal__title">
+        Save to favorites
+    </div>
+
+    <div class="generic-modal__description">
+        Please login to save your item as a favorite.
+    </div>
+
+    
+        <div class="generic-modal__actions">
+            
+
+            
+
+            
+                <a href="/app/login/auth" rel="nofollow" class="login-link">
+                    <button type="button" class="wpButton primaryBtn generic-modal__action generic-modal__submit generic-modal__action--full-width">Continue</button>
+                </a>
+            
+        </div>
+    
+</div>
+<div class="container-detail">
+    <div>
+        <div class="main-content detail">
+            <!-- MIDDLE SECTION STARTS HERE -->
+            <div class="row item-details">
+
+                <div class="item-detail-container">
+                    
+                        <div class="breadcrumbs-container">
+                            <!-- 2. Breadcrumbs -->
+                            <!-- specifying model due to the fact that the <parameter /> tag won't work: pageProperty() fails in rendered template -->
+                            <div class="breadcrumbs">
+    <div class="breadcrumb-wrappper">
+        <ul class="breadcrumb">
+            <li>
+                
+                
+                    <a class="breadcrumb-link" href="/">Home</a>
+                    <span class="divider">&gt;</span>
+
+                    
+                        <a class="breadcrumb-link" href="/worthopedia">Price Guide</a>
+                        
+                            <span class="divider">&gt;</span>
+                            <a class="breadcrumb-link"
+                               href="/worthopedia/category/toys-dolls-games-puzzles">Toys, Dolls, Games &amp; Puzzles</a>
+                        
+                    
+                
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+                        </div>
+                    
+
+                    <div class="title-detail">
+                        <h1>SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69</h1>
+                    </div>
+
+                    <div class="row">
+                        <!-- message -->
+                        
+                        <!-- //message -->
+
+                        <div class="left-sidebar">
+                            <div class="gallery-container item-detail-gallery-container">
+
+                                
+                                    
+                                    
+                                        
+                                    
+                                    <div class="big-carousel">
+                                        
+                                            
+                                            <div class="big-carousel__item">
+                                                <a href="https://thumbs.worthpoint.com/zoom/images1/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                   title="Item SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 1/4)"
+                                                   data-lightbox="zoom-image">
+                                                    <img
+                                                        src="https://thumbs.worthpoint.com/zoom/images1/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        data-src="https://thumbs.worthpoint.com/zoom/images1/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        onerror="imgError(this)"
+                                                        alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 1/4)"
+                                                        class="slick-image "
+                                                    />
+                                                    <noscript>
+                                                        <img
+                                                            src="https://thumbs.worthpoint.com/zoom/images1/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 1/4)"
+                                                        />
+                                                    </noscript>
+                                                </a>
+                                            </div>
+                                        
+                                            
+                                            <div class="big-carousel__item">
+                                                <a href="https://thumbs.worthpoint.com/zoom/images2/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                   title="Item SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 2/4)"
+                                                   data-lightbox="zoom-image">
+                                                    <img
+                                                        src="https://thumbs.worthpoint.com/zoom/images2/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        data-src="https://thumbs.worthpoint.com/zoom/images2/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        onerror="imgError(this)"
+                                                        alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 2/4)"
+                                                        class="slick-image lazy"
+                                                    />
+                                                    <noscript>
+                                                        <img
+                                                            src="https://thumbs.worthpoint.com/zoom/images2/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 2/4)"
+                                                        />
+                                                    </noscript>
+                                                </a>
+                                            </div>
+                                        
+                                            
+                                            <div class="big-carousel__item">
+                                                <a href="https://thumbs.worthpoint.com/zoom/images3/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                   title="Item SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 3/4)"
+                                                   data-lightbox="zoom-image">
+                                                    <img
+                                                        src="https://thumbs.worthpoint.com/zoom/images3/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        data-src="https://thumbs.worthpoint.com/zoom/images3/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        onerror="imgError(this)"
+                                                        alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 3/4)"
+                                                        class="slick-image lazy"
+                                                    />
+                                                    <noscript>
+                                                        <img
+                                                            src="https://thumbs.worthpoint.com/zoom/images3/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 3/4)"
+                                                        />
+                                                    </noscript>
+                                                </a>
+                                            </div>
+                                        
+                                            
+                                            <div class="big-carousel__item">
+                                                <a href="https://thumbs.worthpoint.com/zoom/images4/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                   title="Item SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 4/4)"
+                                                   data-lightbox="zoom-image">
+                                                    <img
+                                                        src="https://thumbs.worthpoint.com/zoom/images4/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        data-src="https://thumbs.worthpoint.com/zoom/images4/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                        onerror="imgError(this)"
+                                                        alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 4/4)"
+                                                        class="slick-image lazy"
+                                                    />
+                                                    <noscript>
+                                                        <img
+                                                            src="https://thumbs.worthpoint.com/zoom/images4/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69 (image 4/4)"
+                                                        />
+                                                    </noscript>
+                                                </a>
+                                            </div>
+                                        
+                                    </div>
+                                
+
+                                
+                                <div class="carousel-wrapper left-align-slick">
+                                    <div class="slick-carousel">
+                                        <ul id="gallery1">
+                                            
+                                                <li>
+                                                    <a class="thumbs active"
+                                                       style="background-image: url('https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn');">
+                                                        <img
+                                                            width="104"
+                                                            height="71"
+                                                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                                            data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"
+                                                            onerror="imgError(this);"
+                                                            class="lazy"
+                                                        />
+                                                        <noscript>
+                                                            <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn" alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"/>
+                                                        </noscript>
+                                                    </a>
+                                                </li>
+                                            
+                                                <li>
+                                                    <a class="thumbs active"
+                                                       style="background-image: url('https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMi8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn');">
+                                                        <img
+                                                            width="104"
+                                                            height="71"
+                                                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                                            data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMi8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"
+                                                            onerror="imgError(this);"
+                                                            class="lazy"
+                                                        />
+                                                        <noscript>
+                                                            <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMi8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn" alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"/>
+                                                        </noscript>
+                                                    </a>
+                                                </li>
+                                            
+                                                <li>
+                                                    <a class="thumbs active"
+                                                       style="background-image: url('https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMy8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn');">
+                                                        <img
+                                                            width="104"
+                                                            height="71"
+                                                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                                            data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMy8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"
+                                                            onerror="imgError(this);"
+                                                            class="lazy"
+                                                        />
+                                                        <noscript>
+                                                            <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMy8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn" alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"/>
+                                                        </noscript>
+                                                    </a>
+                                                </li>
+                                            
+                                                <li>
+                                                    <a class="thumbs active"
+                                                       style="background-image: url('https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzNC8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn');">
+                                                        <img
+                                                            width="104"
+                                                            height="71"
+                                                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                                            data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzNC8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn"
+                                                            alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"
+                                                            onerror="imgError(this);"
+                                                            class="lazy"
+                                                        />
+                                                        <noscript>
+                                                            <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzNC8zNjAvMDkxMS8wNy8zNjBfZDlkOGI0MjFmZTA2MDA2YTQwZTUxMzM5Mzc1NTZjNTguanBn" alt="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"/>
+                                                        </noscript>
+                                                    </a>
+                                                </li>
+                                            
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+
+                        <div class="product-details">
+                            <div class="details-row-ads">
+                                <div class="details-row">
+                                    <div class="column column-1">
+                                        <div class="pricing-history">Pricing & History</div>
+
+                                        <ul class="details-container">
+                                            
+
+<script type="text/javascript" defer>
+    window.PRICE_FIELD_DATA = {
+        isLoggedIn: false,
+        isTrialUser: false,
+        alreadyCheckedItem: false,
+    };
+
+    
+</script>
+                                            
+                                                <li class="price-detail bottomSpace">
+                                                    <span class="label no-grid">Sold for</span>
+                                                    <span class="result notlogin">
+                                                        <div class="inner">
+                                                            <a href="/product/index?returnPage=%2Fworthopedia%2Fsuperb-kit-built-brass-lner-holden-248606811" rel="nofollow" data-location="Worthopedia Detail Page" class="wpButton primaryBtn free-trial-button">Start Free Trial</a> or  <a href="/app/login/auth?parentUrl=%2Fworthopedia%2Fsuperb-kit-built-brass-lner-holden-248606811" rel="nofollow">
+                                                            <span class="wpGoldLink signInBtn">
+                                                                Sign In
+                                                            </span>
+                                                        </a> to see what it's worth.
+                                                        </div>
+                                                    </span>
+                                                </li>
+                                            
+                                            <li class="bottomSpace">
+                                                <span class="label">Sold Date</span>
+                                                
+                                            </li>
+                                            <li>
+                                                <span class="label">Source</span>
+                                                
+                                                    <span class="result">
+                                                        
+                                                            <p>Online Marketplace</p>
+                                                        
+                                                    </span>
+                                                
+                                            </li>
+                                            
+                                        </ul>
+                                        <div class="row description-row">
+                                            <div class="col-sm-12 description">
+                                                <div class="description-body">
+                                                    <span class="first-half">SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER CLASS S69 4-6-0 LOCO This auction is for a superb boxed OO gauge brasskit built LNER Holden Class B12 Ex GER Class S69 4-6-0 loco, running number 8533. The loco has tender wheel contacts. It has been test run before this sale and it runs very well. Altogether a simply superb loco with excellent detailing.  I am always listing new items so please remember to check them out and add me to your favourites to get an e-mail every time I list.  My auctions are always no reserve auctions and I never end them early to accept &#39;buy it now&#39; offers, so please don&#39;t ask.  Please, please, if you intend to bid on more than one item send me a message saying so and let me know when you have finished buying. Don&#39;t pay until you receive my invoice combining postage - it saves you money!! If you don&#39;t tell me what you intend doing I can&#39;t help you. If you do tell me you will find me the most helpful of sellers.  The estimated UK Special Delivery postage for this item is £8.00 due to its weight. I will combine postage on multiple purchases and I do try to ensure that you only pay the actual postage but see the note above.  Please let me know if you intend to bid on more than one item and then let me know when you have finished bidding: I won&#39;t ask for payment until you say you have finished bidding. </span>
+                                                    
+                                                        <span class="second-half hidden">If you don&#39;t contact me your first purchase will be followed by an invoice. Always wait for an invoice before paying - it may well save you money - the postage above is an estimate - it may be cheaper once the item is packed.  If you underpay postage the item will not be despatched until the balance, however small, is paid. I obtain proof of posting for every item. Purchases totalling over £30 in value individually or collectively will be sent Special Delivery because only SD will give adequate insurance to protect us both. Be happy with your purchase and if there is a problem please let me know. I stand or fall on the feedback you and others leave; please check it before you buy it should reassure you!  Pay by credit card direct if you wish, we are credit card merchants - ask for a phone number.  ITEMS MUST BE PAID FOR WITHIN 4 DAYS OF THE AUCTION ENDING. PLEASE DO NOT BID UNLESS YOU INTEND TO ABIDE BY MY CONDITIONS OF SALE.</span>
+                                                        <a id="showHide">read more</a>
+                                                    
+                                                </div>
+                                                
+                                            </div>
+                                        </div>
+                                        <div class="copyright-info">
+                                            <div class="social-media" align="left">
+                                                <!-- sharingbuttons BEGIN -->
+                                                <!-- Sharingbutton Facebook -->
+<a class="resp-sharing-button__link" href="https://facebook.com/sharer/sharer.php?u=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811" target="_blank"
+   rel="noopener" aria-label="" data-channel="Facebook">
+    <div class="resp-sharing-button resp-sharing-button--facebook resp-sharing-button--small">
+        <div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M18.77 7.46H14.5v-1.9c0-.9.6-1.1 1-1.1h3V.5h-4.33C10.24.5 9.5 3.44 9.5 5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4z" />
+            </svg>
+        </div>
+    </div>
+</a>
+
+<!-- Sharingbutton X -->
+<a class="resp-sharing-button__link" href="https://X.com/intent/tweet/?text=SUPERB+KIT+BUILT+BRASS+LNER+HOLDEN+CLASS+B12+Ex+GER+S69&amp;url=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811"
+   target="_blank" rel="noopener" aria-label="" data-channel="X">
+    <div class="resp-sharing-button resp-sharing-button--twitter resp-sharing-button--small">
+        <div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/>
+            </svg>
+        </div>
+    </div>
+</a>
+
+<!-- Sharingbutton LinkedIn -->
+<a class="resp-sharing-button__link"
+   href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811"
+   target="_blank" rel="noopener" aria-label="" data-channel="LinkedIn">
+    <div class="resp-sharing-button resp-sharing-button--tumblr resp-sharing-button--small">
+        <div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 50 50">
+                <path d="M41,4H9C6.24,4,4,6.24,4,9v32c0,2.76,2.24,5,5,5h32c2.76,0,5-2.24,5-5V9C46,6.24,43.76,4,41,4z M17,20v19h-6V20H17z M11,14.47c0-1.4,1.2-2.47,3-2.47s2.93,1.07,3,2.47c0,1.4-1.12,2.53-3,2.53C12.2,17,11,15.87,11,14.47z M39,39h-6c0,0,0-9.26,0-10 c0-2-1-4-3.5-4.04h-0.08C27,24.96,26,27.02,26,29c0,0.91,0,10,0,10h-6V20h6v2.56c0,0,1.93-2.56,5.81-2.56 c3.97,0,7.19,2.73,7.19,8.26V39z"></path>
+            </svg>
+        </div>
+    </div>
+</a>
+
+<!-- Sharingbutton E-Mail -->
+<a class="resp-sharing-button__link" href="mailto:?subject=SUPERB+KIT+BUILT+BRASS+LNER+HOLDEN+CLASS+B12+Ex+GER+S69&amp;body=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811" target="_self" rel="noopener"
+   aria-label="" data-channel="Email">
+    <div class="resp-sharing-button resp-sharing-button--email resp-sharing-button--small">
+        <div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M22 4H2C.9 4 0 4.9 0 6v12c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zM7.25 14.43l-3.5 2c-.08.05-.17.07-.25.07-.17 0-.34-.1-.43-.25-.14-.24-.06-.55.18-.68l3.5-2c.24-.14.55-.06.68.18.14.24.06.55-.18.68zm4.75.07c-.1 0-.2-.03-.27-.08l-8.5-5.5c-.23-.15-.3-.46-.15-.7.15-.22.46-.3.7-.14L12 13.4l8.23-5.32c.23-.15.54-.08.7.15.14.23.07.54-.16.7l-8.5 5.5c-.08.04-.17.07-.27.07zm8.93 1.75c-.1.16-.26.25-.43.25-.08 0-.17-.02-.25-.07l-3.5-2c-.24-.13-.32-.44-.18-.68s.44-.32.68-.18l3.5 2c.24.13.32.44.18.68z" />
+            </svg>
+        </div>
+    </div>
+</a>
+
+<!-- Sharingbutton Pinterest -->
+<a class="resp-sharing-button__link"
+   href="https://pinterest.com/pin/create/button/?url=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811&amp;media=https://thumbs.worthpoint.com/zoom/images1/360/0911/07/superb-kit-built-brass-lner-holden_360_d9d8b421fe06006a40e5133937556c58.jpg&amp;description=SUPERB+KIT+BUILT+BRASS+LNER+HOLDEN+CLASS+B12+Ex+GER+S69"
+   target="_blank" rel="noopener" aria-label="" data-channel="Pinterest">
+    <div class="resp-sharing-button resp-sharing-button--pinterest resp-sharing-button--small">
+        <div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12.14.5C5.86.5 2.7 5 2.7 8.75c0 2.27.86 4.3 2.7 5.05.3.12.57 0 .66-.33l.27-1.06c.1-.32.06-.44-.2-.73-.52-.62-.86-1.44-.86-2.6 0-3.33 2.5-6.32 6.5-6.32 3.55 0 5.5 2.17 5.5 5.07 0 3.8-1.7 7.02-4.2 7.02-1.37 0-2.4-1.14-2.07-2.54.4-1.68 1.16-3.48 1.16-4.7 0-1.07-.58-1.98-1.78-1.98-1.4 0-2.55 1.47-2.55 3.42 0 1.25.43 2.1.43 2.1l-1.7 7.2c-.5 2.13-.08 4.75-.04 5 .02.17.22.2.3.1.14-.18 1.82-2.26 2.4-4.33.16-.58.93-3.63.93-3.63.45.88 1.8 1.65 3.22 1.65 4.25 0 7.13-3.87 7.13-9.05C20.5 4.15 17.18.5 12.14.5z" />
+            </svg>
+        </div>
+    </div>
+</a>
+
+                                                <!-- sharingbuttons END -->
+                                            </div>
+
+                                            <div class="alert-container">
+                                                <div class="pgray2">
+                                                    Items in the Price Guide are obtained exclusively from licensors and partners solely for our members’ research needs.
+                                                </div>
+                                                <div>
+                                                    <a id="clickme">Flag item for content or copyright</a>
+                                                </div>
+                                            </div>
+
+                                            <div id="book">
+                                                <span class="pgray">
+                                                    If this item contains incorrect or inappropriate information please <a
+                                                    class="rednav" rel="nofollow"
+                                                    href="https://www.worthpoint.com/about-item-review?URL=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811">contact us here to flag it for review.</a><br><br>
+
+                                                    If you are the originator/copyright holder of this photo/item and would prefer it be excluded from our community, <a
+                                                    class="rednav" rel="nofollow"
+                                                    href="https://www.worthpoint.com/about-item-removal?URL=https://www.worthpoint.com/worthopedia/superb-kit-built-brass-lner-holden-248606811">contact us here for removal</a>.
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                
+                                        
+        
+        <div class="ads-banner-container">
+            <div id='div-gpt-ad-1717365980222-0' style='min-width: 300px; min-height: 250px;'>
+                <script>
+                    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1717365980222-0'); });
+                </script>
+            </div>
+        </div>
+    
+
+                                
+                                <div id="shopping-assistant-mount"
+                                     data-endpoint="/liveLots/getItemShoppingAssistant"
+                                     data-title="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="row rel-items" id="rel-items">
+                        
+                            <div class="bottom-listings similar-items">
+                                <h4><span>Similar Items</span></h4>
+                                <div class="carousel-items-wrapper custom-carousel">
+    <div class="similar-items-carousel thumbnails-bottom">
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-0">
+                <a href="mcgowan-models-locomotive-tender-kit-486027265" title="McGowan Models locomotive and tender kit LNER B12 GER S69" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMTExMy8xNy8zNjBfNjUyNzk0YzI4ZWQ5NjY5NWE0NmRiOGQwYmYzMjI5NmUuanBn"
+                                alt="McGowan Models locomotive and tender kit LNER B12 GER S69"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMTExMy8xNy8zNjBfNjUyNzk0YzI4ZWQ5NjY5NWE0NmRiOGQwYmYzMjI5NmUuanBn" alt="McGowan Models locomotive and tender kit LNER B12 GER S69">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">McGowan Models Locomotive And Tender Kit LNER B12 GER S69</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-1">
+                <a href="superb-brass-kit-pro-built-lner-6-423975609" title="SUPERB RARE BRASS KIT PRO BUILT - LNER 4-6-0 Holden B12 (GER Class S69) No1577" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDExMy8yNS8zNjBfNzdjYTlhOTU5N2RkNmUyNmFjOWZkNDc0M2E0NjUwMzAuanBn"
+                                alt="SUPERB RARE BRASS KIT PRO BUILT - LNER 4-6-0 Holden B12 (GER Class S69) No1577"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDExMy8yNS8zNjBfNzdjYTlhOTU5N2RkNmUyNmFjOWZkNDc0M2E0NjUwMzAuanBn" alt="SUPERB RARE BRASS KIT PRO BUILT - LNER 4-6-0 Holden B12 (GER Class S69) No1577">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">SUPERB RARE BRASS KIT PRO BUILT - LNER 4-6-0 Holden B12 (GER Class S69)</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-2">
+                <a href="hornby-ex-ger-holden-class-s69-ne-1093268468" title="Hornby Ex GER Holden Class S69 NE North Eastern Black livery Class B12 &quot;7476" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMTAxNC8wNS8zNjBfNzMzNzVlMDYyNzE2MjllNmEwYWI2NzNhNzIzZjVkZDguanBn"
+                                alt="Hornby Ex GER Holden Class S69 NE North Eastern Black livery Class B12 &quot;7476"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMTAxNC8wNS8zNjBfNzMzNzVlMDYyNzE2MjllNmEwYWI2NzNhNzIzZjVkZDguanBn" alt="Hornby Ex GER Holden Class S69 NE North Eastern Black livery Class B12 &quot;7476">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Hornby Ex GER Holden Class S69 NE North Eastern Black Livery Class B12 &quot;</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-3">
+                <a href="hornby-00-gauge-lner-class-b12-500017016" title="Hornby 00 Gauge LNER Class B12 Locomotive and Tender 8509 - Hornby R150" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDExNC8yMi8zNjBfZmMxMGExODI2ZWU5ZDk4MmM1MDcyMTgxYjBlZjk2NWUuanBn"
+                                alt="Hornby 00 Gauge LNER Class B12 Locomotive and Tender 8509 - Hornby R150"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDExNC8yMi8zNjBfZmMxMGExODI2ZWU5ZDk4MmM1MDcyMTgxYjBlZjk2NWUuanBn" alt="Hornby 00 Gauge LNER Class B12 Locomotive and Tender 8509 - Hornby R150">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Hornby 00 Gauge LNER Class B12 Locomotive And Tender 8509 - Hornby R150</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-4">
+                <a href="hornby-oo-6-ger-b12-class-loco-1567-162009919" title="Hornby OO 4-6-0 GER B12 Class Loco 1567 LNER Black" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDUxMS8yOC8zNjBfYjY5YTAzYzZkYzIyNmY1N2VkM2I4MjMyMjNmMmJiNmQuanBn"
+                                alt="Hornby OO 4-6-0 GER B12 Class Loco 1567 LNER Black"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDUxMS8yOC8zNjBfYjY5YTAzYzZkYzIyNmY1N2VkM2I4MjMyMjNmMmJiNmQuanBn" alt="Hornby OO 4-6-0 GER B12 Class Loco 1567 LNER Black">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Hornby OO 4-6-0 GER B12 Class Loco 1567 LNER Black</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-5">
+                <a href="mcgowans-models-white-metal-kit-lner-250515158" title="McGOWANS MODELS WHITE METAL KIT FOR AN LNER B12/3 ExGER S69 LOCO ONLY" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMTIxMS8wNi8zNjBfNjRmNjZjYmQzMTEzODE2NjcyZWUwNmU3YzY4ZDc5ZWYuanBn"
+                                alt="McGOWANS MODELS WHITE METAL KIT FOR AN LNER B12/3 ExGER S69 LOCO ONLY"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMTIxMS8wNi8zNjBfNjRmNjZjYmQzMTEzODE2NjcyZWUwNmU3YzY4ZDc5ZWYuanBn" alt="McGOWANS MODELS WHITE METAL KIT FOR AN LNER B12/3 ExGER S69 LOCO ONLY">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">McGOWANS MODELS WHITE METAL KIT FOR AN LNER B12/3 ExGER S69 LOCO ONLY</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-6">
+                <a href="hornby-r3544-oo-lner-b12-class-6-era-3775340698" title="Hornby R3544 OO LNER B12 Class 4-6-0 Era 3 Steam Locomotive #8527" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8xLzEyMjAvMjcvMV8wNmU2MmYzNjFkODAwYzQ1NzAwNzM5NDc0ODYzZTJhNS5qcGc"
+                                alt="Hornby R3544 OO LNER B12 Class 4-6-0 Era 3 Steam Locomotive #8527"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8xLzEyMjAvMjcvMV8wNmU2MmYzNjFkODAwYzQ1NzAwNzM5NDc0ODYzZTJhNS5qcGc" alt="Hornby R3544 OO LNER B12 Class 4-6-0 Era 3 Steam Locomotive #8527">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Hornby R3544 OO LNER B12 Class 4-6-0 Era 3 Steam Locomotive #8527</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-7">
+                <a href="tri-ang-kit-built-oo-gauge-lner-ger-537431625" title="TRI-ANG/KIT BUILT OO GAUGE LNER/GER HOLDEN B12 4-6-0 LOCO &quot;8565&quot; WEATHERED" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDYxNC8yOS8zNjBfMGY4YmYxMGZjZjYxZTU2ODAyYTVlMzUyOTdhZGM5YmQuanBn"
+                                alt="TRI-ANG/KIT BUILT OO GAUGE LNER/GER HOLDEN B12 4-6-0 LOCO &quot;8565&quot; WEATHERED"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDYxNC8yOS8zNjBfMGY4YmYxMGZjZjYxZTU2ODAyYTVlMzUyOTdhZGM5YmQuanBn" alt="TRI-ANG/KIT BUILT OO GAUGE LNER/GER HOLDEN B12 4-6-0 LOCO &quot;8565&quot; WEATHERED">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Tri-ang/kit Built Oo Gauge Lner/ger Holden B12 4-6-0 Loco &quot;8565&quot; Weather</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-8">
+                <a href="mcgowan-holden-ger-lner-br-b12-loco-6-428073083" title="McGowan Holden GER LNER BR B12/2 Loco 4-6-0 Full Kit Romford Wheels - Good Cond" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDMxMy8xMC8zNjBfYWUyMmM0MDY0NmVjMTEzOGRhYjE2YjI4Njg5YzEwZmYuanBn"
+                                alt="McGowan Holden GER LNER BR B12/2 Loco 4-6-0 Full Kit Romford Wheels - Good Cond"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDMxMy8xMC8zNjBfYWUyMmM0MDY0NmVjMTEzOGRhYjE2YjI4Njg5YzEwZmYuanBn" alt="McGowan Holden GER LNER BR B12/2 Loco 4-6-0 Full Kit Romford Wheels - Good Cond">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">McGowan Holden GER LNER BR B12/2 Loco 4-6-0 Full Kit Romford Wheels - Go</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-9">
+                <a href="hornby-r150-ger-class-b12-6-loco-plus-512339109" title="HORNBY R150 GER CLASS B12 4-6-0 LOCO PLUS TENDER GOOD CONDITION" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDMxNC8wNS8zNjBfMzBmN2IxMGNiOGVjZjJmYzNjNjUzMWIyMmE4ZmQ2YTAuanBn"
+                                alt="HORNBY R150 GER CLASS B12 4-6-0 LOCO PLUS TENDER GOOD CONDITION"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDMxNC8wNS8zNjBfMzBmN2IxMGNiOGVjZjJmYzNjNjUzMWIyMmE4ZmQ2YTAuanBn" alt="HORNBY R150 GER CLASS B12 4-6-0 LOCO PLUS TENDER GOOD CONDITION">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Hornby R150 Ger Class B12 4-6-0 Loco Plus Tender Good Condition</span>
+                    </p>
+                </a>
+            </div>
+
+        
+    </div>
+</div>
+                            </div>
+                        
+                        
+                            <div class="bottom-listings more-items-from-source">
+                                <h4><span data-testid="similar-items-title">More Items From Online Marketplace</span></h4>
+                                <div class="carousel-items-wrapper custom-carousel">
+    <div class="similar-items-carousel thumbnails-bottom">
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-0">
+                <a href="rosie-jim-248606863" title="rosie and jim" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfY2VlZGFhMTliOWU2ZTY5NGY3ZTQ0NDI1OWUzOWI4YjEuanBn"
+                                alt="rosie and jim"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfY2VlZGFhMTliOWU2ZTY5NGY3ZTQ0NDI1OWUzOWI4YjEuanBn" alt="rosie and jim">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Rosie And Jim</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-1">
+                <a href="antonio-juan-doll-23-blue-eyes-248606852" title="Antonio Juan Doll 23&quot; Blue Eyes" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfMWIwMjFjZjc0NWY0YjJhN2RjYTY4OWYwNTdkM2M5OWEuanBn"
+                                alt="Antonio Juan Doll 23&quot; Blue Eyes"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfMWIwMjFjZjc0NWY0YjJhN2RjYTY4OWYwNTdkM2M5OWEuanBn" alt="Antonio Juan Doll 23&quot; Blue Eyes">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Antonio Juan Doll 23&quot; Blue Eyes</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-2">
+                <a href="job-lot-strongbow-items-mats-capes-248606768" title="Job Lot of NEW STRONGBOW ITEMS - MATS, Capes, T-Shirts" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfODYzZTJhNGVmNmU1YzQzYjcwYjcwMmNiM2IyYTJjODYuanBn"
+                                alt="Job Lot of NEW STRONGBOW ITEMS - MATS, Capes, T-Shirts"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfODYzZTJhNGVmNmU1YzQzYjcwYjcwMmNiM2IyYTJjODYuanBn" alt="Job Lot of NEW STRONGBOW ITEMS - MATS, Capes, T-Shirts">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Job Lot Of NEW STRONGBOW ITEMS - MATS, Capes, T-Shirts</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-3">
+                <a href="comical-speckled-hen-metal-248606770" title="COMICAL OLD SPECKLED HEN METAL ADVERTISING SIGN NEW" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfM2U5MmQzOTUzOTgyNDA0MmUwM2YwNDUzMTVhMDhiYzguanBn"
+                                alt="COMICAL OLD SPECKLED HEN METAL ADVERTISING SIGN NEW"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfM2U5MmQzOTUzOTgyNDA0MmUwM2YwNDUzMTVhMDhiYzguanBn" alt="COMICAL OLD SPECKLED HEN METAL ADVERTISING SIGN NEW">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Comical Old Speckled Hen Metal Advertising Sign New</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-4">
+                <a href="printable-dolls-house-miniatures-cd-248606891" title="PRINTABLE DOLLS HOUSE MINIATURES ON CD-ROM" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfYWI4YjE2NWRiYzI2MDIxNWRmNDIxZmNiNTNjYWJjMGMuanBn"
+                                alt="PRINTABLE DOLLS HOUSE MINIATURES ON CD-ROM"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfYWI4YjE2NWRiYzI2MDIxNWRmNDIxZmNiNTNjYWJjMGMuanBn" alt="PRINTABLE DOLLS HOUSE MINIATURES ON CD-ROM">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Printable Dolls House Miniatures On Cd-rom</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-5">
+                <a href="vintage-tammy-doll-sleepytime-outfit-248606815" title="Vintage Tammy Doll &#39;Sleepytime&#39; Outfit Sindy interest" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfYmNjYjdmMWE5Yjk0ZjI3NmM1ZDAyODFhMzM3ZDk1NjcuanBn"
+                                alt="Vintage Tammy Doll &#39;Sleepytime&#39; Outfit Sindy interest"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfYmNjYjdmMWE5Yjk0ZjI3NmM1ZDAyODFhMzM3ZDk1NjcuanBn" alt="Vintage Tammy Doll &#39;Sleepytime&#39; Outfit Sindy interest">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Vintage Tammy Doll &#39;Sleepytime&#39; Outfit Sindy Interest</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-6">
+                <a href="large-photograph-first-life-guards-248606716" title="Large Photograph - First Life Guards - Chelsea Barracks" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfMWE2YjY0ZDNkMzg1YjhlZTQxNzA0Y2QzNWJiNTFiNWYuanBn"
+                                alt="Large Photograph - First Life Guards - Chelsea Barracks"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfMWE2YjY0ZDNkMzg1YjhlZTQxNzA0Y2QzNWJiNTFiNWYuanBn" alt="Large Photograph - First Life Guards - Chelsea Barracks">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Large Photograph - First Life Guards - Chelsea Barracks</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-7">
+                <a href="vintage-leather-cutter-marker-dixon-248606757" title="Vintage Leather Cutter/Marker by Dixon." class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfNjllZjFlZjllZWZhYTk2MGNjZDIwMWZkNzYyZTNhNDQuanBn"
+                                alt="Vintage Leather Cutter/Marker by Dixon."
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfNjllZjFlZjllZWZhYTk2MGNjZDIwMWZkNzYyZTNhNDQuanBn" alt="Vintage Leather Cutter/Marker by Dixon.">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Vintage Leather Cutter/Marker By Dixon.</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-8">
+                <a href="falkland-2000-williams-18th-birthday-248606914" title="Falkland Is 2000 Williams 18th Birthday SG 876-9 MNH" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfOTM1MDE4Y2ZiZDI5YTFkNThlNDA0MmU0NzI1MWJiZWYuanBn"
+                                alt="Falkland Is 2000 Williams 18th Birthday SG 876-9 MNH"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfOTM1MDE4Y2ZiZDI5YTFkNThlNDA0MmU0NzI1MWJiZWYuanBn" alt="Falkland Is 2000 Williams 18th Birthday SG 876-9 MNH">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Falkland Is 2000 Williams 18th Birthday SG 876-9 MNH</span>
+                    </p>
+                </a>
+            </div>
+
+        
+            <div class="item-detail item-grid grid" data-testid="similar-item-9">
+                <a href="made-germany-cigar-cutter-cigarcutter-248606752" title="Made In Germany - Cigar Cutter - Cigarcutter - FREE S/H" class="product-thumbnail">
+                    <span class="product-image">
+                        
+                            <img
+                                class="image-container slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfMmQwMmE5NWZmMjY2OTlkNTkxZmRmN2VmNDQ4M2NkMzMuanBn"
+                                alt="Made In Germany - Cigar Cutter - Cigarcutter - FREE S/H"
+                            >
+                            <noscript>
+                                <img src="https://thumbs.worthpoint.com/worthpoint/s:250:0/czM6Ly93b3J0aG9wZWRpYS9pbWFnZXMvaW1hZ2VzMS8zNjAvMDkxMS8wNy8zNjBfMmQwMmE5NWZmMjY2OTlkNTkxZmRmN2VmNDQ4M2NkMzMuanBn" alt="Made In Germany - Cigar Cutter - Cigarcutter - FREE S/H">
+                            </noscript>
+                        
+                    </span>
+
+                    <p class="info-field">
+                        <span class="product-title">Made In Germany - Cigar Cutter - Cigarcutter - FREE S/H</span>
+                    </p>
+                </a>
+            </div>
+
+        
+    </div>
+</div>
+                            </div>
+                        
+                        <div class="bottom-listings marketplace-partners hidden livelots">
+                            <div id="shoppingAssistantFrameDiv" class="hidden">
+    <form id="shopping_asst_post" method="get"
+          action="/liveLots/getItemAuctions">
+        <input type="hidden" name="id" value="248606811" />
+        <input type="hidden" name="title" value="SUPERB KIT BUILT BRASS LNER HOLDEN CLASS B12 Ex GER S69" />
+        <input type="hidden" name="keywords" value="[b12, ger, s69]" />
+    </form>
+</div>
+
+                            <h4 class="livelots__title"><span>Live Lots</span></h4>
+                            <h5 class="livelots__description">Discover and Bid on Current Inventory Available from Our Industry Partners</h5>
+                            <h6 class="livelots__subtitle">(results based on your current search)</h6>
+
+                            <div class="carousel-items-wrapper custom-carousel">
+                                <div id="marketplace-container" class="thumbnails-bottom">
+                                </div>
+                            </div>
+                        </div>
+
+                        
+    
+        
+        <div id='div-gpt-ad-1786662245868-0' style='min-width: 300px; min-height: 100px;' class="wp-incontent--mobile" align="center">
+            <script>
+                googletag.cmd.push(function() { googletag.display('div-gpt-ad-1786662245868-0'); });
+            </script>
+        </div>
+    
+
+
+
+                        
+                            <div class="bottom-listings relevant-articles">
+                                <h4><span>Relevant
+                                
+                                    Toys, Dolls, Games &amp; Puzzles
+                                
+                                Articles</span></h4>
+
+                                <div class="carousel-items-wrapper">
+                                    <div class="thumbnails-bottom row">
+                                        <div class="content-box">    <div class="relevant-article-title col-md-4 col-xs-12">
+        <a href="https://www.worthpoint.com/articles/collectibles/by-the-power-of-grayskull-what-are-the-most-valuable-vintage-masters-of-the-universe-toys" class="article-container" title="Article">
+            <div class="imageContainer">
+                <img src="https://s14171.pcdn.co/wp-content/themes/chester/assets/img/loading-spinner.gif" alt="By the Power of Grayskull! What Are the Most Valuable Vintage Masters of the Universe Toys?" data-src="https://s14171.pcdn.co/wp-content/uploads/2026/04/ha-5-177x300.jpeg.optimal.jpeg" class="lazy " />            </div>
+            <div class="text">
+                <div class="subtitle">
+                    <div class="dateContainer">April 22, 2026</div>
+                    <div class="authorContainer">by Adina Francis</div>
+                </div>
+
+                <span class="product-title">
+                    By the Power of Grayskull! What Are the Most Valuable Vintage Masters of the Universe Toys?                </span>
+            </div>
+        </a>
+    </div>
+    <div class="relevant-article-title col-md-4 col-xs-12">
+        <a href="https://www.worthpoint.com/articles/collectibles/collecting-g-i-joe-rare-action-figures-record-auction-prices-and-what-collectors-need-to-know" class="article-container" title="Article">
+            <div class="imageContainer">
+                <img src="https://s14171.pcdn.co/wp-content/themes/chester/assets/img/loading-spinner.gif" alt="Collecting G.I. Joe: Rare Action Figures, Record Auction Prices, and What Collectors Need to Know" data-src="https://s14171.pcdn.co/wp-content/uploads/2026/04/1_30a9098fd7ddd31e907cedb38d8cbeb2-239x300.jpg.optimal.jpg" class="lazy " />            </div>
+            <div class="text">
+                <div class="subtitle">
+                    <div class="dateContainer">April 2, 2026</div>
+                    <div class="authorContainer">by Matt Doherty</div>
+                </div>
+
+                <span class="product-title">
+                    Collecting G.I. Joe: Rare Action Figures, Record Auction Prices, and What Collectors Need to Know                </span>
+            </div>
+        </a>
+    </div>
+    <div class="relevant-article-title col-md-4 col-xs-12">
+        <a href="https://www.worthpoint.com/articles/collectibles/auction-insights-graded-transformers-g1-megatron-whoopi-goldbergs-tiffany-flatware-a-manguin-painting-and-minnie-evans-folk-art" class="article-container" title="Article">
+            <div class="imageContainer">
+                <img src="https://s14171.pcdn.co/wp-content/themes/chester/assets/img/loading-spinner.gif" alt="Auction Insights: Graded Transformers G1 Megatron, Whoopi Goldberg's Tiffany Flatware, a Manguin Painting, and Minnie Evans Folk Art" data-src="https://s14171.pcdn.co/wp-content/uploads/2026/03/376_a46058ae4757279c8570e8c122f02952-269x300.jpg.optimal.jpg" class="lazy " />            </div>
+            <div class="text">
+                <div class="subtitle">
+                    <div class="dateContainer">March 31, 2026</div>
+                    <div class="authorContainer">by Will Seippel</div>
+                </div>
+
+                <span class="product-title">
+                    Auction Insights: Graded Transformers G1 Megatron, Whoopi Goldberg&#8217;s Tiffany Flatware, a Manguin Painting, and Minnie Evans Folk Art                </span>
+            </div>
+        </a>
+    </div>
+</div>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                        
+                            <div class="bottom-listings similar-books">
+                                <h4><span>Similar Books</span></h4>
+                                <div class="carousel-items-wrapper">
+                                    <div class="similar-books-padding">
+                                        <div class="wp-carousel">
+    <div class="wp-carousel__slider">
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/71e67cb5-7311-4757-a3b9-ab9b5803e2bd_model-airplane-news-vol-june-1939" class="carousel-grid__wrapper" title="Model Airplane News Vol. 20 No. 6 June 1939">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/827518.png?timestamp=1785856460291"
+                                alt="Model Airplane News Vol. 20 No. 6 June 1939"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/827518.png?timestamp=1785856460291">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">Model Airplane News Vol. 20 No. 6 June 1939</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/b600c9af-3048-4715-a6b2-943779f13c91_model-airplane-news-vol-jan-1943" class="carousel-grid__wrapper" title="Model Airplane News Vol. 28 No. 1 Jan. 1943">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/829387.png?timestamp=1787486139515"
+                                alt="Model Airplane News Vol. 28 No. 1 Jan. 1943"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/829387.png?timestamp=1787486139515">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">Model Airplane News Vol. 28 No. 1 Jan. 1943</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/0891457143_decade-barbie-dolls-collectibles-1981-1991-identification-values" class="carousel-grid__wrapper" title="A Decade of Barbie Dolls and Collectibles 1981-1991  Identification &amp; Values">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/527006.png?timestamp=1639304413501"
+                                alt="A Decade of Barbie Dolls and Collectibles 1981-1991  Identification &amp; Values"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/527006.png?timestamp=1639304413501">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">A Decade Of Barbie Dolls And Collectibles 1981-1991 Identification &amp; Val</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/e7932384-6ca6-4d84-abe1-4bb898469713_model-airplane-news-vol-jan-1937" class="carousel-grid__wrapper" title="Model Airplane News Vol. 16 No. 1 Jan. 1937">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/826994.png?timestamp=1785329071639"
+                                alt="Model Airplane News Vol. 16 No. 1 Jan. 1937"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/826994.png?timestamp=1785329071639">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">Model Airplane News Vol. 16 No. 1 Jan. 1937</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/WRTP000017926_the-meccano-magazine-vol-july-1935" class="carousel-grid__wrapper" title="The Meccano Magazine, Vol. XX, No. 7, July 1935">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/571212.png?timestamp=1673363935156"
+                                alt="The Meccano Magazine, Vol. XX, No. 7, July 1935"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/571212.png?timestamp=1673363935156">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">The Meccano Magazine, Vol. XX, No. 7, July 1935</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/WRTP000017792_the-meccano-magazine-vol-viii-november-1923" class="carousel-grid__wrapper" title="The Meccano Magazine, Vol. VIII, No. 11, November 1923">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/570958.png?timestamp=1673089774312"
+                                alt="The Meccano Magazine, Vol. VIII, No. 11, November 1923"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/570958.png?timestamp=1673089774312">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">The Meccano Magazine, Vol. VIII, No. 11, November 1923</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/1574326017_doll-values-antique-modern-10th-edition" class="carousel-grid__wrapper" title="Doll Values  Antique to Modern  10th Edition">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/513141.png?timestamp=1629978945301"
+                                alt="Doll Values  Antique to Modern  10th Edition"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/513141.png?timestamp=1629978945301">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">Doll Values Antique To Modern 10th Edition</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/WRTP000004639_noble-cooley-toy-drums-banjos-rolling-hoops-tambourines-catalogue-1912" class="carousel-grid__wrapper" title="Noble &amp; Cooley Toy Drums, Banjos, Rolling Hoops, Tambourines Catalogue F9 1912">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/523140.png?timestamp=1636710721272"
+                                alt="Noble &amp; Cooley Toy Drums, Banjos, Rolling Hoops, Tambourines Catalogue F9 1912"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/523140.png?timestamp=1636710721272">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">Noble &amp; Cooley Toy Drums, Banjos, Rolling Hoops, Tambourines Catalogue F</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/00616868-b20c-462a-80c8-259092c9484a_model-airplane-news-vol-april-1953" class="carousel-grid__wrapper" title="Model Airplane News Vol. 48 No. 4 April 1953">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/832958.png?timestamp=1790151861187"
+                                alt="Model Airplane News Vol. 48 No. 4 April 1953"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/832958.png?timestamp=1790151861187">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">Model Airplane News Vol. 48 No. 4 April 1953</div>
+                    </div>
+                </a>
+            </div>
+        
+            
+
+            <div class="carousel-grid">
+                <a href="/books/WRTP000017929_the-meccano-magazine-vol-xxi-january-1936" class="carousel-grid__wrapper" title="The Meccano Magazine, Vol. XXI, No. 1, January 1936">
+                    <div class="carousel-grid__image-wrapper product-image">
+                        
+                            <img
+                                class="carousel-grid__image slick-image lazy"
+                                src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                                data-src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/571215.png?timestamp=1673363129311"
+                                alt="The Meccano Magazine, Vol. XXI, No. 1, January 1936"
+                            >
+                            <noscript>
+                                <img src="https://thumbnails.kitaboo.com/distribution/thumbnails/books/2694/2694/571215.png?timestamp=1673363129311">
+                            </noscript>
+                        
+                    </div>
+                    <div class="carousel-grid__title">
+                        <div class="carousel-grid__title__text">The Meccano Magazine, Vol. XXI, No. 1, January 1936</div>
+                    </div>
+                </a>
+            </div>
+        
+    </div>
+</div>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+        <!-- end container -->
+    </div>
+
+    <!-- Content Div ends -->
+    <div class="modal fade" id="activateMembershipModalWindow" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog wpModal" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                Activate Membership
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                    aria-hidden="true">&times;</span></button>
+            </div>
+
+            <div class="modal-body">
+                <p>Click below to begin your paid subscription.</p>
+                <p>Your credit card or PayPal account will be charged.</p>
+            </div>
+
+            <div class="modal-footer">
+                <button id="activateMembership" class="wpButton primaryBtn">Confirm</button>
+                <a href="#" data-dismiss="modal" role="button" class="wpButton secondaryBtn">Cancel</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript" defer>
+    window.addEventListener('load', function() {
+        $('#activateMembership').on('click', function () {
+            $('#activateMembershipModalWindow').modal('hide');
+            $("#activateMembershipSubmitButton").trigger('click');
+        });
+    });
+
+</script>
+    
+    
+    
+
+</div>
+
+<!-- Bottom banner -->
+<div class="container banner-bottom">
+    <div class="row">
+        <!-- template for the bottom banner -->
+        <div class="col-md-12">
+            
+                    
+        
+        <div id='div-gpt-ad-1717365980222-2' style='min-width: 970px; min-height: 250px;' class="banner-container-long-footer desktop" align="center">
+            <script>
+                googletag.cmd.push(function() { googletag.display('div-gpt-ad-1717365980222-2'); });
+            </script>
+        </div>
+
+        
+        <div id='div-gpt-ad-1786662208007-0' style='min-width: 320px; min-height: 50px;' class="banner-container-long-footer mobile" align="center">
+            <script>
+                googletag.cmd.push(function() { googletag.display('div-gpt-ad-1786662208007-0'); });
+            </script>
+        </div>
+
+        
+    
+
+            
+        </div>
+    </div>
+</div>
+
+<!--Common footer -->
+<footer class="footer-wrapper container-fluid">
+    <!-- Footer Navigation begins here -->
+    
+        <div class="social-icons-wrapper">
+    <div class="socialIcons">
+        <a target="_blank" rel="noopener" href="https://www.facebook.com/WorthPoint" title="WorthPoint Facebook Page" class="wpIconButton fab fa-facebook-f"></a>
+        <a target="_blank" rel="noopener" href="https://X.com/WorthPoint" title="WorthPoint X Page" class="wpIconButton fa-brands fa-x-twitter"></a>
+        <a target="_blank" rel="noopener" href="https://www.pinterest.com/WorthPoint/" title="WorthPoint Pinterest Page" class="wpIconButton fab fa-pinterest-p"></a>
+        <a target="_blank" rel="noopener" href="https://www.youtube.com/user/WorthPoint" title="WorthPoint Youtube Page" class="wpIconButton fab fa-youtube"></a>
+        <a target="_blank" rel="noopener" href="https://www.linkedin.com/company/worthpoint" title="WorthPoint LinkedIn Page" class="wpIconButton fab fa-linkedin-in"></a>
+        <a target="_blank" rel="noopener" href="https://www.instagram.com/worthpoint/" title="Go To Instagram WorthPoint" class="wpIconButton fab fa-instagram"></a>
+    </div>
+</div>
+    
+    
+        <div class="partners-wrapper">
+            <h6>Industry Partners</h6>
+
+            <div class="partners-images">
+                <a href="/source/universityarchives" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Logo_University Archives_1770732702548.jpeg"
+                            alt="University Archives"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Logo_University Archives_1770732702548.jpeg" alt="University Archives">
+                        </noscript>
+                    </div>
+                </a><a href="/source/auctionninja" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Screenshot 2024-11-04 at 11.02.53_1730710982789.png"
+                            alt="New Seasons Estate Sales LLC"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Screenshot 2024-11-04 at 11.02.53_1730710982789.png" alt="New Seasons Estate Sales LLC">
+                        </noscript>
+                    </div>
+                </a><a href="/source/akibagalleries" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Logo_Akiba_White Background_1767968019758.png"
+                            alt="Akiba Galleries"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Logo_Akiba_White Background_1767968019758.png" alt="Akiba Galleries">
+                        </noscript>
+                    </div>
+                </a><a href="/source/mountainvalley" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Mountain valley auction group_1661878591497.png"
+                            alt="Mountain Valley Auctions"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Mountain valley auction group_1661878591497.png" alt="Mountain Valley Auctions">
+                        </noscript>
+                    </div>
+                </a><a href="/source/dsspecialties" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Screenshot 2025-10-03 at 12.25.08 PM_1759508736785.png"
+                            alt="D &amp; S Specialties (via Auction Spear)"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Screenshot 2025-10-03 at 12.25.08 PM_1759508736785.png" alt="D &amp; S Specialties (via Auction Spear)">
+                        </noscript>
+                    </div>
+                </a><a href="/source/heritage-auctions" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Screenshot 2025-03-27 at 18.26.49_1743092824837.png"
+                            alt="Heritage Auctions"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Screenshot 2025-03-27 at 18.26.49_1743092824837.png" alt="Heritage Auctions">
+                        </noscript>
+                    </div>
+                </a><a href="/source/andrewjonesauctions" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Logo_Andrew Jones Auctions_1769009610923.jpeg"
+                            alt="Andrew Jones Auctions"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Logo_Andrew Jones Auctions_1769009610923.jpeg" alt="Andrew Jones Auctions">
+                        </noscript>
+                    </div>
+                </a><a href="/source/broadwayexchange" class="">
+                    <div class="logo-container">
+                        <img
+                            src="https://static.worthpoint.com/assets/images/loading-spinner-df9568c6b88b4622085a624018d601d8.gif"
+                            data-src="https://static.worthpoint.com/assets/datasource/images/Broadway exchange logo_1666720555906.jpg"
+                            alt="Broadway Exchange, LLC"
+                            class="lazy"
+                        >
+                        <noscript>
+                            <img src="https://static.worthpoint.com/assets/datasource/images/Broadway exchange logo_1666720555906.jpg" alt="Broadway Exchange, LLC">
+                        </noscript>
+                    </div>
+                </a>
+            </div>
+
+            <div class="view-all">
+                <a class="wpTextLink" href="/data-partners">VIEW ALL INDUSTRY PARTNERS</a>
+            </div>
+        </div>
+    
+
+    <div class="copyright-area">
+
+        <ul class="secondary-links">
+            <li><a class="unav" href="/about">About Us</a></li>
+            <li><a class="unav" href="/about-contact">Contact Us</a></li>
+            <li><a class="unav" href="/careers">Write for Us</a></li>
+            <li><a class="unav" href="/advertise-with-us">Advertising</a></li>
+            <li><a class="unav" href="/page/terms-use">Terms of Use</a></li>
+            <li><a class="unav" href="/worthpoint-privacy-policy">Privacy Policy</a></li>
+            <li><a class="unav" href="https://worthpoint.my.site.com/FAQ/s/">FAQ</a></li>
+        </ul>
+
+        <div class="copyright-wrapper">
+            <div class="wp-copyright-info">
+                © 2026 - WorthPoint Corporation | 5 Concourse Parkway, Atlanta, Georgia 30328
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script type="text/javascript" defer>
+    window.addEventListener('load', function() {
+        $('object[width="1px"][height="1px"]').css("opacity", 0);
+    })
+</script>
+
+<script defer>
+    window.addEventListener('load', function() {
+        ClearKeywordSearchScript.clearBtnToggling();
+        ClearKeywordSearchScript.clearSearchKeyword();
+        ClearKeywordSearchScript.onChangeKeyword();
+    });
+</script>
+<script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/lazy-load-no-scripts-8d9f85cd1d1aeb32228416f93edf97c5.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/yall.min-baa67d4e76fa4f81de1c6652eb637666.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/genericModal-5f2354d4c004a9f89762f64338054245.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/imageHandlerScript-b2d0de1d4fa75ddb80710860c5a84220.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/favoriteItemsDetailPage-377e205e1a776322d4c6fc2adc90b1a8.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/jquery-3.5.0.min-66d2f393233c49c7c6f6b9481e77bc6b.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/jquery.blockUI.min-5e38f128853e826517013a7b586fcacc.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/jquery-ui-autocomplete.min-f614e27e917ed43966df31444778062d.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/slick.min-320ac1540df09026161d17a0d3c5f0f3.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/lightbox-a89932cc71f1274a1d15d5ca867f62c5.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/plugins/js.cookie.min-aa6ad27a145134a052416fa41d66b7dd.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/vendor/bootstrap/dist/js/bootstrap.min-af531c82d9e0849f11cf5f68511c2a16.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/common-item-detail-scripts-12cdfe2d604b57d8bb5c453dc01f4588.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/headerNav-15d87310d1437087d8a8d0b3d9aa128f.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/notificationBell-d304d4620baa3ceb33d907dd7ee79301.js"></script><script asset-defer="true" defer="true" type="text/javascript" src="https://static.worthpoint.com/assets/javascripts/common/searchForm-b438bf70daf841be8ea049a768ca17a7.js"></script>
+
+</body>
+</html>
+
